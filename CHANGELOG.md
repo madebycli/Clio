@@ -4,6 +4,13 @@ All notable changes to this project are documented in this file.
 
 The format is based on "Keep a Changelog" and follows semantic versioning where possible.
 
+## 10.6
+Date: 2026-11-29
+
+### Extensions
+- Extensions that run JavaScript through the runtime Mihon provides work again; before, their lists failed with
+  "Failed resolution of: Lapp/cash/quickjs/QuickJs;". Clio now ships that runtime alongside its own.
+
 ## 10.5
 Date: 2026-11-25
 
