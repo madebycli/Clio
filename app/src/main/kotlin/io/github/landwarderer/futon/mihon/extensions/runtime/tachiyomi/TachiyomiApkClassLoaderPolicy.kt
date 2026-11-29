@@ -32,6 +32,8 @@ internal object TachiyomiApkClassLoaderPolicy {
         "ireader.core.",
         "io.ktor.",
         "com.fleeksoft.",
+        // The JavaScript runtime Mihon provides to extensions (compileOnly there).
+        "app.cash.quickjs.",
     )
 
     fun shouldDelegateToParent(className: String): Boolean {
