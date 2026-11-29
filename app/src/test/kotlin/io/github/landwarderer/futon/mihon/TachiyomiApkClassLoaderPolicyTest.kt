@@ -17,6 +17,7 @@ class TachiyomiApkClassLoaderPolicyTest {
         assertTrue(TachiyomiApkClassLoaderPolicy.shouldDelegateToParent("androidx.core.content.pm.PackageInfoCompat"))
         assertTrue(TachiyomiApkClassLoaderPolicy.shouldDelegateToParent("okhttp3.OkHttpClient"))
         assertTrue(TachiyomiApkClassLoaderPolicy.shouldDelegateToParent("uy.kohesive.injekt.api.Injekt"))
+        assertTrue(TachiyomiApkClassLoaderPolicy.shouldDelegateToParent("app.cash.quickjs.QuickJs"))
     }
 
     @Test

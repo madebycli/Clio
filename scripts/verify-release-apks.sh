@@ -32,7 +32,10 @@ for KIND in universal $ABIS; do
     for ABI in $ABIS; do
       grep -q "^lib/$ABI/" "$OUT/$KIND-libraries.txt"
     done
+    grep -q "^lib/arm64-v8a/libcashqjs.so$" "$OUT/$KIND-libraries.txt"
   else
+    # The JavaScript runtime Mihon extensions use (app.cash.quickjs).
+    grep -q "^lib/$KIND/libcashqjs.so$" "$OUT/$KIND-libraries.txt"
     # Only the native code of its own ABI.
     grep -q "^lib/$KIND/" "$OUT/$KIND-libraries.txt"
     if grep -v "^lib/$KIND/" "$OUT/$KIND-libraries.txt" | grep -q .; then
@@ -55,7 +58,7 @@ for KIND in universal $ABIS; do
     'eu/kanade/tachiyomi/source/model/SMangaUpdate' \
     'eu/kanade/tachiyomi/source/model/Page' \
     'getMangaUpdate' 'fetchRelatedMangaList' 'getChapterList' 'getPageList' 'fetchPageList' \
-    'okhttp3/brotli/Brotli' 'CaptchaAutoResolveCoordinator' 'TachiyomiApkClassLoaderPolicy' 'org/brotli/dec/BrotliInputStream'; do
+    'app/cash/quickjs/QuickJs' 'okhttp3/brotli/Brotli' 'CaptchaAutoResolveCoordinator' 'TachiyomiApkClassLoaderPolicy' 'org/brotli/dec/BrotliInputStream'; do
     if ! grep -Fq "$SYMBOL" "$DEX_DIR/strings.txt"; then
       echo "::error::Missing optimized Mihon ABI symbol: $SYMBOL ($KIND)"
       exit 1
