@@ -36,6 +36,11 @@ for KIND in universal $ABIS; do
   else
     # The JavaScript runtime Mihon extensions use (app.cash.quickjs).
     grep -q "^lib/$KIND/libcashqjs.so$" "$OUT/$KIND-libraries.txt"
+    # The build Mihon ships, with BigInt: site scripts that extensions run need it.
+    if ! unzip -p "$APK" "lib/$KIND/libcashqjs.so" | grep -a -q 'BigInt'; then
+      echo "::error::$KIND APK ships a JavaScript runtime without BigInt"
+      exit 1
+    fi
     # Only the native code of its own ABI.
     grep -q "^lib/$KIND/" "$OUT/$KIND-libraries.txt"
     if grep -v "^lib/$KIND/" "$OUT/$KIND-libraries.txt" | grep -q .; then
