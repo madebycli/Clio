@@ -13,8 +13,8 @@ Clio hat seitdem 186 eigene Commits.
 | 1 | aa46248 (#154) | Novel-Reader: Lesefortschritt und Scrollposition | 3 Dateien | **übernommen** |
 | 2 | 4671fc9 (#155) | 6 neue Novel-Quellen, Cloudflare-Erkennung, Parser-Robustheit | 24 Dateien | **übernommen**, Cloudflare-Teil auf Futon-/Novel-Quellen begrenzt |
 | 3 | 586e4eb (#146) | Smart Resume wartet immer auf Kapitel-Updates (mit Timeout) | 13 Dateien | **offen**, Entscheidung nötig |
-| 4 | ca1de3e (#150) | Manga/Novel-Modus: Reset nach Update, Umschalter abschaltbar | 14 Dateien | **offen**, UI-Entscheidung |
-| 5 | a75167d (#142) | UI-Umbau: Verlauf-Tab, Updates-Map, Navigations-Dock | 96 Dateien, +6884 Zeilen | **offen**, UI-Planung |
+| 4 | ca1de3e (#150) | Manga/Novel-Modus: Reset nach Update, Umschalter abschaltbar | 14 Dateien | **übernommen** (Freigabe 2026-12-02) |
+| 5 | a75167d (#142) | UI-Umbau: Verlauf-Tab, Updates-Map, Navigations-Dock | 96 Dateien, +6884 Zeilen | **übernommen und angepasst** (Freigabe 2026-12-02) |
 
 ## 1. Novel-Reader-Fortschritt (aa46248), übernommen
 
@@ -87,46 +87,63 @@ Entscheidung nötig:
 - **B:** Nur den Bugfix portieren, Clios Schalter "Auf Kapitel-Updates warten" behalten.
 - **C:** Weglassen.
 
-## 4. Manga/Novel-Modus (ca1de3e), offen
+## 4. Manga/Novel-Modus (ca1de3e), übernommen
 
 - Nach einem App-Update wird einmalig auf Manga-Modus zurückgesetzt (Migrations-Flag).
 - Spotlight-Overlay schaltet beim Schließen nicht mehr automatisch den Modus um.
 - Neue Einstellung unter Darstellung: Modus-Umschalter ausblenden und festen Standardmodus wählen.
 - Suchleisten-Hinweise und leere Zustände in Favoriten und Verlauf zeigen Novel-spezifische Texte.
 
-Technisch fast konfliktfrei (nur `strings.xml`). Es ist aber eine sichtbare UI- und Verhaltensänderung.
-Empfehlung: übernehmen, Texte auf "Clio" anpassen. Zu klären: Soll der einmalige Reset auf Manga-Modus auch in
-Clio passieren?
+Clio-Anpassung: nur der `strings.xml`-Konflikt, die neun Texte sind ergänzt.
 
-## 5. UI-Umbau (a75167d, PR #142), offen
+## 5. UI-Umbau (a75167d, PR #142), übernommen und angepasst
 
-Inhalt:
+Entscheidung (2026-12-02): Futons UI-Umbau vollständig übernehmen. Futons Dock ist die Basis, Clios Leisten-Optionen
+werden nativ in diesen einen Dock eingebaut (kein zweiter Code-Pfad). Öffnen, Schließen und Animationen wie Futon.
+Clios Shell bleibt: schwebende Top-Bar, offen gehaltene Tabs.
 
-- **Verlauf-Tab:** fünf neue Ansichten (Liste, Kalender, Regal mit Buchrücken, Zuletzt, Click-Wheel),
-  Auswahl in den Verlaufseinstellungen. Neue Views: `HistoryCalendarView`, `HistoryShelfView`, `SpineArcView`,
-  `HistoryWheelView`, `ClickWheelView`, `HistoryRecentView`, `SparkBarsView`.
-- **Updates-Tab:** neue "Updates-Map" und Regalansicht (`UpdatesMapView`, `ObserveUpdatesMapUseCase`,
-  Querformat-Layout).
-- **Navigations-Dock:** neue Dock-Stile für die untere Navigation (`DockStyle`, `DockBackgroundDrawable`, eigene
-  Einstellungsseite `NavBarSettingsFragment` mit Vorschau), "Neu"-Markierungen in Einstellungen.
-- Statistik-DAO und `TrackWorker` kleine Erweiterungen.
+Übernommen wie Upstream:
 
-Konflikte mit Clio: `SlidingBottomNavigationView`, `MainActivity`, `AppearanceSettingsFragment`, `FeedFragment`,
-`pref_appearance.xml`, `strings.xml`, `ids.xml`.
+- **Verlauf-Tab:** Ansichten Zuletzt, Kalender, Regal, Rad und Liste, Auswahl unter Einstellungen > Darstellung >
+  Verlauf.
+- **Updates und Feed:** Updates-Karte (Kacheln nach Quelle oder Genre, Fläche nach Anzahl neuer Kapitel, mit Zoom)
+  und Regal der zuletzt aktualisierten Titel; Umschalter Karte/Liste oben im Tab.
+- **Dock-Stile:** Kissen, Daneben, Verbunden, Klassisch; kompakte Leiste; Weiterlesen-Knopf rechts.
+- **Einstellungsseite "Navigationsleiste"** mit Live-Vorschau und Stil-Karten.
 
-Kernproblem: Clio hat eine eigene schwebende Navigationsleiste und Top-Bar nach Kototoro gebaut (u. a. 170297c,
-262cff4, cc4bfae, 23e3cbb). Upstreams Dock baut dieselbe Komponente anders um. Beides gleichzeitig geht nicht
-ohne Neuentwurf.
+Clio-Anpassungen:
 
-Vorschlag, in Schritten:
+- **Ein Dock:** `SlidingBottomNavigationView` von Futon ist die einzige Leiste. Clios frühere schwebende Leiste
+  (`FloatingNavRow`, `FloatingNavLayoutSpec`, `FloatingNavBarController`, `RoundResumeButton`) ist entfernt.
+  `DockAppearance` beschreibt alle Einstellungen; Hauptbildschirm und Vorschau wenden sie gleich an.
+- **Clio-Optionen im Dock:** Beschriftungsmodus (keine, alle, nur ausgewählt, ausgewählt neben dem Symbol), Höhe
+  (48 bis 96 dp), Eckenradius, Abstand zum unteren Rand, Deckkraft, Hervorhebung der Auswahl, Akzentfarbe,
+  Weiterlesen mit Cover (runde Stile, auf jedem Hauptbildschirm).
+- **Einstellungen:** alle Leisten-Optionen auf der Seite "Navigationsleiste". In "Darstellung" bleibt Clios
+  schwebende Top-Bar.
+- **Öffnen/Schließen:** wie Futon, die Leiste rastet nach dem Scrollen ganz ein oder aus. Clios Korrektur bleibt,
+  dass nur echtes Scrollen die Leiste bewegt (kein Ziehen an nicht scrollbaren Listen).
+- **Abstände:** Listen und neue Ansichten nutzen die echte Dock-Höhe (`BottomOverlay`) und die schwebende Top-Bar
+  (`TopOverlay`) statt Futons fester Dock-Freihaltung (`DockClearance` entfernt).
+- **Offen gehaltene Tabs:** `MainNavigationDelegate` unverändert.
+- **Flackern behoben:** Die neuen Ansichten luden Cover immer wieder neu. Ursache: Jede Datenbank-Schreiboperation
+  auf die gelesenen Tabellen löste ein komplettes Neuzeichnen aus, die Adapter hatten keine stabilen IDs, und
+  fehlgeschlagene Cover werden bei jedem Binden erneut angefordert. Jetzt: Daten werden nur bei echter Änderung
+  weitergereicht (`distinctUntilChanged`), Adapter mit stabilen IDs, Regal/Rad/Karte überspringen unveränderte
+  Listen.
+- **Deutsche Texte** für die neuen Einstellungen und Ansichten ergänzt.
 
-1. **Verlauf-Ansichten** (geringes Risiko): eigenständige Views, nur wenige Berührungspunkte. Übernehmbar ohne
-   Dock. Zu klären: alle fünf Ansichten oder Auswahl?
-2. **Updates-Map** (mittleres Risiko): eigenständig, berührt `FeedFragment` und `TrackWorker`.
-3. **Navigations-Dock** (hohes Risiko): entweder weglassen und Clios Leiste behalten, oder einzelne Dock-Stile
-   in Clios Leiste nachbauen. Empfehlung: Clios Leiste behalten, Dock nicht übernehmen.
+Entfernte Einstellungen: `nav_floating`, `nav_full_width`, `nav_floating_height`, `nav_layered_surface`. Wer bisher
+Clios schwebende Leiste nutzte, bekommt den Standardstil "Daneben"; der Eckenradius ist jetzt standardmäßig rund,
+der Abstand unten 8 dp (Futon).
 
-Hinweis: Mit "Widgets" sind hier UI-Views gemeint. Homescreen-Widgets ändert Upstream in diesem Zeitraum nicht.
+Bekannte Grenzen (nicht auf Gerät geprüft):
+
+- Cover im Weiterlesen-Knopf nur bei Daneben und Kissen; bei Klassisch bleibt der schwebende Knopf von Futon.
+- "Ausgewählt neben dem Symbol" nutzt Materials horizontale Elemente. Die Beschriftung ist einzeilig und bleibt in
+  ihrem Element; ob sie bei langen Texten abgeschnitten wird, ist offen.
+- Mit schwebender Top-Bar liegen die Moduszeile von Updates/Feed und die Verlauf-Ansichten unter der Top-Bar; beim
+  Einklappen der Top-Bar ist das Verhalten ungetestet.
 
 ## Folgen für spätere Syncs
 
@@ -136,4 +153,5 @@ an den angepassten Stellen (Cloudflare, `ProgressUpdateUseCase`, `MangaRepositor
 
 ## Prüfung
 
-Siehe PR-Beschreibung. Nicht geprüft: Gerätetest, Release-Build, Live-Abruf der neuen Novel-Quellen.
+Siehe PR-Beschreibung. Nicht geprüft: Gerätetest (keine Emulator-Beschleunigung in der Build-Sandbox),
+Release-Build, Live-Abruf der neuen Novel-Quellen.
