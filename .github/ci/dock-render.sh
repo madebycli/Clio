@@ -383,7 +383,7 @@ else
 		adb shell am force-stop $PKG
 		adb shell am start -W -n "$SETTINGS" > /dev/null
 		sleep 3
-		if scroll_to_and_tap "Navigation bar"; then
+		if scroll_to_and_tap "Appearance" && sleep 2 && scroll_to_and_tap "Navigation bar"; then
 			sleep 3
 			for n in 1 2 3 4; do
 				full_shot "$OUT/settings/${style}_$n.png"
@@ -398,7 +398,7 @@ else
 	adb shell am force-stop $PKG
 	adb shell am start -W -n "$SETTINGS" > /dev/null
 	sleep 3
-	if scroll_to_and_tap "Navigation bar"; then
+	if scroll_to_and_tap "Appearance" && sleep 2 && scroll_to_and_tap "Navigation bar"; then
 		sleep 3
 		scroll_to_and_tap "Corner radius of the bar" > /dev/null
 		sleep 1
