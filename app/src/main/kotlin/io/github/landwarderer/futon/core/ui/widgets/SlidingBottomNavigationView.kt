@@ -9,6 +9,7 @@ import android.content.Context
 import android.content.res.ColorStateList
 import android.graphics.Color
 import android.graphics.Rect
+import android.graphics.RectF
 import android.graphics.drawable.Drawable
 import android.graphics.drawable.GradientDrawable
 import android.graphics.drawable.InsetDrawable
@@ -106,10 +107,15 @@ private const val TUFT_STITCH_ALPHA = 90
 
 /** Clio's Floating style, after its former floating bar (Kototoro's numbers). */
 internal const val FLOATING_HEIGHT_DP = 56f
-private const val FLOATING_ITEM_WIDTH_DP = 72f
+/** The floating bar keeps 12 dp from the screen's edges (Kototoro's roomiest spacing). */
+private const val FLOATING_SIDE_MARGIN_DP = 12f
 private const val FLOATING_BESIDE_LABEL_DP = 56f
 private const val FLOATING_GAP_DP = 8f
 private const val FLOATING_ELEVATION_DP = 4f
+private const val FLOATING_BUTTON_ELEVATION_DP = 6f
+
+/** The widest a label beside its icon gets on Futon's styles; longer ones end in an ellipsis. */
+private const val BESIDE_LABEL_MAX_DP = 88f
 private const val FLOATING_HAIRLINE_ALPHA = 0.10f
 private const val FLOATING_PILL_ALPHA = 0.10f
 private const val FLOATING_ACCENT_PILL_ALPHA = 0.14f
@@ -198,9 +204,9 @@ class SlidingBottomNavigationView @JvmOverloads constructor(
 		alpha = 0f
 	}
 
-	/** A much smaller dock that only shows icons. The Classic bar has no smaller form, so it ignores this. */
+	/** A much smaller dock that only shows icons. Only Futon's dock styles have this form. */
 	var isCompact = false
-		get() = field && dockStyle.isDocked
+		get() = field && dockStyle in DockAppearance.COMPACT_STYLES
 		set(value) {
 			if (field != value) {
 				field = value
@@ -291,7 +297,6 @@ class SlidingBottomNavigationView @JvmOverloads constructor(
 			NavLabelMode.ALL -> LABEL_VISIBILITY_LABELED
 			NavLabelMode.SELECTED, NavLabelMode.SELECTED_BESIDE -> LABEL_VISIBILITY_SELECTED
 		}
-		isItemActiveIndicatorEnabled = look.isIndicatorEnabled
 		if (look.isAccentColored) {
 			val states = arrayOf(intArrayOf(android.R.attr.state_checked), intArrayOf())
 			val accent = context.getThemeColor(appcompatR.attr.colorPrimary)
@@ -353,13 +358,75 @@ class SlidingBottomNavigationView @JvmOverloads constructor(
 		applyLabels()
 	}
 
-	/** Labels below the icons, or (Clio) the selected item's label beside its icon. The compact dock has none. */
+	/** Whether the selected item's label shows beside its icon (Clio). The compact dock has no labels. */
+	private val isLabelBeside: Boolean
+		get() = !isCompact && appearance.labelMode == NavLabelMode.SELECTED_BESIDE
+
+	/**
+	 * Labels below the icons, or (Clio) the selected item's label beside its icon. The menu draws that label itself,
+	 * on a capsule that grows out of the icon (Material's horizontal items did not fit the dock: the label was cut to
+	 * an ellipsis and the item grew taller than the bar). The compact dock has none.
+	 */
 	private fun applyLabels() {
-		super.setLabelVisibilityMode(if (isCompact) LABEL_VISIBILITY_UNLABELED else requestedLabelMode)
-		val isBeside = !isCompact && appearance.labelMode == NavLabelMode.SELECTED_BESIDE
-		itemIconGravity = if (isBeside) ITEM_ICON_GRAVITY_START else ITEM_ICON_GRAVITY_TOP
-		// A label beside its icon is a single line, so it can never grow into the Continue button next to it.
+		super.setLabelVisibilityMode(
+			if (isCompact || isLabelBeside) LABEL_VISIBILITY_UNLABELED else requestedLabelMode,
+		)
+		itemIconGravity = ITEM_ICON_GRAVITY_TOP
 		setLabelMaxLines(1)
+	}
+
+	/** The colour of the selected item's icon and label. */
+	private val selectedContentColor: Int
+		get() = (itemIconTintList ?: itemTextColor)?.getColorForState(
+			intArrayOf(android.R.attr.state_checked, android.R.attr.state_enabled),
+			context.getThemeColor(materialR.attr.colorOnSecondaryContainer),
+		) ?: context.getThemeColor(materialR.attr.colorOnSecondaryContainer)
+
+	/**
+	 * Clio: what the menu draws itself. The label beside the icon with its capsule, and on the Floating style the
+	 * highlight of Clio's former floating bar, which covers the whole item and slides to the new selection.
+	 */
+	private fun applyMenuLook() {
+		val menu = getChildAt(0) as? DockMenuView ?: return
+		val look = appearance
+		val isHighlighted = look.isIndicatorEnabled
+		menu.besideLabels = if (isLabelBeside) {
+			DockMenuView.BesideLabels(
+				textColor = selectedContentColor,
+				capsuleColor = when {
+					!isHighlighted -> null
+					isFloatingStyle -> context.getThemeColor(
+						if (look.isAccentColored) materialR.attr.colorPrimaryContainer else materialR.attr.colorSecondaryContainer,
+					)
+
+					else -> defaultIndicatorColor?.defaultColor
+						?: context.getThemeColor(materialR.attr.colorSecondaryContainer)
+				},
+				maxLabelWidth = (if (isFloatingStyle) FLOATING_BESIDE_LABEL_DP else BESIDE_LABEL_MAX_DP) * density,
+			)
+		} else {
+			null
+		}
+		menu.floating = if (isFloatingStyle) {
+			DockMenuView.Floating(
+				pillColor = if (isHighlighted) {
+					ColorUtils.setAlphaComponent(
+						context.getThemeColor(
+							if (look.isAccentColored) appcompatR.attr.colorPrimary else materialR.attr.colorOnSurface,
+						),
+						((if (look.isAccentColored) FLOATING_ACCENT_PILL_ALPHA else FLOATING_PILL_ALPHA) * 255).roundToInt(),
+					)
+				} else {
+					null
+				},
+				hasLabelsBelow = look.labelMode == NavLabelMode.ALL || look.labelMode == NavLabelMode.SELECTED,
+			)
+		} else {
+			null
+		}
+		// Material's highlight sits around the icon only. The menu draws its own where it shows the label beside the
+		// icon, and on the Floating style.
+		isItemActiveIndicatorEnabled = isHighlighted && !isLabelBeside && !isFloatingStyle
 	}
 
 	private fun applyDockStyle() {
@@ -384,27 +451,12 @@ class SlidingBottomNavigationView @JvmOverloads constructor(
 			},
 			density,
 		)
-		// Floating: a neutral highlight, or the accent faintly, as the former floating bar drew its capsule.
-		itemActiveIndicatorColor = if (isFloatingStyle) {
-			ColorStateList.valueOf(
-				if (appearance.isAccentColored) {
-					ColorUtils.setAlphaComponent(
-						context.getThemeColor(appcompatR.attr.colorPrimary),
-						(FLOATING_ACCENT_PILL_ALPHA * 255).roundToInt(),
-					)
-				} else {
-					ColorUtils.setAlphaComponent(
-						context.getThemeColor(materialR.attr.colorOnSurface),
-						(FLOATING_PILL_ALPHA * 255).roundToInt(),
-					)
-				},
-			)
-		} else {
-			defaultIndicatorColor
-		}
-		continueButton.elevation = if (isFloatingStyle && appearance.opacity >= 1f) FLOATING_ELEVATION_DP * density else 0f
+		itemActiveIndicatorColor = defaultIndicatorColor
+		// The former round button cast a larger shadow than the bar. Over a see-through bar neither casts one.
+		continueButton.elevation = if (isFloatingStyle && appearance.opacity >= 1f) FLOATING_BUTTON_ELEVATION_DP * density else 0f
 		(getChildAt(0).layoutParams as FrameLayout.LayoutParams).bottomMargin = if (isDocked) bottomGap else 0
 		applyLabels()
+		applyMenuLook()
 		itemPaddingTop = if (compact) px(COMPACT_ITEM_PADDING_DP) else defaultItemPaddingTop
 		itemPaddingBottom = if (compact) px(COMPACT_ITEM_PADDING_DP) else defaultItemPaddingBottom
 		val isTufted = dockStyle == DockStyle.TUFTED
@@ -588,6 +640,9 @@ class SlidingBottomNavigationView @JvmOverloads constructor(
 	override fun onLayout(changed: Boolean, left: Int, top: Int, right: Int, bottom: Int) {
 		super.onLayout(changed, left, top, right, bottom)
 		val menu = getChildAt(0)
+		if (isWrapping) {
+			centreWithContinue(menu)
+		}
 		when (dockStyle) {
 			DockStyle.BESIDE, DockStyle.FLOATING -> layoutBeside(menu)
 			DockStyle.MERGED -> layoutMerged(menu)
@@ -598,6 +653,19 @@ class SlidingBottomNavigationView @JvmOverloads constructor(
 		// onLayout would shadow the button's own left, top, right and bottom.
 		continueCover?.layout(continueButton.left, continueButton.top, continueButton.right, continueButton.bottom)
 		syncContinueCover()
+	}
+
+	/**
+	 * Centres the dock and the Continue button beside it as one: the capsule, the gap and the button. Without the
+	 * button (or while it comes and goes) the capsule alone, or moving over by the room the button takes.
+	 */
+	private fun centreWithContinue(menu: View) {
+		val room = if (isContinueBeside) besideRoom else 0f
+		val capsule = menu.measuredWidth + 2 * endInset
+		val available = width - paddingLeft - paddingRight
+		val start = paddingLeft + (available - capsule - room) / 2f
+		val menuLeft = (start + (if (isContinueOnRight) 0f else room) + endInset).roundToInt()
+		menu.layout(menuLeft, menu.top, menuLeft + menu.measuredWidth, menu.bottom)
 	}
 
 	/** Tufting buttons sit between the items; the middle one gives way to Continue, which rises out of the cushion. */
@@ -644,7 +712,12 @@ class SlidingBottomNavigationView @JvmOverloads constructor(
 
 	/** The menu sits this far in from each end of the dock it draws. */
 	private val endInset: Int
-		get() = ((if (isCompact) COMPACT_DOCK_END_INSET_DP else DOCK_END_INSET_DP) * density).toInt()
+		get() = when {
+			// The floating bar keeps its own padding inside its ends.
+			isFloatingStyle -> 0
+			isCompact -> (COMPACT_DOCK_END_INSET_DP * density).toInt()
+			else -> (DOCK_END_INSET_DP * density).toInt()
+		}
 
 	private fun setFlatCapsule(menu: View) {
 		dockDrawable.setCapsule(
@@ -661,9 +734,7 @@ class SlidingBottomNavigationView @JvmOverloads constructor(
 		setFlatCapsule(menu)
 		val size = continueButton.measuredWidth
 		val gap = besideGap.toInt() + endInset
-		val isRtl = layoutDirection == LAYOUT_DIRECTION_RTL
-		val onRight = if (isRtl) !isContinueAtRight else isContinueAtRight
-		val buttonLeft = if (onRight) menu.right + gap else menu.left - gap - size
+		val buttonLeft = if (isContinueOnRight) menu.right + gap else menu.left - gap - size
 		val buttonTop = menu.top + (menu.height - size) / 2
 		continueButton.layout(buttonLeft, buttonTop, buttonLeft + size, buttonTop + size)
 	}
@@ -689,12 +760,17 @@ class SlidingBottomNavigationView @JvmOverloads constructor(
 		val gap = MERGED_GAP_DP * density
 		val centerX = menu.left + item.left + item.width / 2f
 		val indicatorHalf = itemActiveIndicatorWidth / 2f
-		val buttonLeft = if (isRtl) {
-			centerX - indicatorHalf - gap - segment
-		} else {
-			centerX + indicatorHalf + gap
+		// With the label beside the icon, the button joins the capsule around both.
+		val capsule = RectF().takeIf { (menu as? DockMenuView)?.besideCapsule(item, it) == true }
+		val buttonLeft = when {
+			capsule != null && isRtl -> menu.left + capsule.left - gap - segment
+			capsule != null -> menu.left + capsule.right + gap
+			isRtl -> centerX - indicatorHalf - gap - segment
+			else -> centerX + indicatorHalf + gap
 		}.toInt()
-		val centerY = iconCenterY(item) ?: (menu.top + itemPaddingTop + itemActiveIndicatorHeight / 2f)
+		val centerY = capsule?.let { menu.top + it.centerY() }
+			?: iconCenterY(item)
+			?: (menu.top + itemPaddingTop + itemActiveIndicatorHeight / 2f)
 		val buttonTop = (centerY - continueButton.measuredHeight / 2f).toInt()
 		continueButton.layout(
 			buttonLeft,
@@ -774,38 +850,54 @@ class SlidingBottomNavigationView @JvmOverloads constructor(
 		return true
 	}
 
+	/** Compact and Floating docks are as wide as their items, and centred together with the Continue button. */
+	private val isWrapping: Boolean
+		get() = dockStyle.isDocked && (isCompact || isFloatingStyle)
+
+	/** The Continue button sits on the right, physically, after the layout direction. */
+	private val isContinueOnRight: Boolean
+		get() = if (layoutDirection == LAYOUT_DIRECTION_RTL) !isContinueAtRight else isContinueAtRight
+
+	/** Room kept free on each side of the dock: Futon's margin, or the floating bar's own, which tightens to fit. */
+	private val sideMargin: Int
+		get() = ((if (isFloatingStyle) FLOATING_SIDE_MARGIN_DP else DOCK_MARGIN_DP) * density).toInt()
+
 	override fun onMeasure(widthMeasureSpec: Int, heightMeasureSpec: Int) {
-		(getChildAt(0).layoutParams as FrameLayout.LayoutParams).run {
-			// The Classic bar runs edge to edge.
-			val margin = if (dockStyle.isDocked) (DOCK_MARGIN_DP * density).toInt() + endInset else 0
+		val menuView = getChildAt(0)
+		(menuView.layoutParams as FrameLayout.LayoutParams).run {
 			val room = if (isContinueBeside) besideRoom else 0f
-			// A full dock shrinks to make room. A centred compact or floating dock moves over by half, so the pair stays
-			// centred.
-			val isWrapping = isCompact || isFloatingStyle
-			val start = margin + (if (isWrapping) room / 2f else room).toInt()
-			val isRtl = layoutDirection == LAYOUT_DIRECTION_RTL
-			val onRight = if (isRtl) !isContinueAtRight else isContinueAtRight
-			// Physical margins, with the relative ones set to the same sides: once set, the relative margins win when
-			// the layout direction is resolved, so they must not point the other way in a right-to-left layout.
-			leftMargin = if (onRight) margin else start
-			rightMargin = if (onRight) start else margin
-			marginStart = if (isRtl) rightMargin else leftMargin
-			marginEnd = if (isRtl) leftMargin else rightMargin
 			val visibleCount = (0 until menu.size).count { menu.getItem(it).isVisible }
-			if (isWrapping && visibleCount > 0) {
-				val available = MeasureSpec.getSize(widthMeasureSpec) - paddingLeft - paddingRight - leftMargin - rightMargin
-				// The compact dock grows by any gap it opens, rather than squeezing its items.
-				val gap = (getChildAt(0) as? DockMenuView)?.extra ?: 0f
-				// Floating (Clio): as wide as its tabs, plus room for a label beside the selected icon.
-				val content = if (isCompact) {
-					visibleCount * COMPACT_ITEM_WIDTH_DP
+			if (!dockStyle.isDocked) {
+				// The Classic bar runs edge to edge.
+				setMargins(0, 0, 0, 0)
+				width = FrameLayout.LayoutParams.MATCH_PARENT
+				gravity = FrameLayout.LayoutParams.UNSPECIFIED_GRAVITY
+			} else if (isWrapping && visibleCount > 0) {
+				// Placed in onLayout, centred together with the Continue button beside it.
+				val available = MeasureSpec.getSize(widthMeasureSpec) - paddingLeft - paddingRight -
+					2 * sideMargin - 2 * endInset - room.toInt()
+				width = if (isFloatingStyle) {
+					(menuView as? DockMenuView)?.floatingWidth(available.coerceAtLeast(0)) ?: available
 				} else {
-					visibleCount * FLOATING_ITEM_WIDTH_DP +
-						if (appearance.labelMode == NavLabelMode.SELECTED_BESIDE) FLOATING_BESIDE_LABEL_DP else 0f
-				}
-				width = min(available, (content * density + gap).toInt())
+					// The compact dock grows by any gap it opens, rather than squeezing its items.
+					val gap = (menuView as? DockMenuView)?.extra ?: 0f
+					min(available, (visibleCount * COMPACT_ITEM_WIDTH_DP * density + gap).toInt())
+				}.coerceAtLeast(0)
+				setMargins(0, 0, 0, bottomMargin)
+				marginStart = 0
+				marginEnd = 0
 				gravity = Gravity.CENTER_HORIZONTAL or Gravity.TOP
 			} else {
+				// A full dock shrinks on the side of the Continue button to make room for it. Physical margins, with
+				// the relative ones set to the same sides: once set, the relative margins win when the layout direction
+				// is resolved, so they must not point the other way in a right-to-left layout.
+				val margin = (DOCK_MARGIN_DP * density).toInt() + endInset
+				val start = margin + room.toInt()
+				leftMargin = if (isContinueOnRight) margin else start
+				rightMargin = if (isContinueOnRight) start else margin
+				val isRtl = layoutDirection == LAYOUT_DIRECTION_RTL
+				marginStart = if (isRtl) rightMargin else leftMargin
+				marginEnd = if (isRtl) leftMargin else rightMargin
 				width = FrameLayout.LayoutParams.MATCH_PARENT
 				gravity = FrameLayout.LayoutParams.UNSPECIFIED_GRAVITY
 			}
@@ -828,7 +920,11 @@ class SlidingBottomNavigationView @JvmOverloads constructor(
 		val (buttonWidth, buttonHeight) = when (dockStyle) {
 			DockStyle.CLASSIC -> return
 			DockStyle.BESIDE, DockStyle.FLOATING -> besideSize to besideSize
-			DockStyle.MERGED -> mergedSegmentWidth to itemActiveIndicatorHeight
+			DockStyle.MERGED -> mergedSegmentWidth to if (isLabelBeside) {
+				(getChildAt(0) as? DockMenuView)?.besideCapsuleHeight ?: itemActiveIndicatorHeight
+			} else {
+				itemActiveIndicatorHeight
+			}
 			DockStyle.TUFTED -> tuftSize to tuftSize
 		}
 		continueButton.measure(
@@ -1005,152 +1101,6 @@ class SlidingBottomNavigationView @JvmOverloads constructor(
 
 				override fun newArray(size: Int): Array<SavedState?> = arrayOfNulls(size)
 			}
-		}
-	}
-}
-
-/**
- * The menu, able to open a gap after one item: after History, so the merged Continue button fits beside its
- * indicator, or in the middle, for the cushion's button.
- */
-@SuppressLint("RestrictedApi", "ViewConstructor")
-private class DockMenuView(context: Context) : BottomNavigationMenuView(context) {
-
-	/** Extra room after the gap item, in pixels, taken from the other items. */
-	var extra = 0f
-		set(value) {
-			if (field != value) {
-				field = value
-				requestLayout()
-			}
-		}
-
-	/** Opens the gap in the middle of the items, taken from all of them, instead of after History. */
-	var isGapInMiddle = false
-		set(value) {
-			if (field != value) {
-				field = value
-				requestLayout()
-			}
-		}
-
-	/**
-	 * How far a middle gap has settled, from 0 to 1, eased in with the gap. With an odd number of items the halves
-	 * cannot match, so History, which Continue stands in for, folds away over it and the rest balance around the gap.
-	 */
-	var centring = 0f
-		set(value) {
-			if (field != value) {
-				field = value
-				requestLayout()
-			}
-		}
-
-	val visibleItems: List<View>
-		get() = (0 until childCount).map { getChildAt(it) }.filter { it.visibility != GONE }
-
-	/** With an odd number of items around a middle gap, the History item that folds away to even them up. */
-	fun foldedItem(items: List<View>): View? {
-		if (!isGapInMiddle || items.size < 3 || items.size % 2 == 0) {
-			return null
-		}
-		val history = findItemView(R.id.nav_history)
-		return items.firstOrNull { it === history }
-	}
-
-	/** The item the gap follows, or null when there is none to follow. */
-	fun gapItem(items: List<View>): View? {
-		if (items.size < 2) {
-			return null
-		}
-		if (isGapInMiddle) {
-			val folded = foldedItem(items)
-			val rest = if (folded != null) items - folded else items
-			// Without a fold, an odd count puts the fewer items first, so with five the gap falls after the second.
-			return rest[rest.size / 2 - 1]
-		}
-		val history = findItemView(R.id.nav_history)
-		return items.firstOrNull { it === history }
-	}
-
-	override fun onMeasure(widthMeasureSpec: Int, heightMeasureSpec: Int) {
-		super.onMeasure(widthMeasureSpec, heightMeasureSpec)
-		val items = visibleItems
-		val gapItem = gapItem(items)
-		if (extra <= 0f || gapItem == null) {
-			return
-		}
-		if (isGapInMiddle) {
-			val folded = foldedItem(items)
-			if (folded != null) {
-				measureFolding(items, folded)
-			} else {
-				measureAroundMiddle(items, items.indexOf(gapItem) + 1)
-			}
-			return
-		}
-		val base = items.sumOf { it.measuredWidth } / items.size
-		// History keeps its width so its indicator stays whole, and the other items give up the room.
-		val narrowed = (base - extra / (items.size - 1)).toInt().coerceAtLeast(0)
-		for (child in items) {
-			if (child !== gapItem) {
-				child.setExactWidth(narrowed)
-			}
-		}
-	}
-
-	/** Shares what the gap leaves between the [before] items ahead of it and the rest, the gap ending up centred. */
-	private fun measureAroundMiddle(items: List<View>, before: Int) {
-		val total = items.sumOf { it.measuredWidth }.toFloat()
-		val left = total - extra
-		val even = left / items.size
-		val centred = left / 2f / before
-		val start = even + (centred - even) * centring
-		val end = (left - start * before) / (items.size - before)
-		items.forEachIndexed { i, child ->
-			child.setExactWidth((if (i < before) start else end).toInt().coerceAtLeast(0))
-		}
-	}
-
-	/** Narrows [folded] to nothing as the gap settles, the others sharing what it and the gap leave evenly. */
-	private fun measureFolding(items: List<View>, folded: View) {
-		val total = items.sumOf { it.measuredWidth }.toFloat()
-		val foldedWidth = total / items.size * (1f - centring)
-		val each = (total - extra - foldedWidth) / (items.size - 1)
-		for (child in items) {
-			child.setExactWidth((if (child === folded) foldedWidth else each).toInt().coerceAtLeast(0))
-		}
-	}
-
-	private fun View.setExactWidth(width: Int) = measure(
-		MeasureSpec.makeMeasureSpec(width, MeasureSpec.EXACTLY),
-		MeasureSpec.makeMeasureSpec(measuredHeight, MeasureSpec.EXACTLY),
-	)
-
-	override fun onLayout(changed: Boolean, left: Int, top: Int, right: Int, bottom: Int) {
-		val items = visibleItems
-		val gapItem = gapItem(items)
-		val folded = if (extra > 0f) foldedItem(items) else null
-		for (child in items) {
-			child.alpha = if (child === folded) 1f - centring else 1f
-		}
-		if (extra <= 0f || gapItem == null) {
-			super.onLayout(changed, left, top, right, bottom)
-			return
-		}
-		val width = right - left
-		val height = bottom - top
-		val isRtl = layoutDirection == LAYOUT_DIRECTION_RTL
-		var used = 0f
-		for (child in items) {
-			val childWidth = child.measuredWidth
-			val start = used.toInt()
-			if (isRtl) {
-				child.layout(width - start - childWidth, 0, width - start, height)
-			} else {
-				child.layout(start, 0, start + childWidth, height)
-			}
-			used += childWidth + if (child === gapItem) extra else 0f
 		}
 	}
 }
