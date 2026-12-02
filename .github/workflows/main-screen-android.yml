@@ -26,6 +26,9 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+concurrency:
+  group: main-screen-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
 jobs:
   android-main-screen:
     runs-on: ubuntu-latest
@@ -73,7 +76,7 @@ jobs:
           disable-animations: true
           script: |
             cd "$RUNNER_TEMP/main-screen"
-            ./gradlew -Dorg.gradle.java.home="$JAVA_HOME" connectedDebugAndroidTest -Pandroid.testInstrumentationRunnerArguments.class=io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest,io.github.landwarderer.futon.main.ui.RapidTabSelectionTest --stacktrace --no-configuration-cache
+            ./gradlew -Dorg.gradle.java.home="$JAVA_HOME" connectedDebugAndroidTest -Pandroid.testInstrumentationRunnerArguments.class=io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest,io.github.landwarderer.futon.main.ui.RapidTabSelectionTest,io.github.landwarderer.futon.main.ui.MainScreenDockCoverTest --stacktrace --no-configuration-cache
       - name: Upload Android test reports
         if: always()
         uses: actions/upload-artifact@v4

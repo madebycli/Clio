@@ -272,51 +272,68 @@ if [ "$IS_LEGACY" = 1 ]; then
 		nav_label_mode=string:SELECTED_BESIDE main_fab_round=boolean:true
 	adb shell settings put global debug.force_rtl 0
 else
-	STYLES="FLOATING BESIDE TUFTED MERGED CLASSIC"
-	LABELS="NONE ALL SELECTED SELECTED_BESIDE"
-	[ "$SCOPE" = quick ] && LABELS="SELECTED SELECTED_BESIDE"
-	for style in $STYLES; do
-		for label in $LABELS; do
-			for compact in false true; do
-				[ "$style" = CLASSIC ] && [ "$compact" = true ] && continue
-				for cover in false true; do
-					render "${style}_${label}_compact-${compact}_cover-${cover}" dock_style=string:$style \
-						nav_label_mode=string:$label minimal_theme=boolean:$compact main_fab_round=boolean:$cover \
-						dock_beside_right=remove: nav_spacing=remove: nav_height=remove: nav_corner_radius=remove:
-				done
+	# Clio 11.1: four styles; Clio's options (label beside the icon, cover, side, full width, size) belong to Floating.
+	for label in NONE ALL SELECTED SELECTED_BESIDE; do
+		for full in false true; do
+			for cover in false true; do
+				render "FLOATING_${label}_full-${full}_cover-${cover}" dock_style=string:FLOATING \
+					nav_label_mode=string:$label dock_full_width=boolean:$full main_fab_round=boolean:$cover \
+					dock_beside_right=remove: minimal_theme=boolean:false
 			done
 		done
 	done
-	# An option of another style must not move this one (the side of the Beside button, set while on Beside).
-	for style in FLOATING TUFTED MERGED BESIDE; do
-		render "${style}_SELECTED_beside-right-set" dock_style=string:$style nav_label_mode=string:SELECTED \
-			minimal_theme=boolean:false main_fab_round=boolean:false dock_beside_right=boolean:true
+	LABELS="NONE ALL SELECTED"
+	[ "$SCOPE" = quick ] && LABELS="SELECTED"
+	for style in TUFTED MERGED CLASSIC; do
+		for label in $LABELS; do
+			for compact in false true; do
+				[ "$style" = CLASSIC ] && [ "$compact" = true ] && continue
+				render "${style}_${label}_compact-${compact}" dock_style=string:$style nav_label_mode=string:$label \
+					minimal_theme=boolean:$compact main_fab_round=boolean:false
+			done
+		done
 	done
-	# Size, shape and gap as chosen in the settings.
-	render "FLOATING_SELECTED_BESIDE_h72_r12_gap24_op70" dock_style=string:FLOATING \
-		nav_label_mode=string:SELECTED_BESIDE minimal_theme=boolean:false main_fab_round=boolean:true \
-		dock_beside_right=remove: nav_height=int:72 nav_corner_radius=int:12 nav_spacing=int:24 nav_opacity=int:70
-	set_prefs nav_height=remove: nav_corner_radius=remove: nav_spacing=remove: nav_opacity=remove:
+	# Clio's options set while on Floating must not reach Futon's styles.
+	for style in TUFTED MERGED CLASSIC; do
+		render "${style}_clio-options-set" dock_style=string:$style nav_label_mode=string:SELECTED_BESIDE \
+			minimal_theme=boolean:false main_fab_round=boolean:true dock_beside_right=boolean:false \
+			nav_accent=boolean:true dock_full_width=boolean:true
+	done
+	set_prefs nav_accent=remove: dock_full_width=remove:
+	render "FLOATING_SELECTED_BESIDE_left_full" dock_style=string:FLOATING nav_label_mode=string:SELECTED_BESIDE \
+		dock_beside_right=boolean:false dock_full_width=boolean:true main_fab_round=boolean:true
+	# Size, shape and gaps as chosen in the settings (stored per style).
+	render "FLOATING_SELECTED_BESIDE_h72_r12_gap24_side4_op70" dock_style=string:FLOATING \
+		nav_label_mode=string:SELECTED_BESIDE main_fab_round=boolean:true dock_beside_right=remove: \
+		dock_full_width=remove: nav_height_floating=int:72 nav_corner_radius_floating=int:12 \
+		nav_spacing_floating=int:24 nav_side_spacing_floating=int:4 nav_opacity_floating=int:70
+	set_prefs nav_height_floating=remove: nav_corner_radius_floating=remove: nav_spacing_floating=remove: \
+		nav_side_spacing_floating=remove: nav_opacity_floating=remove:
 	render "FLOATING_SELECTED_capsule-off" dock_style=string:FLOATING nav_label_mode=string:SELECTED \
 		nav_capsule=boolean:false main_fab_round=boolean:false
-	render "BESIDE_SELECTED_capsule-off" dock_style=string:BESIDE nav_label_mode=string:SELECTED \
+	render "FLOATING_SELECTED_BESIDE_capsule-off" dock_style=string:FLOATING nav_label_mode=string:SELECTED_BESIDE \
 		nav_capsule=boolean:false main_fab_round=boolean:false
 	render "FLOATING_SELECTED_accent" dock_style=string:FLOATING nav_label_mode=string:SELECTED \
 		nav_capsule=boolean:true nav_accent=boolean:true main_fab_round=boolean:false
 	set_prefs nav_accent=remove: nav_capsule=remove:
 	# Right to left.
 	adb shell settings put global debug.force_rtl 1
-	for style in FLOATING BESIDE TUFTED MERGED; do
-		render "${style}_SELECTED_BESIDE_cover-true_rtl" dock_style=string:$style \
-			nav_label_mode=string:SELECTED_BESIDE minimal_theme=boolean:false main_fab_round=boolean:true
+	render "FLOATING_SELECTED_BESIDE_cover-true_rtl" dock_style=string:FLOATING \
+		nav_label_mode=string:SELECTED_BESIDE minimal_theme=boolean:false main_fab_round=boolean:true
+	render "FLOATING_SELECTED_full_cover-true_rtl" dock_style=string:FLOATING nav_label_mode=string:SELECTED \
+		dock_full_width=boolean:true main_fab_round=boolean:true
+	for style in TUFTED MERGED; do
+		render "${style}_SELECTED_rtl" dock_style=string:$style nav_label_mode=string:SELECTED \
+			minimal_theme=boolean:false main_fab_round=boolean:false
 	done
+	set_prefs dock_full_width=remove:
 	adb shell settings put global debug.force_rtl 0
 	# Light theme.
 	adb shell cmd uimode night no > /dev/null 2>&1
 	render "FLOATING_SELECTED_BESIDE_cover-true_light" dock_style=string:FLOATING \
 		nav_label_mode=string:SELECTED_BESIDE main_fab_round=boolean:true
-	render "BESIDE_SELECTED_cover-true_light" dock_style=string:BESIDE nav_label_mode=string:SELECTED \
-		main_fab_round=boolean:true
+	render "TUFTED_SELECTED_light" dock_style=string:TUFTED nav_label_mode=string:SELECTED \
+		main_fab_round=boolean:false
 	adb shell cmd uimode night yes > /dev/null 2>&1
 
 	# The label beside the icon while the selection moves: a few frames right after the tap.
@@ -331,8 +348,13 @@ else
 	done
 	adb shell settings put global animator_duration_scale 1
 
+	# The dock's view tree with the cover on, to see whether the cover view exists and where it is.
+	set_prefs dock_style=string:FLOATING nav_label_mode=string:SELECTED main_fab_round=boolean:true
+	launch 6
+	adb shell dumpsys activity top > "$OUT/dumpsys-cover.txt" 2>&1
+
 	# Whole screens.
-	for style in FLOATING BESIDE TUFTED; do
+	for style in FLOATING TUFTED MERGED; do
 		set_prefs dock_style=string:$style nav_label_mode=string:SELECTED_BESIDE main_fab_round=boolean:true \
 			minimal_theme=boolean:false
 		launch 6
@@ -356,9 +378,8 @@ else
 	adb logcat -c
 
 	# The settings page of the bar, per style, scrolled through.
-	for style in FLOATING BESIDE TUFTED CLASSIC; do
-		set_prefs dock_style=string:$style nav_label_mode=string:SELECTED main_fab_round=boolean:true \
-			nav_height=remove: nav_corner_radius=remove: nav_spacing=remove:
+	for style in FLOATING TUFTED MERGED CLASSIC; do
+		set_prefs dock_style=string:$style nav_label_mode=string:SELECTED main_fab_round=boolean:true
 		adb shell am force-stop $PKG
 		adb shell am start -W -n "$SETTINGS" > /dev/null
 		sleep 3
@@ -373,7 +394,7 @@ else
 	done
 
 	# Two sliders: moving one must leave the other alone (recycled rows).
-	set_prefs dock_style=string:FLOATING nav_height=remove: nav_corner_radius=remove: nav_spacing=remove:
+	set_prefs dock_style=string:FLOATING
 	adb shell am force-stop $PKG
 	adb shell am start -W -n "$SETTINGS" > /dev/null
 	sleep 3
