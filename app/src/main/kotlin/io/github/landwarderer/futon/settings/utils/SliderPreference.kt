@@ -60,7 +60,9 @@ class SliderPreference @JvmOverloads constructor(
 	override fun onBindViewHolder(holder: PreferenceViewHolder) {
 		super.onBindViewHolder(holder)
 		val slider = holder.findViewById(R.id.slider) as? Slider ?: return
-		slider.removeOnChangeListener(sliderListener)
+		// The row may have shown another slider setting before: its listener must go too, or moving this slider would
+		// change both settings at once (removing only this preference's own listener left the other one attached).
+		slider.clearOnChangeListeners()
 		slider.addOnChangeListener(sliderListener)
 		slider.valueFrom = valueFrom.toFloat()
 		slider.valueTo = valueTo.toFloat()
