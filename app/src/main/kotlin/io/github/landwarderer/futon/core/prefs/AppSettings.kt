@@ -252,6 +252,13 @@ class AppSettings internal constructor(
 		else -> null
 	}
 
+	/** Gap between the dock of [style] and the screen's sides in dp, or null for its own. */
+	fun navSideSpacing(style: DockStyle = dockStyle): Int? = if (isDockLookSet(KEY_NAV_SIDE_SPACING, style)) {
+		getDockLookInt(KEY_NAV_SIDE_SPACING, NAV_SIDE_SPACING_DEFAULT, style).coerceIn(0, NAV_SIDE_SPACING_MAX)
+	} else {
+		null
+	}
+
 	/** Opacity of the background of the dock of [style] in percent; below 100 the content shows through it. */
 	fun navOpacity(style: DockStyle = dockStyle): Int =
 		getDockLookInt(KEY_NAV_OPACITY, 100, style).coerceIn(NAV_OPACITY_MIN, 100)
@@ -772,14 +779,46 @@ class AppSettings internal constructor(
 	 * Floating style; everyone else gets Futon's default.
 	 */
 	val dockStyle: DockStyle
-		get() = if (!prefs.contains(KEY_DOCK_STYLE) && prefs.getBoolean(LEGACY_KEY_NAV_FLOATING, false)) {
-			DockStyle.FLOATING
-		} else {
-			prefs.getEnumValue(KEY_DOCK_STYLE, DockStyle.BESIDE)
+		get() = when {
+			!prefs.contains(KEY_DOCK_STYLE) -> DockStyle.FLOATING
+			else -> prefs.getEnumValue(KEY_DOCK_STYLE, DockStyle.FLOATING).let {
+				// Futon's Beside style is the Floating style over the full width (see migrateBesideToFloating).
+				if (it == DockStyle.BESIDE) DockStyle.FLOATING else it
+			}
 		}
 
+	/** The Floating dock's Continue button on the right, as on Clio's former floating bar, or on the left. */
 	val isDockBesideRight: Boolean
-		get() = prefs.getBoolean(KEY_DOCK_BESIDE_RIGHT, false)
+		get() = prefs.getBoolean(KEY_DOCK_BESIDE_RIGHT, true)
+
+	/** The Floating dock over the full width, as Futon's Beside style, instead of as wide as its tabs. */
+	val isDockFullWidth: Boolean
+		get() = prefs.getBoolean(KEY_DOCK_FULL_WIDTH, false)
+
+	/**
+	 * Clio 11.1 offers four styles: Futon's Beside style became the Floating style over the full width. Whoever picked
+	 * it keeps its look: full width, Continue on the side it had (Beside's default was the left).
+	 */
+	fun migrateBesideToFloating() {
+		if (prefs.getString(KEY_DOCK_STYLE, null) != DockStyle.BESIDE.name) {
+			return
+		}
+		prefs.edit {
+			putString(KEY_DOCK_STYLE, DockStyle.FLOATING.name)
+			putBoolean(KEY_DOCK_FULL_WIDTH, true)
+			if (!prefs.contains(KEY_DOCK_BESIDE_RIGHT)) {
+				putBoolean(KEY_DOCK_BESIDE_RIGHT, false)
+			}
+			// What was set for Beside now belongs to the Floating style.
+			for (key in DOCK_LOOK_KEYS) {
+				val beside = dockLookKey(key, DockStyle.BESIDE)
+				if (prefs.contains(beside)) {
+					putInt(dockLookKey(key, DockStyle.FLOATING), prefs.getInt(beside, 0))
+					remove(beside)
+				}
+			}
+		}
+	}
 
 	var historyViewMode: HistoryViewMode
 		get() = prefs.getEnumValue(KEY_HISTORY_VIEW_MODE, HistoryViewMode.RECENT)
@@ -1243,6 +1282,7 @@ class AppSettings internal constructor(
 		const val KEY_MINIMAL_THEME = "minimal_theme"
 		const val KEY_DOCK_STYLE = "dock_style"
 		const val KEY_DOCK_BESIDE_RIGHT = "dock_beside_right"
+		const val KEY_DOCK_FULL_WIDTH = "dock_full_width"
 		const val KEY_FAVORITES_ORDER = "fav_order"
 		const val KEY_WEBTOON_GAPS = "webtoon_gaps"
 		const val KEY_WEBTOON_ZOOM = "webtoon_zoom"
@@ -1282,21 +1322,24 @@ class AppSettings internal constructor(
 		const val KEY_NAV_ACCENT = "nav_accent"
 		const val KEY_NAV_CORNER_RADIUS = "nav_corner_radius"
 		const val KEY_NAV_SPACING = "nav_spacing"
+		const val KEY_NAV_SIDE_SPACING = "nav_side_spacing"
 		const val KEY_MAIN_FAB_ROUND = "main_fab_round"
 		/** Settings of Clio's former floating bar, read once to carry its look over to the Floating dock style. */
-		private const val LEGACY_KEY_NAV_FLOATING = "nav_floating"
 		private const val LEGACY_KEY_NAV_FLOATING_HEIGHT = "nav_floating_height"
 		const val NAV_CORNER_RADIUS_DEFAULT = 40
 		const val NAV_CORNER_RADIUS_MAX = 40
 		const val NAV_SPACING_DEFAULT = 8
 		const val NAV_SPACING_MAX = 32
+		const val NAV_SIDE_SPACING_DEFAULT = 12
+		const val NAV_SIDE_SPACING_MAX = 48
 		const val NAV_HEIGHT_DEFAULT = 80
 		const val NAV_HEIGHT_MIN = 48
 		const val NAV_HEIGHT_MAX = 96
 		const val NAV_OPACITY_MIN = 40
 
 		/** The dock settings each style stores for itself, see [dockLookKey]. */
-		val DOCK_LOOK_KEYS = arrayOf(KEY_NAV_HEIGHT, KEY_NAV_CORNER_RADIUS, KEY_NAV_SPACING, KEY_NAV_OPACITY)
+		val DOCK_LOOK_KEYS =
+			arrayOf(KEY_NAV_HEIGHT, KEY_NAV_CORNER_RADIUS, KEY_NAV_SPACING, KEY_NAV_SIDE_SPACING, KEY_NAV_OPACITY)
 
 		/** Every key the dock settings of all styles are stored under. */
 		val DOCK_LOOK_STYLE_KEYS: Array<String> = DockStyle.entries.flatMap { style ->

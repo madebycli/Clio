@@ -10,12 +10,18 @@
     <PreferenceCategory android:title="@string/navigation_bar_style">
 
         <io.github.landwarderer.futon.settings.nav.DockStylePreference
-            android:defaultValue="BESIDE"
+            android:defaultValue="FLOATING"
             android:key="dock_style"
             android:title="@string/navigation_bar_style" />
 
         <SwitchPreferenceCompat
             android:defaultValue="false"
+            android:key="dock_full_width"
+            android:summary="@string/dock_full_width_summary"
+            android:title="@string/dock_full_width" />
+
+        <SwitchPreferenceCompat
+            android:defaultValue="true"
             android:key="dock_beside_right"
             android:summary="@string/dock_beside_right_summary"
             android:title="@string/dock_beside_right" />
@@ -50,7 +56,9 @@
 
     </PreferenceCategory>
 
-    <PreferenceCategory android:title="@string/nav_bar_look">
+    <PreferenceCategory
+        android:key="nav_bar_look"
+        android:title="@string/nav_bar_look">
 
         <io.github.landwarderer.futon.settings.utils.SliderPreference
             android:key="nav_height"
@@ -75,6 +83,14 @@
             android:valueFrom="0"
             android:valueTo="32"
             app:defaultValue="8" />
+
+        <io.github.landwarderer.futon.settings.utils.SliderPreference
+            android:key="nav_side_spacing"
+            android:stepSize="2"
+            android:title="@string/nav_side_spacing"
+            android:valueFrom="0"
+            android:valueTo="48"
+            app:defaultValue="12" />
 
         <io.github.landwarderer.futon.settings.utils.SliderPreference
             android:key="nav_opacity"

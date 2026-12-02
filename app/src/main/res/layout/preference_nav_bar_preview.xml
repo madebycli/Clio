@@ -14,13 +14,18 @@
 		android:layout_width="match_parent"
 		android:layout_height="wrap_content"
 		android:contentDescription="@string/navigation_bar_preview"
-		app:cardBackgroundColor="?colorSurfaceContainerLowest"
-		app:contentPaddingTop="24dp">
+		app:cardBackgroundColor="?colorSurfaceContainerLowest">
 
-		<io.github.landwarderer.futon.settings.nav.NavBarPreviewView
-			android:id="@+id/preview"
+		<io.github.landwarderer.futon.settings.nav.PhonePreviewView
 			android:layout_width="match_parent"
-			android:layout_height="wrap_content" />
+			android:layout_height="wrap_content">
+
+			<io.github.landwarderer.futon.settings.nav.NavBarPreviewView
+				android:id="@+id/preview"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content" />
+
+		</io.github.landwarderer.futon.settings.nav.PhonePreviewView>
 
 	</com.google.android.material.card.MaterialCardView>
 

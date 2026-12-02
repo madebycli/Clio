@@ -12,6 +12,7 @@ import io.github.landwarderer.futon.core.prefs.DockStyle
 import io.github.landwarderer.futon.core.prefs.NavItem
 import io.github.landwarderer.futon.core.ui.widgets.DockAppearance
 import io.github.landwarderer.futon.databinding.ItemDockStyleBinding
+import org.koitharu.kotatsu.parsers.model.Manga
 
 private const val STYLES_PER_ROW = 2
 
@@ -47,7 +48,16 @@ class NavBarPreviewPreference @JvmOverloads constructor(
 	attrs: AttributeSet? = null,
 ) : Preference(context, attrs) {
 
-	var style: DockStyle = DockStyle.BESIDE
+	var style: DockStyle = DockStyle.FLOATING
+		set(value) {
+			if (field != value) {
+				field = value
+				notifyChanged()
+			}
+		}
+
+	/** The manga Continue opens, whose cover the preview shows when the cover is on. */
+	var continueManga: Manga? = null
 		set(value) {
 			if (field != value) {
 				field = value
@@ -75,7 +85,7 @@ class NavBarPreviewPreference @JvmOverloads constructor(
 		holder.isDividerAllowedBelow = false
 		val look = look ?: return
 		holder.itemView.findViewById<NavBarPreviewView>(R.id.preview)
-			.bind(style, look)
+			.bind(style, look, continueManga)
 	}
 }
 
@@ -85,7 +95,7 @@ class DockStylePreference @JvmOverloads constructor(
 	attrs: AttributeSet? = null,
 ) : Preference(context, attrs) {
 
-	var value: DockStyle = DockStyle.BESIDE
+	var value: DockStyle = DockStyle.FLOATING
 		private set
 
 	var look: NavBarLook? = null
@@ -102,8 +112,8 @@ class DockStylePreference @JvmOverloads constructor(
 	}
 
 	override fun onSetInitialValue(defaultValue: Any?) {
-		val name = getPersistedString(defaultValue as? String ?: DockStyle.BESIDE.name)
-		value = DockStyle.entries.find { it.name == name } ?: DockStyle.BESIDE
+		val name = getPersistedString(defaultValue as? String ?: DockStyle.FLOATING.name)
+		value = DockStyle.SELECTABLE.find { it.name == name } ?: DockStyle.FLOATING
 	}
 
 	/**
@@ -123,7 +133,7 @@ class DockStylePreference @JvmOverloads constructor(
 		val grid = holder.itemView as LinearLayout
 		grid.removeAllViews()
 		val inflater = LayoutInflater.from(grid.context)
-		for (row in DockStyle.entries.chunked(STYLES_PER_ROW)) {
+		for (row in DockStyle.SELECTABLE.chunked(STYLES_PER_ROW)) {
 			val line = LinearLayout(grid.context)
 			for (style in row) {
 				val item = ItemDockStyleBinding.inflate(inflater, line, false)

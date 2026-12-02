@@ -84,7 +84,8 @@ class NavLabelModeTest {
 	fun formerFloatingBarBecomesFloatingStyle() {
 		val prefs = InMemoryPreferences()
 		val settings = AppSettings(mock(Context::class.java), prefs)
-		assertEquals(DockStyle.BESIDE, settings.dockStyle)
+		// Clio's own style is the default.
+		assertEquals(DockStyle.FLOATING, settings.dockStyle)
 		prefs.edit().putBoolean("nav_floating", true).putInt("nav_floating_height", 60).commit()
 		assertEquals(DockStyle.FLOATING, settings.dockStyle)
 		assertEquals(64, settings.navHeight())
@@ -131,6 +132,47 @@ class NavLabelModeTest {
 		assertEquals(60, settings.navOpacity(DockStyle.FLOATING))
 	}
 
+	/** Clio 11.1 offers four styles: Futon's Beside became the Floating style over the full width, its look kept. */
+	@Test
+	fun theBesideStyleBecomesTheFloatingStyleOverTheFullWidth() {
+		val prefs = InMemoryPreferences()
+		val settings = AppSettings(mock(Context::class.java), prefs)
+		prefs.edit().putString(AppSettings.KEY_DOCK_STYLE, DockStyle.BESIDE.name).commit()
+		settings.setDockLookInt(AppSettings.KEY_NAV_SPACING, 20, DockStyle.BESIDE)
+		assertEquals(DockStyle.FLOATING, settings.dockStyle)
+		settings.migrateBesideToFloating()
+		assertEquals(DockStyle.FLOATING.name, prefs.getString(AppSettings.KEY_DOCK_STYLE, null))
+		assertTrue(settings.isDockFullWidth)
+		// Beside had Continue on the left.
+		assertFalse(settings.isDockBesideRight)
+		assertEquals(20, settings.navSpacing(DockStyle.FLOATING))
+	}
+
+	@Test
+	fun clioOptionsOnlyReachTheFloatingStyle() {
+		val prefs = InMemoryPreferences()
+		val settings = AppSettings(mock(Context::class.java), prefs)
+		prefs.edit()
+			.putString(AppSettings.KEY_NAV_LABEL_MODE, NavLabelMode.SELECTED_BESIDE.name)
+			.putBoolean(AppSettings.KEY_MAIN_FAB_ROUND, true)
+			.putBoolean(AppSettings.KEY_NAV_ACCENT, true)
+			.commit()
+		for (style in DockStyle.SELECTABLE) {
+			settings.setDockLookInt(AppSettings.KEY_NAV_HEIGHT, 72, style)
+			val look = io.github.landwarderer.futon.core.ui.widgets.DockAppearance.from(settings, style)
+			if (style == DockStyle.FLOATING) {
+				assertEquals(NavLabelMode.SELECTED_BESIDE, look.labelMode)
+				assertTrue(look.isContinueCover)
+				assertEquals(72, look.heightDp)
+			} else {
+				assertEquals("$style", NavLabelMode.SELECTED, look.labelMode)
+				assertFalse("$style", look.isContinueCover)
+				assertFalse("$style", look.isAccentColored)
+				assertEquals("$style", null, look.heightDp)
+			}
+		}
+	}
+
 	@Test
 	fun theSharedValuesOfClio11MoveToTheStyleInUse() {
 		val prefs = InMemoryPreferences()
@@ -143,7 +185,7 @@ class NavLabelModeTest {
 		settings.migrateDockLookPerStyle()
 		assertEquals(64, settings.navHeight(DockStyle.TUFTED))
 		assertEquals(20, settings.navSpacing(DockStyle.TUFTED))
-		assertEquals(null, settings.navHeight(DockStyle.BESIDE))
+		assertEquals(null, settings.navHeight(DockStyle.MERGED))
 		assertFalse(prefs.contains(AppSettings.KEY_NAV_HEIGHT))
 		assertFalse(prefs.contains(AppSettings.KEY_NAV_SPACING))
 	}

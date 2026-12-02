@@ -250,9 +250,9 @@ class SlidingBottomNavigationView @JvmOverloads constructor(
 	private val isFloatingStyle: Boolean
 		get() = dockStyle == DockStyle.FLOATING
 
-	/** Beside: as set. Floating (Clio): always at the end, where the former round button sat. */
+	/** The side of the Continue button beside the bar, as set (on Clio's former floating bar: the right). */
 	private val isContinueAtRight: Boolean
-		get() = isBesideOnRight || isFloatingStyle
+		get() = isBesideOnRight
 
 	/** Styles with a round Continue button next to the capsule. */
 	private val isContinueBeside: Boolean
@@ -421,6 +421,7 @@ class SlidingBottomNavigationView @JvmOverloads constructor(
 					null
 				},
 				hasLabelsBelow = look.labelMode == NavLabelMode.ALL || look.labelMode == NavLabelMode.SELECTED,
+				fillsWidth = look.isFullWidth,
 			)
 		} else {
 			null
@@ -853,17 +854,27 @@ class SlidingBottomNavigationView @JvmOverloads constructor(
 		return true
 	}
 
-	/** Compact and Floating docks are as wide as their items, and centred together with the Continue button. */
+	/**
+	 * Compact docks and the Floating dock (unless over the full width) are as wide as their items, and centred
+	 * together with the Continue button.
+	 */
 	private val isWrapping: Boolean
-		get() = dockStyle.isDocked && (isCompact || isFloatingStyle)
+		get() = dockStyle.isDocked && (isCompact || isFloatingStyle && !appearance.isFullWidth)
 
 	/** The Continue button sits on the right, physically, after the layout direction. */
 	private val isContinueOnRight: Boolean
 		get() = if (layoutDirection == LAYOUT_DIRECTION_RTL) !isContinueAtRight else isContinueAtRight
 
-	/** Room kept free on each side of the dock: Futon's margin, or the floating bar's own, which tightens to fit. */
+	/**
+	 * Room kept free on each side of the dock: Futon's margin, or on the Floating style the chosen one (else the former
+	 * floating bar's 12 dp, or Futon's 16 dp over the full width).
+	 */
 	private val sideMargin: Int
-		get() = ((if (isFloatingStyle) FLOATING_SIDE_MARGIN_DP else DOCK_MARGIN_DP) * density).toInt()
+		get() = when {
+			!isFloatingStyle -> DOCK_MARGIN_DP
+			else -> appearance.sideGapDp?.toFloat()
+				?: if (appearance.isFullWidth) DOCK_MARGIN_DP else FLOATING_SIDE_MARGIN_DP
+		}.let { (it * density).toInt() }
 
 	override fun onMeasure(widthMeasureSpec: Int, heightMeasureSpec: Int) {
 		val menuView = getChildAt(0)
@@ -894,7 +905,7 @@ class SlidingBottomNavigationView @JvmOverloads constructor(
 				// A full dock shrinks on the side of the Continue button to make room for it. Physical margins, with
 				// the relative ones set to the same sides: once set, the relative margins win when the layout direction
 				// is resolved, so they must not point the other way in a right-to-left layout.
-				val margin = (DOCK_MARGIN_DP * density).toInt() + endInset
+				val margin = sideMargin + endInset
 				val start = margin + room.toInt()
 				leftMargin = if (isContinueOnRight) margin else start
 				rightMargin = if (isContinueOnRight) start else margin

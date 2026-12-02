@@ -749,5 +749,9 @@
     <string name="search_novels">Novels suchen</string>
     <string name="search_hint_novels">Novel-Titel, Genre oder Quelle eingeben</string>
     <string name="dock_style_floating">Schwebend</string>
-    <string name="dock_style_floating_summary">Kompakte Leiste, Weiterlesen am Ende</string>
+    <string name="dock_style_floating_summary">Clios Leiste, Weiterlesen daneben, mit allen Optionen</string>
+    <string name="dock_full_width">Leiste über die ganze Breite</string>
+    <string name="dock_full_width_summary">Die Leiste reicht über den Bildschirm, wie Futons Stil „Daneben“. Aus: so breit wie ihre Bereiche</string>
+    <string name="nav_side_spacing">Abstand zum seitlichen Rand</string>
+    <string name="dock_options_floating_only">Größe, Form und die weiteren Optionen der Leiste gehören zum Stil Schwebend</string>
 </resources>

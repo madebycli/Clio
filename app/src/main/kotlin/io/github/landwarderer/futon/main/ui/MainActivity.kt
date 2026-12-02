@@ -803,6 +803,7 @@ private val BAR_LAYOUT_KEYS = arrayOf(
 	*AppSettings.DOCK_LOOK_STYLE_KEYS,
 	AppSettings.KEY_DOCK_STYLE,
 	AppSettings.KEY_DOCK_BESIDE_RIGHT,
+	AppSettings.KEY_DOCK_FULL_WIDTH,
 	AppSettings.KEY_MINIMAL_THEME,
 	AppSettings.KEY_NAV_LABEL_MODE,
 	AppSettings.KEY_NAV_CAPSULE,

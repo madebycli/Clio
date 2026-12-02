@@ -1237,5 +1237,9 @@
     <string name="minimal_theme_summary">Use a much smaller navigation bar that only shows icons</string>
     <string name="nav_bar_look">Look</string>
     <string name="dock_style_floating">Floating</string>
-    <string name="dock_style_floating_summary">Compact bar, Continue at its end</string>
+    <string name="dock_style_floating_summary">Clio\'s bar, Continue beside it, with all options</string>
+    <string name="dock_full_width">Bar across the full width</string>
+    <string name="dock_full_width_summary">The bar spans the screen, as Futon\'s Beside style. Off: it is as wide as its sections</string>
+    <string name="nav_side_spacing">Distance from the side edges</string>
+    <string name="dock_options_floating_only">Size, shape and the other options of the bar belong to the Floating style</string>
 </resources>

@@ -15,7 +15,7 @@ import com.google.android.material.R as materialR
  * opacity options and the Continue button with the cover come from Clio's former floating bar.
  */
 data class DockAppearance(
-	val style: DockStyle = DockStyle.BESIDE,
+	val style: DockStyle = DockStyle.FLOATING,
 	/** Futon's minimal dock: narrower, icons only. Not available with the Classic bar. */
 	val isCompact: Boolean = false,
 	val isBesideOnRight: Boolean = false,
@@ -26,6 +26,10 @@ data class DockAppearance(
 	val cornerRadiusDp: Int? = null,
 	/** Gap between the floating dock and the bottom edge, in dp. */
 	val bottomGapDp: Int = DEFAULT_BOTTOM_GAP_DP,
+	/** Gap between the Floating dock and the screen's sides in dp, or null for its own. */
+	val sideGapDp: Int? = null,
+	/** The Floating dock over the full width, as Futon's Beside style, instead of as wide as its tabs. */
+	val isFullWidth: Boolean = false,
 	/** Opacity of the bar's background, from [MIN_OPACITY] to 1. */
 	val opacity: Float = 1f,
 	/** The selected item sits on Material's active indicator; off only colours it. */
@@ -61,11 +65,12 @@ data class DockAppearance(
 		/** The styles with a smaller, icons-only form (Futon's minimal dock). */
 		val COMPACT_STYLES = setOf(DockStyle.TUFTED, DockStyle.BESIDE, DockStyle.MERGED)
 
-		/** The styles whose round Continue button can show the cover. */
-		val COVER_STYLES = setOf(DockStyle.TUFTED, DockStyle.BESIDE, DockStyle.FLOATING)
-
-		/** The styles with corners to round; the cushion keeps its round ends and the Classic bar has none. */
-		val CORNER_STYLES = setOf(DockStyle.BESIDE, DockStyle.MERGED, DockStyle.FLOATING)
+		/**
+		 * The styles with Clio's own options: the label beside the icon, the cover in the Continue button beside the
+		 * bar, its side, the full width, size, shape, gaps, opacity, highlight and accent colour. Futon's styles keep
+		 * Futon's look.
+		 */
+		val CLIO_STYLES = setOf(DockStyle.FLOATING)
 
 		/** The gap below the dock of [style] until another one is chosen for it. */
 		fun defaultBottomGapDp(style: DockStyle) = if (style == DockStyle.FLOATING) {
@@ -75,23 +80,35 @@ data class DockAppearance(
 		}
 
 		/**
-		 * The dock as the settings describe it. Every option only reaches the styles it belongs to, and the size, shape,
-		 * gap and opacity are those stored for [style] (the chosen one by default): an option set for one style never
-		 * changes another.
+		 * The dock as the settings describe it. Clio's own options only reach the Floating style (see [CLIO_STYLES]);
+		 * Futon's styles keep Futon's look, and a label beside the icon shows as the label below it there.
 		 */
 		fun from(settings: AppSettings, style: DockStyle = settings.dockStyle): DockAppearance {
+			val isClio = style in CLIO_STYLES
+			val labelMode = settings.navLabelMode.let {
+				if (it == NavLabelMode.SELECTED_BESIDE && !isClio) NavLabelMode.SELECTED else it
+			}
+			if (!isClio) {
+				return DockAppearance(
+					style = style,
+					isCompact = settings.isMinimalThemeEnabled && style in COMPACT_STYLES,
+					labelMode = labelMode,
+					bottomGapDp = if (style.isDocked) DEFAULT_BOTTOM_GAP_DP else 0,
+				)
+			}
 			return DockAppearance(
 				style = style,
-				isCompact = settings.isMinimalThemeEnabled && style in COMPACT_STYLES,
-				isBesideOnRight = settings.isDockBesideRight && style == DockStyle.BESIDE,
-				labelMode = settings.navLabelMode,
+				isBesideOnRight = settings.isDockBesideRight,
+				labelMode = labelMode,
 				heightDp = settings.navHeight(style),
-				cornerRadiusDp = settings.navCornerRadius(style)?.takeIf { style in CORNER_STYLES },
-				bottomGapDp = if (style.isDocked) settings.navSpacing(style) ?: defaultBottomGapDp(style) else 0,
+				cornerRadiusDp = settings.navCornerRadius(style),
+				bottomGapDp = settings.navSpacing(style) ?: defaultBottomGapDp(style),
+				sideGapDp = settings.navSideSpacing(style),
+				isFullWidth = settings.isDockFullWidth,
 				opacity = settings.navOpacity(style) / 100f,
 				isIndicatorEnabled = settings.isNavCapsuleEnabled,
 				isAccentColored = settings.isNavAccentColored,
-				isContinueCover = settings.isMainFabRound && style in COVER_STYLES,
+				isContinueCover = settings.isMainFabRound,
 			)
 		}
 	}

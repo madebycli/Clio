@@ -89,10 +89,28 @@ class SlidingBottomNavigationViewTest {
 		}
 	}
 
+	/**
+	 * With the selected label beside its icon, the Floating bar keeps its length whichever tab is selected: the items
+	 * move inside it, the bar itself does not grow or shrink.
+	 */
+	@Test
+	fun theFloatingBarKeepsItsLengthWhenTheSelectionMoves() = onMainThread {
+		val dock = createDock(DockAppearance(style = DockStyle.FLOATING, labelMode = NavLabelMode.SELECTED_BESIDE))
+		val widths = HashSet<Int>()
+		for (i in 0 until dock.menu.size()) {
+			dock.selectedItemId = dock.menu.getItem(i).itemId
+			layOut(dock)
+			val menu = dock.getChildAt(0)
+			widths += menu.width
+		}
+		assertEquals("bar widths $widths", 1, widths.size)
+	}
+
 	/** 11.0 preview: Material's horizontal items cut the label beside the icon and made the bar taller. */
 	@Test
 	fun theLabelBesideTheIconKeepsTheBarsHeight() = onMainThread {
 		for (style in DockStyle.entries) {
+			// Only Clio's Floating style offers the label beside the icon; the dock draws it on every style alike.
 			val plain = createDock(DockAppearance(style = style, labelMode = NavLabelMode.NONE))
 			val beside = createDock(DockAppearance(style = style, labelMode = NavLabelMode.SELECTED_BESIDE))
 			layOut(plain)

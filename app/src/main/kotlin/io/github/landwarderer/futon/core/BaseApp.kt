@@ -76,6 +76,7 @@ open class BaseApp : Application(), Configuration.Provider {
 		AppCompatDelegate.setDefaultNightMode(settings.theme)
 		settings.migrateNavLabelMode()
 		settings.migrateDockLookPerStyle()
+		settings.migrateBesideToFloating()
 		if (BuildConfig.DEBUG) {
 			DebugSlowDetails.delayMs = settings.debugDetailsDelayMs
 		}

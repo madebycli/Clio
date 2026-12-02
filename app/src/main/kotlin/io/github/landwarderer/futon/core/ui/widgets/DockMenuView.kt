@@ -122,6 +122,8 @@ internal class DockMenuView(context: Context) : BottomNavigationMenuView(context
 		@ColorInt val pillColor: Int?,
 		/** Whether Material shows labels below the icons, so the items need room for them. */
 		val hasLabelsBelow: Boolean,
+		/** Over the full width (Futon's Beside style): the items share the width instead of each taking its own. */
+		val fillsWidth: Boolean = false,
 	)
 
 	private val textPaint = TextPaint(Paint.ANTI_ALIAS_FLAG).apply {
@@ -383,6 +385,19 @@ internal class DockMenuView(context: Context) : BottomNavigationMenuView(context
 	}
 
 	private fun measureFloating(items: List<View>, beside: BesideLabels?) {
+		if (floating?.fillsWidth == true) {
+			// The full width is shared evenly inside the bar's padding; the label beside the icon makes its own room.
+			val (_, padding) = FLOATING_DENSITIES.first()
+			floatingSpacing = 0f
+			floatingPadding = dp(padding)
+			val even = (measuredWidth - floatingPadding * 2) / items.size
+			val widths = FloatArray(items.size) { even }
+			if (beside != null) {
+				widenForLabels(items, widths, beside, keep = null)
+			}
+			items.forEachIndexed { i, child -> child.setExactWidth(widths[i].toInt()) }
+			return
+		}
 		val widths = if (beside != null) {
 			FloatArray(items.size) { i ->
 				max(dp(FLOATING_ITEM_DP), besideWidth(items[i], beside, labelShare(items[i])))

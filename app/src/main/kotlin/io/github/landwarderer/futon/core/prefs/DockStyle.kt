@@ -13,7 +13,11 @@ enum class DockStyle(
 	/** The dock is a stitched cushion, and Continue is a round button rising out of its middle. */
 	TUFTED(R.string.dock_style_tufted, R.string.dock_style_tufted_summary),
 
-	/** Continue is a round button beside the dock, and the pair stays centred. */
+	/**
+	 * Futon's Beside style: Continue is a round button beside the dock. Clio offers it as the Floating style over the
+	 * full width ([DockAppearance.isFullWidth][io.github.landwarderer.futon.core.ui.widgets.DockAppearance]); this
+	 * value is only read from older settings and moved there, never offered.
+	 */
 	BESIDE(R.string.dock_style_beside, R.string.dock_style_beside_summary),
 
 	/** Continue joins the History item as the right half of a split pill. */
@@ -23,8 +27,9 @@ enum class DockStyle(
 	CLASSIC(R.string.dock_style_classic, R.string.dock_style_classic_summary),
 
 	/**
-	 * Clio's floating bar: a compact bar as wide as its tabs, with a hairline and a shadow, a neutral highlight, and
-	 * Continue as a round button as tall as the bar at its end.
+	 * Clio's floating bar: a bar as wide as its tabs (or the full width, as Futon's Beside style), with a hairline and a
+	 * shadow, a highlight across the selected tab, and Continue as a round button as tall as the bar beside it. Clio's
+	 * own options (label beside the icon, cover, size, shape, gaps, opacity, colours) belong to this style.
 	 */
 	FLOATING(R.string.dock_style_floating, R.string.dock_style_floating_summary),
 	;
@@ -32,4 +37,10 @@ enum class DockStyle(
 	/** Whether Continue is part of the floating dock, rather than a floating button of its own. */
 	val isDocked: Boolean
 		get() = this != CLASSIC
+
+	companion object {
+
+		/** The styles offered in the settings: Futon's Beside lives on as the Floating style over the full width. */
+		val SELECTABLE: List<DockStyle> = listOf(FLOATING, TUFTED, MERGED, CLASSIC)
+	}
 }

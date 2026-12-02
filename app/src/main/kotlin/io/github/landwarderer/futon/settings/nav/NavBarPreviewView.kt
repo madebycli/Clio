@@ -13,6 +13,7 @@ import io.github.landwarderer.futon.R
 import io.github.landwarderer.futon.core.prefs.DockStyle
 import io.github.landwarderer.futon.core.prefs.NavItem
 import io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationView
+import org.koitharu.kotatsu.parsers.model.Manga
 
 private const val FAB_MARGIN_DP = 16
 private const val MAX_HEIGHT_DP = 400
@@ -43,6 +44,15 @@ class NavBarPreviewView @JvmOverloads constructor(
 
 	private var tabs: List<NavItem> = emptyList()
 
+	/** The system navigation below the bar, which the bar pads itself by as on the main screen. */
+	var systemBottomInset = 0
+		set(value) {
+			if (field != value) {
+				field = value
+				bar.setPadding(bar.paddingLeft, bar.paddingTop, bar.paddingRight, value)
+			}
+		}
+
 	init {
 		orientation = VERTICAL
 		val margin = (FAB_MARGIN_DP * resources.displayMetrics.density).toInt()
@@ -57,7 +67,7 @@ class NavBarPreviewView @JvmOverloads constructor(
 		addView(bar, LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT))
 	}
 
-	fun bind(style: DockStyle, look: NavBarLook) {
+	fun bind(style: DockStyle, look: NavBarLook, continueManga: Manga? = null) {
 		val tabs = look.tabs
 		if (tabs != this.tabs) {
 			this.tabs = tabs
@@ -75,6 +85,7 @@ class NavBarPreviewView @JvmOverloads constructor(
 		}
 		// Continue appears on the History tab, and with the cover on every tab.
 		val isContinueShown = look.isContinueEnabled && (isOnHistory || appearance.isContinueCover)
+		bar.setContinueManga(continueManga)
 		bar.setContinueVisible(isContinueShown)
 		fab.isVisible = isContinueShown && !style.isDocked
 	}
