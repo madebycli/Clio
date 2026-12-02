@@ -103,7 +103,10 @@ class FeedFragment :
 			shelf = viewModel.mapShelf,
 			onModeSelected = viewModel::setViewMode,
 			onOpen = { router.openDetails(it) },
-		).also { it.attach() }
+		).also {
+			it.attach()
+			it.setScreenShown(!isHidden)
+		}
 
 		viewModel.isHeaderEnabled.drop(1).observe(viewLifecycleOwner, MenuInvalidator(requireActivity()))
 		viewModel.content.observe(viewLifecycleOwner, feedAdapter)
@@ -124,6 +127,11 @@ class FeedFragment :
 		)
 		viewsDelegate?.setSystemInset(barsInsets.bottom)
 		return insets.consumeAll(typeMask)
+	}
+
+	override fun onHiddenChanged(hidden: Boolean) {
+		super.onHiddenChanged(hidden)
+		viewsDelegate?.setScreenShown(!hidden)
 	}
 
 	override fun onDestroyView() {

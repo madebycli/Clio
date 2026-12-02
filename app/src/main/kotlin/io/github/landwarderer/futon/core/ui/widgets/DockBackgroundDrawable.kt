@@ -190,7 +190,7 @@ class DockBackgroundDrawable(
 	}
 
 	override fun setColorFilter(colorFilter: ColorFilter?) {
-		for (p in arrayOf(paint, threadPaint, ringPaint, tuftPaint, puckerPaint)) {
+		for (p in arrayOf(paint, threadPaint, ringPaint, tuftPaint, puckerPaint, hairlinePaint)) {
 			p.colorFilter = colorFilter
 		}
 		invalidateSelf()

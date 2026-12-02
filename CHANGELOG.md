@@ -4,8 +4,20 @@ All notable changes to this project are documented in this file.
 
 The format is based on "Keep a Changelog" and follows semantic versioning where possible.
 
-## 10.7
+## 11.0
 Date: 2026-12-02
+
+Supersedes the 10.7 preview, which crashed on every start.
+
+### Fixed since the 10.7 preview
+- The main screen no longer crashes on start: the dock's constructor read its appearance before it was set.
+- The cover of the Continue button follows the button instead of being laid out across the whole dock.
+- A zoomed updates map in a hidden tab no longer takes the back press from the tab that is shown.
+- The Navigation bar settings show the dock style, gap and height in use, also for settings carried over from the
+  former floating bar, and every style can be picked.
+- The capsule and the Continue button beside it keep consistent margins in right-to-left layouts.
+- CI: the release regression gate covers the new history and tracker tests and no longer names a deleted test; a new
+  emulator workflow starts the main screen and builds the dock in every style.
 
 ### Main screen
 - Futon's navigation dock (styles Cushion, Beside, Merged, Classic and Floating, the look of Clio's floating bar) is

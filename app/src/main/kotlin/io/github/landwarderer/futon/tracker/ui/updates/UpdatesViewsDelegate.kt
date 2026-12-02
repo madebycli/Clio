@@ -41,6 +41,12 @@ class UpdatesViewsDelegate(
 	private var mapView: UpdatesMapView? = null
 	private var systemInset = 0
 
+	/**
+	 * False while this screen is a hidden tab of the main screen. Hidden tabs stay STARTED, where a lifecycle-bound
+	 * back callback is still enabled, so a zoomed map would otherwise take the back press from the tab that is shown.
+	 */
+	private var isScreenShown = true
+
 	private val zoomOutCallback = object : OnBackPressedCallback(false) {
 		override fun handleOnBackPressed() {
 			mapView?.zoomOut()
@@ -77,6 +83,12 @@ class UpdatesViewsDelegate(
 	@OptIn(ExperimentalCoroutinesApi::class)
 	private fun <T> whileMapShown(source: Flow<T>): Flow<T> = mode.flatMapLatest {
 		if (it == UpdatesViewMode.MAP) source else emptyFlow()
+	}
+
+	/** Called by the hosting fragment when it is hidden or shown as a tab. */
+	fun setScreenShown(isShown: Boolean) {
+		isScreenShown = isShown
+		updateZoomCallback()
 	}
 
 	fun setSystemInset(inset: Int) {
@@ -118,7 +130,7 @@ class UpdatesViewsDelegate(
 	}
 
 	private fun updateZoomCallback() {
-		zoomOutCallback.isEnabled = binding.containerMap.isVisible && mapView?.isZoomed == true
+		zoomOutCallback.isEnabled = isScreenShown && binding.containerMap.isVisible && mapView?.isZoomed == true
 	}
 
 	private fun applyBottomInset() {

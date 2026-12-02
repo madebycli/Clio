@@ -38,8 +38,16 @@ class UpdatesFragment : MangaListFragment() {
 			shelf = viewModel.mapShelf,
 			onModeSelected = viewModel::setViewMode,
 			onOpen = { router.openDetails(it) },
-		).also { it.attach() }
+		).also {
+			it.attach()
+			it.setScreenShown(!isHidden)
+		}
 		updateListTopPadding()
+	}
+
+	override fun onHiddenChanged(hidden: Boolean) {
+		super.onHiddenChanged(hidden)
+		viewsDelegate?.setScreenShown(!hidden)
 	}
 
 	override fun onApplyWindowInsets(v: View, insets: WindowInsetsCompat): WindowInsetsCompat {

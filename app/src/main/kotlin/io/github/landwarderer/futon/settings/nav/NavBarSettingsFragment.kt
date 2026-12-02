@@ -9,8 +9,8 @@ import io.github.landwarderer.futon.R
 import io.github.landwarderer.futon.core.prefs.AppSettings
 import io.github.landwarderer.futon.core.prefs.DockStyle
 import io.github.landwarderer.futon.core.ui.BasePreferenceFragment
-
 import io.github.landwarderer.futon.settings.utils.NewBadgePreference
+import io.github.landwarderer.futon.settings.utils.SliderPreference
 
 /** Everything about the bottom navigation bar: its style, a live preview, its tabs and how it behaves. */
 @AndroidEntryPoint
@@ -86,7 +86,16 @@ class NavBarSettingsFragment :
 			it.style = settings.dockStyle
 			it.look = look
 		}
-		findPreference<DockStylePreference>(AppSettings.KEY_DOCK_STYLE)?.look = look
+		findPreference<DockStylePreference>(AppSettings.KEY_DOCK_STYLE)?.let {
+			it.look = look
+			it.showEffectiveValue(settings.dockStyle)
+		}
+		// Settings never changed show what the dock really uses, not the XML default: the Floating style keeps the
+		// larger gap and the height of Clio's former floating bar until another one is chosen.
+		findPreference<SliderPreference>(AppSettings.KEY_NAV_SPACING)?.showUnsetValue(look.appearance.bottomGapDp)
+		look.appearance.heightDp?.let { height ->
+			findPreference<SliderPreference>(AppSettings.KEY_NAV_HEIGHT)?.showUnsetValue(height)
+		}
 	}
 
 	private fun bindNavSummary() {

@@ -103,6 +103,17 @@ class DockStylePreference @JvmOverloads constructor(
 		value = DockStyle.entries.find { it.name == name } ?: DockStyle.BESIDE
 	}
 
+	/**
+	 * Shows [style] as the one in use without storing it. Until a style is picked, AppSettings derives it (Clio's
+	 * former floating bar becomes the Floating style), which the stored default here cannot know.
+	 */
+	fun showEffectiveValue(style: DockStyle) {
+		if (value != style) {
+			value = style
+			notifyChanged()
+		}
+	}
+
 	override fun onBindViewHolder(holder: PreferenceViewHolder) {
 		super.onBindViewHolder(holder)
 		holder.isDividerAllowedAbove = false

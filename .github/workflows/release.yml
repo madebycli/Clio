@@ -132,7 +132,8 @@ jobs:
             --tests "io.github.landwarderer.futon.core.prefs.NovelAppSettingsTest" \
             --tests "io.github.landwarderer.futon.core.prefs.NavLabelModeTest" \
             --tests "io.github.landwarderer.futon.core.prefs.NavBarSettingsTest" \
-            --tests "io.github.landwarderer.futon.core.ui.widgets.FloatingNavLayoutSpecTest" \
+            --tests "io.github.landwarderer.futon.history.domain.*" \
+            --tests "io.github.landwarderer.futon.tracker.domain.*" \
             --tests "io.github.landwarderer.futon.reader.domain.*" \
             --tests "io.github.landwarderer.futon.details.domain.*" \
             --tests "io.github.landwarderer.futon.mihon.*" \

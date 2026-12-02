@@ -254,7 +254,16 @@ class SlidingBottomNavigationView @JvmOverloads constructor(
 
 	private val defaultIndicatorColor = itemActiveIndicatorColor
 
+	/**
+	 * False while the constructor of [NavigationBarView] runs. It already calls [setLabelVisibilityMode] and may call
+	 * [setMinimumHeight], both overridden here, before any field of this class is initialised: [appearance] is still
+	 * null then. Until the init block below has run, both only reach the super class; the init block then applies the
+	 * real values through [applyAppearance].
+	 */
+	private var isInitialized = false
+
 	init {
+		isInitialized = true
 		elevation = 0f
 		// The outline is expensive to rasterize, and content scrolls behind it on every frame.
 		setLayerType(LAYER_TYPE_HARDWARE, null)
@@ -336,6 +345,10 @@ class SlidingBottomNavigationView @JvmOverloads constructor(
 
 	// The label preference is applied from outside and must not bring labels back to the compact dock.
 	override fun setLabelVisibilityMode(labelVisibilityMode: Int) {
+		if (!isInitialized) {
+			super.setLabelVisibilityMode(labelVisibilityMode)
+			return
+		}
 		requestedLabelMode = labelVisibilityMode
 		applyLabels()
 	}
@@ -581,7 +594,9 @@ class SlidingBottomNavigationView @JvmOverloads constructor(
 			DockStyle.TUFTED -> layoutTufted(menu)
 			DockStyle.CLASSIC -> continueButton.layout(0, 0, 0, 0)
 		}
-		continueCover?.let { cover -> with(continueButton) { cover.layout(left, top, right, bottom) } }
+		// The cover takes the button's bounds. Written out, since inside with(continueButton) the parameters of
+		// onLayout would shadow the button's own left, top, right and bottom.
+		continueCover?.layout(continueButton.left, continueButton.top, continueButton.right, continueButton.bottom)
 		syncContinueCover()
 	}
 
@@ -770,17 +785,12 @@ class SlidingBottomNavigationView @JvmOverloads constructor(
 			val start = margin + (if (isWrapping) room / 2f else room).toInt()
 			val isRtl = layoutDirection == LAYOUT_DIRECTION_RTL
 			val onRight = if (isRtl) !isContinueAtRight else isContinueAtRight
-			if (onRight) {
-				leftMargin = margin
-				rightMargin = start
-				marginStart = margin
-				marginEnd = start
-			} else {
-				leftMargin = start
-				rightMargin = margin
-				marginStart = start
-				marginEnd = margin
-			}
+			// Physical margins, with the relative ones set to the same sides: once set, the relative margins win when
+			// the layout direction is resolved, so they must not point the other way in a right-to-left layout.
+			leftMargin = if (onRight) margin else start
+			rightMargin = if (onRight) start else margin
+			marginStart = if (isRtl) rightMargin else leftMargin
+			marginEnd = if (isRtl) leftMargin else rightMargin
 			val visibleCount = (0 until menu.size).count { menu.getItem(it).isVisible }
 			if (isWrapping && visibleCount > 0) {
 				val available = MeasureSpec.getSize(widthMeasureSpec) - paddingLeft - paddingRight - leftMargin - rightMargin
@@ -874,6 +884,10 @@ class SlidingBottomNavigationView @JvmOverloads constructor(
 	}
 
 	override fun setMinimumHeight(minHeight: Int) {
+		if (!isInitialized) {
+			super.setMinimumHeight(minHeight)
+			return
+		}
 		requestedMinimumHeight = minHeight
 		applyMinimumHeight(dockMinimumHeight())
 	}

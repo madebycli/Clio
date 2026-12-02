@@ -75,6 +75,21 @@ class SliderPreference @JvmOverloads constructor(
 		currentValue = getPersistedInt(defaultValue as? Int ?: 0).coerceIn(valueFrom, valueTo)
 	}
 
+	/**
+	 * While the setting was never changed, shows [value] instead of the XML default, without storing it: for settings
+	 * whose effective default depends on other settings. A stored value is always shown as it is.
+	 */
+	fun showUnsetValue(value: Int) {
+		if (sharedPreferences?.contains(key) == true) {
+			return
+		}
+		val shown = value.coerceIn(valueFrom, valueTo)
+		if (shown != currentValue) {
+			currentValue = shown
+			notifyChanged()
+		}
+	}
+
 	override fun onGetDefaultValue(a: TypedArray, index: Int): Any {
 		return a.getInt(index, 0)
 	}
