@@ -137,13 +137,24 @@ Entfernte Einstellungen: `nav_floating`, `nav_full_width`, `nav_floating_height`
 Clios schwebende Leiste nutzte, bekommt den Standardstil "Daneben"; der Eckenradius ist jetzt standardmäßig rund,
 der Abstand unten 8 dp (Futon).
 
-Bekannte Grenzen (nicht auf Gerät geprüft):
+### Überarbeitung 11.1 (PR #43)
 
-- Cover im Weiterlesen-Knopf nur bei Daneben und Kissen; bei Klassisch bleibt der schwebende Knopf von Futon.
-- "Ausgewählt neben dem Symbol" nutzt Materials horizontale Elemente. Die Beschriftung ist einzeilig und bleibt in
-  ihrem Element; ob sie bei langen Texten abgeschnitten wird, ist offen.
-- Mit schwebender Top-Bar liegen die Moduszeile von Updates/Feed und die Verlauf-Ansichten unter der Top-Bar; beim
-  Einklappen der Top-Bar ist das Verhalten ungetestet.
+Das Dock wurde zum ersten Mal gerendert (Robolectric mit echter Grafik in der Sandbox, Android-14-Emulator in der
+CI, Clio 10.6 als Referenz) und dabei überarbeitet:
+
+- **Vier Stile:** Schwebend (Clios Leiste), Kissen, Verbunden, Klassisch. Futons „Daneben“ ist jetzt Schwebend mit
+  der Option „Leiste über die ganze Breite“; wer „Daneben“ nutzte, behält den Look (Migration).
+- **Clio-Optionen nur bei Schwebend:** Beschriftung neben dem Symbol, Cover im Weiterlesen-Knopf, Seite des Knopfs,
+  volle Breite, Mindesthöhe, Rundung, Abstand unten und seitlich, Deckkraft, Hervorhebung, Akzentfarbe. Werte werden
+  pro Stil gespeichert (`<key>_<stil>`). Futons Stile behalten Futons Aussehen.
+- **Beschriftung neben dem Symbol** zeichnet das Dock selbst (Kapsel, die aus dem Icon wächst, Animation beim
+  Wechsel). Materials horizontale Items schnitten das Label ab und machten die Leiste höher.
+- **Schwebend** misst seine Breite wie die alte Leiste (48-dp-Ziele, Abstände nach verfügbarer Breite), zentriert
+  Leiste und Knopf gemeinsam, zeichnet die alte Auswahl-Kapsel über das ganze Item und kennt wieder das Wischen über
+  die Leiste. Die Leistenlänge bleibt beim Tab-Wechsel gleich.
+- **Einstellungen:** Slider bewegten sich gegenseitig (wiederverwendete Zeilen behielten den alten Listener),
+  behoben. Vorschau als Handy-Ausschnitt mit echtem Abstand und Cover.
+- **Feed-Tab:** wieder die Liste von 10.6; die Updates-Karte im Feed ist nicht freigegeben (Code markiert).
 
 ## Folgen für spätere Syncs
 
