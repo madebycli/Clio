@@ -4,6 +4,23 @@ All notable changes to this project are documented in this file.
 
 The format is based on "Keep a Changelog" and follows semantic versioning where possible.
 
+## 10.7
+Date: 2026-12-02
+
+### Main screen
+- Futon's navigation dock (styles Cushion, Beside, Merged and Classic) replaces Clio's floating bar. Labels, height,
+  corner radius, gap, opacity, highlight, accent colour and Continue with the cover are options of the dock, on the
+  new Navigation bar settings screen with a live preview.
+- Futon's history views (Recent, Calendar, Shelf, Wheel) and the updates map. Their covers no longer reload over and
+  over.
+- Manga / novel mode: the switcher can be hidden, and novel mode has its own empty texts and search hints.
+
+### Novels
+- Six new novel sources, more robust LNCrawler and Ranobes, and the reading position of novels is kept.
+
+### Sources
+- Cloudflare and DDoS-Guard challenges of built-in and novel sources are recognised in more cases.
+
 ## 10.6
 Date: 2026-11-29
 
