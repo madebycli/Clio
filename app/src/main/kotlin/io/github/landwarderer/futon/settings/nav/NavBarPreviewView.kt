@@ -66,14 +66,15 @@ class NavBarPreviewView @JvmOverloads constructor(
 				bar.menu.add(Menu.NONE, item.id, Menu.NONE, item.title).setIcon(item.icon)
 			}
 		}
-		// The same appearance the main screen applies, with the style of this card.
-		bar.appearance = look.appearance.copy(style = style)
+		// The same appearance the main screen applies for this style.
+		val appearance = look.appearance(style)
+		bar.appearance = appearance
 		val isOnHistory = NavItem.HISTORY in tabs
 		if (isOnHistory) {
 			bar.selectedItemId = NavItem.HISTORY.id
 		}
 		// Continue appears on the History tab, and with the cover on every tab.
-		val isContinueShown = look.isContinueEnabled && (isOnHistory || look.appearance.isContinueCover)
+		val isContinueShown = look.isContinueEnabled && (isOnHistory || appearance.isContinueCover)
 		bar.setContinueVisible(isContinueShown)
 		fab.isVisible = isContinueShown && !style.isDocked
 	}

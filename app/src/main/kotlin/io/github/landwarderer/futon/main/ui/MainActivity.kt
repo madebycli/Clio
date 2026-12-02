@@ -580,7 +580,8 @@ class MainActivity : BaseActivity<ActivityMainBinding>(), AppBarOwner, BottomNav
 		// Continue lives in the dock, or is the floating button above the Classic bar. With the cover (Clio) it shows on
 		// every main screen, otherwise on History only, as in Futon.
 		val isIdle = !actionModeDelegate.isActionModeStarted && !isSearchOpened
-		val isOnThisScreen = settings.isMainFabRound || topFragment is HistoryListFragment
+		// Only where the style can show the cover: the setting of another style must not move Continue here.
+		val isOnThisScreen = viewBinding.bottomNav?.appearance?.isContinueCover == true || topFragment is HistoryListFragment
 		val isShown = isResumeEnabled && isIdle && isOnThisScreen
 		val isDocked = viewBinding.bottomNav?.dockStyle?.isDocked != false
 		viewBinding.bottomNav?.setContinueVisible(isShown && isDocked)
@@ -799,15 +800,12 @@ private const val KEY_REBUILT_FOR_BAR_LAYOUT = "rebuilt_for_bar_layout"
 
 /** Settings that change the layout of the bars; a change rebuilds the main screen. */
 private val BAR_LAYOUT_KEYS = arrayOf(
+	*AppSettings.DOCK_LOOK_STYLE_KEYS,
 	AppSettings.KEY_DOCK_STYLE,
 	AppSettings.KEY_DOCK_BESIDE_RIGHT,
 	AppSettings.KEY_MINIMAL_THEME,
 	AppSettings.KEY_NAV_LABEL_MODE,
 	AppSettings.KEY_NAV_CAPSULE,
-	AppSettings.KEY_NAV_CORNER_RADIUS,
-	AppSettings.KEY_NAV_SPACING,
-	AppSettings.KEY_NAV_HEIGHT,
-	AppSettings.KEY_NAV_OPACITY,
 	AppSettings.KEY_NAV_ACCENT,
 	AppSettings.KEY_MAIN_FAB_ROUND,
 	AppSettings.KEY_NAV_PINNED,

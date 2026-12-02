@@ -58,23 +58,41 @@ data class DockAppearance(
 		const val FLOATING_BOTTOM_GAP_DP = 16
 		const val MIN_OPACITY = 0.4f
 
-		fun from(settings: AppSettings) = DockAppearance(
-			style = settings.dockStyle,
-			isCompact = settings.isMinimalThemeEnabled,
-			isBesideOnRight = settings.isDockBesideRight,
-			labelMode = settings.navLabelMode,
-			heightDp = settings.navHeight,
-			cornerRadiusDp = settings.navCornerRadius,
-			// The Floating style keeps the larger gap of Clio's former floating bar until another one is chosen.
-			bottomGapDp = if (!settings.isNavSpacingSet && settings.dockStyle == DockStyle.FLOATING) {
-				FLOATING_BOTTOM_GAP_DP
-			} else {
-				settings.navSpacing
-			},
-			opacity = settings.navOpacity / 100f,
-			isIndicatorEnabled = settings.isNavCapsuleEnabled,
-			isAccentColored = settings.isNavAccentColored,
-			isContinueCover = settings.isMainFabRound,
-		)
+		/** The styles with a smaller, icons-only form (Futon's minimal dock). */
+		val COMPACT_STYLES = setOf(DockStyle.TUFTED, DockStyle.BESIDE, DockStyle.MERGED)
+
+		/** The styles whose round Continue button can show the cover. */
+		val COVER_STYLES = setOf(DockStyle.TUFTED, DockStyle.BESIDE, DockStyle.FLOATING)
+
+		/** The styles with corners to round; the cushion keeps its round ends and the Classic bar has none. */
+		val CORNER_STYLES = setOf(DockStyle.BESIDE, DockStyle.MERGED, DockStyle.FLOATING)
+
+		/** The gap below the dock of [style] until another one is chosen for it. */
+		fun defaultBottomGapDp(style: DockStyle) = if (style == DockStyle.FLOATING) {
+			FLOATING_BOTTOM_GAP_DP
+		} else {
+			DEFAULT_BOTTOM_GAP_DP
+		}
+
+		/**
+		 * The dock as the settings describe it. Every option only reaches the styles it belongs to, and the size, shape,
+		 * gap and opacity are those stored for [style] (the chosen one by default): an option set for one style never
+		 * changes another.
+		 */
+		fun from(settings: AppSettings, style: DockStyle = settings.dockStyle): DockAppearance {
+			return DockAppearance(
+				style = style,
+				isCompact = settings.isMinimalThemeEnabled && style in COMPACT_STYLES,
+				isBesideOnRight = settings.isDockBesideRight && style == DockStyle.BESIDE,
+				labelMode = settings.navLabelMode,
+				heightDp = settings.navHeight(style),
+				cornerRadiusDp = settings.navCornerRadius(style)?.takeIf { style in CORNER_STYLES },
+				bottomGapDp = if (style.isDocked) settings.navSpacing(style) ?: defaultBottomGapDp(style) else 0,
+				opacity = settings.navOpacity(style) / 100f,
+				isIndicatorEnabled = settings.isNavCapsuleEnabled,
+				isAccentColored = settings.isNavAccentColored,
+				isContinueCover = settings.isMainFabRound && style in COVER_STYLES,
+			)
+		}
 	}
 }

@@ -85,7 +85,7 @@ class SliderPreference @JvmOverloads constructor(
 	 * shown as it is. The value is put on the slider's steps, as the slider would show it anyway.
 	 */
 	fun showUnsetValue(value: Int?) {
-		if (sharedPreferences?.contains(key) == true) {
+		if (isValueStored) {
 			return
 		}
 		val target = (value ?: xmlDefaultValue).coerceIn(valueFrom, valueTo)
@@ -95,6 +95,22 @@ class SliderPreference @JvmOverloads constructor(
 			currentValue = shown
 			notifyChanged()
 		}
+	}
+
+	/** Whether a value is stored, in the preference's data store when it has one. */
+	private val isValueStored: Boolean
+		get() = (preferenceDataStore as? ValueAwareDataStore)?.contains(key) ?: (sharedPreferences?.contains(key) == true)
+
+	/** Reads the value again, for a data store whose meaning changed (the dock settings of another style). */
+	fun reload() {
+		currentValue = getPersistedInt(xmlDefaultValue).coerceIn(valueFrom, valueTo)
+		notifyChanged()
+	}
+
+	/** A data store that can tell whether it holds a value, so a slider can show its unset default. */
+	interface ValueAwareDataStore {
+
+		fun contains(key: String): Boolean
 	}
 
 	override fun onGetDefaultValue(a: TypedArray, index: Int): Any {

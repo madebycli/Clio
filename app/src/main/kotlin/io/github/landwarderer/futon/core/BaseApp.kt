@@ -75,6 +75,7 @@ open class BaseApp : Application(), Configuration.Provider {
 		settings.checkAppUpdate()
 		AppCompatDelegate.setDefaultNightMode(settings.theme)
 		settings.migrateNavLabelMode()
+		settings.migrateDockLookPerStyle()
 		if (BuildConfig.DEBUG) {
 			DebugSlowDetails.delayMs = settings.debugDetailsDelayMs
 		}

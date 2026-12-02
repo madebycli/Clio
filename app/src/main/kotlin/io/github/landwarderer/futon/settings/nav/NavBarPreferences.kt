@@ -19,8 +19,11 @@ private const val STYLES_PER_ROW = 2
 data class NavBarLook(
 	val tabs: List<NavItem>,
 	val isContinueEnabled: Boolean,
-	val appearance: DockAppearance,
+	/** Each style as its own settings make it; a card shows its style with that style's values, not the chosen one's. */
+	val appearances: Map<DockStyle, DockAppearance>,
 ) {
+
+	fun appearance(style: DockStyle): DockAppearance = appearances[style] ?: DockAppearance(style = style)
 
 	companion object {
 
@@ -33,7 +36,7 @@ data class NavBarLook(
 				}
 			},
 			isContinueEnabled = settings.isMainFabEnabled,
-			appearance = DockAppearance.from(settings),
+			appearances = DockStyle.entries.associateWith { DockAppearance.from(settings, it) },
 		)
 	}
 }

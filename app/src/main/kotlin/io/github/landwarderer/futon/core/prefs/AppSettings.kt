@@ -46,6 +46,7 @@ import org.koitharu.kotatsu.parsers.util.nullIfEmpty
 import java.io.File
 import java.net.Proxy
 import java.util.EnumSet
+import java.util.Locale
 import java.util.concurrent.TimeUnit
 import javax.inject.Inject
 import javax.inject.Singleton
@@ -206,37 +207,74 @@ class AppSettings internal constructor(
 	val isNavCapsuleEnabled: Boolean
 		get() = prefs.getBoolean(KEY_NAV_CAPSULE, true)
 
-	/** Corner radius of the floating dock, in dp. The default is larger than half the dock's height: round ends. */
-	val navCornerRadius: Int
-		get() = prefs.getInt(KEY_NAV_CORNER_RADIUS, NAV_CORNER_RADIUS_DEFAULT).coerceIn(0, NAV_CORNER_RADIUS_MAX)
+	/*
+	 * Clio: the size, shape, gap and opacity of the dock belong to its style. Each style stores its own values under
+	 * "<key>_<style>" (see [dockLookKey]), so a value chosen for one style never moves or reshapes another one.
+	 */
 
-	/** Gap between the floating dock and the bottom edge (above the system navigation), in dp. */
-	val navSpacing: Int
-		get() = prefs.getInt(KEY_NAV_SPACING, NAV_SPACING_DEFAULT).coerceIn(0, NAV_SPACING_MAX)
+	/** The key under which [style] stores the dock setting [key] (one of [DOCK_LOOK_KEYS]). */
+	fun dockLookKey(key: String, style: DockStyle = dockStyle): String = "${key}_${style.name.lowercase(Locale.ROOT)}"
 
-	/** Whether a gap to the bottom edge was ever chosen; without one each style keeps its own. */
-	val isNavSpacingSet: Boolean
-		get() = prefs.contains(KEY_NAV_SPACING)
+	fun isDockLookSet(key: String, style: DockStyle = dockStyle): Boolean = prefs.contains(dockLookKey(key, style))
+
+	fun getDockLookInt(key: String, defaultValue: Int, style: DockStyle = dockStyle): Int =
+		prefs.getInt(dockLookKey(key, style), defaultValue)
+
+	fun setDockLookInt(key: String, value: Int, style: DockStyle = dockStyle) =
+		prefs.edit { putInt(dockLookKey(key, style), value) }
+
+	/** Corner radius of the dock of [style] in dp, or null for its own (fully round ends). */
+	fun navCornerRadius(style: DockStyle = dockStyle): Int? = if (isDockLookSet(KEY_NAV_CORNER_RADIUS, style)) {
+		getDockLookInt(KEY_NAV_CORNER_RADIUS, NAV_CORNER_RADIUS_DEFAULT, style).coerceIn(0, NAV_CORNER_RADIUS_MAX)
+	} else {
+		null
+	}
+
+	/** Gap between the dock of [style] and the bottom edge (above the system navigation) in dp, or null for its own. */
+	fun navSpacing(style: DockStyle = dockStyle): Int? = if (isDockLookSet(KEY_NAV_SPACING, style)) {
+		getDockLookInt(KEY_NAV_SPACING, NAV_SPACING_DEFAULT, style).coerceIn(0, NAV_SPACING_MAX)
+	} else {
+		null
+	}
 
 	/**
-	 * Minimum height of the navigation bar in dp, or null while it was never set: then the bar keeps its own height
+	 * Minimum height of the dock of [style] in dp, or null while it was never set: then the dock keeps its own height
 	 * (taller with labels, compact without), as Futon's dock does.
 	 */
-	val navHeight: Int?
-		get() = when {
-			prefs.contains(KEY_NAV_HEIGHT) ->
-				prefs.getInt(KEY_NAV_HEIGHT, NAV_HEIGHT_DEFAULT).coerceIn(NAV_HEIGHT_MIN, NAV_HEIGHT_MAX)
+	fun navHeight(style: DockStyle = dockStyle): Int? = when {
+		isDockLookSet(KEY_NAV_HEIGHT, style) ->
+			getDockLookInt(KEY_NAV_HEIGHT, NAV_HEIGHT_DEFAULT, style).coerceIn(NAV_HEIGHT_MIN, NAV_HEIGHT_MAX)
 
-			// The former floating bar was its content height plus 4 dp.
-			prefs.contains(LEGACY_KEY_NAV_FLOATING_HEIGHT) && dockStyle == DockStyle.FLOATING ->
-				(prefs.getInt(LEGACY_KEY_NAV_FLOATING_HEIGHT, 52) + 4).coerceIn(NAV_HEIGHT_MIN, NAV_HEIGHT_MAX)
+		// The former floating bar was its content height plus 4 dp.
+		style == DockStyle.FLOATING && prefs.contains(LEGACY_KEY_NAV_FLOATING_HEIGHT) ->
+			(prefs.getInt(LEGACY_KEY_NAV_FLOATING_HEIGHT, 52) + 4).coerceIn(NAV_HEIGHT_MIN, NAV_HEIGHT_MAX)
 
-			else -> null
+		else -> null
+	}
+
+	/** Opacity of the background of the dock of [style] in percent; below 100 the content shows through it. */
+	fun navOpacity(style: DockStyle = dockStyle): Int =
+		getDockLookInt(KEY_NAV_OPACITY, 100, style).coerceIn(NAV_OPACITY_MIN, 100)
+
+	/**
+	 * Clio 11.0 stored these settings once for every style. They are moved to the style that was in use when they were
+	 * chosen, the only one they were meant for (Clio 10.6: the former floating bar, which became the Floating style).
+	 */
+	fun migrateDockLookPerStyle() {
+		val style = dockStyle
+		val global = DOCK_LOOK_KEYS.filter { prefs.contains(it) }
+		if (global.isEmpty()) {
+			return
 		}
-
-	/** Opacity of the bar's background in percent; below 100 the content shows through the bar. */
-	val navOpacity: Int
-		get() = prefs.getInt(KEY_NAV_OPACITY, 100).coerceIn(NAV_OPACITY_MIN, 100)
+		prefs.edit {
+			for (key in global) {
+				if (!prefs.contains(dockLookKey(key, style))) {
+					putInt(dockLookKey(key, style), prefs.getInt(key, 0))
+				}
+				remove(key)
+			}
+		}
+	}
 
 	/** The selected section is drawn in the accent color instead of the neutral selected color. */
 	val isNavAccentColored: Boolean
@@ -1256,6 +1294,14 @@ class AppSettings internal constructor(
 		const val NAV_HEIGHT_MIN = 48
 		const val NAV_HEIGHT_MAX = 96
 		const val NAV_OPACITY_MIN = 40
+
+		/** The dock settings each style stores for itself, see [dockLookKey]. */
+		val DOCK_LOOK_KEYS = arrayOf(KEY_NAV_HEIGHT, KEY_NAV_CORNER_RADIUS, KEY_NAV_SPACING, KEY_NAV_OPACITY)
+
+		/** Every key the dock settings of all styles are stored under. */
+		val DOCK_LOOK_STYLE_KEYS: Array<String> = DockStyle.entries.flatMap { style ->
+			DOCK_LOOK_KEYS.map { "${it}_${style.name.lowercase(Locale.ROOT)}" }
+		}.toTypedArray()
 		const val KEY_MAIN_FAB = "main_fab"
 		const val KEY_32BIT_COLOR = "enhanced_colors"
 		const val KEY_SOURCES_ORDER = "sources_sort_order"

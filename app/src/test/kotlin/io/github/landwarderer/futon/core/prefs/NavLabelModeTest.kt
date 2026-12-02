@@ -87,28 +87,65 @@ class NavLabelModeTest {
 		assertEquals(DockStyle.BESIDE, settings.dockStyle)
 		prefs.edit().putBoolean("nav_floating", true).putInt("nav_floating_height", 60).commit()
 		assertEquals(DockStyle.FLOATING, settings.dockStyle)
-		assertEquals(64, settings.navHeight)
+		assertEquals(64, settings.navHeight())
 		// A style picked later wins, and the former height then no longer applies.
 		prefs.edit().putString(AppSettings.KEY_DOCK_STYLE, DockStyle.MERGED.name).commit()
 		assertEquals(DockStyle.MERGED, settings.dockStyle)
-		assertEquals(null, settings.navHeight)
+		assertEquals(null, settings.navHeight())
 	}
 
 	@Test
 	fun dockValuesStayInTheirRange() {
 		val prefs = InMemoryPreferences()
 		val settings = AppSettings(mock(Context::class.java), prefs)
-		assertEquals(null, settings.navHeight)
-		assertEquals(40, settings.navCornerRadius)
-		assertEquals(8, settings.navSpacing)
+		assertEquals(null, settings.navHeight())
+		assertEquals(null, settings.navCornerRadius())
+		assertEquals(null, settings.navSpacing())
+		settings.setDockLookInt(AppSettings.KEY_NAV_HEIGHT, 500)
+		settings.setDockLookInt(AppSettings.KEY_NAV_CORNER_RADIUS, -3)
+		settings.setDockLookInt(AppSettings.KEY_NAV_SPACING, 99)
+		assertEquals(96, settings.navHeight())
+		assertEquals(0, settings.navCornerRadius())
+		assertEquals(32, settings.navSpacing())
+	}
+
+	/** Bug of the 11.0 preview: what was set for one style moved and reshaped the others. */
+	@Test
+	fun eachStyleKeepsItsOwnSizeShapeGapAndOpacity() {
+		val prefs = InMemoryPreferences()
+		val settings = AppSettings(mock(Context::class.java), prefs)
+		prefs.edit().putString(AppSettings.KEY_DOCK_STYLE, DockStyle.FLOATING.name).commit()
+		settings.setDockLookInt(AppSettings.KEY_NAV_HEIGHT, 72)
+		settings.setDockLookInt(AppSettings.KEY_NAV_SPACING, 24)
+		settings.setDockLookInt(AppSettings.KEY_NAV_CORNER_RADIUS, 12)
+		settings.setDockLookInt(AppSettings.KEY_NAV_OPACITY, 60)
+		for (other in DockStyle.entries - DockStyle.FLOATING) {
+			assertEquals("$other", null, settings.navHeight(other))
+			assertEquals("$other", null, settings.navSpacing(other))
+			assertEquals("$other", null, settings.navCornerRadius(other))
+			assertEquals("$other", 100, settings.navOpacity(other))
+		}
+		assertEquals(72, settings.navHeight(DockStyle.FLOATING))
+		assertEquals(24, settings.navSpacing(DockStyle.FLOATING))
+		assertEquals(12, settings.navCornerRadius(DockStyle.FLOATING))
+		assertEquals(60, settings.navOpacity(DockStyle.FLOATING))
+	}
+
+	@Test
+	fun theSharedValuesOfClio11MoveToTheStyleInUse() {
+		val prefs = InMemoryPreferences()
+		val settings = AppSettings(mock(Context::class.java), prefs)
 		prefs.edit()
-			.putInt(AppSettings.KEY_NAV_HEIGHT, 500)
-			.putInt(AppSettings.KEY_NAV_CORNER_RADIUS, -3)
-			.putInt(AppSettings.KEY_NAV_SPACING, 99)
+			.putString(AppSettings.KEY_DOCK_STYLE, DockStyle.TUFTED.name)
+			.putInt(AppSettings.KEY_NAV_HEIGHT, 64)
+			.putInt(AppSettings.KEY_NAV_SPACING, 20)
 			.commit()
-		assertEquals(96, settings.navHeight)
-		assertEquals(0, settings.navCornerRadius)
-		assertEquals(32, settings.navSpacing)
+		settings.migrateDockLookPerStyle()
+		assertEquals(64, settings.navHeight(DockStyle.TUFTED))
+		assertEquals(20, settings.navSpacing(DockStyle.TUFTED))
+		assertEquals(null, settings.navHeight(DockStyle.BESIDE))
+		assertFalse(prefs.contains(AppSettings.KEY_NAV_HEIGHT))
+		assertFalse(prefs.contains(AppSettings.KEY_NAV_SPACING))
 	}
 }
 
@@ -118,21 +155,21 @@ class NavBarSettingsTest {
 	fun theDockedHeightIsUnsetUntilItIsChosen() {
 		val prefs = InMemoryPreferences()
 		val settings = AppSettings(mock(Context::class.java), prefs)
-		assertEquals(null, settings.navHeight)
-		prefs.edit().putInt(AppSettings.KEY_NAV_HEIGHT, 64).commit()
-		assertEquals(64, settings.navHeight)
-		prefs.edit().putInt(AppSettings.KEY_NAV_HEIGHT, 10).commit()
-		assertEquals(AppSettings.NAV_HEIGHT_MIN, settings.navHeight)
+		assertEquals(null, settings.navHeight())
+		settings.setDockLookInt(AppSettings.KEY_NAV_HEIGHT, 64)
+		assertEquals(64, settings.navHeight())
+		settings.setDockLookInt(AppSettings.KEY_NAV_HEIGHT, 10)
+		assertEquals(AppSettings.NAV_HEIGHT_MIN, settings.navHeight())
 	}
 
 	@Test
 	fun opacityAndAccentHaveTheOldLookByDefault() {
 		val prefs = InMemoryPreferences()
 		val settings = AppSettings(mock(Context::class.java), prefs)
-		assertEquals(100, settings.navOpacity)
+		assertEquals(100, settings.navOpacity())
 		assertFalse(settings.isNavAccentColored)
-		prefs.edit().putInt(AppSettings.KEY_NAV_OPACITY, 5).commit()
-		assertEquals(AppSettings.NAV_OPACITY_MIN, settings.navOpacity)
+		settings.setDockLookInt(AppSettings.KEY_NAV_OPACITY, 5)
+		assertEquals(AppSettings.NAV_OPACITY_MIN, settings.navOpacity())
 	}
 }
 
