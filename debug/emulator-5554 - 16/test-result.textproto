@@ -1,0 +1,494 @@
+# proto-message: google.testing.platform.proto.api.core.TestSuiteResult
+# 2026-12-02T21:43:04.343515353Z:
+test_suite_meta_data {
+  scheduled_test_case_count: 8
+  device {
+    id: "emulator-5554"
+    friendly_name: "primary"
+  }
+}
+test_status: FAILED
+test_result {
+  test_case {
+    test_class: "SlidingBottomNavigationViewTest"
+    test_package: "io.github.landwarderer.futon.core.ui.widgets"
+    test_method: "theLabelBesideTheIconKeepsTheBarsHeight"
+    start_time {
+      seconds: 1796247758
+      nanos: 297000000
+    }
+    end_time {
+      seconds: 1796247759
+      nanos: 373000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: FAILED
+  error {
+    error_message: "java.lang.AssertionError: TUFTED: 149\nat org.junit.Assert.fail(Assert.java:89)\nat org.junit.Assert.assertTrue(Assert.java:42)\nat io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest.theLabelBesideTheIconKeepsTheBarsHeight$lambda$5(SlidingBottomNavigationViewTest.kt:121)\nat io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest$$ExternalSyntheticLambda10.invoke(D8$$SyntheticClass:0)\nat io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest.onMainThread$lambda$10(SlidingBottomNavigationViewTest.kt:179)\nat io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest$$ExternalSyntheticLambda6.run(D8$$SyntheticClass:0)\nat java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:524)\nat java.util.concurrent.FutureTask.run(FutureTask.java:317)\nat android.app.Instrumentation$SyncRunnable.run(Instrumentation.java:2616)\nat android.os.Handler.handleCallback(Handler.java:995)\nat android.os.Handler.dispatchMessage(Handler.java:103)\nat android.os.Looper.loopOnce(Looper.java:248)\nat android.os.Looper.loop(Looper.java:338)\nat android.app.ActivityThread.main(ActivityThread.java:9067)\nat java.lang.reflect.Method.invoke(Native Method)\nat com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:593)\nat com.android.internal.os.ZygoteInit.main(ZygoteInit.java:932)\n"
+    error_type: "java.lang.AssertionError"
+    stack_trace: "java.lang.AssertionError: TUFTED: 149\nat org.junit.Assert.fail(Assert.java:89)\nat org.junit.Assert.assertTrue(Assert.java:42)\nat io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest.theLabelBesideTheIconKeepsTheBarsHeight$lambda$5(SlidingBottomNavigationViewTest.kt:121)\nat io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest$$ExternalSyntheticLambda10.invoke(D8$$SyntheticClass:0)\nat io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest.onMainThread$lambda$10(SlidingBottomNavigationViewTest.kt:179)\nat io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest$$ExternalSyntheticLambda6.run(D8$$SyntheticClass:0)\nat java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:524)\nat java.util.concurrent.FutureTask.run(FutureTask.java:317)\nat android.app.Instrumentation$SyncRunnable.run(Instrumentation.java:2616)\nat android.os.Handler.handleCallback(Handler.java:995)\nat android.os.Handler.dispatchMessage(Handler.java:103)\nat android.os.Looper.loopOnce(Looper.java:248)\nat android.os.Looper.loop(Looper.java:338)\nat android.app.ActivityThread.main(ActivityThread.java:9067)\nat java.lang.reflect.Method.invoke(Native Method)\nat com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:593)\nat com.android.internal.os.ZygoteInit.main(ZygoteInit.java:932)\n"
+  }
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/logcat-io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest-theLabelBesideTheIconKeepsTheBarsHeight.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "SlidingBottomNavigationViewTest"
+    test_package: "io.github.landwarderer.futon.core.ui.widgets"
+    test_method: "theFloatingBarKeepsItsLengthWhenTheSelectionMoves"
+    start_time {
+      seconds: 1796247759
+      nanos: 412000000
+    }
+    end_time {
+      seconds: 1796247759
+      nanos: 714000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/logcat-io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest-theFloatingBarKeepsItsLengthWhenTheSelectionMoves.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "SlidingBottomNavigationViewTest"
+    test_package: "io.github.landwarderer.futon.core.ui.widgets"
+    test_method: "buildsInEveryStyleLabelModeAndSize"
+    start_time {
+      seconds: 1796247759
+      nanos: 716000000
+    }
+    end_time {
+      seconds: 1796247762
+      nanos: 411000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: FAILED
+  error {
+    error_message: "java.lang.AssertionError: TUFTED, SELECTED_BESIDE, compact=false expected:<0> but was:<2>\nat org.junit.Assert.fail(Assert.java:89)\nat org.junit.Assert.failNotEquals(Assert.java:835)\nat org.junit.Assert.assertEquals(Assert.java:120)\nat io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest.buildsInEveryStyleLabelModeAndSize$lambda$0(SlidingBottomNavigationViewTest.kt:42)\nat io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest$$ExternalSyntheticLambda8.invoke(D8$$SyntheticClass:0)\nat io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest.onMainThread$lambda$10(SlidingBottomNavigationViewTest.kt:179)\nat io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest$$ExternalSyntheticLambda6.run(D8$$SyntheticClass:0)\nat java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:524)\nat java.util.concurrent.FutureTask.run(FutureTask.java:317)\nat android.app.Instrumentation$SyncRunnable.run(Instrumentation.java:2616)\nat android.os.Handler.handleCallback(Handler.java:995)\nat android.os.Handler.dispatchMessage(Handler.java:103)\nat android.os.Looper.loopOnce(Looper.java:248)\nat android.os.Looper.loop(Looper.java:338)\nat android.app.ActivityThread.main(ActivityThread.java:9067)\nat java.lang.reflect.Method.invoke(Native Method)\nat com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:593)\nat com.android.internal.os.ZygoteInit.main(ZygoteInit.java:932)\n"
+    error_type: "java.lang.AssertionError"
+    stack_trace: "java.lang.AssertionError: TUFTED, SELECTED_BESIDE, compact=false expected:<0> but was:<2>\nat org.junit.Assert.fail(Assert.java:89)\nat org.junit.Assert.failNotEquals(Assert.java:835)\nat org.junit.Assert.assertEquals(Assert.java:120)\nat io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest.buildsInEveryStyleLabelModeAndSize$lambda$0(SlidingBottomNavigationViewTest.kt:42)\nat io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest$$ExternalSyntheticLambda8.invoke(D8$$SyntheticClass:0)\nat io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest.onMainThread$lambda$10(SlidingBottomNavigationViewTest.kt:179)\nat io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest$$ExternalSyntheticLambda6.run(D8$$SyntheticClass:0)\nat java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:524)\nat java.util.concurrent.FutureTask.run(FutureTask.java:317)\nat android.app.Instrumentation$SyncRunnable.run(Instrumentation.java:2616)\nat android.os.Handler.handleCallback(Handler.java:995)\nat android.os.Handler.dispatchMessage(Handler.java:103)\nat android.os.Looper.loopOnce(Looper.java:248)\nat android.os.Looper.loop(Looper.java:338)\nat android.app.ActivityThread.main(ActivityThread.java:9067)\nat java.lang.reflect.Method.invoke(Native Method)\nat com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:593)\nat com.android.internal.os.ZygoteInit.main(ZygoteInit.java:932)\n"
+  }
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/logcat-io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest-buildsInEveryStyleLabelModeAndSize.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "SlidingBottomNavigationViewTest"
+    test_package: "io.github.landwarderer.futon.core.ui.widgets"
+    test_method: "continueButtonNeverOverlapsTheCapsule"
+    start_time {
+      seconds: 1796247762
+      nanos: 413000000
+    }
+    end_time {
+      seconds: 1796247766
+      nanos: 486000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/logcat-io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest-continueButtonNeverOverlapsTheCapsule.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "SlidingBottomNavigationViewTest"
+    test_package: "io.github.landwarderer.futon.core.ui.widgets"
+    test_method: "floatingBarAndContinueAreCentredOnScreen"
+    start_time {
+      seconds: 1796247766
+      nanos: 487000000
+    }
+    end_time {
+      seconds: 1796247766
+      nanos: 639000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: FAILED
+  error {
+    error_message: "java.lang.AssertionError: NONE: capsule 266..1038, button 42..238, dock 1080\nat org.junit.Assert.fail(Assert.java:89)\nat org.junit.Assert.assertTrue(Assert.java:42)\nat io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest.floatingBarAndContinueAreCentredOnScreen$lambda$3(SlidingBottomNavigationViewTest.kt:86)\nat io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest$$ExternalSyntheticLambda5.invoke(D8$$SyntheticClass:0)\nat io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest.onMainThread$lambda$10(SlidingBottomNavigationViewTest.kt:179)\nat io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest$$ExternalSyntheticLambda6.run(D8$$SyntheticClass:0)\nat java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:524)\nat java.util.concurrent.FutureTask.run(FutureTask.java:317)\nat android.app.Instrumentation$SyncRunnable.run(Instrumentation.java:2616)\nat android.os.Handler.handleCallback(Handler.java:995)\nat android.os.Handler.dispatchMessage(Handler.java:103)\nat android.os.Looper.loopOnce(Looper.java:248)\nat android.os.Looper.loop(Looper.java:338)\nat android.app.ActivityThread.main(ActivityThread.java:9067)\nat java.lang.reflect.Method.invoke(Native Method)\nat com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:593)\nat com.android.internal.os.ZygoteInit.main(ZygoteInit.java:932)\n"
+    error_type: "java.lang.AssertionError"
+    stack_trace: "java.lang.AssertionError: NONE: capsule 266..1038, button 42..238, dock 1080\nat org.junit.Assert.fail(Assert.java:89)\nat org.junit.Assert.assertTrue(Assert.java:42)\nat io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest.floatingBarAndContinueAreCentredOnScreen$lambda$3(SlidingBottomNavigationViewTest.kt:86)\nat io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest$$ExternalSyntheticLambda5.invoke(D8$$SyntheticClass:0)\nat io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest.onMainThread$lambda$10(SlidingBottomNavigationViewTest.kt:179)\nat io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest$$ExternalSyntheticLambda6.run(D8$$SyntheticClass:0)\nat java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:524)\nat java.util.concurrent.FutureTask.run(FutureTask.java:317)\nat android.app.Instrumentation$SyncRunnable.run(Instrumentation.java:2616)\nat android.os.Handler.handleCallback(Handler.java:995)\nat android.os.Handler.dispatchMessage(Handler.java:103)\nat android.os.Looper.loopOnce(Looper.java:248)\nat android.os.Looper.loop(Looper.java:338)\nat android.app.ActivityThread.main(ActivityThread.java:9067)\nat java.lang.reflect.Method.invoke(Native Method)\nat com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:593)\nat com.android.internal.os.ZygoteInit.main(ZygoteInit.java:932)\n"
+  }
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/logcat-io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest-floatingBarAndContinueAreCentredOnScreen.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "RapidTabSelectionTest"
+    test_package: "io.github.landwarderer.futon.main.ui"
+    test_method: "latestSelectionOwnsTheOnlyResumedTab"
+    start_time {
+      seconds: 1796247766
+      nanos: 641000000
+    }
+    end_time {
+      seconds: 1796247779
+      nanos: 271000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/logcat-io.github.landwarderer.futon.main.ui.RapidTabSelectionTest-latestSelectionOwnsTheOnlyResumedTab.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "MainScreenDockCoverTest"
+    test_package: "io.github.landwarderer.futon.main.ui"
+    test_method: "theContinueButtonShowsTheCoverOverTheFullWidth"
+    start_time {
+      seconds: 1796247779
+      nanos: 297000000
+    }
+    end_time {
+      seconds: 1796247782
+      nanos: 497000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: FAILED
+  error {
+    error_message: "java.lang.AssertionError: Assertion failed\nat io.github.landwarderer.futon.history.data.HistoryRepository.addOrUpdate(HistoryRepository.kt:126)\nat io.github.landwarderer.futon.main.ui.MainScreenDockCoverTest$setUp$2.invokeSuspend(MainScreenDockCoverTest.kt:78)\nat kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)\nat kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)\nat kotlinx.coroutines.EventLoopImplBase.processNextEvent(EventLoop.common.kt:256)\nat kotlinx.coroutines.BlockingCoroutine.joinBlocking(Builders.kt:54)\nat kotlinx.coroutines.BuildersKt__BuildersKt.runBlockingImpl(Builders.kt:30)\nat kotlinx.coroutines.BuildersKt.runBlockingImpl(Unknown Source:1)\nat kotlinx.coroutines.BuildersKt__Builders_concurrentKt.runBlockingK(Builders.concurrent.kt:172)\nat kotlinx.coroutines.BuildersKt.runBlockingK(Unknown Source:1)\nat kotlinx.coroutines.BuildersKt__Builders_concurrentKt.runBlockingK$default(Builders.concurrent.kt:157)\nat kotlinx.coroutines.BuildersKt.runBlockingK$default(Unknown Source:1)\nat io.github.landwarderer.futon.main.ui.MainScreenDockCoverTest.setUp(MainScreenDockCoverTest.kt:76)\n"
+    error_type: "java.lang.AssertionError"
+    stack_trace: "java.lang.AssertionError: Assertion failed\nat io.github.landwarderer.futon.history.data.HistoryRepository.addOrUpdate(HistoryRepository.kt:126)\nat io.github.landwarderer.futon.main.ui.MainScreenDockCoverTest$setUp$2.invokeSuspend(MainScreenDockCoverTest.kt:78)\nat kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)\nat kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)\nat kotlinx.coroutines.EventLoopImplBase.processNextEvent(EventLoop.common.kt:256)\nat kotlinx.coroutines.BlockingCoroutine.joinBlocking(Builders.kt:54)\nat kotlinx.coroutines.BuildersKt__BuildersKt.runBlockingImpl(Builders.kt:30)\nat kotlinx.coroutines.BuildersKt.runBlockingImpl(Unknown Source:1)\nat kotlinx.coroutines.BuildersKt__Builders_concurrentKt.runBlockingK(Builders.concurrent.kt:172)\nat kotlinx.coroutines.BuildersKt.runBlockingK(Unknown Source:1)\nat kotlinx.coroutines.BuildersKt__Builders_concurrentKt.runBlockingK$default(Builders.concurrent.kt:157)\nat kotlinx.coroutines.BuildersKt.runBlockingK$default(Unknown Source:1)\nat io.github.landwarderer.futon.main.ui.MainScreenDockCoverTest.setUp(MainScreenDockCoverTest.kt:76)\n"
+  }
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/logcat-io.github.landwarderer.futon.main.ui.MainScreenDockCoverTest-theContinueButtonShowsTheCoverOverTheFullWidth.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "MainScreenDockCoverTest"
+    test_package: "io.github.landwarderer.futon.main.ui"
+    test_method: "theContinueButtonShowsTheCoverOnTheFloatingDock"
+    start_time {
+      seconds: 1796247782
+      nanos: 501000000
+    }
+    end_time {
+      seconds: 1796247782
+      nanos: 528000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: FAILED
+  error {
+    error_message: "java.lang.AssertionError: Assertion failed\nat io.github.landwarderer.futon.history.data.HistoryRepository.addOrUpdate(HistoryRepository.kt:126)\nat io.github.landwarderer.futon.main.ui.MainScreenDockCoverTest$setUp$2.invokeSuspend(MainScreenDockCoverTest.kt:78)\nat kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)\nat kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)\nat kotlinx.coroutines.EventLoopImplBase.processNextEvent(EventLoop.common.kt:256)\nat kotlinx.coroutines.BlockingCoroutine.joinBlocking(Builders.kt:54)\nat kotlinx.coroutines.BuildersKt__BuildersKt.runBlockingImpl(Builders.kt:30)\nat kotlinx.coroutines.BuildersKt.runBlockingImpl(Unknown Source:1)\nat kotlinx.coroutines.BuildersKt__Builders_concurrentKt.runBlockingK(Builders.concurrent.kt:172)\nat kotlinx.coroutines.BuildersKt.runBlockingK(Unknown Source:1)\nat kotlinx.coroutines.BuildersKt__Builders_concurrentKt.runBlockingK$default(Builders.concurrent.kt:157)\nat kotlinx.coroutines.BuildersKt.runBlockingK$default(Unknown Source:1)\nat io.github.landwarderer.futon.main.ui.MainScreenDockCoverTest.setUp(MainScreenDockCoverTest.kt:76)\n"
+    error_type: "java.lang.AssertionError"
+    stack_trace: "java.lang.AssertionError: Assertion failed\nat io.github.landwarderer.futon.history.data.HistoryRepository.addOrUpdate(HistoryRepository.kt:126)\nat io.github.landwarderer.futon.main.ui.MainScreenDockCoverTest$setUp$2.invokeSuspend(MainScreenDockCoverTest.kt:78)\nat kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)\nat kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)\nat kotlinx.coroutines.EventLoopImplBase.processNextEvent(EventLoop.common.kt:256)\nat kotlinx.coroutines.BlockingCoroutine.joinBlocking(Builders.kt:54)\nat kotlinx.coroutines.BuildersKt__BuildersKt.runBlockingImpl(Builders.kt:30)\nat kotlinx.coroutines.BuildersKt.runBlockingImpl(Unknown Source:1)\nat kotlinx.coroutines.BuildersKt__Builders_concurrentKt.runBlockingK(Builders.concurrent.kt:172)\nat kotlinx.coroutines.BuildersKt.runBlockingK(Unknown Source:1)\nat kotlinx.coroutines.BuildersKt__Builders_concurrentKt.runBlockingK$default(Builders.concurrent.kt:157)\nat kotlinx.coroutines.BuildersKt.runBlockingK$default(Unknown Source:1)\nat io.github.landwarderer.futon.main.ui.MainScreenDockCoverTest.setUp(MainScreenDockCoverTest.kt:76)\n"
+  }
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/logcat-io.github.landwarderer.futon.main.ui.MainScreenDockCoverTest-theContinueButtonShowsTheCoverOnTheFloatingDock.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/cpuinfo"
+    }
+  }
+}
+output_artifact {
+  label {
+    label: "test-results.log"
+    namespace: "com.google.testing.platform.runtime.android.driver.AndroidInstrumentationDriver"
+  }
+  source_path {
+    path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/testlog/test-results.log"
+  }
+  type: TEST_DATA
+  mime_type: "text/plain"
+}

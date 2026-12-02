@@ -1,0 +1,380 @@
+12-02 21:42:38.382  4254  4270 I TestRunner: started: theFloatingBarKeepsItsLengthWhenTheSelectionMoves(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)
+12-02 21:42:38.370  1712  1879 I HotwordModelPopulator: (REDACTED) Updated file group for locale '%s' from location: %s. Download already finished. Version: %d
+12-02 21:42:38.389  1712  1879 I HotwordModelPopulator: (REDACTED) Updated file group for locale '%s' from location: %s. Download in progress, but older model found. Expected version: %d. Found version: %d
+12-02 21:42:38.390  2188  2325 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.exo) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-02 21:42:38.392  1712  1902 D dvzk    : Starting download: https://dl.google.com/mdi-serving/agsa-apa-bisto-hotword-models/20023/ed62ea940f5a5958c55577276e8511a01a19ea87
+12-02 21:42:38.392  1712  1902 V dvzk    : Is http uri, downloading (uri: https://dl.google.com/mdi-serving/agsa-apa-bisto-hotword-models/20023/ed62ea940f5a5958c55577276e8511a01a19ea87)
+12-02 21:42:38.397  1712  1878 I ahbb    : (REDACTED) #getHotwordModelFromMobstore [mobstoreUri: %s]
+12-02 21:42:38.398  1712  1836 D dvzk    : Starting download: https://dl.google.com/mdi-serving/agsa-apa-bisto-hotword-models/20023/9ddd15509ef1423e75c283efb4659f475c74ee60
+12-02 21:42:38.398  1712  1836 V dvzk    : Is http uri, downloading (uri: https://dl.google.com/mdi-serving/agsa-apa-bisto-hotword-models/20023/9ddd15509ef1423e75c283efb4659f475c74ee60)
+12-02 21:42:38.402  1712  1878 I HotwordModelPopulator: (REDACTED) Updated file group for locale '%s' from location: %s. Download already finished. Version: %d
+12-02 21:42:38.404  1712  1878 I HotwordModelPopulator: (REDACTED) Updated file group for locale '%s' from location: %s. Download in progress, but older model found. Expected version: %d. Found version: %d
+12-02 21:42:38.406  2188  2325 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.memory_safety_native) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-02 21:42:38.412  1712  1878 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=ea9bcd66-3e77-4af3-9ecc-d5d4c1a28d3d, tags={ com.google.apps.tiktok.contrib.work.TikTokListenableWorker,TikTokWorker#com.google.android.libraries.mdi.download.workmanager.tiktok.TikTokPeriodicWorker } ]
+12-02 21:42:38.417  2188  2436 I .gms.persistent: AssetManager2(0x707b163dc9d8) locale list changing from [] to [en-US]
+12-02 21:42:38.419  1712  1879 I dimq    : (REDACTED) Loading %s from MDD with name=%s version=%d BuildId= %d
+12-02 21:42:38.433  1712  1888 I dimq    : (REDACTED) [SRM] [Hotword] get hotword model config success, %d locales.
+12-02 21:42:38.434  1712  1879 I afwh    : (REDACTED) MDD returned a model config with build ID: %d
+12-02 21:42:38.437  2188  2325 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.settings_stats) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-02 21:42:38.438  1712  1712 D WM-Processor: kug ea9bcd66-3e77-4af3-9ecc-d5d4c1a28d3d executed; reschedule = false
+12-02 21:42:38.439  1712  1712 D WM-GreedyScheduler: Stopping tracking for WorkGenerationalId(workSpecId=ea9bcd66-3e77-4af3-9ecc-d5d4c1a28d3d, generation=0)
+12-02 21:42:38.439  1712  1712 D WM-SystemJobService: ea9bcd66-3e77-4af3-9ecc-d5d4c1a28d3d executed on JobScheduler
+12-02 21:42:38.457  2178  4172 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=32
+12-02 21:42:38.459  2178  3129 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=33
+12-02 21:42:38.463  1712  1936 I alep    : (REDACTED) Hotword models associated with downloaded MDD filegroups: %s, pending groups: %s
+12-02 21:42:38.475  1712  1865 I alep    : (REDACTED) Fetching and maybe downloading FileGroup with name: %s, locale: %s
+12-02 21:42:38.480  2896  4279 D PhClient: Application doesn't implement PhenotypeApplication interface, falling back to globally set context. See go/phenotype-flag#process-stable-init for more info.
+12-02 21:42:38.485  2896  2896 I PhenotypeBackgroundRecv: Skipping com.google.android.partnersetup#com.android.chrome which doesn't use ProcessStable flags.
+12-02 21:42:38.491  2188  2193 W .gms.persistent: Suspending all threads took: 21.376ms
+12-02 21:42:38.492  2188  2325 W PhBaseOp: Phenotype API error. Event: # hfmj@58f63d7d, EventCode: SET_RUNTIME_PROPERTIES [CONTEXT service_id=51 ]
+12-02 21:42:38.492  2188  2325 W PhBaseOp: eebn: 29503
+12-02 21:42:38.492  2188  2325 W PhBaseOp: 	at eefs.i(:com.google.android.gms@252635038@25.26.35 (260800-783060121):88)
+12-02 21:42:38.492  2188  2325 W PhBaseOp: 	at eedh.h(:com.google.android.gms@252635038@25.26.35 (260800-783060121):35)
+12-02 21:42:38.492  2188  2325 W PhBaseOp: 	at eedh.f(:com.google.android.gms@252635038@25.26.35 (260800-783060121):17)
+12-02 21:42:38.492  2188  2325 W PhBaseOp: 	at cheh.fI(:com.google.android.gms@252635038@25.26.35 (260800-783060121):1)
+12-02 21:42:38.492  2188  2325 W PhBaseOp: 	at chel.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):128)
+12-02 21:42:38.492  2188  2325 W PhBaseOp: 	at fyac.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):21)
+12-02 21:42:38.492  2188  2325 W PhBaseOp: 	at azpj.c(:com.google.android.gms@252635038@25.26.35 (260800-783060121):50)
+12-02 21:42:38.492  2188  2325 W PhBaseOp: 	at azpj.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):70)
+12-02 21:42:38.492  2188  2325 W PhBaseOp: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-02 21:42:38.492  2188  2325 W PhBaseOp: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-02 21:42:38.492  2188  2325 W PhBaseOp: 	at azva.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):8)
+12-02 21:42:38.492  2188  2325 W PhBaseOp: 	at java.lang.Thread.run(Thread.java:1119)
+12-02 21:42:38.492  2188  2325 W AsyncOperation: operation=SetRuntimePropertiesOperationCall, opStatusCode=29503 [CONTEXT service_id=51 ]
+12-02 21:42:38.492  2188  2325 W AsyncOperation: OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+12-02 21:42:38.492  2188  2325 W AsyncOperation: 	at eedh.h(:com.google.android.gms@252635038@25.26.35 (260800-783060121):65)
+12-02 21:42:38.492  2188  2325 W AsyncOperation: 	at eedh.f(:com.google.android.gms@252635038@25.26.35 (260800-783060121):17)
+12-02 21:42:38.492  2188  2325 W AsyncOperation: 	at cheh.fI(:com.google.android.gms@252635038@25.26.35 (260800-783060121):1)
+12-02 21:42:38.492  2188  2325 W AsyncOperation: 	at chel.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):128)
+12-02 21:42:38.492  2188  2325 W AsyncOperation: 	at fyac.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):21)
+12-02 21:42:38.492  2188  2325 W AsyncOperation: 	at azpj.c(:com.google.android.gms@252635038@25.26.35 (260800-783060121):50)
+12-02 21:42:38.492  2188  2325 W AsyncOperation: 	at azpj.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):70)
+12-02 21:42:38.492  2188  2325 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-02 21:42:38.492  2188  2325 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-02 21:42:38.492  2188  2325 W AsyncOperation: 	at azva.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):8)
+12-02 21:42:38.492  2188  2325 W AsyncOperation: 	at java.lang.Thread.run(Thread.java:1119)
+12-02 21:42:38.493  2188  2436 I .gms.persistent: AssetManager2(0x707b163de5f8) locale list changing from [] to [en-US]
+12-02 21:42:38.498  2188  2371 W PlatformConfigurator: Failed to set runtime properties for com.google.android.platform.preload_safety [CONTEXT service_id=204 ]
+12-02 21:42:38.498  2188  2371 W PlatformConfigurator: java.util.concurrent.ExecutionException: axxl: 29503:
+12-02 21:42:38.498  2188  2371 W PlatformConfigurator: 	at eque.p(:com.google.android.gms@252635038@25.26.35 (260800-783060121):32)
+12-02 21:42:38.498  2188  2371 W PlatformConfigurator: 	at eque.o(:com.google.android.gms@252635038@25.26.35 (260800-783060121):44)
+12-02 21:42:38.498  2188  2371 W PlatformConfigurator: 	at eeia.e(:com.google.android.gms@252635038@25.26.35 (260800-783060121):21)
+12-02 21:42:38.498  2188  2371 W PlatformConfigurator: 	at eein.b(:com.google.android.gms@252635038@25.26.35 (260800-783060121):95)
+12-02 21:42:38.498  2188  2371 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@252635038@25.26.35 (260800-783060121):198)
+12-02 21:42:38.498  2188  2371 W PlatformConfigurator: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@252635038@25.26.35 (260800-783060121):2)
+12-02 21:42:38.498  2188  2371 W PlatformConfigurator: 	at aumo.onHandleIntent(:com.google.android.gms@252635038@25.26.35 (260800-783060121):8)
+12-02 21:42:38.498  2188  2371 W PlatformConfigurator: 	at vzd.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):64)
+12-02 21:42:38.498  2188  2371 W PlatformConfigurator: 	at vzc.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):132)
+12-02 21:42:38.498  2188  2371 W PlatformConfigurator: 	at fyac.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):21)
+12-02 21:42:38.498  2188  2371 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-02 21:42:38.498  2188  2371 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-02 21:42:38.498  2188  2371 W PlatformConfigurator: 	at java.lang.Thread.run(Thread.java:1119)
+12-02 21:42:38.498  2188  2371 W PlatformConfigurator: Caused by: axxl: 29503:
+12-02 21:42:38.498  2188  2371 W PlatformConfigurator: 	at ayub.a(:com.google.android.gms@252635038@25.26.35 (260800-783060121):15)
+12-02 21:42:38.498  2188  2371 W PlatformConfigurator: 	at aydj.b(:com.google.android.gms@252635038@25.26.35 (260800-783060121):11)
+12-02 21:42:38.498  2188  2371 W PlatformConfigurator: 	at aydj.a(:com.google.android.gms@252635038@25.26.35 (260800-783060121):2)
+12-02 21:42:38.498  2188  2371 W PlatformConfigurator: 	at eeab.a(:com.google.android.gms@252635038@25.26.35 (260800-783060121):3)
+12-02 21:42:38.498  2188  2371 W PlatformConfigurator: 	at eefs.j(:com.google.android.gms@252635038@25.26.35 (260800-783060121):3)
+12-02 21:42:38.498  2188  2371 W PlatformConfigurator: 	at cheh.o(:com.google.android.gms@252635038@25.26.35 (260800-783060121):70)
+12-02 21:42:38.498  2188  2371 W PlatformConfigurator: 	at cheh.fI(:com.google.android.gms@252635038@25.26.35 (260800-783060121):15)
+12-02 21:42:38.498  2188  2371 W PlatformConfigurator: 	at chel.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):128)
+12-02 21:42:38.498  2188  2371 W PlatformConfigurator: 	at fyac.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):21)
+12-02 21:42:38.498  2188  2371 W PlatformConfigurator: 	at azpj.c(:com.google.android.gms@252635038@25.26.35 (260800-783060121):50)
+12-02 21:42:38.498  2188  2371 W PlatformConfigurator: 	at azpj.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):70)
+12-02 21:42:38.498  2188  2371 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-02 21:42:38.498  2188  2371 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-02 21:42:38.498  2188  2371 W PlatformConfigurator: 	at azva.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):8)
+12-02 21:42:38.498  2188  2371 W PlatformConfigurator: 	... 1 more
+12-02 21:42:38.498  2188  2371 W PlatformConfigurator: Failed to set runtime properties for preload_safety [CONTEXT service_id=204 ]
+12-02 21:42:38.499  1712  1878 I afwh    : (REDACTED) Received value from MDD and updated PDS with Build ID: %d
+12-02 21:42:38.500  1712  1936 I aznd    : Set Assistant eligibility status
+12-02 21:42:38.509  1712  1879 I ahbb    : (REDACTED) #getHotwordModelFromMobstore [mobstoreUri: %s]
+12-02 21:42:38.510  2188  2325 W PhBaseOp: Phenotype API error. Event: # hfmj@cc3432c0, EventCode: SET_RUNTIME_PROPERTIES [CONTEXT service_id=51 ]
+12-02 21:42:38.510  2188  2325 W PhBaseOp: eebn: 29503
+12-02 21:42:38.510  2188  2325 W PhBaseOp: 	at eefs.i(:com.google.android.gms@252635038@25.26.35 (260800-783060121):88)
+12-02 21:42:38.510  2188  2325 W PhBaseOp: 	at eedh.h(:com.google.android.gms@252635038@25.26.35 (260800-783060121):35)
+12-02 21:42:38.510  2188  2325 W PhBaseOp: 	at eedh.f(:com.google.android.gms@252635038@25.26.35 (260800-783060121):17)
+12-02 21:42:38.510  2188  2325 W PhBaseOp: 	at cheh.fI(:com.google.android.gms@252635038@25.26.35 (260800-783060121):1)
+12-02 21:42:38.510  2188  2325 W PhBaseOp: 	at chel.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):128)
+12-02 21:42:38.510  2188  2325 W PhBaseOp: 	at fyac.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):21)
+12-02 21:42:38.510  2188  2325 W PhBaseOp: 	at azpj.c(:com.google.android.gms@252635038@25.26.35 (260800-783060121):50)
+12-02 21:42:38.510  2188  2325 W PhBaseOp: 	at azpj.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):70)
+12-02 21:42:38.510  2188  2325 W PhBaseOp: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-02 21:42:38.510  2188  2325 W PhBaseOp: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-02 21:42:38.510  2188  2325 W PhBaseOp: 	at azva.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):8)
+12-02 21:42:38.510  2188  2325 W PhBaseOp: 	at java.lang.Thread.run(Thread.java:1119)
+12-02 21:42:38.510  2188  2325 W AsyncOperation: operation=SetRuntimePropertiesOperationCall, opStatusCode=29503 [CONTEXT service_id=51 ]
+12-02 21:42:38.510  2188  2325 W AsyncOperation: OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+12-02 21:42:38.510  2188  2325 W AsyncOperation: 	at eedh.h(:com.google.android.gms@252635038@25.26.35 (260800-783060121):65)
+12-02 21:42:38.510  2188  2325 W AsyncOperation: 	at eedh.f(:com.google.android.gms@252635038@25.26.35 (260800-783060121):17)
+12-02 21:42:38.510  2188  2325 W AsyncOperation: 	at cheh.fI(:com.google.android.gms@252635038@25.26.35 (260800-783060121):1)
+12-02 21:42:38.510  2188  2325 W AsyncOperation: 	at chel.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):128)
+12-02 21:42:38.510  2188  2325 W AsyncOperation: 	at fyac.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):21)
+12-02 21:42:38.510  2188  2325 W AsyncOperation: 	at azpj.c(:com.google.android.gms@252635038@25.26.35 (260800-783060121):50)
+12-02 21:42:38.510  2188  2325 W AsyncOperation: 	at azpj.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):70)
+12-02 21:42:38.510  2188  2325 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-02 21:42:38.510  2188  2325 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-02 21:42:38.510  2188  2325 W AsyncOperation: 	at azva.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):8)
+12-02 21:42:38.510  2188  2325 W AsyncOperation: 	at java.lang.Thread.run(Thread.java:1119)
+12-02 21:42:38.512  1712  1867 I ahbb    : (REDACTED) #getHotwordModelFromMobstore [mobstoreUri: %s]
+12-02 21:42:38.514  1712  1867 I HotwordModelPopulator: (REDACTED) Updated file group for locale '%s' from location: %s. Download already finished. Version: %d
+12-02 21:42:38.514  1712  1867 I HotwordModelPopulator: (REDACTED) Updated file group for locale '%s' from location: %s. Download in progress, but older model found. Expected version: %d. Found version: %d
+12-02 21:42:38.514  2188  2371 W PlatformConfigurator: Failed to set runtime properties for com.google.android.platform.com_android_nfcservices [CONTEXT service_id=204 ]
+12-02 21:42:38.514  2188  2371 W PlatformConfigurator: java.util.concurrent.ExecutionException: axxl: 29503:
+12-02 21:42:38.514  2188  2371 W PlatformConfigurator: 	at eque.p(:com.google.android.gms@252635038@25.26.35 (260800-783060121):32)
+12-02 21:42:38.514  2188  2371 W PlatformConfigurator: 	at eque.o(:com.google.android.gms@252635038@25.26.35 (260800-783060121):44)
+12-02 21:42:38.514  2188  2371 W PlatformConfigurator: 	at eeia.e(:com.google.android.gms@252635038@25.26.35 (260800-783060121):21)
+12-02 21:42:38.514  2188  2371 W PlatformConfigurator: 	at eein.b(:com.google.android.gms@252635038@25.26.35 (260800-783060121):95)
+12-02 21:42:38.514  2188  2371 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@252635038@25.26.35 (260800-783060121):198)
+12-02 21:42:38.514  2188  2371 W PlatformConfigurator: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@252635038@25.26.35 (260800-783060121):2)
+12-02 21:42:38.514  2188  2371 W PlatformConfigurator: 	at aumo.onHandleIntent(:com.google.android.gms@252635038@25.26.35 (260800-783060121):8)
+12-02 21:42:38.514  2188  2371 W PlatformConfigurator: 	at vzd.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):64)
+12-02 21:42:38.514  2188  2371 W PlatformConfigurator: 	at vzc.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):132)
+12-02 21:42:38.514  2188  2371 W PlatformConfigurator: 	at fyac.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):21)
+12-02 21:42:38.514  2188  2371 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-02 21:42:38.514  2188  2371 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-02 21:42:38.514  2188  2371 W PlatformConfigurator: 	at java.lang.Thread.run(Thread.java:1119)
+12-02 21:42:38.514  2188  2371 W PlatformConfigurator: Caused by: axxl: 29503:
+12-02 21:42:38.514  2188  2371 W PlatformConfigurator: 	at ayub.a(:com.google.android.gms@252635038@25.26.35 (260800-783060121):15)
+12-02 21:42:38.514  2188  2371 W PlatformConfigurator: 	at aydj.b(:com.google.android.gms@252635038@25.26.35 (260800-783060121):11)
+12-02 21:42:38.514  2188  2371 W PlatformConfigurator: 	at aydj.a(:com.google.android.gms@252635038@25.26.35 (260800-783060121):2)
+12-02 21:42:38.514  2188  2371 W PlatformConfigurator: 	at eeab.a(:com.google.android.gms@252635038@25.26.35 (260800-783060121):3)
+12-02 21:42:38.514  2188  2371 W PlatformConfigurator: 	at eefs.j(:com.google.android.gms@252635038@25.26.35 (260800-783060121):3)
+12-02 21:42:38.514  2188  2371 W PlatformConfigurator: 	at cheh.o(:com.google.android.gms@252635038@25.26.35 (260800-783060121):70)
+12-02 21:42:38.514  2188  2371 W PlatformConfigurator: 	at cheh.fI(:com.google.android.gms@252635038@25.26.35 (260800-783060121):15)
+12-02 21:42:38.514  2188  2371 W PlatformConfigurator: 	at chel.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):128)
+12-02 21:42:38.514  2188  2371 W PlatformConfigurator: 	at fyac.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):21)
+12-02 21:42:38.514  2188  2371 W PlatformConfigurator: 	at azpj.c(:com.google.android.gms@252635038@25.26.35 (260800-783060121):50)
+12-02 21:42:38.514  2188  2371 W PlatformConfigurator: 	at azpj.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):70)
+12-02 21:42:38.514  2188  2371 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-02 21:42:38.514  2188  2371 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-02 21:42:38.514  2188  2371 W PlatformConfigurator: 	at azva.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):8)
+12-02 21:42:38.514  2188  2371 W PlatformConfigurator: 	... 1 more
+12-02 21:42:38.515  2188  2371 W PlatformConfigurator: Failed to set runtime properties for com_android_nfcservices [CONTEXT service_id=204 ]
+12-02 21:42:38.521  2178  3129 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.gms componentName=null serviceId=30
+12-02 21:42:38.524  1712  1879 I HotwordModelPopulator: (REDACTED) Updated file group for locale '%s' from location: %s. Download already finished. Version: %d
+12-02 21:42:38.524  1712  1879 I HotwordModelPopulator: (REDACTED) Updated file group for locale '%s' from location: %s. Download in progress, but older model found. Expected version: %d. Found version: %d
+12-02 21:42:38.525  2188  2325 W PhBaseOp: Phenotype API error. Event: # hfmj@d4d1424, EventCode: SET_RUNTIME_PROPERTIES [CONTEXT service_id=51 ]
+12-02 21:42:38.525  2188  2325 W PhBaseOp: eebn: 29503
+12-02 21:42:38.525  2188  2325 W PhBaseOp: 	at eefs.i(:com.google.android.gms@252635038@25.26.35 (260800-783060121):88)
+12-02 21:42:38.525  2188  2325 W PhBaseOp: 	at eedh.h(:com.google.android.gms@252635038@25.26.35 (260800-783060121):35)
+12-02 21:42:38.525  2188  2325 W PhBaseOp: 	at eedh.f(:com.google.android.gms@252635038@25.26.35 (260800-783060121):17)
+12-02 21:42:38.525  2188  2325 W PhBaseOp: 	at cheh.fI(:com.google.android.gms@252635038@25.26.35 (260800-783060121):1)
+12-02 21:42:38.525  2188  2325 W PhBaseOp: 	at chel.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):128)
+12-02 21:42:38.525  2188  2325 W PhBaseOp: 	at fyac.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):21)
+12-02 21:42:38.525  2188  2325 W PhBaseOp: 	at azpj.c(:com.google.android.gms@252635038@25.26.35 (260800-783060121):50)
+12-02 21:42:38.525  2188  2325 W PhBaseOp: 	at azpj.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):70)
+12-02 21:42:38.525  2188  2325 W PhBaseOp: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-02 21:42:38.525  2188  2325 W PhBaseOp: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-02 21:42:38.525  2188  2325 W PhBaseOp: 	at azva.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):8)
+12-02 21:42:38.525  2188  2325 W PhBaseOp: 	at java.lang.Thread.run(Thread.java:1119)
+12-02 21:42:38.528  2188  2436 I .gms.persistent: AssetManager2(0x707b163d62b8) locale list changing from [] to [en-US]
+12-02 21:42:38.528  2188  2325 W AsyncOperation: operation=SetRuntimePropertiesOperationCall, opStatusCode=29503 [CONTEXT service_id=51 ]
+12-02 21:42:38.528  2188  2325 W AsyncOperation: OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+12-02 21:42:38.528  2188  2325 W AsyncOperation: 	at eedh.h(:com.google.android.gms@252635038@25.26.35 (260800-783060121):65)
+12-02 21:42:38.528  2188  2325 W AsyncOperation: 	at eedh.f(:com.google.android.gms@252635038@25.26.35 (260800-783060121):17)
+12-02 21:42:38.528  2188  2325 W AsyncOperation: 	at cheh.fI(:com.google.android.gms@252635038@25.26.35 (260800-783060121):1)
+12-02 21:42:38.528  2188  2325 W AsyncOperation: 	at chel.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):128)
+12-02 21:42:38.528  2188  2325 W AsyncOperation: 	at fyac.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):21)
+12-02 21:42:38.528  2188  2325 W AsyncOperation: 	at azpj.c(:com.google.android.gms@252635038@25.26.35 (260800-783060121):50)
+12-02 21:42:38.528  2188  2325 W AsyncOperation: 	at azpj.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):70)
+12-02 21:42:38.528  2188  2325 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-02 21:42:38.528  2188  2325 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-02 21:42:38.528  2188  2325 W AsyncOperation: 	at azva.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):8)
+12-02 21:42:38.528  2188  2325 W AsyncOperation: 	at java.lang.Thread.run(Thread.java:1119)
+12-02 21:42:38.529  2188  2371 W PlatformConfigurator: Failed to set runtime properties for com.google.android.platform.desktop_dev_experience [CONTEXT service_id=204 ]
+12-02 21:42:38.529  2188  2371 W PlatformConfigurator: java.util.concurrent.ExecutionException: axxl: 29503:
+12-02 21:42:38.529  2188  2371 W PlatformConfigurator: 	at eque.p(:com.google.android.gms@252635038@25.26.35 (260800-783060121):32)
+12-02 21:42:38.529  2188  2371 W PlatformConfigurator: 	at eque.o(:com.google.android.gms@252635038@25.26.35 (260800-783060121):44)
+12-02 21:42:38.529  2188  2371 W PlatformConfigurator: 	at eeia.e(:com.google.android.gms@252635038@25.26.35 (260800-783060121):21)
+12-02 21:42:38.529  2188  2371 W PlatformConfigurator: 	at eein.b(:com.google.android.gms@252635038@25.26.35 (260800-783060121):95)
+12-02 21:42:38.529  2188  2371 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@252635038@25.26.35 (260800-783060121):198)
+12-02 21:42:38.529  2188  2371 W PlatformConfigurator: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@252635038@25.26.35 (260800-783060121):2)
+12-02 21:42:38.529  2188  2371 W PlatformConfigurator: 	at aumo.onHandleIntent(:com.google.android.gms@252635038@25.26.35 (260800-783060121):8)
+12-02 21:42:38.529  2188  2371 W PlatformConfigurator: 	at vzd.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):64)
+12-02 21:42:38.529  2188  2371 W PlatformConfigurator: 	at vzc.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):132)
+12-02 21:42:38.529  2188  2371 W PlatformConfigurator: 	at fyac.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):21)
+12-02 21:42:38.529  2188  2371 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-02 21:42:38.529  2188  2371 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-02 21:42:38.529  2188  2371 W PlatformConfigurator: 	at java.lang.Thread.run(Thread.java:1119)
+12-02 21:42:38.529  2188  2371 W PlatformConfigurator: Caused by: axxl: 29503:
+12-02 21:42:38.529  2188  2371 W PlatformConfigurator: 	at ayub.a(:com.google.android.gms@252635038@25.26.35 (260800-783060121):15)
+12-02 21:42:38.529  2188  2371 W PlatformConfigurator: 	at aydj.b(:com.google.android.gms@252635038@25.26.35 (260800-783060121):11)
+12-02 21:42:38.529  2188  2371 W PlatformConfigurator: 	at aydj.a(:com.google.android.gms@252635038@25.26.35 (260800-783060121):2)
+12-02 21:42:38.529  2188  2371 W PlatformConfigurator: 	at eeab.a(:com.google.android.gms@252635038@25.26.35 (260800-783060121):3)
+12-02 21:42:38.529  2188  2371 W PlatformConfigurator: 	at eefs.j(:com.google.android.gms@252635038@25.26.35 (260800-783060121):3)
+12-02 21:42:38.529  2188  2371 W PlatformConfigurator: 	at cheh.o(:com.google.android.gms@252635038@25.26.35 (260800-783060121):70)
+12-02 21:42:38.529  2188  2371 W PlatformConfigurator: 	at cheh.fI(:com.google.android.gms@252635038@25.26.35 (260800-783060121):15)
+12-02 21:42:38.529  2188  2371 W PlatformConfigurator: 	at chel.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):128)
+12-02 21:42:38.529  2188  2371 W PlatformConfigurator: 	at fyac.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):21)
+12-02 21:42:38.529  2188  2371 W PlatformConfigurator: 	at azpj.c(:com.google.android.gms@252635038@25.26.35 (260800-783060121):50)
+12-02 21:42:38.529  2188  2371 W PlatformConfigurator: 	at azpj.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):70)
+12-02 21:42:38.529  2188  2371 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-02 21:42:38.529  2188  2371 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-02 21:42:38.529  2188  2371 W PlatformConfigurator: 	at azva.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):8)
+12-02 21:42:38.529  2188  2371 W PlatformConfigurator: 	... 1 more
+12-02 21:42:38.529  2188  2371 W PlatformConfigurator: Failed to set runtime properties for desktop_dev_experience [CONTEXT service_id=204 ]
+12-02 21:42:38.538  1712  1879 D WM-GreedyScheduler: Cancelling work ID ea9bcd66-3e77-4af3-9ecc-d5d4c1a28d3d
+12-02 21:42:38.539  1712  1879 D WM-SystemJobScheduler: Scheduling work ID ea9bcd66-3e77-4af3-9ecc-d5d4c1a28d3dJob ID 3
+12-02 21:42:38.540  2178  3917 I Icing   : Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0
+12-02 21:42:38.542  2188  2324 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.appsearch) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-02 21:42:38.542  1712  1836 D dvzk    : Starting download: https://dl.google.com/mdi-serving/agsa-apa-head-suggest/13542/4a4841d2932d2e54913c9bdb2c19268dda35e6ed
+12-02 21:42:38.542  1712  1836 V dvzk    : Is http uri, downloading (uri: https://dl.google.com/mdi-serving/agsa-apa-head-suggest/13542/4a4841d2932d2e54913c9bdb2c19268dda35e6ed)
+12-02 21:42:38.546  1712  1867 I alep    : Hotword model update tasks finished.
+12-02 21:42:38.554  1712  2277 W JobInfo : Job 'com.google.android.googlequicksearchbox/com.google.android.apps.gsa.tasks.BackgroundTasksJobService#-163' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-02 21:42:38.554   654  1921 W JobInfo : Job 'com.google.android.googlequicksearchbox/com.google.android.apps.gsa.tasks.BackgroundTasksJobService#-163' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-02 21:42:38.558  1712  2277 I sjk     : (REDACTED) Executing HotwordSilentEnrollment, updateOnly: %b
+12-02 21:42:38.559  1712  2277 I esmc    : Get Hotword model from SodaResourceManager.
+12-02 21:42:38.559  1712  1712 I avrd    : (REDACTED) Starting %s background task %s.
+12-02 21:42:38.563  1712  2277 I aldy    : (REDACTED) Initializing MicroDataManager InitializeType-%d, isForced-%b, isActivePhoneEnrollment-%b isActiveGoogleHomeEnrollment-%b
+12-02 21:42:38.564  1712  1936 I esqa    : (REDACTED) Listening for responses for locale %s
+12-02 21:42:38.566  1712  2277 E acjl    : Attempt to overwrite completionTime
+12-02 21:42:38.567  1712  2277 E acjl    : Attempt to overwrite workProxyEndState
+12-02 21:42:38.567  1712  2277 E acjl    : Attempt to overwrite delegationTime
+12-02 21:42:38.568  1712  1864 I sja     : Executing HotwordSilentEnrollment
+12-02 21:42:38.573  1712  1936 I esss    : SRM: Accountless session starting on service-side.
+12-02 21:42:38.573  1712  2277 W achh    : Abort, client detached.
+12-02 21:42:38.574  2178  3917 I Icing   : Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0
+12-02 21:42:38.574  1712  1936 I esqa    : (REDACTED) >>> [%s] Emitting request locale: %s, secondaryLocales: %s, resources: %s, requestClient: %s
+12-02 21:42:38.576  1712  1936 I esqq    : (REDACTED) <<< [%s] Received request for primary locale %s. Secondary locales: '%s'
+12-02 21:42:38.578  1712  1936 I esqq    : (REDACTED) <<< [%s] Requested resources IDs: %s. Note that this is a noop because we currently return all resource for each request.
+12-02 21:42:38.578  1712  1888 I espn    : (REDACTED) [%s] #getImmediateResourceStates with locale %s. Secondary locales: %s
+12-02 21:42:38.579  1712  1888 I espn    : (REDACTED) [%s] SRM initial state enabled (for hotword).
+12-02 21:42:38.580  1712  1888 I esqa    : (REDACTED) <<< [%s] Reading SodaResourceManager message with initial resourceIds: '%s.'
+12-02 21:42:38.581  1712  1936 I espn    : (REDACTED) [%s] #getAndUpdateSodaResourceCollection
+12-02 21:42:38.581  1712  1936 I espn    : (REDACTED) [%s] #getAndUpdateHdmSodaResourceCollection
+12-02 21:42:38.582  1712  1985 I dmkr    : (REDACTED) Writing metadata key: %s, corpus: %s
+12-02 21:42:38.584  1712  1985 I dmkr    : (REDACTED) Writing metadata key: %s, corpus: %s
+12-02 21:42:38.586  1712  1865 D dvzk    : Starting download: https://www.gstatic.com/mdi-serving/299/7e594def911311b4a1008abe8453a00c296dab16
+12-02 21:42:38.586  1712  1865 V dvzk    : Is http uri, downloading (uri: https://www.gstatic.com/mdi-serving/299/7e594def911311b4a1008abe8453a00c296dab16)
+12-02 21:42:38.591  1712  1985 I dmkr    : (REDACTED) Writing metadata key: %s, corpus: %s
+12-02 21:42:38.601  2624  2624 I PhenotypeBackgroundRecv: Skipping com.google.android.gms.droidguardclient#com.google.android.dialer which doesn't use ProcessStable flags.
+12-02 21:42:38.607  1712  1878 I agyw    : getLocaleToModelSpecsMap
+12-02 21:42:38.607  1712  1878 I agyw    : Fetching latest config from MDD...
+12-02 21:42:38.607  1712  1878 I agyw    : (REDACTED) Found map of size: %d
+12-02 21:42:38.608  1712  1878 I ahau    : (REDACTED) Location for model with model type: %s and locale: %s, is : %s
+12-02 21:42:38.608  1712  1878 I ahbb    : (REDACTED) #getHotwordModel [locale: %s, modelType: %s]
+12-02 21:42:38.611  2188  2324 W PhBaseOp: Phenotype API error. Event: # hfmj@b1c61b0d, EventCode: SET_RUNTIME_PROPERTIES [CONTEXT service_id=51 ]
+12-02 21:42:38.611  2188  2324 W PhBaseOp: eebn: 29503
+12-02 21:42:38.611  2188  2324 W PhBaseOp: 	at eefs.i(:com.google.android.gms@252635038@25.26.35 (260800-783060121):88)
+12-02 21:42:38.611  2188  2324 W PhBaseOp: 	at eedh.h(:com.google.android.gms@252635038@25.26.35 (260800-783060121):35)
+12-02 21:42:38.611  2188  2324 W PhBaseOp: 	at eedh.f(:com.google.android.gms@252635038@25.26.35 (260800-783060121):17)
+12-02 21:42:38.611  2188  2324 W PhBaseOp: 	at cheh.fI(:com.google.android.gms@252635038@25.26.35 (260800-783060121):1)
+12-02 21:42:38.611  2188  2324 W PhBaseOp: 	at chel.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):128)
+12-02 21:42:38.611  2188  2324 W PhBaseOp: 	at fyac.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):21)
+12-02 21:42:38.611  2188  2324 W PhBaseOp: 	at azpj.c(:com.google.android.gms@252635038@25.26.35 (260800-783060121):50)
+12-02 21:42:38.611  2188  2324 W PhBaseOp: 	at azpj.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):70)
+12-02 21:42:38.611  2188  2324 W PhBaseOp: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-02 21:42:38.611  2188  2324 W PhBaseOp: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-02 21:42:38.611  2188  2324 W PhBaseOp: 	at azva.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):8)
+12-02 21:42:38.611  2188  2324 W PhBaseOp: 	at java.lang.Thread.run(Thread.java:1119)
+12-02 21:42:38.611  2188  2324 W AsyncOperation: operation=SetRuntimePropertiesOperationCall, opStatusCode=29503 [CONTEXT service_id=51 ]
+12-02 21:42:38.611  2188  2324 W AsyncOperation: OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+12-02 21:42:38.611  2188  2324 W AsyncOperation: 	at eedh.h(:com.google.android.gms@252635038@25.26.35 (260800-783060121):65)
+12-02 21:42:38.611  2188  2324 W AsyncOperation: 	at eedh.f(:com.google.android.gms@252635038@25.26.35 (260800-783060121):17)
+12-02 21:42:38.611  2188  2324 W AsyncOperation: 	at cheh.fI(:com.google.android.gms@252635038@25.26.35 (260800-783060121):1)
+12-02 21:42:38.611  2188  2324 W AsyncOperation: 	at chel.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):128)
+12-02 21:42:38.611  2188  2324 W AsyncOperation: 	at fyac.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):21)
+12-02 21:42:38.611  2188  2324 W AsyncOperation: 	at azpj.c(:com.google.android.gms@252635038@25.26.35 (260800-783060121):50)
+12-02 21:42:38.611  2188  2324 W AsyncOperation: 	at azpj.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):70)
+12-02 21:42:38.611  2188  2324 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-02 21:42:38.611  2188  2324 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-02 21:42:38.611  2188  2324 W AsyncOperation: 	at azva.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):8)
+12-02 21:42:38.611  2188  2324 W AsyncOperation: 	at java.lang.Thread.run(Thread.java:1119)
+12-02 21:42:38.616  1712  1879 D WM-GreedyScheduler: Ignoring {WorkSpec: 45d1110f-e51a-41e2-a924-716c5ae8aead}. Requires device idle.
+12-02 21:42:38.631  1712  1985 I dmkr    : (REDACTED) Writing metadata key: %s, corpus: %s
+12-02 21:42:38.636  1712  1885 I espo    : Injected full hotword model bytes into HotwordInfo.
+12-02 21:42:38.653  2188  2371 W PlatformConfigurator: Failed to set runtime properties for com.google.android.platform.com_android_resolv [CONTEXT service_id=204 ]
+12-02 21:42:38.653  2188  2371 W PlatformConfigurator: java.util.concurrent.ExecutionException: axxl: 29503:
+12-02 21:42:38.653  2188  2371 W PlatformConfigurator: 	at eque.p(:com.google.android.gms@252635038@25.26.35 (260800-783060121):32)
+12-02 21:42:38.653  2188  2371 W PlatformConfigurator: 	at eque.o(:com.google.android.gms@252635038@25.26.35 (260800-783060121):44)
+12-02 21:42:38.653  2188  2371 W PlatformConfigurator: 	at eeia.e(:com.google.android.gms@252635038@25.26.35 (260800-783060121):21)
+12-02 21:42:38.653  2188  2371 W PlatformConfigurator: 	at eein.b(:com.google.android.gms@252635038@25.26.35 (260800-783060121):95)
+12-02 21:42:38.653  2188  2371 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@252635038@25.26.35 (260800-783060121):198)
+12-02 21:42:38.653  2188  2371 W PlatformConfigurator: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@252635038@25.26.35 (260800-783060121):2)
+12-02 21:42:38.653  2188  2371 W PlatformConfigurator: 	at aumo.onHandleIntent(:com.google.android.gms@252635038@25.26.35 (260800-783060121):8)
+12-02 21:42:38.653  2188  2371 W PlatformConfigurator: 	at vzd.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):64)
+12-02 21:42:38.653  2188  2371 W PlatformConfigurator: 	at vzc.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):132)
+12-02 21:42:38.653  2188  2371 W PlatformConfigurator: 	at fyac.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):21)
+12-02 21:42:38.653  2188  2371 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-02 21:42:38.653  2188  2371 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-02 21:42:38.653  2188  2371 W PlatformConfigurator: 	at java.lang.Thread.run(Thread.java:1119)
+12-02 21:42:38.653  2188  2371 W PlatformConfigurator: Caused by: axxl: 29503:
+12-02 21:42:38.653  2188  2371 W PlatformConfigurator: 	at ayub.a(:com.google.android.gms@252635038@25.26.35 (260800-783060121):15)
+12-02 21:42:38.653  2188  2371 W PlatformConfigurator: 	at aydj.b(:com.google.android.gms@252635038@25.26.35 (260800-783060121):11)
+12-02 21:42:38.653  2188  2371 W PlatformConfigurator: 	at aydj.a(:com.google.android.gms@252635038@25.26.35 (260800-783060121):2)
+12-02 21:42:38.653  2188  2371 W PlatformConfigurator: 	at eeab.a(:com.google.android.gms@252635038@25.26.35 (260800-783060121):3)
+12-02 21:42:38.653  2188  2371 W PlatformConfigurator: 	at eefs.j(:com.google.android.gms@252635038@25.26.35 (260800-783060121):3)
+12-02 21:42:38.653  2188  2371 W PlatformConfigurator: 	at cheh.o(:com.google.android.gms@252635038@25.26.35 (260800-783060121):70)
+12-02 21:42:38.653  2188  2371 W PlatformConfigurator: 	at cheh.fI(:com.google.android.gms@252635038@25.26.35 (260800-783060121):15)
+12-02 21:42:38.653  2188  2371 W PlatformConfigurator: 	at chel.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):128)
+12-02 21:42:38.653  2188  2371 W PlatformConfigurator: 	at fyac.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):21)
+12-02 21:42:38.653  2188  2371 W PlatformConfigurator: 	at azpj.c(:com.google.android.gms@252635038@25.26.35 (260800-783060121):50)
+12-02 21:42:38.653  2188  2371 W PlatformConfigurator: 	at azpj.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):70)
+12-02 21:42:38.653  2188  2371 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-02 21:42:38.653  2188  2371 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-02 21:42:38.653  2188  2371 W PlatformConfigurator: 	at azva.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):8)
+12-02 21:42:38.653  2188  2371 W PlatformConfigurator: 	... 1 more
+12-02 21:42:38.653  2188  2371 W PlatformConfigurator: Failed to set runtime properties for com_android_resolv [CONTEXT service_id=204 ]
+12-02 21:42:38.683  2188  2324 W PhBaseOp: Phenotype API error. Event: # hfmj@6fe94360, EventCode: SET_RUNTIME_PROPERTIES [CONTEXT service_id=51 ]
+12-02 21:42:38.683  2188  2324 W PhBaseOp: eebn: 29503
+12-02 21:42:38.683  2188  2324 W PhBaseOp: 	at eefs.i(:com.google.android.gms@252635038@25.26.35 (260800-783060121):88)
+12-02 21:42:38.683  2188  2324 W PhBaseOp: 	at eedh.h(:com.google.android.gms@252635038@25.26.35 (260800-783060121):35)
+12-02 21:42:38.683  2188  2324 W PhBaseOp: 	at eedh.f(:com.google.android.gms@252635038@25.26.35 (260800-783060121):17)
+12-02 21:42:38.683  2188  2324 W PhBaseOp: 	at cheh.fI(:com.google.android.gms@252635038@25.26.35 (260800-783060121):1)
+12-02 21:42:38.683  2188  2324 W PhBaseOp: 	at chel.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):128)
+12-02 21:42:38.683  2188  2324 W PhBaseOp: 	at fyac.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):21)
+12-02 21:42:38.683  2188  2324 W PhBaseOp: 	at azpj.c(:com.google.android.gms@252635038@25.26.35 (260800-783060121):50)
+12-02 21:42:38.683  2188  2324 W PhBaseOp: 	at azpj.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):70)
+12-02 21:42:38.683  2188  2324 W PhBaseOp: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-02 21:42:38.683  2188  2324 W PhBaseOp: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-02 21:42:38.683  2188  2324 W PhBaseOp: 	at azva.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):8)
+12-02 21:42:38.683  2188  2324 W PhBaseOp: 	at java.lang.Thread.run(Thread.java:1119)
+12-02 21:42:38.688  2178  3917 I Icing   : Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0
+12-02 21:42:38.693  2188  2324 W AsyncOperation: operation=SetRuntimePropertiesOperationCall, opStatusCode=29503 [CONTEXT service_id=51 ]
+12-02 21:42:38.693  2188  2324 W AsyncOperation: OperationException[Status{statusCode=unknown status code: 29503, resolution=null}]
+12-02 21:42:38.693  2188  2324 W AsyncOperation: 	at eedh.h(:com.google.android.gms@252635038@25.26.35 (260800-783060121):65)
+12-02 21:42:38.693  2188  2324 W AsyncOperation: 	at eedh.f(:com.google.android.gms@252635038@25.26.35 (260800-783060121):17)
+12-02 21:42:38.693  2188  2324 W AsyncOperation: 	at cheh.fI(:com.google.android.gms@252635038@25.26.35 (260800-783060121):1)
+12-02 21:42:38.693  2188  2324 W AsyncOperation: 	at chel.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):128)
+12-02 21:42:38.693  2188  2324 W AsyncOperation: 	at fyac.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):21)
+12-02 21:42:38.693  2188  2324 W AsyncOperation: 	at azpj.c(:com.google.android.gms@252635038@25.26.35 (260800-783060121):50)
+12-02 21:42:38.693  2188  2324 W AsyncOperation: 	at azpj.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):70)
+12-02 21:42:38.693  2188  2324 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-02 21:42:38.693  2188  2324 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-02 21:42:38.693  2188  2324 W AsyncOperation: 	at azva.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):8)
+12-02 21:42:38.693  2188  2324 W AsyncOperation: 	at java.lang.Thread.run(Thread.java:1119)
+12-02 21:42:38.693  2188  2371 W PlatformConfigurator: Failed to set runtime properties for com.google.android.platform.system_sw_touch [CONTEXT service_id=204 ]
+12-02 21:42:38.693  2188  2371 W PlatformConfigurator: java.util.concurrent.ExecutionException: axxl: 29503:
+12-02 21:42:38.693  2188  2371 W PlatformConfigurator: 	at eque.p(:com.google.android.gms@252635038@25.26.35 (260800-783060121):32)
+12-02 21:42:38.693  2188  2371 W PlatformConfigurator: 	at eque.o(:com.google.android.gms@252635038@25.26.35 (260800-783060121):44)
+12-02 21:42:38.693  2188  2371 W PlatformConfigurator: 	at eeia.e(:com.google.android.gms@252635038@25.26.35 (260800-783060121):21)
+12-02 21:42:38.693  2188  2371 W PlatformConfigurator: 	at eein.b(:com.google.android.gms@252635038@25.26.35 (260800-783060121):95)
+12-02 21:42:38.693  2188  2371 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@252635038@25.26.35 (260800-783060121):198)
+12-02 21:42:38.693  2188  2371 W PlatformConfigurator: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@252635038@25.26.35 (260800-783060121):2)
+12-02 21:42:38.693  2188  2371 W PlatformConfigurator: 	at aumo.onHandleIntent(:com.google.android.gms@252635038@25.26.35 (260800-783060121):8)
+12-02 21:42:38.693  2188  2371 W PlatformConfigurator: 	at vzd.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):64)
+12-02 21:42:38.693  2188  2371 W PlatformConfigurator: 	at vzc.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):132)
+12-02 21:42:38.693  2188  2371 W PlatformConfigurator: 	at fyac.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):21)
+12-02 21:42:38.693  2188  2371 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-02 21:42:38.693  2188  2371 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-02 21:42:38.693  2188  2371 W PlatformConfigurator: 	at java.lang.Thread.run(Thread.java:1119)
+12-02 21:42:38.693  2188  2371 W PlatformConfigurator: Caused by: axxl: 29503:
+12-02 21:42:38.693  2188  2371 W PlatformConfigurator: 	at ayub.a(:com.google.android.gms@252635038@25.26.35 (260800-783060121):15)
+12-02 21:42:38.693  2188  2371 W PlatformConfigurator: 	at aydj.b(:com.google.android.gms@252635038@25.26.35 (260800-783060121):11)
+12-02 21:42:38.693  2188  2371 W PlatformConfigurator: 	at aydj.a(:com.google.android.gms@252635038@25.26.35 (260800-783060121):2)
+12-02 21:42:38.693  2188  2371 W PlatformConfigurator: 	at eeab.a(:com.google.android.gms@252635038@25.26.35 (260800-783060121):3)
+12-02 21:42:38.693  2188  2371 W PlatformConfigurator: 	at eefs.j(:com.google.android.gms@252635038@25.26.35 (260800-783060121):3)
+12-02 21:42:38.693  2188  2371 W PlatformConfigurator: 	at cheh.o(:com.google.android.gms@252635038@25.26.35 (260800-783060121):70)
+12-02 21:42:38.693  2188  2371 W PlatformConfigurator: 	at cheh.fI(:com.google.android.gms@252635038@25.26.35 (260800-783060121):15)
+12-02 21:42:38.693  2188  2371 W PlatformConfigurator: 	at chel.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):128)
+12-02 21:42:38.693  2188  2371 W PlatformConfigurator: 	at fyac.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):21)
+12-02 21:42:38.693  2188  2371 W PlatformConfigurator: 	at azpj.c(:com.google.android.gms@252635038@25.26.35 (260800-783060121):50)
+12-02 21:42:38.693  2188  2371 W PlatformConfigurator: 	at azpj.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):70)
+12-02 21:42:38.693  2188  2371 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-02 21:42:38.693  2188  2371 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-02 21:42:38.693  2188  2371 W PlatformConfigurator: 	at azva.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):8)
+12-02 21:42:38.693  2188  2371 W PlatformConfigurator: 	... 1 more
+12-02 21:42:38.693  2188  2371 W PlatformConfigurator: Failed to set runtime properties for system_sw_touch [CONTEXT service_id=204 ]
+12-02 21:42:38.711  2188  2436 I .gms.persistent: AssetManager2(0x707b163e14d8) locale list changing from [] to [en-US]
+12-02 21:42:38.727  4254  4270 I TestRunner: finished: theFloatingBarKeepsItsLengthWhenTheSelectionMoves(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)
