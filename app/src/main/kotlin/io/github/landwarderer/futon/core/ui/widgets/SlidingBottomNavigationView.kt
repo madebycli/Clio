@@ -199,10 +199,12 @@ class SlidingBottomNavigationView @JvmOverloads constructor(
 				},
 			)
 		}
+		// Sized like the button from the start (see measureContinueButton), so its image can be requested at once.
+		val size = continueButton.measuredWidth.takeIf { it > 0 } ?: besideSize
 		this@SlidingBottomNavigationView.addView(
 			this,
 			indexOfChild(continueButton),
-			FrameLayout.LayoutParams(FrameLayout.LayoutParams.WRAP_CONTENT, FrameLayout.LayoutParams.WRAP_CONTENT),
+			FrameLayout.LayoutParams(size, size),
 		)
 		continueCover = this
 	}
@@ -970,10 +972,18 @@ class SlidingBottomNavigationView @JvmOverloads constructor(
 			MeasureSpec.makeMeasureSpec(buttonWidth, MeasureSpec.EXACTLY),
 			MeasureSpec.makeMeasureSpec(buttonHeight, MeasureSpec.EXACTLY),
 		)
-		continueCover?.measure(
-			MeasureSpec.makeMeasureSpec(buttonWidth, MeasureSpec.EXACTLY),
-			MeasureSpec.makeMeasureSpec(buttonHeight, MeasureSpec.EXACTLY),
-		)
+		continueCover?.let { cover ->
+			// The cover's own size resolver reads its layout params, not the measured size: with WRAP_CONTENT it waited
+			// forever and the image was never requested (the empty cover of the 11.0 preview).
+			cover.layoutParams.let {
+				it.width = buttonWidth
+				it.height = buttonHeight
+			}
+			cover.measure(
+				MeasureSpec.makeMeasureSpec(buttonWidth, MeasureSpec.EXACTLY),
+				MeasureSpec.makeMeasureSpec(buttonHeight, MeasureSpec.EXACTLY),
+			)
+		}
 	}
 
 	private fun makeMinHeightSpec(measureSpec: Int): Int {
