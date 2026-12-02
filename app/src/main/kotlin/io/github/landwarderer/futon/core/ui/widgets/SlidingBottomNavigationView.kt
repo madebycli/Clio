@@ -311,7 +311,8 @@ class SlidingBottomNavigationView @JvmOverloads constructor(
 		dockDrawable.alpha = alpha
 		classicBackground?.alpha = alpha
 		dockDrawable.cornerRadius = look.cornerRadiusDp?.let { it * density }
-		val isLabeled = look.labelMode != NavLabelMode.NONE
+		// A label beside the icon needs no room below it: the bar keeps the height of one without labels.
+		val isLabeled = look.labelMode == NavLabelMode.ALL || look.labelMode == NavLabelMode.SELECTED
 		val height = look.heightDp?.let { (it * density).roundToInt() } ?: resources.getDimensionPixelSize(
 			if (isLabeled) materialR.dimen.m3_bottom_nav_min_height else R.dimen.nav_bar_height_compact,
 		)
@@ -484,6 +485,8 @@ class SlidingBottomNavigationView @JvmOverloads constructor(
 				else -> px(MERGED_ICON_DP)
 			}
 			foreground = if (isTufted) stitchRing() else null
+			// Clio's former round button showed the read icon.
+			setIconResource(if (isFloatingStyle) R.drawable.ic_read else R.drawable.ic_play)
 		}
 		mergedShapeRtl = null
 		applyContinueCover()

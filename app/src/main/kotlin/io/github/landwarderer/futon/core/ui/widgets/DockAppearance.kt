@@ -45,7 +45,7 @@ data class DockAppearance(
 		heightDp != null -> heightDp
 		isCompact && style.isDocked -> COMPACT_HEIGHT_DP.roundToInt()
 		style == DockStyle.FLOATING -> FLOATING_HEIGHT_DP.roundToInt()
-		labelMode != NavLabelMode.NONE ->
+		labelMode == NavLabelMode.ALL || labelMode == NavLabelMode.SELECTED ->
 			(resources.getDimension(materialR.dimen.m3_bottom_nav_min_height) / resources.displayMetrics.density)
 				.roundToInt()
 

@@ -63,6 +63,47 @@ class SlidingBottomNavigationViewTest {
 		}
 	}
 
+	/**
+	 * 11.0 preview: the Floating style guessed 72 dp per tab, so with Continue the bar ran into the left edge and the
+	 * button into the right one. Bar and button stay on screen and are centred together, with every label mode.
+	 */
+	@Test
+	fun floatingBarAndContinueAreCentredOnScreen() {
+		for (labelMode in NavLabelMode.entries) {
+			lateinit var dock: SlidingBottomNavigationView
+			onMainThread {
+				dock = createDock(DockAppearance(style = DockStyle.FLOATING, labelMode = labelMode))
+				dock.setContinueVisible(true)
+			}
+			waitUntil("Continue button shown") { dock.continueButton.alpha == 1f }
+			onMainThread {
+				layOut(dock)
+				val menu = dock.getChildAt(0)
+				val button = dock.continueButton
+				val case = "$labelMode: capsule ${menu.left}..${menu.right}, button ${button.left}..${button.right}, " +
+					"dock ${dock.width}"
+				assertTrue(case, menu.left > 0 && button.right < dock.width)
+				assertTrue(case, button.left >= menu.right)
+				assertTrue(case, kotlin.math.abs(menu.left - (dock.width - button.right)) <= 2)
+			}
+		}
+	}
+
+	/** 11.0 preview: Material's horizontal items cut the label beside the icon and made the bar taller. */
+	@Test
+	fun theLabelBesideTheIconKeepsTheBarsHeight() = onMainThread {
+		for (style in DockStyle.entries) {
+			val plain = createDock(DockAppearance(style = style, labelMode = NavLabelMode.NONE))
+			val beside = createDock(DockAppearance(style = style, labelMode = NavLabelMode.SELECTED_BESIDE))
+			layOut(plain)
+			layOut(beside)
+			assertEquals("$style", plain.measuredHeight, beside.measuredHeight)
+			val selected = (beside.getChildAt(0) as android.view.ViewGroup).getChildAt(0)
+			// The selected item makes room for its icon and its label beside it.
+			assertTrue("$style: ${selected.width}", selected.width > 48 * context.resources.displayMetrics.density)
+		}
+	}
+
 	private fun assertContinueBesideCapsule(appearance: DockAppearance, direction: Int) {
 		lateinit var dock: SlidingBottomNavigationView
 		onMainThread {
