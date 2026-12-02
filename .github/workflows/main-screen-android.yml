@@ -19,9 +19,13 @@ on:
       - 'app/src/androidTest/kotlin/io/github/landwarderer/futon/main/ui/**'
       - 'gradle/libs.versions.toml'
       - '.github/workflows/main-screen-android.yml'
+      - '.github/ci/dock-render.sh'
+      - 'app/src/main/kotlin/io/github/landwarderer/futon/settings/utils/SliderPreference.kt'
+      - 'app/src/main/kotlin/io/github/landwarderer/futon/history/ui/**'
+      - 'app/src/main/kotlin/io/github/landwarderer/futon/tracker/ui/**'
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
 jobs:
   android-main-screen:
     runs-on: ubuntu-latest
@@ -80,3 +84,90 @@ jobs:
             ${{ runner.temp }}/main-screen/app/build/reports/androidTests/connected/**
           if-no-files-found: warn
           retention-days: 14
+  dock-render:
+    # Draws the dock in every style and option (.github/ci/dock-render.sh) and publishes the screenshots to
+    # test/dock-render-<commit>, so the dock is looked at, not only measured. The reference, Clio 10.6 with its former
+    # floating bar, is drawn once (test/dock-render-v106) and then kept.
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        target: [head, v106]
+    name: dock render ${{ matrix.target }}
+    steps:
+      - name: Skip a reference that exists
+        id: gate
+        run: |
+          if [ "${{ matrix.target }}" = v106 ] && git ls-remote --exit-code "https://github.com/${{ github.repository }}.git" refs/heads/test/dock-render-v106 > /dev/null; then
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/checkout@v4
+        if: steps.gate.outputs.run == 'true'
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        if: steps.gate.outputs.run == 'true'
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Android SDK
+        if: steps.gate.outputs.run == 'true'
+        run: |
+          set -euo pipefail
+          SDKMANAGER="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
+          set +o pipefail
+          yes | "$SDKMANAGER" --licenses > /dev/null
+          set -o pipefail
+          "$SDKMANAGER" "platform-tools" "platforms;android-37.0" "build-tools;36.0.0"
+          echo "$ANDROID_HOME/platform-tools" >> "$GITHUB_PATH"
+          pip install --quiet pillow
+      - name: Build debug APK
+        if: steps.gate.outputs.run == 'true'
+        run: |
+          set -euo pipefail
+          SRC="$PWD"
+          if [ "${{ matrix.target }}" = v106 ]; then
+            # Clio 10.6 with its former floating bar: the reference for the Floating style.
+            SRC="$RUNNER_TEMP/v106"
+            git worktree add "$SRC" 134722e
+          fi
+          cd "$SRC"
+          rm -f gradle/gradle-daemon-jvm.properties
+          ./gradlew -Dorg.gradle.java.home="$JAVA_HOME" :app:assembleDebug --no-configuration-cache --console=plain
+          cp app/build/outputs/apk/debug/*.apk "$RUNNER_TEMP/app.apk"
+      - name: Enable emulator acceleration
+        if: steps.gate.outputs.run == 'true'
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: Render on Android 14
+        if: steps.gate.outputs.run == 'true'
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          arch: x86_64
+          target: google_apis
+          profile: pixel_6
+          disable-animations: false
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
+          script: bash .github/ci/dock-render.sh "$PWD/dock-render" "$RUNNER_TEMP/app.apk"
+      - name: Publish
+        if: always() && steps.gate.outputs.run == 'true'
+        run: |
+          set -euo pipefail
+          test -d dock-render || exit 0
+          if [ "${{ matrix.target }}" = v106 ]; then BRANCH=test/dock-render-v106; else SHA="${{ github.event.pull_request.head.sha || github.sha }}"; BRANCH="test/dock-render-${SHA::7}"; fi
+          cd dock-render
+          git init -q
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -q -b "$BRANCH"
+          git add -A
+          git commit -q -m "Dock render ${{ matrix.target }} of run ${{ github.run_id }} (${{ github.sha }})"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" "$BRANCH"
+          echo "published $BRANCH" >> "$GITHUB_STEP_SUMMARY"
