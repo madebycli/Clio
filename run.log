@@ -1,0 +1,26 @@
+[19:13:10] device: sdk_gphone64_x86_64 API 34
+Performing Streamed Install
+Success
+seeded
+[19:14:14] app version 10.6
+[19:14:26] dock v106_floating_NONE_cover-false__history
+[19:14:43] dock v106_floating_NONE_cover-false__favorites
+[19:14:58] dock v106_floating_NONE_cover-true__history
+[19:15:05] dock v106_floating_NONE_cover-true__favorites
+[19:15:18] dock v106_floating_ALL_cover-false__history
+[19:15:35] dock v106_floating_ALL_cover-false__favorites
+[19:15:48] dock v106_floating_ALL_cover-true__history
+[19:15:54] dock v106_floating_ALL_cover-true__favorites
+[19:16:05] dock v106_floating_SELECTED_cover-false__history
+[19:16:20] dock v106_floating_SELECTED_cover-false__favorites
+[19:16:30] dock v106_floating_SELECTED_cover-true__history
+[19:16:34] dock v106_floating_SELECTED_cover-true__favorites
+[19:16:45] dock v106_floating_SELECTED_BESIDE_cover-false__history
+[19:17:01] dock v106_floating_SELECTED_BESIDE_cover-false__favorites
+[19:17:10] dock v106_floating_SELECTED_BESIDE_cover-true__history
+[19:17:16] dock v106_floating_SELECTED_BESIDE_cover-true__favorites
+[19:17:25] dock v106_docked_SELECTED_cover-true__history
+[19:17:30] dock v106_docked_SELECTED_cover-true__favorites
+[19:17:49] dock v106_floating_SELECTED_BESIDE_cover-true_rtl__history
+[19:17:54] dock v106_floating_SELECTED_BESIDE_cover-true_rtl__favorites
+[19:17:54] done
