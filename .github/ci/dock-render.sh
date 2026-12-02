@@ -411,12 +411,15 @@ else
 		dump_ui
 		cp "$TMP/ui.xml" "$OUT/settings/sliders-before.xml"
 		full_shot "$OUT/settings/sliders_1_before.png"
+		# The sliders are not in the accessibility tree: each is found right below its title.
 		python3 - "$TMP/ui.xml" > "$TMP/sliders.txt" <<'PY'
 import re, sys, xml.etree.ElementTree as ET
 root = ET.parse(sys.argv[1]).getroot()
+titles = ('Minimum height of the bar', 'Corner radius of the bar', 'Distance from the bottom edge')
 for n in root.iter('node'):
-	if n.get('class') == 'com.google.android.material.slider.Slider':
-		print(n.get('bounds'))
+	if (n.get('text') or '') in titles:
+		x1, y1, x2, y2 = map(int, re.findall(r'\d+', n.get('bounds')))
+		print(f'[{x1},{y2 + 20}][1020,{y2 + 110}]')
 PY
 		log "sliders: $(tr '\n' ' ' < "$TMP/sliders.txt")"
 		# Drags every slider on screen once from 20 % to 80 % and back to 30 %, screenshot after each.
