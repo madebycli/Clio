@@ -754,9 +754,11 @@ class AppSettings internal constructor(
 		get() = prefs.getEnumValue(KEY_UPDATES_VIEW_MODE, UpdatesViewMode.MAP)
 		set(value) = prefs.edit { putEnumValue(KEY_UPDATES_VIEW_MODE, value) }
 
-	var feedViewMode: UpdatesViewMode
-		get() = prefs.getEnumValue(KEY_FEED_VIEW_MODE, UpdatesViewMode.MAP)
-		set(value) = prefs.edit { putEnumValue(KEY_FEED_VIEW_MODE, value) }
+	/*
+	 * NOT RELEASED in Clio: Futon's updates map in the Feed tab (AppFuton/Futon#142). It did not work properly there
+	 * (Clio 11.0 preview), so the Feed tab stays the list of Clio 10.6 and has no view switch. Its setting
+	 * (KEY_FEED_VIEW_MODE) is not read. The map stays on the Updates screen.
+	 */
 
 	val updatesShelfWindow: UpdatesShelfWindow
 		get() = prefs.getEnumValue(KEY_UPDATES_SHELF_WINDOW, UpdatesShelfWindow.LAST_CHECK)
@@ -1196,6 +1198,7 @@ class AppSettings internal constructor(
 		const val KEY_HISTORY_VIEW_MODE = "history_view_mode"
 		const val KEY_HISTORY_WHEEL_STYLE = "history_wheel_style"
 		const val KEY_UPDATES_VIEW_MODE = "updates_view_mode"
+		/** Not released: the updates map in the Feed tab, see the note at [updatesViewMode]. */
 		const val KEY_FEED_VIEW_MODE = "feed_view_mode"
 		const val KEY_UPDATES_SHELF_WINDOW = "updates_shelf_window"
 		const val KEY_TRACKER_LAST_RUN = "tracker_last_run"
