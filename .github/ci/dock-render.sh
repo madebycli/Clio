@@ -357,7 +357,7 @@ else
 	set_prefs dock_style=string:FLOATING nav_label_mode=string:SELECTED main_fab_round=boolean:true
 	launch 6
 	adb shell dumpsys activity top > "$OUT/dumpsys-cover.txt" 2>&1
-	adb logcat -d -s ClioDock > "$OUT/cliodock.txt" 2>&1
+
 
 	# Whole screens.
 	for style in FLOATING TUFTED MERGED; do

@@ -81,17 +81,19 @@ jobs:
           emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
           script: |
             cd "$RUNNER_TEMP/main-screen"
-            ./gradlew -Dorg.gradle.java.home="$JAVA_HOME" connectedDebugAndroidTest -Pandroid.testInstrumentationRunnerArguments.class=io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest,io.github.landwarderer.futon.main.ui.RapidTabSelectionTest,io.github.landwarderer.futon.main.ui.MainScreenDockCoverTest --stacktrace --no-configuration-cache
+            ./gradlew -Dorg.gradle.java.home="$JAVA_HOME" connectedDebugAndroidTest -Pandroid.testInstrumentationRunnerArguments.class=io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest,io.github.landwarderer.futon.main.ui.RapidTabSelectionTest,io.github.landwarderer.futon.main.ui.MainScreenDockCoverTest --stacktrace --no-configuration-cache > "$RUNNER_TEMP/gradle-output.txt" 2>&1 || { tail -150 "$RUNNER_TEMP/gradle-output.txt"; exit 1; }
       - name: Publish Android test results to test/dock-tests-<commit>
         if: always()
         run: |
           set -euo pipefail
           SRC="$RUNNER_TEMP/main-screen/app/build/outputs/androidTest-results/connected"
-          test -d "$SRC" || exit 0
           SHA="${{ github.event.pull_request.head.sha || github.sha }}"
           OUT="$RUNNER_TEMP/dock-tests"
           mkdir -p "$OUT"
-          cp -r "$SRC"/. "$OUT"/
+          if [ -d "$SRC" ]; then cp -r "$SRC"/. "$OUT"/; fi
+          # The Gradle output, for a failure before any test ran.
+          if [ -f "$RUNNER_TEMP/gradle-output.txt" ]; then tail -3000 "$RUNNER_TEMP/gradle-output.txt" > "$OUT/gradle-output.txt"; fi
+          test -n "$(ls -A "$OUT")" || exit 0
           cd "$OUT"
           git init -q
           git config user.name "github-actions[bot]"

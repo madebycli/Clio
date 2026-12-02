@@ -16,7 +16,6 @@ import android.graphics.drawable.InsetDrawable
 import android.os.Parcel
 import android.os.Parcelable
 import android.util.AttributeSet
-import android.util.Log
 import android.view.Gravity
 import android.view.MotionEvent
 import android.view.View
@@ -40,10 +39,6 @@ import com.google.android.material.navigation.NavigationBarMenuView
 import com.google.android.material.navigation.NavigationBarView
 import com.google.android.material.shape.RelativeCornerSize
 import com.google.android.material.shape.ShapeAppearanceModel
-import coil3.request.ErrorResult
-import coil3.request.ImageRequest
-import coil3.request.SuccessResult
-import io.github.landwarderer.futon.BuildConfig
 import io.github.landwarderer.futon.R
 import io.github.landwarderer.futon.core.prefs.DockStyle
 import io.github.landwarderer.futon.core.prefs.NavLabelMode
@@ -125,8 +120,6 @@ private const val FLOATING_HAIRLINE_ALPHA = 0.10f
 private const val FLOATING_PILL_ALPHA = 0.10f
 private const val FLOATING_ACCENT_PILL_ALPHA = 0.14f
 
-private const val DEBUG_TAG = "ClioDock"
-
 /** The scrim over the cover in the Continue button, as Clio's former round button had it. */
 private const val COVER_SCRIM_ALPHA = 0.38f
 
@@ -181,24 +174,6 @@ class SlidingBottomNavigationView @JvmOverloads constructor(
 		// honours.
 		shapeAppearanceModel = roundShape
 		isVisible = false
-		if (BuildConfig.DEBUG) {
-			// Clio 11.1: the cover under Continue stayed empty on the 11.0 preview; the debug build tells why.
-			addImageRequestListener(
-				object : ImageRequest.Listener {
-					override fun onSuccess(request: ImageRequest, result: SuccessResult) {
-						Log.d(DEBUG_TAG, "cover loaded: ${request.data} ${result.image.width}x${result.image.height}")
-					}
-
-					override fun onError(request: ImageRequest, result: ErrorResult) {
-						Log.d(DEBUG_TAG, "cover failed: ${request.data}", result.throwable)
-					}
-
-					override fun onCancel(request: ImageRequest) {
-						Log.d(DEBUG_TAG, "cover cancelled: ${request.data}")
-					}
-				},
-			)
-		}
 		// Sized like the button from the start (see measureContinueButton), so its image can be requested at once.
 		val size = continueButton.measuredWidth.takeIf { it > 0 } ?: besideSize
 		this@SlidingBottomNavigationView.addView(
@@ -347,9 +322,6 @@ class SlidingBottomNavigationView @JvmOverloads constructor(
 
 	/** The manga Continue opens; its cover shows in the button when [DockAppearance.isContinueCover] is on. */
 	fun setContinueManga(manga: Manga?) {
-		if (BuildConfig.DEBUG) {
-			Log.d(DEBUG_TAG, "continue manga: ${manga?.id} cover=${manga?.coverUrl} shown=${appearance.isContinueCover}")
-		}
 		if (continueManga?.coverUrl == manga?.coverUrl && continueManga?.id == manga?.id) {
 			return
 		}
