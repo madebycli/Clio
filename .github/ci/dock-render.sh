@@ -1,0 +1,419 @@
+#!/usr/bin/env bash
+# Test-only: draws the navigation dock in every style and option on a real emulator and keeps the screenshots, so the
+# dock is looked at, not only measured. Usage: dock-render.sh OUT_DIR APK [all|quick]
+# Writes OUT_DIR/dock/*.png (bottom of the screen), OUT_DIR/full/*.png (whole screen), OUT_DIR/settings/*.png,
+# OUT_DIR/views/*.png (history views, feed), OUT_DIR/logcat-*.txt and OUT_DIR/run.log.
+set -u
+OUT=${1:?out dir}
+APK=${2:?apk}
+SCOPE=${3:-all}
+mkdir -p "$OUT/dock" "$OUT/full" "$OUT/settings" "$OUT/views"
+PKG=io.github.landwarderer.futon.debug
+ACTIVITY=$PKG/io.github.landwarderer.futon.main.ui.MainActivity
+SETTINGS=$PKG/io.github.landwarderer.futon.settings.SettingsActivity
+PREFS=/data/data/$PKG/shared_prefs/${PKG}_preferences.xml
+DB=/data/data/$PKG/databases/futon-db
+COVERS=/data/data/$PKG/files/render-covers
+TMP=$(mktemp -d)
+log() { echo "[$(date +%T)] $*" | tee -a "$OUT/run.log"; }
+
+dump_ui() {
+	adb shell uiautomator dump /sdcard/ui.xml > /dev/null 2>&1
+	adb pull /sdcard/ui.xml "$TMP/ui.xml" > /dev/null 2>&1
+}
+
+# Centre of the first node whose content-desc or text is $1, from the last dump.
+node_xy() {
+	python3 - "$TMP/ui.xml" "$1" <<'PY'
+import re, sys, xml.etree.ElementTree as ET
+try:
+	root = ET.parse(sys.argv[1]).getroot()
+except Exception:
+	sys.exit(0)
+for n in root.iter('node'):
+	if sys.argv[2] in (n.get('content-desc'), n.get('text')):
+		x1, y1, x2, y2 = map(int, re.findall(r'\d+', n.get('bounds')))
+		print((x1 + x2) // 2, (y1 + y2) // 2)
+		break
+PY
+}
+
+dismiss_dialogs() {
+	dump_ui
+	local xy
+	for label in "No thanks" "Wait" "Close app" "OK" "Got it"; do
+		xy=$(node_xy "$label")
+		if [ -n "$xy" ]; then
+			log "dismissing '$label'"
+			adb shell input tap $xy
+			sleep 1
+			dump_ui
+		fi
+	done
+}
+
+tap() {
+	dump_ui
+	local xy
+	xy=$(node_xy "$1")
+	if [ -z "$xy" ]; then
+		log "no node '$1'"
+		return 1
+	fi
+	adb shell input tap $xy
+}
+
+scroll_to_and_tap() {
+	for _ in $(seq 1 14); do
+		dump_ui
+		local xy
+		xy=$(node_xy "$1")
+		if [ -n "$xy" ]; then
+			adb shell input tap $xy
+			return 0
+		fi
+		adb shell input swipe 540 1800 540 1000 300
+		sleep 1
+	done
+	log "could not find '$1'"
+	return 1
+}
+
+full_shot() { adb exec-out screencap -p > "$1"; }
+
+# Bottom 760 px of the screen: the dock with its Continue button and the content right above it.
+dock_shot() {
+	full_shot "$TMP/s.png"
+	python3 -c "
+from PIL import Image
+im = Image.open('$TMP/s.png')
+w, h = im.size
+im.crop((0, h - 760, w, h)).save('$OUT/dock/$1.png', optimize=True)
+"
+	log "dock $1"
+}
+
+# set_prefs key=bool:true key=int:52 key=string:SELECTED key=remove: ... (stops the app first)
+set_prefs() {
+	adb shell am force-stop $PKG
+	adb pull "$PREFS" "$TMP/prefs.xml" > /dev/null 2>&1 ||
+		echo '<?xml version="1.0" encoding="utf-8" standalone="yes" ?><map></map>' > "$TMP/prefs.xml"
+	python3 - "$TMP/prefs.xml" "$@" <<'PY'
+import sys, xml.etree.ElementTree as ET
+path = sys.argv[1]
+tree = ET.parse(path)
+root = tree.getroot()
+for arg in sys.argv[2:]:
+	key, spec = arg.split('=', 1)
+	kind, value = spec.split(':', 1)
+	for el in list(root):
+		if el.get('name') == key:
+			root.remove(el)
+	if kind == 'remove':
+		continue
+	if kind == 'string':
+		ET.SubElement(root, 'string', name=key).text = value
+	else:
+		ET.SubElement(root, kind, name=key, value=value)
+tree.write(path, encoding='utf-8', xml_declaration=True)
+PY
+	adb push "$TMP/prefs.xml" "$PREFS" > /dev/null
+	fix_owner "$PREFS"
+}
+
+fix_owner() {
+	local owner
+	owner=$(adb shell stat -c %u:%g /data/data/$PKG | tr -d '\r')
+	adb shell chown "$owner" "$1"
+	adb shell restorecon "$1" > /dev/null 2>&1 || true
+}
+
+launch() {
+	adb shell am force-stop $PKG
+	adb shell am start -W -n "$ACTIVITY" > /dev/null
+	sleep "${1:-5}"
+}
+
+seed() {
+	adb shell am force-stop $PKG
+	python3 - "$TMP/covers" <<'PY'
+import os, sys, colorsys
+from PIL import Image, ImageDraw, ImageFont
+out = sys.argv[1]
+os.makedirs(out, exist_ok=True)
+for i in range(16):
+	r, g, b = (int(c * 255) for c in colorsys.hsv_to_rgb(i / 16, 0.55, 0.85))
+	im = Image.new('RGB', (260, 360), (r, g, b))
+	d = ImageDraw.Draw(im)
+	for k in range(0, 360, 24):
+		d.line((0, k, 260, k + 120), fill=(r // 2, g // 2, b // 2), width=6)
+	d.rectangle((20, 250, 240, 330), fill=(255, 255, 255))
+	d.text((40, 275), f"COVER {i + 1:02d}", fill=(0, 0, 0), font=ImageFont.load_default(size=28))
+	im.save(f'{out}/{i + 1:02d}.png')
+PY
+	adb shell mkdir -p $COVERS
+	adb push "$TMP/covers/." $COVERS/ > /dev/null
+	local owner
+	owner=$(adb shell stat -c %u:%g /data/data/$PKG | tr -d '\r')
+	adb shell chown -R "$owner" /data/data/$PKG/files
+	adb shell restorecon -R /data/data/$PKG/files > /dev/null 2>&1 || true
+	adb pull "$DB" "$TMP/db" > /dev/null 2>&1
+	adb pull "$DB-wal" "$TMP/db-wal" > /dev/null 2>&1
+	python3 - "$TMP/db" "$COVERS" <<'PY' 2>&1 | tee -a "$OUT/run.log"
+import sqlite3, sys, time
+db = sqlite3.connect(sys.argv[1])
+covers = sys.argv[2]
+def insert(table, values):
+	cols = db.execute(f'PRAGMA table_info({table})').fetchall()
+	if not cols:
+		print('no table', table)
+		return
+	names, params = [], []
+	for _, name, ctype, notnull, default, pk in cols:
+		if name in values:
+			names.append(name); params.append(values[name])
+		elif notnull and default is None and not pk:
+			names.append(name); params.append(0 if ctype.upper() in ('INTEGER', 'REAL') else '')
+	quoted = ",".join(f'"{n}"' for n in names)
+	db.execute(f'INSERT OR REPLACE INTO "{table}" ({quoted}) VALUES ({",".join("?" * len(names))})', params)
+now = int(time.time() * 1000)
+titles = ['Northern Lights', 'The Quiet Harbor', 'Ember Road', 'Paper Moons', 'Glass Garden', 'Tidewalker',
+	'Silver Orchard', 'Lantern Street', 'Hollow Peak', 'Saltwind', 'Echo Valley', 'Starling Hours',
+	'Midnight Atlas', 'Copper Sky', 'Willow Gate', 'Blue Hour']
+# Four covers come over the network (through the app's HTTP client), the rest from files.
+web = {2: 'https://raw.githubusercontent.com/madebycli/Clio/devel/futon.png',
+	5: 'https://raw.githubusercontent.com/madebycli/Clio/devel/futonmono.png',
+	8: 'https://raw.githubusercontent.com/madebycli/Clio/devel/metadata/en-US/images/phoneScreenshots/1.png',
+	11: 'https://raw.githubusercontent.com/madebycli/Clio/devel/metadata/en-US/images/phoneScreenshots/2.png'}
+for i, title in enumerate(titles):
+	mid = 700001 + i
+	insert('manga', {
+		'manga_id': mid, 'title': title, 'url': f'/sample/{i}', 'public_url': f'https://example.org/{i}',
+		'rating': -1.0, 'nsfw': 0, 'cover_url': web.get(i, f'file://{covers}/{i + 1:02d}.png'), 'source': 'MANGADEX',
+	})
+	insert('history', {
+		'manga_id': mid, 'created_at': now - i * 3600000 * 20, 'updated_at': now - i * 3600000 * 20,
+		'chapter_id': 1, 'page': 0, 'scroll': 0.0, 'percent': (i * 37 % 100) / 100, 'deleted_at': 0,
+		'chapters': 40,
+	})
+	insert('favourite_categories', {
+		'category_id': 1, 'created_at': now, 'sort_key': 1, 'title': 'Reading', 'order': 'NEWEST',
+		'track': 1, 'show_in_lib': 1, 'deleted_at': 0,
+	})
+	insert('favourites', {
+		'manga_id': mid, 'category_id': 1, 'sort_key': i, 'pinned': 0, 'created_at': now - i * 1000, 'deleted_at': 0,
+	})
+	insert('tracks', {
+		'manga_id': mid, 'last_chapter_id': 1, 'chapters_new': (i * 7) % 12 + 1, 'last_check_time': now,
+		'last_chapter_date': now - i * 3600000, 'last_result': 1,
+	})
+	insert('track_logs', {
+		'id': 900001 + i, 'manga_id': mid, 'chapters': f'Chapter {40 + i}', 'created_at': now - i * 3600000,
+		'unread': 1,
+	})
+db.commit()
+db.execute('PRAGMA wal_checkpoint(TRUNCATE)')
+db.close()
+print('seeded')
+PY
+	adb shell rm -f "$DB-wal" "$DB-shm"
+	adb push "$TMP/db" "$DB" > /dev/null
+	fix_owner "$DB"
+}
+
+# ------------------------------------------------------------------------------------------------------------------
+
+log "device: $(adb shell getprop ro.product.model) API $(adb shell getprop ro.build.version.sdk)"
+adb root > /dev/null; sleep 3; adb wait-for-device
+adb shell settings put global hide_error_dialogs 1
+adb install -r -g "$APK" | tee -a "$OUT/run.log"
+adb shell cmd uimode night yes > /dev/null 2>&1
+launch 10
+set_prefs onboarding_version=int:1 mode_switcher_spotlight_shown=boolean:true sources_version=int:1 \
+	main_fab=boolean:true nav_pinned=boolean:false
+launch 8
+dismiss_dialogs
+seed
+# Clio 10.6 knows only its former floating bar; 11.x reads dock_style. Both sets are written, each reads its own.
+VERSION=$(adb shell dumpsys package $PKG | grep -m1 versionName | tr -d '\r' | sed 's/.*=//')
+log "app version $VERSION"
+adb logcat -c
+
+# Whether the app (Clio 10.6) only knows the former floating bar.
+IS_LEGACY=0
+case "$VERSION" in 10.*) IS_LEGACY=1 ;; esac
+
+# One configuration: History tab (Continue shown) and Favorites tab (Continue only with the cover).
+render() {
+	local name=$1; shift
+	set_prefs "$@"
+	launch 5
+	dock_shot "${name}__history"
+	if tap Favorites; then
+		sleep 2
+		dock_shot "${name}__favorites"
+	fi
+}
+
+if [ "$IS_LEGACY" = 1 ]; then
+	for label in NONE ALL SELECTED SELECTED_BESIDE; do
+		for cover in false true; do
+			render "v106_floating_${label}_cover-${cover}" nav_floating=boolean:true nav_label_mode=string:$label \
+				main_fab_round=boolean:$cover
+		done
+	done
+	render "v106_docked_SELECTED_cover-true" nav_floating=boolean:false nav_label_mode=string:SELECTED \
+		main_fab_round=boolean:true
+	set_prefs nav_floating=boolean:true nav_label_mode=string:SELECTED_BESIDE main_fab_round=boolean:true
+	launch 5
+	full_shot "$OUT/full/v106_floating_beside_cover.png"
+	adb shell settings put global debug.force_rtl 1
+	render "v106_floating_SELECTED_BESIDE_cover-true_rtl" nav_floating=boolean:true \
+		nav_label_mode=string:SELECTED_BESIDE main_fab_round=boolean:true
+	adb shell settings put global debug.force_rtl 0
+else
+	STYLES="FLOATING BESIDE TUFTED MERGED CLASSIC"
+	LABELS="NONE ALL SELECTED SELECTED_BESIDE"
+	[ "$SCOPE" = quick ] && LABELS="SELECTED SELECTED_BESIDE"
+	for style in $STYLES; do
+		for label in $LABELS; do
+			for compact in false true; do
+				[ "$style" = CLASSIC ] && [ "$compact" = true ] && continue
+				for cover in false true; do
+					render "${style}_${label}_compact-${compact}_cover-${cover}" dock_style=string:$style \
+						nav_label_mode=string:$label minimal_theme=boolean:$compact main_fab_round=boolean:$cover \
+						dock_beside_right=remove: nav_spacing=remove: nav_height=remove: nav_corner_radius=remove:
+				done
+			done
+		done
+	done
+	# An option of another style must not move this one (the side of the Beside button, set while on Beside).
+	for style in FLOATING TUFTED MERGED BESIDE; do
+		render "${style}_SELECTED_beside-right-set" dock_style=string:$style nav_label_mode=string:SELECTED \
+			minimal_theme=boolean:false main_fab_round=boolean:false dock_beside_right=boolean:true
+	done
+	# Size, shape and gap as chosen in the settings.
+	render "FLOATING_SELECTED_BESIDE_h72_r12_gap24_op70" dock_style=string:FLOATING \
+		nav_label_mode=string:SELECTED_BESIDE minimal_theme=boolean:false main_fab_round=boolean:true \
+		dock_beside_right=remove: nav_height=int:72 nav_corner_radius=int:12 nav_spacing=int:24 nav_opacity=int:70
+	set_prefs nav_height=remove: nav_corner_radius=remove: nav_spacing=remove: nav_opacity=remove:
+	render "FLOATING_SELECTED_capsule-off" dock_style=string:FLOATING nav_label_mode=string:SELECTED \
+		nav_capsule=boolean:false main_fab_round=boolean:false
+	render "BESIDE_SELECTED_capsule-off" dock_style=string:BESIDE nav_label_mode=string:SELECTED \
+		nav_capsule=boolean:false main_fab_round=boolean:false
+	render "FLOATING_SELECTED_accent" dock_style=string:FLOATING nav_label_mode=string:SELECTED \
+		nav_capsule=boolean:true nav_accent=boolean:true main_fab_round=boolean:false
+	set_prefs nav_accent=remove: nav_capsule=remove:
+	# Right to left.
+	adb shell settings put global debug.force_rtl 1
+	for style in FLOATING BESIDE TUFTED MERGED; do
+		render "${style}_SELECTED_BESIDE_cover-true_rtl" dock_style=string:$style \
+			nav_label_mode=string:SELECTED_BESIDE minimal_theme=boolean:false main_fab_round=boolean:true
+	done
+	adb shell settings put global debug.force_rtl 0
+	# Light theme.
+	adb shell cmd uimode night no > /dev/null 2>&1
+	render "FLOATING_SELECTED_BESIDE_cover-true_light" dock_style=string:FLOATING \
+		nav_label_mode=string:SELECTED_BESIDE main_fab_round=boolean:true
+	render "BESIDE_SELECTED_cover-true_light" dock_style=string:BESIDE nav_label_mode=string:SELECTED \
+		main_fab_round=boolean:true
+	adb shell cmd uimode night yes > /dev/null 2>&1
+
+	# The label beside the icon while the selection moves: a few frames right after the tap.
+	set_prefs dock_style=string:FLOATING nav_label_mode=string:SELECTED_BESIDE main_fab_round=boolean:false
+	launch 5
+	adb shell settings put global window_animation_scale 1
+	adb shell settings put global transition_animation_scale 1
+	adb shell settings put global animator_duration_scale 3
+	tap Explore
+	for n in 1 2 3 4 5 6; do
+		dock_shot "anim_FLOATING_SELECTED_BESIDE_to-explore_f$n"
+	done
+	adb shell settings put global animator_duration_scale 1
+
+	# Whole screens.
+	for style in FLOATING BESIDE TUFTED; do
+		set_prefs dock_style=string:$style nav_label_mode=string:SELECTED_BESIDE main_fab_round=boolean:true \
+			minimal_theme=boolean:false
+		launch 6
+		full_shot "$OUT/full/${style}_history.png"
+	done
+
+	# The history views and the feed: are the covers loaded?
+	set_prefs dock_style=string:FLOATING nav_label_mode=string:SELECTED main_fab_round=boolean:true
+	for mode in RECENT CALENDAR SHELF WHEEL LIST; do
+		set_prefs history_view_mode=string:$mode
+		launch 8
+		full_shot "$OUT/views/history_${mode}.png"
+		log "view history $mode"
+	done
+	launch 6
+	if tap Feed; then
+		sleep 6
+		full_shot "$OUT/views/feed.png"
+	fi
+	adb logcat -d > "$OUT/logcat-views.txt" 2>&1
+	adb logcat -c
+
+	# The settings page of the bar, per style, scrolled through.
+	for style in FLOATING BESIDE TUFTED CLASSIC; do
+		set_prefs dock_style=string:$style nav_label_mode=string:SELECTED main_fab_round=boolean:true \
+			nav_height=remove: nav_corner_radius=remove: nav_spacing=remove:
+		adb shell am force-stop $PKG
+		adb shell am start -W -n "$SETTINGS" > /dev/null
+		sleep 3
+		if scroll_to_and_tap "Navigation bar"; then
+			sleep 3
+			for n in 1 2 3 4; do
+				full_shot "$OUT/settings/${style}_$n.png"
+				adb shell input swipe 540 1900 540 900 400
+				sleep 1
+			done
+		fi
+	done
+
+	# Two sliders: moving one must leave the other alone (recycled rows).
+	set_prefs dock_style=string:FLOATING nav_height=remove: nav_corner_radius=remove: nav_spacing=remove:
+	adb shell am force-stop $PKG
+	adb shell am start -W -n "$SETTINGS" > /dev/null
+	sleep 3
+	if scroll_to_and_tap "Navigation bar"; then
+		sleep 3
+		scroll_to_and_tap "Corner radius of the bar" > /dev/null
+		sleep 1
+		dump_ui
+		cp "$TMP/ui.xml" "$OUT/settings/sliders-before.xml"
+		full_shot "$OUT/settings/sliders_1_before.png"
+		python3 - "$TMP/ui.xml" > "$TMP/sliders.txt" <<'PY'
+import re, sys, xml.etree.ElementTree as ET
+root = ET.parse(sys.argv[1]).getroot()
+for n in root.iter('node'):
+	if n.get('class') == 'com.google.android.material.slider.Slider':
+		print(n.get('bounds'))
+PY
+		log "sliders: $(tr '\n' ' ' < "$TMP/sliders.txt")"
+		# Drags every slider on screen once from 20 % to 80 % and back to 30 %, screenshot after each.
+		i=0
+		while read -r bounds; do
+			i=$((i + 1))
+			read -r x1 y1 x2 y2 < <(echo "$bounds" | grep -o '[0-9]\+' | tr '\n' ' ')
+			y=$(((y1 + y2) / 2))
+			adb shell input swipe $((x1 + (x2 - x1) * 2 / 10)) $y $((x1 + (x2 - x1) * 8 / 10)) $y 600
+			sleep 1
+			full_shot "$OUT/settings/sliders_2_after-drag-$i.png"
+			adb shell input swipe $((x1 + (x2 - x1) * 8 / 10)) $y $((x1 + (x2 - x1) * 3 / 10)) $y 600
+			sleep 1
+			full_shot "$OUT/settings/sliders_3_after-back-$i.png"
+		done < "$TMP/sliders.txt"
+		adb pull "$PREFS" "$OUT/settings/prefs-after-sliders.xml" > /dev/null 2>&1
+	fi
+	# The main screen after leaving the settings.
+	adb shell input keyevent KEYCODE_BACK; sleep 1
+	adb shell input keyevent KEYCODE_BACK; sleep 1
+	adb shell am start -W -n "$ACTIVITY" > /dev/null
+	sleep 4
+	full_shot "$OUT/full/after-settings.png"
+fi
+adb logcat -d > "$OUT/logcat-end.txt" 2>&1
+adb shell am force-stop $PKG
+log "done"
