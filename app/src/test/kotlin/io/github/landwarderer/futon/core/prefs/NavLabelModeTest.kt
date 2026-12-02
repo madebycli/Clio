@@ -81,18 +81,18 @@ class NavLabelModeTest {
 	}
 
 	@Test
-	fun floatingBarValuesStayInTheirRange() {
+	fun dockValuesStayInTheirRange() {
 		val prefs = InMemoryPreferences()
 		val settings = AppSettings(mock(Context::class.java), prefs)
-		assertEquals(52, settings.navFloatingHeight)
-		assertEquals(28, settings.navCornerRadius)
-		assertEquals(16, settings.navSpacing)
+		assertEquals(null, settings.navHeight)
+		assertEquals(40, settings.navCornerRadius)
+		assertEquals(8, settings.navSpacing)
 		prefs.edit()
-			.putInt(AppSettings.KEY_NAV_FLOATING_HEIGHT, 500)
+			.putInt(AppSettings.KEY_NAV_HEIGHT, 500)
 			.putInt(AppSettings.KEY_NAV_CORNER_RADIUS, -3)
 			.putInt(AppSettings.KEY_NAV_SPACING, 99)
 			.commit()
-		assertEquals(84, settings.navFloatingHeight)
+		assertEquals(96, settings.navHeight)
 		assertEquals(0, settings.navCornerRadius)
 		assertEquals(32, settings.navSpacing)
 	}

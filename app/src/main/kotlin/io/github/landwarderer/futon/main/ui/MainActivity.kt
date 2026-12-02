@@ -56,6 +56,7 @@ import io.github.landwarderer.futon.core.prefs.HomeBackgroundFont
 import io.github.landwarderer.futon.core.prefs.NavItem
 import io.github.landwarderer.futon.core.ui.BaseActivity
 import io.github.landwarderer.futon.core.ui.util.BottomOverlay
+import io.github.landwarderer.futon.core.ui.widgets.DockAppearance
 import io.github.landwarderer.futon.core.ui.util.FadingAppbarMediator
 import io.github.landwarderer.futon.core.ui.util.TopOverlay
 import io.github.landwarderer.futon.core.ui.util.FontCache
@@ -132,7 +133,6 @@ class MainActivity : BaseActivity<ActivityMainBinding>(), AppBarOwner, BottomNav
 	private var modeSwitcherSpotlight: ModeSwitcherSpotlightOverlay? = null
 	private lateinit var navigationDelegate: MainNavigationDelegate
 	private lateinit var fadingAppbarMediator: FadingAppbarMediator
-	private var navBarController: FloatingNavBarController? = null
 
 	override val appBar: AppBarLayout
 		get() = viewBinding.appbar
@@ -150,7 +150,11 @@ class MainActivity : BaseActivity<ActivityMainBinding>(), AppBarOwner, BottomNav
 		updateSearchHints()
 
 		viewBinding.fab?.setOnClickListener(this)
-		navBarController = bottomNav?.let { FloatingNavBarController(it, settings, this) }
+		viewBinding.bottomNav?.let { dock ->
+			dock.continueButton.setOnClickListener(this)
+			// The dock is styled once from the settings; a change to them rebuilds this screen (BAR_LAYOUT_KEYS).
+			dock.appearance = DockAppearance.from(settings)
+		}
 		viewBinding.navRail?.headerView?.findViewById<View>(R.id.railFab)?.setOnClickListener(this)
 		fadingAppbarMediator =
 			FadingAppbarMediator(viewBinding.appbar, viewBinding.layoutSearch ?: viewBinding.searchBar)
@@ -206,7 +210,6 @@ class MainActivity : BaseActivity<ActivityMainBinding>(), AppBarOwner, BottomNav
 		}, false)
 
 		// Also while this screen is in the background, where the settings are changed: it is rebuilt there unseen.
-		navBarController?.apply()
 		adjustFabVisibility()
 		updateContainerBottomMargin()
 		settings.observe(*BAR_LAYOUT_KEYS).onEach {
@@ -222,7 +225,7 @@ class MainActivity : BaseActivity<ActivityMainBinding>(), AppBarOwner, BottomNav
 				viewModel.isResumeEnabled.observe(this@MainActivity, this@MainActivity::onResumeEnabledChanged)
 				viewModel.feedCounter.observe(this@MainActivity, ::onFeedCounterChanged)
 				viewModel.lastReadManga.observe(this@MainActivity) { manga ->
-					navBarController?.setResumeManga(manga)
+					viewBinding.bottomNav?.setContinueManga(manga)
 				}
 				viewModel.onShowOnboarding.observeEvent(this@MainActivity) {
 					onboardingLauncher.launch(Intent(this@MainActivity, OnboardingActivity::class.java))
@@ -348,7 +351,7 @@ class MainActivity : BaseActivity<ActivityMainBinding>(), AppBarOwner, BottomNav
 
 	override fun onClick(v: View) {
 		when (v.id) {
-			R.id.fab, R.id.railFab, R.id.roundFab -> viewModel.openLastReader()
+			R.id.fab, R.id.dock_continue, R.id.railFab -> viewModel.openLastReader()
 		}
 	}
 
@@ -364,8 +367,7 @@ class MainActivity : BaseActivity<ActivityMainBinding>(), AppBarOwner, BottomNav
 				searchBarDefaultMargin + barsInsets.start(v)
 			}
 		}
-		navBarController?.onInsets(barsInsets.left, barsInsets.right, barsInsets.bottom)
-			?: viewBinding.bottomNav?.updatePadding(
+		viewBinding.bottomNav?.updatePadding(
 				left = barsInsets.left,
 				right = barsInsets.right,
 				bottom = barsInsets.bottom,
@@ -378,22 +380,6 @@ class MainActivity : BaseActivity<ActivityMainBinding>(), AppBarOwner, BottomNav
 		updateContainerBottomMargin()
 		return insets.consume(v, typeMask, start = viewBinding.navRail != null).also {
 			handleSearchSuggestionsInsets(it)
-		}
-	}
-
-	override fun onLayoutChange(
-		v: View?,
-		left: Int,
-		top: Int,
-		right: Int,
-		bottom: Int,
-		oldLeft: Int,
-		oldTop: Int,
-		oldRight: Int,
-		oldBottom: Int
-	) {
-		if (top != oldTop || bottom != oldBottom) {
-			updateContainerBottomMargin()
 		}
 	}
 
@@ -430,8 +416,24 @@ class MainActivity : BaseActivity<ActivityMainBinding>(), AppBarOwner, BottomNav
 	}
 
 	private fun onOpenReader(manga: Manga) {
-		val fab = viewBinding.fab ?: viewBinding.navRail?.headerView
-		router.openReader(manga, fab)
+		val anchor = continueAnchor ?: viewBinding.navRail?.headerView
+		router.openReader(manga, anchor)
+	}
+
+	override fun onLayoutChange(
+		v: View?,
+		left: Int,
+		top: Int,
+		right: Int,
+		bottom: Int,
+		oldLeft: Int,
+		oldTop: Int,
+		oldRight: Int,
+		oldBottom: Int,
+	) {
+		if (top != oldTop || bottom != oldBottom) {
+			updateContainerBottomMargin()
+		}
 	}
 
 	private fun onFeedCounterChanged(counter: Int) {
@@ -450,9 +452,9 @@ class MainActivity : BaseActivity<ActivityMainBinding>(), AppBarOwner, BottomNav
 	}
 
 	private fun onLoadingStateChanged(isLoading: Boolean) {
-		navBarController?.setResumeEnabled(!isLoading)
-		val fab = viewBinding.fab ?: viewBinding.navRail?.headerView ?: return
-		fab.isEnabled = !isLoading
+		viewBinding.fab?.isEnabled = !isLoading
+		val button = viewBinding.bottomNav?.continueButton ?: viewBinding.navRail?.headerView ?: return
+		button.isEnabled = !isLoading
 	}
 
 	private fun onResumeEnabledChanged(isEnabled: Boolean) {
@@ -575,13 +577,15 @@ class MainActivity : BaseActivity<ActivityMainBinding>(), AppBarOwner, BottomNav
 		isSearchOpened: Boolean = viewBinding.searchView.isShowing,
 	) {
 		navigationDelegate.navRailHeader?.railFab?.isVisible = isResumeEnabled
-		// The round button replaces the continue button of History: never both.
-		val isRound = settings.isMainFabRound
+		// Continue lives in the dock, or is the floating button above the Classic bar. With the cover (Clio) it shows on
+		// every main screen, otherwise on History only, as in Futon.
 		val isIdle = !actionModeDelegate.isActionModeStarted && !isSearchOpened
-		val showRound = isResumeEnabled && isRound && isIdle
-		navBarController?.isResumeVisible = showRound
+		val isOnThisScreen = settings.isMainFabRound || topFragment is HistoryListFragment
+		val isShown = isResumeEnabled && isIdle && isOnThisScreen
+		val isDocked = viewBinding.bottomNav?.dockStyle?.isDocked != false
+		viewBinding.bottomNav?.setContinueVisible(isShown && isDocked)
 		val fab = viewBinding.fab ?: return
-		if (isResumeEnabled && !isRound && isIdle && topFragment is HistoryListFragment) {
+		if (isShown && !isDocked) {
 			if (!fab.isVisible) {
 				fab.show()
 			}
@@ -694,17 +698,14 @@ class MainActivity : BaseActivity<ActivityMainBinding>(), AppBarOwner, BottomNav
 
 	private fun updateContainerBottomMargin() {
 		val bottomNavBar = viewBinding.bottomNav ?: return
-		val gapBelowBar = (bottomNavBar.layoutParams as? MarginLayoutParams)?.bottomMargin ?: 0
-		// The floating bar never pushes the content up, pinned or not: the lists scroll behind it and get its height
-		// as bottom padding (BottomOverlay), so their last item can be scrolled above the bar.
-		val isFloating = settings.isNavFloating
-		val overlay = if (isFloating && bottomNavBar.isShownOrShowing) navBarController?.listOverlayHeight ?: 0 else 0
+		// The floating dock never pushes the content up, pinned or not: the lists scroll behind it and get its height
+		// as bottom padding (BottomOverlay), so their last item can be scrolled above it. A pinned Classic bar sits
+		// below the content.
+		val isFloatingDock = bottomNavBar.dockStyle.isDocked
+		val isShown = bottomNavBar.isShownOrShowing
+		val overlay = if (isFloatingDock && isShown) (bottomNavBar.height - bottomNavBar.paddingBottom).coerceAtLeast(0) else 0
 		BottomOverlay.set(viewBinding.container, overlay)
-		val newMargin = if (!isFloating && bottomNavBar.isPinned && bottomNavBar.isShownOrShowing) {
-			bottomNavBar.height + gapBelowBar
-		} else {
-			0
-		}
+		val newMargin = if (!isFloatingDock && bottomNavBar.isPinned && isShown) bottomNavBar.height else 0
 		with(viewBinding.container) {
 			val params = layoutParams as MarginLayoutParams
 			if (params.bottomMargin != newMargin) {
@@ -713,6 +714,13 @@ class MainActivity : BaseActivity<ActivityMainBinding>(), AppBarOwner, BottomNav
 			}
 		}
 	}
+
+	/** Where the reader opens from: the floating button under the Classic bar, or the dock's own button. */
+	private val continueAnchor: View?
+		get() {
+			val bottomNavBar = viewBinding.bottomNav ?: return null
+			return if (bottomNavBar.dockStyle.isDocked) bottomNavBar.continueButton else viewBinding.fab
+		}
 
 	private fun updateHomeWatermark() {
 		val tv = viewBinding.textViewWatermark ?: return
@@ -791,14 +799,13 @@ private const val KEY_REBUILT_FOR_BAR_LAYOUT = "rebuilt_for_bar_layout"
 
 /** Settings that change the layout of the bars; a change rebuilds the main screen. */
 private val BAR_LAYOUT_KEYS = arrayOf(
-	AppSettings.KEY_NAV_FLOATING,
+	AppSettings.KEY_DOCK_STYLE,
+	AppSettings.KEY_DOCK_BESIDE_RIGHT,
+	AppSettings.KEY_MINIMAL_THEME,
 	AppSettings.KEY_NAV_LABEL_MODE,
 	AppSettings.KEY_NAV_CAPSULE,
-	AppSettings.KEY_NAV_FULL_WIDTH,
-	AppSettings.KEY_NAV_FLOATING_HEIGHT,
 	AppSettings.KEY_NAV_CORNER_RADIUS,
 	AppSettings.KEY_NAV_SPACING,
-	AppSettings.KEY_NAV_LAYERED_SURFACE,
 	AppSettings.KEY_NAV_HEIGHT,
 	AppSettings.KEY_NAV_OPACITY,
 	AppSettings.KEY_NAV_ACCENT,

@@ -27,8 +27,12 @@ import io.github.landwarderer.futon.core.util.ext.putEnumValue
 import io.github.landwarderer.futon.core.util.ext.takeIfReadable
 import io.github.landwarderer.futon.core.util.ext.toUriOrNull
 import io.github.landwarderer.futon.explore.data.SourcesSortOrder
+import io.github.landwarderer.futon.history.domain.HistoryViewMode
+import io.github.landwarderer.futon.history.domain.HistoryWheelStyle
 import io.github.landwarderer.futon.list.domain.ListSortOrder
 import io.github.landwarderer.futon.reader.domain.ReaderColorFilter
+import io.github.landwarderer.futon.tracker.domain.UpdatesShelfWindow
+import io.github.landwarderer.futon.tracker.domain.UpdatesViewMode
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.filter
@@ -198,34 +202,21 @@ class AppSettings internal constructor(
 	val isNavBarPinned: Boolean
 		get() = prefs.getBoolean(KEY_NAV_PINNED, false)
 
-	/** The navigation bar floats above the content as a compact rounded bar, instead of being docked to the edge. */
-	val isNavFloating: Boolean
-		get() = prefs.getBoolean(KEY_NAV_FLOATING, false)
-
 	/** The selected item sits in a capsule; off highlights it with the accent color only. */
 	val isNavCapsuleEnabled: Boolean
 		get() = prefs.getBoolean(KEY_NAV_CAPSULE, true)
 
-	/** The floating bar stretches across the full width, instead of wrapping its items. */
-	val isNavFullWidth: Boolean
-		get() = prefs.getBoolean(KEY_NAV_FULL_WIDTH, false)
-
-	/** Height of the floating bar's content in dp; the bar itself is 4 dp more, as in Kototoro. */
-	val navFloatingHeight: Int
-		get() = prefs.getInt(KEY_NAV_FLOATING_HEIGHT, NAV_FLOATING_HEIGHT_DEFAULT)
-			.coerceIn(NAV_FLOATING_HEIGHT_MIN, NAV_FLOATING_HEIGHT_MAX)
-
-	/** Corner radius of the floating navigation bar, in dp. */
+	/** Corner radius of the floating dock, in dp. The default is larger than half the dock's height: round ends. */
 	val navCornerRadius: Int
 		get() = prefs.getInt(KEY_NAV_CORNER_RADIUS, NAV_CORNER_RADIUS_DEFAULT).coerceIn(0, NAV_CORNER_RADIUS_MAX)
 
-	/** Gap between the floating navigation bar and the bottom edge (above the system navigation), in dp. */
+	/** Gap between the floating dock and the bottom edge (above the system navigation), in dp. */
 	val navSpacing: Int
 		get() = prefs.getInt(KEY_NAV_SPACING, NAV_SPACING_DEFAULT).coerceIn(0, NAV_SPACING_MAX)
 
 	/**
-	 * Height of the docked bar in dp, or null while it was never set: then the bar keeps its own height (taller with
-	 * labels, compact without), as before this setting existed.
+	 * Minimum height of the navigation bar in dp, or null while it was never set: then the bar keeps its own height
+	 * (taller with labels, compact without), as Futon's dock does.
 	 */
 	val navHeight: Int?
 		get() = if (prefs.contains(KEY_NAV_HEIGHT)) {
@@ -242,10 +233,6 @@ class AppSettings internal constructor(
 	val isNavAccentColored: Boolean
 		get() = prefs.getBoolean(KEY_NAV_ACCENT, false)
 
-	/** The docked bar as a rounded, raised surface with a small margin around it. */
-	val isNavLayeredSurface: Boolean
-		get() = prefs.getBoolean(KEY_NAV_LAYERED_SURFACE, false)
-
 	/**
 	 * The search bar (and the category tabs of Favourites) float above the lists of the main screen: the lists scroll
 	 * behind them instead of starting below a band at the top.
@@ -253,7 +240,7 @@ class AppSettings internal constructor(
 	val isTopBarFloating: Boolean
 		get() = prefs.getBoolean(KEY_TOP_BAR_FLOATING, false)
 
-	/** The continue button is a round button with the cover of the last manga, next to the bar on every main screen. */
+	/** The dock's round Continue button shows the cover of the last manga, on every main screen. */
 	val isMainFabRound: Boolean
 		get() = prefs.getBoolean(KEY_MAIN_FAB_ROUND, false)
 
@@ -730,6 +717,37 @@ class AppSettings internal constructor(
 		get() = prefs.getEnumValue(KEY_HISTORY_ORDER, ListSortOrder.LAST_READ)
 		set(value) = prefs.edit { putEnumValue(KEY_HISTORY_ORDER, value) }
 
+	val isMinimalThemeEnabled: Boolean
+		get() = prefs.getBoolean(KEY_MINIMAL_THEME, false)
+
+	val dockStyle: DockStyle
+		get() = prefs.getEnumValue(KEY_DOCK_STYLE, DockStyle.BESIDE)
+
+	val isDockBesideRight: Boolean
+		get() = prefs.getBoolean(KEY_DOCK_BESIDE_RIGHT, false)
+
+	var historyViewMode: HistoryViewMode
+		get() = prefs.getEnumValue(KEY_HISTORY_VIEW_MODE, HistoryViewMode.RECENT)
+		set(value) = prefs.edit { putEnumValue(KEY_HISTORY_VIEW_MODE, value) }
+
+	val historyWheelStyle: HistoryWheelStyle
+		get() = prefs.getEnumValue(KEY_HISTORY_WHEEL_STYLE, HistoryWheelStyle.CLICK_WHEEL)
+
+	var updatesViewMode: UpdatesViewMode
+		get() = prefs.getEnumValue(KEY_UPDATES_VIEW_MODE, UpdatesViewMode.MAP)
+		set(value) = prefs.edit { putEnumValue(KEY_UPDATES_VIEW_MODE, value) }
+
+	var feedViewMode: UpdatesViewMode
+		get() = prefs.getEnumValue(KEY_FEED_VIEW_MODE, UpdatesViewMode.MAP)
+		set(value) = prefs.edit { putEnumValue(KEY_FEED_VIEW_MODE, value) }
+
+	val updatesShelfWindow: UpdatesShelfWindow
+		get() = prefs.getEnumValue(KEY_UPDATES_SHELF_WINDOW, UpdatesShelfWindow.LAST_CHECK)
+
+	var trackerLastRunAt: Long
+		get() = prefs.getLong(KEY_TRACKER_LAST_RUN, 0L)
+		set(value) = prefs.edit { putLong(KEY_TRACKER_LAST_RUN, value) }
+
 	var allFavoritesSortOrder: ListSortOrder
 		get() = prefs.getEnumValue(KEY_FAVORITES_ORDER, ListSortOrder.NEWEST)
 		set(value) = prefs.edit { putEnumValue(KEY_FAVORITES_ORDER, value) }
@@ -1158,6 +1176,15 @@ class AppSettings internal constructor(
 		const val KEY_EINK_FLASH_COLOR = "eink_flash_color"
 		const val KEY_LOCAL_LIST_ORDER = "local_order"
 		const val KEY_HISTORY_ORDER = "history_order"
+		const val KEY_HISTORY_VIEW_MODE = "history_view_mode"
+		const val KEY_HISTORY_WHEEL_STYLE = "history_wheel_style"
+		const val KEY_UPDATES_VIEW_MODE = "updates_view_mode"
+		const val KEY_FEED_VIEW_MODE = "feed_view_mode"
+		const val KEY_UPDATES_SHELF_WINDOW = "updates_shelf_window"
+		const val KEY_TRACKER_LAST_RUN = "tracker_last_run"
+		const val KEY_MINIMAL_THEME = "minimal_theme"
+		const val KEY_DOCK_STYLE = "dock_style"
+		const val KEY_DOCK_BESIDE_RIGHT = "dock_beside_right"
 		const val KEY_FAVORITES_ORDER = "fav_order"
 		const val KEY_WEBTOON_GAPS = "webtoon_gaps"
 		const val KEY_WEBTOON_ZOOM = "webtoon_zoom"
@@ -1189,28 +1216,21 @@ class AppSettings internal constructor(
 		const val KEY_NAV_MAIN = "nav_main"
 		const val KEY_NAV_LABELS = "nav_labels"
 		const val KEY_NAV_PINNED = "nav_pinned"
-		const val KEY_NAV_FLOATING = "nav_floating"
 		const val KEY_TOP_BAR_FLOATING = "top_bar_floating"
 		const val KEY_NAV_LABEL_MODE = "nav_label_mode"
 		const val KEY_NAV_CAPSULE = "nav_capsule"
-		const val KEY_NAV_FULL_WIDTH = "nav_full_width"
-		const val KEY_NAV_FLOATING_HEIGHT = "nav_floating_height"
-		const val KEY_NAV_LAYERED_SURFACE = "nav_layered_surface"
 		const val KEY_NAV_HEIGHT = "nav_height"
 		const val KEY_NAV_OPACITY = "nav_opacity"
 		const val KEY_NAV_ACCENT = "nav_accent"
 		const val KEY_NAV_CORNER_RADIUS = "nav_corner_radius"
 		const val KEY_NAV_SPACING = "nav_spacing"
 		const val KEY_MAIN_FAB_ROUND = "main_fab_round"
-		const val NAV_FLOATING_HEIGHT_DEFAULT = 52
-		const val NAV_FLOATING_HEIGHT_MIN = 48
-		const val NAV_FLOATING_HEIGHT_MAX = 84
-		const val NAV_CORNER_RADIUS_DEFAULT = 28
-		const val NAV_CORNER_RADIUS_MAX = 32
-		const val NAV_SPACING_DEFAULT = 16
+		const val NAV_CORNER_RADIUS_DEFAULT = 40
+		const val NAV_CORNER_RADIUS_MAX = 40
+		const val NAV_SPACING_DEFAULT = 8
 		const val NAV_SPACING_MAX = 32
 		const val NAV_HEIGHT_DEFAULT = 80
-		const val NAV_HEIGHT_MIN = 56
+		const val NAV_HEIGHT_MIN = 48
 		const val NAV_HEIGHT_MAX = 96
 		const val NAV_OPACITY_MIN = 40
 		const val KEY_MAIN_FAB = "main_fab"
