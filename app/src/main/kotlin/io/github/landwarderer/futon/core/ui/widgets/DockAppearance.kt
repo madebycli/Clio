@@ -1,8 +1,11 @@
 package io.github.landwarderer.futon.core.ui.widgets
 
+import android.content.res.Resources
 import io.github.landwarderer.futon.core.prefs.AppSettings
 import io.github.landwarderer.futon.core.prefs.DockStyle
 import io.github.landwarderer.futon.core.prefs.NavLabelMode
+import kotlin.math.roundToInt
+import com.google.android.material.R as materialR
 
 /**
  * Everything the settings decide about the navigation dock. The main screen and the previews in the settings both
@@ -32,6 +35,22 @@ data class DockAppearance(
 	/** The Continue button shows the cover of the manga it continues, under a scrim. Round styles only. */
 	val isContinueCover: Boolean = false,
 ) {
+
+	/**
+	 * The dock's minimum height in dp as SlidingBottomNavigationView sets it: the chosen one, else the fixed height of
+	 * the compact and Floating docks, else Material's height for a bar with labels. Null for a dock without labels and
+	 * without a chosen height, which is as tall as its icons need.
+	 */
+	fun effectiveHeightDp(resources: Resources): Int? = when {
+		heightDp != null -> heightDp
+		isCompact && style.isDocked -> COMPACT_HEIGHT_DP.roundToInt()
+		style == DockStyle.FLOATING -> FLOATING_HEIGHT_DP.roundToInt()
+		labelMode != NavLabelMode.NONE ->
+			(resources.getDimension(materialR.dimen.m3_bottom_nav_min_height) / resources.displayMetrics.density)
+				.roundToInt()
+
+		else -> null
+	}
 
 	companion object {
 

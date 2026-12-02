@@ -90,12 +90,12 @@ class NavBarSettingsFragment :
 			it.look = look
 			it.showEffectiveValue(settings.dockStyle)
 		}
-		// Settings never changed show what the dock really uses, not the XML default: the Floating style keeps the
-		// larger gap and the height of Clio's former floating bar until another one is chosen.
+		// Settings never changed show what the dock really uses, not the XML default: each style has its own height,
+		// and the Floating style keeps the larger gap and the height of Clio's former floating bar until another one
+		// is chosen. A dock without labels and without a chosen height follows its icons; the default shows then.
 		findPreference<SliderPreference>(AppSettings.KEY_NAV_SPACING)?.showUnsetValue(look.appearance.bottomGapDp)
-		look.appearance.heightDp?.let { height ->
-			findPreference<SliderPreference>(AppSettings.KEY_NAV_HEIGHT)?.showUnsetValue(height)
-		}
+		findPreference<SliderPreference>(AppSettings.KEY_NAV_HEIGHT)
+			?.showUnsetValue(look.appearance.effectiveHeightDp(resources))
 	}
 
 	private fun bindNavSummary() {

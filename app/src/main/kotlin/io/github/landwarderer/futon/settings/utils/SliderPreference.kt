@@ -24,6 +24,7 @@ class SliderPreference @JvmOverloads constructor(
 	private var valueTo: Int = 100
 	private var stepSize: Int = 1
 	private var currentValue: Int = 0
+	private var xmlDefaultValue: Int = 0
 	private var isTickVisible: Boolean = false
 
 	var value: Int
@@ -72,18 +73,22 @@ class SliderPreference @JvmOverloads constructor(
 	override fun onSetInitialValue(defaultValue: Any?) {
 		// Shows the stored value, or the default without writing it: a setting that was never changed stays unset,
 		// exactly as for someone who never opened this screen (the readers in AppSettings have the same defaults).
-		currentValue = getPersistedInt(defaultValue as? Int ?: 0).coerceIn(valueFrom, valueTo)
+		xmlDefaultValue = defaultValue as? Int ?: 0
+		currentValue = getPersistedInt(xmlDefaultValue).coerceIn(valueFrom, valueTo)
 	}
 
 	/**
 	 * While the setting was never changed, shows [value] instead of the XML default, without storing it: for settings
-	 * whose effective default depends on other settings. A stored value is always shown as it is.
+	 * whose effective default depends on other settings. Null shows the XML default again. A stored value is always
+	 * shown as it is. The value is put on the slider's steps, as the slider would show it anyway.
 	 */
-	fun showUnsetValue(value: Int) {
+	fun showUnsetValue(value: Int?) {
 		if (sharedPreferences?.contains(key) == true) {
 			return
 		}
-		val shown = value.coerceIn(valueFrom, valueTo)
+		val target = (value ?: xmlDefaultValue).coerceIn(valueFrom, valueTo)
+		val step = stepSize.coerceAtLeast(1)
+		val shown = (valueFrom + (target - valueFrom + step / 2) / step * step).coerceIn(valueFrom, valueTo)
 		if (shown != currentValue) {
 			currentValue = shown
 			notifyChanged()

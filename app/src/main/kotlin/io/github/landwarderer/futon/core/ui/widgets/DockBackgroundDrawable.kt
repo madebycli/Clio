@@ -1,6 +1,7 @@
 package io.github.landwarderer.futon.core.ui.widgets
 
 import android.graphics.Canvas
+import android.graphics.Color
 import android.graphics.ColorFilter
 import android.graphics.DashPathEffect
 import android.graphics.Outline
@@ -59,13 +60,22 @@ class DockBackgroundDrawable(
 	private val hairlinePaint = Paint(Paint.ANTI_ALIAS_FLAG).apply { style = Paint.Style.STROKE }
 	private var hasHairline = false
 
+	/** The hairline colour's own alpha, scaled by the dock's opacity in [setAlpha]. */
+	private var hairlineAlpha = 0
+
 	fun setHairline(@ColorInt color: Int?, width: Float) {
 		hasHairline = color != null
 		if (color != null) {
 			hairlinePaint.color = color
 			hairlinePaint.strokeWidth = width
+			hairlineAlpha = Color.alpha(color)
+			applyHairlineAlpha()
 		}
 		invalidateSelf()
+	}
+
+	private fun applyHairlineAlpha() {
+		hairlinePaint.alpha = hairlineAlpha * paint.alpha / 255
 	}
 
 	/** The capsule's corner radius as drawn. */
@@ -186,6 +196,7 @@ class DockBackgroundDrawable(
 	override fun setAlpha(alpha: Int) {
 		paint.alpha = alpha
 		threadPaint.alpha = alpha
+		applyHairlineAlpha()
 		invalidateSelf()
 	}
 

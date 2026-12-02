@@ -46,28 +46,40 @@ class SlidingBottomNavigationViewTest {
 		}
 	}
 
+	/** The styles with a round Continue button beside the capsule, full width and centred (compact, Floating). */
 	@Test
 	fun continueButtonNeverOverlapsTheCapsule() {
-		for (direction in listOf(View.LAYOUT_DIRECTION_LTR, View.LAYOUT_DIRECTION_RTL)) {
-			for (isOnRight in listOf(false, true)) {
-				lateinit var dock: SlidingBottomNavigationView
-				onMainThread {
-					dock = createDock(DockAppearance(style = DockStyle.BESIDE, isBesideOnRight = isOnRight))
-					dock.layoutDirection = direction
-					dock.setContinueVisible(true)
-				}
-				waitUntil("Continue button shown") { dock.continueButton.alpha == 1f }
-				onMainThread {
-					layOut(dock)
-					val menu = dock.getChildAt(0)
-					val button = dock.continueButton
-					val case = "direction=$direction, onRight=$isOnRight: " +
-						"button ${button.left}..${button.right}, capsule ${menu.left}..${menu.right}, dock ${dock.width}"
-					assertTrue(case, button.width > 0)
-					assertTrue(case, button.left >= 0 && button.right <= dock.width)
-					assertTrue(case, button.right <= menu.left || button.left >= menu.right)
+		for (style in listOf(DockStyle.BESIDE, DockStyle.FLOATING)) {
+			for (isCompact in listOf(false, true)) {
+				for (direction in listOf(View.LAYOUT_DIRECTION_LTR, View.LAYOUT_DIRECTION_RTL)) {
+					for (isOnRight in listOf(false, true)) {
+						assertContinueBesideCapsule(
+							DockAppearance(style = style, isCompact = isCompact, isBesideOnRight = isOnRight),
+							direction,
+						)
+					}
 				}
 			}
+		}
+	}
+
+	private fun assertContinueBesideCapsule(appearance: DockAppearance, direction: Int) {
+		lateinit var dock: SlidingBottomNavigationView
+		onMainThread {
+			dock = createDock(appearance)
+			dock.layoutDirection = direction
+			dock.setContinueVisible(true)
+		}
+		waitUntil("Continue button shown") { dock.continueButton.alpha == 1f }
+		onMainThread {
+			layOut(dock)
+			val menu = dock.getChildAt(0)
+			val button = dock.continueButton
+			val case = "$appearance, direction=$direction: " +
+				"button ${button.left}..${button.right}, capsule ${menu.left}..${menu.right}, dock ${dock.width}"
+			assertTrue(case, button.width > 0)
+			assertTrue(case, button.left >= 0 && button.right <= dock.width)
+			assertTrue(case, button.right <= menu.left || button.left >= menu.right)
 		}
 	}
 

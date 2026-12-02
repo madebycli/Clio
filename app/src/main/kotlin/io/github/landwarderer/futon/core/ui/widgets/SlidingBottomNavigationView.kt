@@ -68,7 +68,7 @@ private const val DOCK_END_INSET_DP = 10f
 private const val COMPACT_DOCK_END_INSET_DP = 6f
 private const val DOCK_ANIMATION_DURATION = 320L
 
-private const val COMPACT_HEIGHT_DP = 56f
+internal const val COMPACT_HEIGHT_DP = 56f
 private const val COMPACT_ITEM_WIDTH_DP = 64f
 private const val COMPACT_ITEM_PADDING_DP = 10f
 private const val COMPACT_ICON_DP = 24f
@@ -105,7 +105,7 @@ private const val TUFT_STITCH_DASH_DP = 3f
 private const val TUFT_STITCH_ALPHA = 90
 
 /** Clio's Floating style, after its former floating bar (Kototoro's numbers). */
-private const val FLOATING_HEIGHT_DP = 56f
+internal const val FLOATING_HEIGHT_DP = 56f
 private const val FLOATING_ITEM_WIDTH_DP = 72f
 private const val FLOATING_BESIDE_LABEL_DP = 56f
 private const val FLOATING_GAP_DP = 8f
