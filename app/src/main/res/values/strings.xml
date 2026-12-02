@@ -640,7 +640,7 @@
     <string name="nav_label_mode_selected">Only the selected section</string>
     <string name="nav_label_mode_selected_beside">Only the selected section, beside its icon</string>
     <string name="nav_capsule">Highlight the selected section</string>
-    <string name="nav_capsule_summary">Show the selected section on a rounded background. When off, only its color changes</string>
+    <string name="nav_capsule_summary">Puts the selected section on a capsule: around its icon, with the label beside the icon around both, and on the Floating style across the whole section. Off: the selected section is shown by its color only</string>
     <string name="nav_accent">Selected section in the accent color</string>
     <string name="nav_accent_summary">Show the icon and the label of the selected section in the accent color</string>
     <string name="nav_opacity">Opacity of the bar</string>

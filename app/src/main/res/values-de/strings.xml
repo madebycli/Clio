@@ -566,7 +566,7 @@
     <string name="nav_label_mode_selected">Nur der ausgewählte Bereich</string>
     <string name="nav_label_mode_selected_beside">Nur der ausgewählte Bereich, neben dem Symbol</string>
     <string name="nav_capsule">Ausgewählten Bereich hervorheben</string>
-    <string name="nav_capsule_summary">Den ausgewählten Bereich auf einem abgerundeten Hintergrund zeigen. Aus: nur seine Farbe ändert sich</string>
+    <string name="nav_capsule_summary">Legt den ausgewählten Bereich auf eine Kapsel: um sein Symbol, bei „neben dem Symbol“ um Symbol und Text, beim Stil Schwebend über den ganzen Bereich. Aus: Der ausgewählte Bereich ist nur an seiner Farbe zu erkennen</string>
     <string name="nav_accent">Ausgewählten Bereich in der Akzentfarbe</string>
     <string name="nav_accent_summary">Symbol und Beschriftung des ausgewählten Bereichs in der Akzentfarbe zeigen</string>
     <string name="nav_opacity">Deckkraft der Leiste</string>
