@@ -576,7 +576,7 @@
     <string name="nav_corner_radius">Rundung der Leiste</string>
     <string name="nav_spacing">Abstand zum unteren Rand</string>
     <string name="main_fab_round">Weiterlesen mit Cover</string>
-    <string name="main_fab_round_summary">Das Cover des zuletzt gelesenen Mangas im runden Weiterlesen-Knopf des Docks zeigen, auf jedem Hauptbildschirm. Nur bei den Stilen Daneben und Kissen</string>
+    <string name="main_fab_round_summary">Das Cover des zuletzt gelesenen Mangas im runden Weiterlesen-Knopf des Docks zeigen, auf jedem Hauptbildschirm. Nur bei den Stilen Daneben, Kissen und Schwebend</string>
     <string name="pages_saving">Seiten werden gespeichert</string>
     <string name="ask_for_dest_dir_every_time">Jedes Mal nach dem Zielverzeichnis fragen</string>
     <string name="default_page_save_dir">Standard Speicherordner für Seiten</string>
@@ -748,4 +748,6 @@
     <string name="novel_history_empty_summary">In den Manga-Modus wechseln, um deinen Manga-Verlauf zu sehen</string>
     <string name="search_novels">Novels suchen</string>
     <string name="search_hint_novels">Novel-Titel, Genre oder Quelle eingeben</string>
+    <string name="dock_style_floating">Schwebend</string>
+    <string name="dock_style_floating_summary">Kompakte Leiste, Weiterlesen am Ende</string>
 </resources>

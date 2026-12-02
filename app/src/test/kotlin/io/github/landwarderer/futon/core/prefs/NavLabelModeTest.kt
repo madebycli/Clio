@@ -81,6 +81,20 @@ class NavLabelModeTest {
 	}
 
 	@Test
+	fun formerFloatingBarBecomesFloatingStyle() {
+		val prefs = InMemoryPreferences()
+		val settings = AppSettings(mock(Context::class.java), prefs)
+		assertEquals(DockStyle.BESIDE, settings.dockStyle)
+		prefs.edit().putBoolean("nav_floating", true).putInt("nav_floating_height", 60).commit()
+		assertEquals(DockStyle.FLOATING, settings.dockStyle)
+		assertEquals(64, settings.navHeight)
+		// A style picked later wins, and the former height then no longer applies.
+		prefs.edit().putString(AppSettings.KEY_DOCK_STYLE, DockStyle.MERGED.name).commit()
+		assertEquals(DockStyle.MERGED, settings.dockStyle)
+		assertEquals(null, settings.navHeight)
+	}
+
+	@Test
 	fun dockValuesStayInTheirRange() {
 		val prefs = InMemoryPreferences()
 		val settings = AppSettings(mock(Context::class.java), prefs)

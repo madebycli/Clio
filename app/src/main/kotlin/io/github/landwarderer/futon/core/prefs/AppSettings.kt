@@ -214,15 +214,24 @@ class AppSettings internal constructor(
 	val navSpacing: Int
 		get() = prefs.getInt(KEY_NAV_SPACING, NAV_SPACING_DEFAULT).coerceIn(0, NAV_SPACING_MAX)
 
+	/** Whether a gap to the bottom edge was ever chosen; without one each style keeps its own. */
+	val isNavSpacingSet: Boolean
+		get() = prefs.contains(KEY_NAV_SPACING)
+
 	/**
 	 * Minimum height of the navigation bar in dp, or null while it was never set: then the bar keeps its own height
 	 * (taller with labels, compact without), as Futon's dock does.
 	 */
 	val navHeight: Int?
-		get() = if (prefs.contains(KEY_NAV_HEIGHT)) {
-			prefs.getInt(KEY_NAV_HEIGHT, NAV_HEIGHT_DEFAULT).coerceIn(NAV_HEIGHT_MIN, NAV_HEIGHT_MAX)
-		} else {
-			null
+		get() = when {
+			prefs.contains(KEY_NAV_HEIGHT) ->
+				prefs.getInt(KEY_NAV_HEIGHT, NAV_HEIGHT_DEFAULT).coerceIn(NAV_HEIGHT_MIN, NAV_HEIGHT_MAX)
+
+			// The former floating bar was its content height plus 4 dp.
+			prefs.contains(LEGACY_KEY_NAV_FLOATING_HEIGHT) && dockStyle == DockStyle.FLOATING ->
+				(prefs.getInt(LEGACY_KEY_NAV_FLOATING_HEIGHT, 52) + 4).coerceIn(NAV_HEIGHT_MIN, NAV_HEIGHT_MAX)
+
+			else -> null
 		}
 
 	/** Opacity of the bar's background in percent; below 100 the content shows through the bar. */
@@ -720,8 +729,16 @@ class AppSettings internal constructor(
 	val isMinimalThemeEnabled: Boolean
 		get() = prefs.getBoolean(KEY_MINIMAL_THEME, false)
 
+	/**
+	 * The dock's style. Until one was picked, whoever had Clio's former floating bar switched on keeps that look as the
+	 * Floating style; everyone else gets Futon's default.
+	 */
 	val dockStyle: DockStyle
-		get() = prefs.getEnumValue(KEY_DOCK_STYLE, DockStyle.BESIDE)
+		get() = if (!prefs.contains(KEY_DOCK_STYLE) && prefs.getBoolean(LEGACY_KEY_NAV_FLOATING, false)) {
+			DockStyle.FLOATING
+		} else {
+			prefs.getEnumValue(KEY_DOCK_STYLE, DockStyle.BESIDE)
+		}
 
 	val isDockBesideRight: Boolean
 		get() = prefs.getBoolean(KEY_DOCK_BESIDE_RIGHT, false)
@@ -1225,6 +1242,9 @@ class AppSettings internal constructor(
 		const val KEY_NAV_CORNER_RADIUS = "nav_corner_radius"
 		const val KEY_NAV_SPACING = "nav_spacing"
 		const val KEY_MAIN_FAB_ROUND = "main_fab_round"
+		/** Settings of Clio's former floating bar, read once to carry its look over to the Floating dock style. */
+		private const val LEGACY_KEY_NAV_FLOATING = "nav_floating"
+		private const val LEGACY_KEY_NAV_FLOATING_HEIGHT = "nav_floating_height"
 		const val NAV_CORNER_RADIUS_DEFAULT = 40
 		const val NAV_CORNER_RADIUS_MAX = 40
 		const val NAV_SPACING_DEFAULT = 8

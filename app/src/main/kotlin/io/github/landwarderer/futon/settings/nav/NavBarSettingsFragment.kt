@@ -109,10 +109,10 @@ class NavBarSettingsFragment :
 		pref.isVisible = isBeside
 	}
 
-	/** The cover only fits the round Continue buttons of the Beside and Cushion styles. */
+	/** The cover only fits the round Continue buttons of the Beside, Cushion and Floating styles. */
 	private fun bindCover() {
 		val pref = findPreference<Preference>(AppSettings.KEY_MAIN_FAB_ROUND) ?: return
-		pref.isVisible = settings.dockStyle == DockStyle.BESIDE || settings.dockStyle == DockStyle.TUFTED
+		pref.isVisible = settings.dockStyle in ROUND_CONTINUE_STYLES
 	}
 
 	/** The Classic bar runs edge to edge, so it has no corners and no gap below it. */
@@ -124,6 +124,8 @@ class NavBarSettingsFragment :
 	}
 
 	private companion object {
+
+		val ROUND_CONTINUE_STYLES = setOf(DockStyle.BESIDE, DockStyle.TUFTED, DockStyle.FLOATING)
 
 		const val KEY_PREVIEW = "nav_bar_preview"
 	}

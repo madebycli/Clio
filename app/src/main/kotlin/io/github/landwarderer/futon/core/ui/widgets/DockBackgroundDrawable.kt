@@ -3,6 +3,7 @@ package io.github.landwarderer.futon.core.ui.widgets
 import android.graphics.Canvas
 import android.graphics.ColorFilter
 import android.graphics.DashPathEffect
+import android.graphics.Outline
 import android.graphics.Paint
 import android.graphics.Path
 import android.graphics.PixelFormat
@@ -53,6 +54,39 @@ class DockBackgroundDrawable(
 				invalidateSelf()
 			}
 		}
+
+	/** Clio's Floating style: a hairline around the capsule, or null for none. */
+	private val hairlinePaint = Paint(Paint.ANTI_ALIAS_FLAG).apply { style = Paint.Style.STROKE }
+	private var hasHairline = false
+
+	fun setHairline(@ColorInt color: Int?, width: Float) {
+		hasHairline = color != null
+		if (color != null) {
+			hairlinePaint.color = color
+			hairlinePaint.strokeWidth = width
+		}
+		invalidateSelf()
+	}
+
+	/** The capsule's corner radius as drawn. */
+	private val drawnRadius: Float
+		get() = (cornerRadius ?: Float.MAX_VALUE).coerceIn(0f, capsule.height() / 2f)
+
+	/** The capsule as an outline, so the view can cast a shadow of the dock's own shape. */
+	override fun getOutline(outline: Outline) {
+		if (capsule.isEmpty) {
+			outline.setEmpty()
+			return
+		}
+		outline.setRoundRect(
+			capsule.left.toInt(),
+			capsule.top.toInt(),
+			capsule.right.toInt(),
+			capsule.bottom.toInt(),
+			drawnRadius,
+		)
+		outline.alpha = paint.alpha / 255f
+	}
 
 	fun setCapsule(left: Float, top: Float, right: Float, bottom: Float) {
 		if (capsule.left == left && capsule.top == top && capsule.right == right && capsule.bottom == bottom) {
@@ -123,6 +157,9 @@ class DockBackgroundDrawable(
 
 	override fun draw(canvas: Canvas) {
 		canvas.drawPath(path, paint)
+		if (hasHairline && !isCushion) {
+			canvas.drawPath(path, hairlinePaint)
+		}
 		if (!isCushion) {
 			return
 		}
@@ -180,7 +217,7 @@ class DockBackgroundDrawable(
 			}
 			return
 		}
-		val radius = (cornerRadius ?: Float.MAX_VALUE).coerceIn(0f, capsule.height() / 2f)
+		val radius = drawnRadius
 		path.addRoundRect(capsule, radius, radius, Path.Direction.CW)
 	}
 

@@ -8,7 +8,8 @@ The format is based on "Keep a Changelog" and follows semantic versioning where 
 Date: 2026-12-02
 
 ### Main screen
-- Futon's navigation dock (styles Cushion, Beside, Merged and Classic) replaces Clio's floating bar. Labels, height,
+- Futon's navigation dock (styles Cushion, Beside, Merged, Classic and Floating, the look of Clio's floating bar) is
+  the one bottom bar. Labels, height,
   corner radius, gap, opacity, highlight, accent colour and Continue with the cover are options of the dock, on the
   new Navigation bar settings screen with a live preview.
 - Futon's history views (Recent, Calendar, Shelf, Wheel) and the updates map. Their covers no longer reload over and

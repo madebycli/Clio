@@ -21,6 +21,12 @@ enum class DockStyle(
 
 	/** The full-width Material bar, with Continue as a separate floating button above it. */
 	CLASSIC(R.string.dock_style_classic, R.string.dock_style_classic_summary),
+
+	/**
+	 * Clio's floating bar: a compact bar as wide as its tabs, with a hairline and a shadow, a neutral highlight, and
+	 * Continue as a round button as tall as the bar at its end.
+	 */
+	FLOATING(R.string.dock_style_floating, R.string.dock_style_floating_summary),
 	;
 
 	/** Whether Continue is part of the floating dock, rather than a floating button of its own. */

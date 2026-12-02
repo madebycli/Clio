@@ -104,6 +104,16 @@ private const val TUFT_STITCH_WIDTH_DP = 1.2f
 private const val TUFT_STITCH_DASH_DP = 3f
 private const val TUFT_STITCH_ALPHA = 90
 
+/** Clio's Floating style, after its former floating bar (Kototoro's numbers). */
+private const val FLOATING_HEIGHT_DP = 56f
+private const val FLOATING_ITEM_WIDTH_DP = 72f
+private const val FLOATING_BESIDE_LABEL_DP = 56f
+private const val FLOATING_GAP_DP = 8f
+private const val FLOATING_ELEVATION_DP = 4f
+private const val FLOATING_HAIRLINE_ALPHA = 0.10f
+private const val FLOATING_PILL_ALPHA = 0.10f
+private const val FLOATING_ACCENT_PILL_ALPHA = 0.14f
+
 /** The scrim over the cover in the Continue button, as Clio's former round button had it. */
 private const val COVER_SCRIM_ALPHA = 0.38f
 
@@ -231,6 +241,19 @@ class SlidingBottomNavigationView @JvmOverloads constructor(
 	private val bottomGap: Int
 		get() = (appearance.bottomGapDp * density).roundToInt()
 
+	private val isFloatingStyle: Boolean
+		get() = dockStyle == DockStyle.FLOATING
+
+	/** Beside: as set. Floating (Clio): always at the end, where the former round button sat. */
+	private val isContinueAtRight: Boolean
+		get() = isBesideOnRight || isFloatingStyle
+
+	/** Styles with a round Continue button next to the capsule. */
+	private val isContinueBeside: Boolean
+		get() = dockStyle == DockStyle.BESIDE || isFloatingStyle
+
+	private val defaultIndicatorColor = itemActiveIndicatorColor
+
 	init {
 		elevation = 0f
 		// The outline is expensive to rasterize, and content scrolls behind it on every frame.
@@ -295,7 +318,7 @@ class SlidingBottomNavigationView @JvmOverloads constructor(
 	/** The cover only fits the round buttons of the Beside and Cushion styles. */
 	private val isCoverShown: Boolean
 		get() = appearance.isContinueCover && !continueManga?.coverUrl.isNullOrBlank() &&
-			(dockStyle == DockStyle.BESIDE || dockStyle == DockStyle.TUFTED)
+			(isContinueBeside || dockStyle == DockStyle.TUFTED)
 
 	private fun applyContinueCover() {
 		val manga = continueManga
@@ -331,7 +354,42 @@ class SlidingBottomNavigationView @JvmOverloads constructor(
 		fun px(dp: Float) = (dp * density).toInt()
 		val isDocked = dockStyle.isDocked
 		background = if (isDocked) dockDrawable else classicBackground
-		elevation = if (isDocked) 0f else classicElevation
+		// Clio's Floating style casts a shadow of the capsule (its outline), unless the content shows through it.
+		elevation = when {
+			!isDocked -> classicElevation
+			isFloatingStyle && appearance.opacity >= 1f -> FLOATING_ELEVATION_DP * density
+			else -> 0f
+		}
+		dockDrawable.setHairline(
+			if (isFloatingStyle) {
+				ColorUtils.setAlphaComponent(
+					context.getThemeColor(materialR.attr.colorOutlineVariant),
+					(FLOATING_HAIRLINE_ALPHA * 255).roundToInt(),
+				)
+			} else {
+				null
+			},
+			density,
+		)
+		// Floating: a neutral highlight, or the accent faintly, as the former floating bar drew its capsule.
+		itemActiveIndicatorColor = if (isFloatingStyle) {
+			ColorStateList.valueOf(
+				if (appearance.isAccentColored) {
+					ColorUtils.setAlphaComponent(
+						context.getThemeColor(appcompatR.attr.colorPrimary),
+						(FLOATING_ACCENT_PILL_ALPHA * 255).roundToInt(),
+					)
+				} else {
+					ColorUtils.setAlphaComponent(
+						context.getThemeColor(materialR.attr.colorOnSurface),
+						(FLOATING_PILL_ALPHA * 255).roundToInt(),
+					)
+				},
+			)
+		} else {
+			defaultIndicatorColor
+		}
+		continueButton.elevation = if (isFloatingStyle && appearance.opacity >= 1f) FLOATING_ELEVATION_DP * density else 0f
 		(getChildAt(0).layoutParams as FrameLayout.LayoutParams).bottomMargin = if (isDocked) bottomGap else 0
 		applyLabels()
 		itemPaddingTop = if (compact) px(COMPACT_ITEM_PADDING_DP) else defaultItemPaddingTop
@@ -356,7 +414,7 @@ class SlidingBottomNavigationView @JvmOverloads constructor(
 		dockDrawable.setCushion(isTufted, context.getThemeColor(materialR.attr.colorOutlineVariant), density)
 		with(continueButton) {
 			iconSize = when (dockStyle) {
-				DockStyle.BESIDE -> px(if (compact) COMPACT_BESIDE_ICON_DP else BESIDE_ICON_DP)
+				DockStyle.BESIDE, DockStyle.FLOATING -> px(if (compact) COMPACT_BESIDE_ICON_DP else BESIDE_ICON_DP)
 				DockStyle.TUFTED -> px(if (compact) COMPACT_TUFT_ICON_DP else TUFT_ICON_DP)
 				else -> px(MERGED_ICON_DP)
 			}
@@ -390,7 +448,7 @@ class SlidingBottomNavigationView @JvmOverloads constructor(
 	/** Beside the dock the button takes the dock's colour; merged it takes the History highlight's, as one pill. */
 	private fun applyButtonColors() {
 		val (background, content) = when (dockStyle) {
-			DockStyle.TUFTED, DockStyle.CLASSIC -> ColorStateList.valueOf(context.getThemeColor(materialR.attr.colorPrimaryContainer)) to
+			DockStyle.TUFTED, DockStyle.CLASSIC, DockStyle.FLOATING -> ColorStateList.valueOf(context.getThemeColor(materialR.attr.colorPrimaryContainer)) to
 				context.getThemeColor(materialR.attr.colorOnPrimaryContainer)
 
 			DockStyle.BESIDE -> ColorStateList.valueOf(context.getThemeColor(materialR.attr.colorSurfaceContainer)) to
@@ -483,13 +541,22 @@ class SlidingBottomNavigationView @JvmOverloads constructor(
 	}
 
 	private val besideGap: Float
-		get() = (if (isCompact) COMPACT_BESIDE_GAP_DP else BESIDE_GAP_DP) * density
+		get() = when {
+			isFloatingStyle -> FLOATING_GAP_DP
+			isCompact -> COMPACT_BESIDE_GAP_DP
+			else -> BESIDE_GAP_DP
+		} * density
 
 	private val mergedSegmentWidth: Int
 		get() = ((if (isCompact) COMPACT_MERGED_SEGMENT_DP else MERGED_SEGMENT_DP) * density).toInt()
 
+	/** Floating (Clio): the button is as tall as the bar, as the former round button was. */
 	private val besideSize: Int
-		get() = ((if (isCompact) COMPACT_BESIDE_SIZE_DP else BESIDE_SIZE_DP) * density).toInt()
+		get() = if (isFloatingStyle) {
+			dockMinimumHeight()
+		} else {
+			((if (isCompact) COMPACT_BESIDE_SIZE_DP else BESIDE_SIZE_DP) * density).toInt()
+		}
 
 	private val tuftSize: Int
 		get() = ((if (isCompact) COMPACT_TUFT_SIZE_DP else TUFT_SIZE_DP) * density).toInt()
@@ -509,7 +576,7 @@ class SlidingBottomNavigationView @JvmOverloads constructor(
 		super.onLayout(changed, left, top, right, bottom)
 		val menu = getChildAt(0)
 		when (dockStyle) {
-			DockStyle.BESIDE -> layoutBeside(menu)
+			DockStyle.BESIDE, DockStyle.FLOATING -> layoutBeside(menu)
 			DockStyle.MERGED -> layoutMerged(menu)
 			DockStyle.TUFTED -> layoutTufted(menu)
 			DockStyle.CLASSIC -> continueButton.layout(0, 0, 0, 0)
@@ -571,6 +638,8 @@ class SlidingBottomNavigationView @JvmOverloads constructor(
 			right = (menu.right + endInset).toFloat(),
 			bottom = menu.bottom.toFloat(),
 		)
+		// The Floating style's shadow follows the capsule.
+		invalidateOutline()
 	}
 
 	private fun layoutBeside(menu: View) {
@@ -578,7 +647,7 @@ class SlidingBottomNavigationView @JvmOverloads constructor(
 		val size = continueButton.measuredWidth
 		val gap = besideGap.toInt() + endInset
 		val isRtl = layoutDirection == LAYOUT_DIRECTION_RTL
-		val onRight = if (isRtl) !isBesideOnRight else isBesideOnRight
+		val onRight = if (isRtl) !isContinueAtRight else isContinueAtRight
 		val buttonLeft = if (onRight) menu.right + gap else menu.left - gap - size
 		val buttonTop = menu.top + (menu.height - size) / 2
 		continueButton.layout(buttonLeft, buttonTop, buttonLeft + size, buttonTop + size)
@@ -694,11 +763,13 @@ class SlidingBottomNavigationView @JvmOverloads constructor(
 		(getChildAt(0).layoutParams as FrameLayout.LayoutParams).run {
 			// The Classic bar runs edge to edge.
 			val margin = if (dockStyle.isDocked) (DOCK_MARGIN_DP * density).toInt() + endInset else 0
-			val room = if (dockStyle == DockStyle.BESIDE) besideRoom else 0f
-			// A full dock shrinks to make room. A centred compact dock moves over by half, so the pair stays centred.
-			val start = margin + (if (isCompact) room / 2f else room).toInt()
+			val room = if (isContinueBeside) besideRoom else 0f
+			// A full dock shrinks to make room. A centred compact or floating dock moves over by half, so the pair stays
+			// centred.
+			val isWrapping = isCompact || isFloatingStyle
+			val start = margin + (if (isWrapping) room / 2f else room).toInt()
 			val isRtl = layoutDirection == LAYOUT_DIRECTION_RTL
-			val onRight = if (isRtl) !isBesideOnRight else isBesideOnRight
+			val onRight = if (isRtl) !isContinueAtRight else isContinueAtRight
 			if (onRight) {
 				leftMargin = margin
 				rightMargin = start
@@ -710,11 +781,19 @@ class SlidingBottomNavigationView @JvmOverloads constructor(
 				marginStart = start
 				marginEnd = margin
 			}
-			if (isCompact && menu.size > 0) {
+			val visibleCount = (0 until menu.size).count { menu.getItem(it).isVisible }
+			if (isWrapping && visibleCount > 0) {
 				val available = MeasureSpec.getSize(widthMeasureSpec) - paddingLeft - paddingRight - leftMargin - rightMargin
 				// The compact dock grows by any gap it opens, rather than squeezing its items.
 				val gap = (getChildAt(0) as? DockMenuView)?.extra ?: 0f
-				width = min(available, (menu.size * COMPACT_ITEM_WIDTH_DP * density + gap).toInt())
+				// Floating (Clio): as wide as its tabs, plus room for a label beside the selected icon.
+				val content = if (isCompact) {
+					visibleCount * COMPACT_ITEM_WIDTH_DP
+				} else {
+					visibleCount * FLOATING_ITEM_WIDTH_DP +
+						if (appearance.labelMode == NavLabelMode.SELECTED_BESIDE) FLOATING_BESIDE_LABEL_DP else 0f
+				}
+				width = min(available, (content * density + gap).toInt())
 				gravity = Gravity.CENTER_HORIZONTAL or Gravity.TOP
 			} else {
 				width = FrameLayout.LayoutParams.MATCH_PARENT
@@ -738,7 +817,7 @@ class SlidingBottomNavigationView @JvmOverloads constructor(
 	private fun measureContinueButton() {
 		val (buttonWidth, buttonHeight) = when (dockStyle) {
 			DockStyle.CLASSIC -> return
-			DockStyle.BESIDE -> besideSize to besideSize
+			DockStyle.BESIDE, DockStyle.FLOATING -> besideSize to besideSize
 			DockStyle.MERGED -> mergedSegmentWidth to itemActiveIndicatorHeight
 			DockStyle.TUFTED -> tuftSize to tuftSize
 		}
@@ -803,6 +882,7 @@ class SlidingBottomNavigationView @JvmOverloads constructor(
 	private fun dockMinimumHeight(): Int = when {
 		appearance.heightDp != null -> requestedMinimumHeight
 		isCompact -> (COMPACT_HEIGHT_DP * density).toInt()
+		isFloatingStyle -> (FLOATING_HEIGHT_DP * density).toInt()
 		else -> requestedMinimumHeight
 	}
 

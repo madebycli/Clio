@@ -36,6 +36,7 @@ data class DockAppearance(
 	companion object {
 
 		const val DEFAULT_BOTTOM_GAP_DP = 8
+		const val FLOATING_BOTTOM_GAP_DP = 16
 		const val MIN_OPACITY = 0.4f
 
 		fun from(settings: AppSettings) = DockAppearance(
@@ -45,7 +46,12 @@ data class DockAppearance(
 			labelMode = settings.navLabelMode,
 			heightDp = settings.navHeight,
 			cornerRadiusDp = settings.navCornerRadius,
-			bottomGapDp = settings.navSpacing,
+			// The Floating style keeps the larger gap of Clio's former floating bar until another one is chosen.
+			bottomGapDp = if (!settings.isNavSpacingSet && settings.dockStyle == DockStyle.FLOATING) {
+				FLOATING_BOTTOM_GAP_DP
+			} else {
+				settings.navSpacing
+			},
 			opacity = settings.navOpacity / 100f,
 			isIndicatorEnabled = settings.isNavCapsuleEnabled,
 			isAccentColored = settings.isNavAccentColored,
