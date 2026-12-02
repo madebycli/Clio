@@ -77,6 +77,24 @@ jobs:
           script: |
             cd "$RUNNER_TEMP/main-screen"
             ./gradlew -Dorg.gradle.java.home="$JAVA_HOME" connectedDebugAndroidTest -Pandroid.testInstrumentationRunnerArguments.class=io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest,io.github.landwarderer.futon.main.ui.RapidTabSelectionTest,io.github.landwarderer.futon.main.ui.MainScreenDockCoverTest --stacktrace --no-configuration-cache
+      - name: Publish Android test results to test/dock-tests-<commit>
+        if: always()
+        run: |
+          set -euo pipefail
+          SRC="$RUNNER_TEMP/main-screen/app/build/outputs/androidTest-results/connected"
+          test -d "$SRC" || exit 0
+          SHA="${{ github.event.pull_request.head.sha || github.sha }}"
+          OUT="$RUNNER_TEMP/dock-tests"
+          mkdir -p "$OUT"
+          cp -r "$SRC"/. "$OUT"/
+          cd "$OUT"
+          git init -q
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -q -b "test/dock-tests-${SHA::7}"
+          git add -A
+          git commit -q -m "Android test results of run ${{ github.run_id }}"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" "test/dock-tests-${SHA::7}"
       - name: Upload Android test reports
         if: always()
         uses: actions/upload-artifact@v4
