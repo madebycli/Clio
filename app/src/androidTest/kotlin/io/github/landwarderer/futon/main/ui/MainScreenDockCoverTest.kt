@@ -12,6 +12,7 @@ import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
 import dagger.hilt.android.testing.HiltAndroidRule
 import dagger.hilt.android.testing.HiltAndroidTest
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.runBlocking
 import io.github.landwarderer.futon.SampleData
 import io.github.landwarderer.futon.core.db.MangaDatabase
@@ -23,6 +24,7 @@ import io.github.landwarderer.futon.image.ui.CoverImageView
 import io.github.landwarderer.futon.reader.initializeReaderTestWorkManager
 import okhttp3.OkHttpClient
 import org.junit.After
+import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertTrue
 import org.junit.Before
 import org.junit.Rule
@@ -104,6 +106,10 @@ class MainScreenDockCoverTest {
 			putBoolean(AppSettings.KEY_MAIN_FAB, true)
 			putBoolean(AppSettings.KEY_DOCK_FULL_WIDTH, fullWidth)
 		}
+		// What Continue opens comes from the history; without it there is no cover to show.
+		val last = runBlocking { history.observeLast().first() }
+		assertNotNull("No manga in the history", last)
+		assertTrue("The history's manga has no cover", !last?.coverUrl.isNullOrBlank())
 		ActivityScenario.launch(MainActivity::class.java).use { scenario ->
 			val deadline = SystemClock.elapsedRealtime() + 15_000
 			var state = ""
@@ -114,7 +120,9 @@ class MainScreenDockCoverTest {
 					val cover = (0 until dock.childCount).map { dock.getChildAt(it) }.filterIsInstance<CoverImageView>()
 						.firstOrNull()
 					val button = dock.continueButton
-					state = "button visible=${button.isVisible} alpha=${button.alpha} ${button.width}x${button.height}, " +
+					val shown = dock.javaClass.getDeclaredField("continueManga").apply { isAccessible = true }.get(dock)
+					state = "dock manga=${(shown as? org.koitharu.kotatsu.parsers.model.Manga)?.coverUrl}, " +
+						"appearance=${dock.appearance}, button visible=${button.isVisible} alpha=${button.alpha} ${button.width}x${button.height}, " +
 						"cover=${cover?.let { "visible=${it.isVisible} alpha=${it.alpha} ${it.width}x${it.height} " +
 							"at ${it.left},${it.top} drawable=${it.drawable}" }}"
 					isShown = button.isVisible && button.alpha == 1f && cover != null && cover.isVisible &&

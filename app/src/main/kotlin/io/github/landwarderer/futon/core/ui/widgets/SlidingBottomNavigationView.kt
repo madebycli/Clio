@@ -170,12 +170,9 @@ class SlidingBottomNavigationView @JvmOverloads constructor(
 	private fun obtainContinueCover(): CoverImageView = continueCover ?: CoverImageView(context).apply {
 		scaleType = ImageView.ScaleType.CENTER_CROP
 		importantForAccessibility = IMPORTANT_FOR_ACCESSIBILITY_NO
-		clipToOutline = true
-		outlineProvider = object : android.view.ViewOutlineProvider() {
-			override fun getOutline(view: View, outline: android.graphics.Outline) {
-				outline.setOval(0, 0, view.width, view.height)
-			}
-		}
+		// Round through its own shape, which it draws itself, rather than an outline clip that only hardware drawing
+		// honours.
+		shapeAppearanceModel = roundShape
 		isVisible = false
 		this@SlidingBottomNavigationView.addView(
 			this,
