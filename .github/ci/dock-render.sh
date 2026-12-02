@@ -33,8 +33,8 @@ except Exception:
 target = sys.argv[2]
 for n in root.iter('node'):
 	desc, text = n.get('content-desc') or '', n.get('text') or ''
-	# Exact, or the start of it: a tab with a badge reads "Feed, 16 new".
-	if target in (desc, text) or desc.startswith(target + ',') or text.startswith(target + ','):
+	# Exact, or the start of it: a tab with a badge reads "Feed, 16 new", a new setting ends in an invisible mark.
+	if target in (desc, text) or desc.startswith(target) or text.startswith(target):
 		x1, y1, x2, y2 = map(int, re.findall(r'\d+', n.get('bounds')))
 		print((x1 + x2) // 2, (y1 + y2) // 2)
 		break
