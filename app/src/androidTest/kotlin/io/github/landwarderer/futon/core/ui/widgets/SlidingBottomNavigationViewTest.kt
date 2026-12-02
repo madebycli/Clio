@@ -34,8 +34,10 @@ class SlidingBottomNavigationViewTest {
 					val dock = createDock(DockAppearance(style = style, labelMode = labelMode, isCompact = isCompact))
 					layOut(dock)
 					val expected = when {
-						isCompact && style.isDocked -> NavigationBarView.LABEL_VISIBILITY_UNLABELED
+						isCompact && style in DockAppearance.COMPACT_STYLES -> NavigationBarView.LABEL_VISIBILITY_UNLABELED
 						labelMode == NavLabelMode.NONE -> NavigationBarView.LABEL_VISIBILITY_UNLABELED
+						// The dock draws the label beside the icon itself; Material shows none.
+						labelMode == NavLabelMode.SELECTED_BESIDE -> NavigationBarView.LABEL_VISIBILITY_UNLABELED
 						labelMode == NavLabelMode.ALL -> NavigationBarView.LABEL_VISIBILITY_LABELED
 						else -> NavigationBarView.LABEL_VISIBILITY_SELECTED
 					}
@@ -69,10 +71,10 @@ class SlidingBottomNavigationViewTest {
 	 */
 	@Test
 	fun floatingBarAndContinueAreCentredOnScreen() {
-		for (labelMode in NavLabelMode.entries) {
+		for (labelMode in NavLabelMode.entries) for (isOnRight in listOf(true, false)) {
 			lateinit var dock: SlidingBottomNavigationView
 			onMainThread {
-				dock = createDock(DockAppearance(style = DockStyle.FLOATING, labelMode = labelMode))
+				dock = createDock(DockAppearance(style = DockStyle.FLOATING, labelMode = labelMode, isBesideOnRight = isOnRight))
 				dock.setContinueVisible(true)
 			}
 			waitUntil("Continue button shown") { dock.continueButton.alpha == 1f }
@@ -80,11 +82,13 @@ class SlidingBottomNavigationViewTest {
 				layOut(dock)
 				val menu = dock.getChildAt(0)
 				val button = dock.continueButton
-				val case = "$labelMode: capsule ${menu.left}..${menu.right}, button ${button.left}..${button.right}, " +
-					"dock ${dock.width}"
-				assertTrue(case, menu.left > 0 && button.right < dock.width)
-				assertTrue(case, button.left >= menu.right)
-				assertTrue(case, kotlin.math.abs(menu.left - (dock.width - button.right)) <= 2)
+				val case = "$labelMode, right=$isOnRight: capsule ${menu.left}..${menu.right}, " +
+					"button ${button.left}..${button.right}, dock ${dock.width}"
+				val start = minOf(menu.left, button.left)
+				val end = maxOf(menu.right, button.right)
+				assertTrue(case, start > 0 && end < dock.width)
+				assertTrue(case, if (isOnRight) button.left >= menu.right else button.right <= menu.left)
+				assertTrue(case, kotlin.math.abs(start - (dock.width - end)) <= 2)
 			}
 		}
 	}
@@ -116,9 +120,11 @@ class SlidingBottomNavigationViewTest {
 			layOut(plain)
 			layOut(beside)
 			assertEquals("$style", plain.measuredHeight, beside.measuredHeight)
-			val selected = (beside.getChildAt(0) as android.view.ViewGroup).getChildAt(0)
-			// The selected item makes room for its icon and its label beside it.
-			assertTrue("$style: ${selected.width}", selected.width > 48 * context.resources.displayMetrics.density)
+			if (style == DockStyle.FLOATING) {
+				// Only the Floating style offers it: the selected item makes room for its icon and its label.
+				val selected = (beside.getChildAt(0) as android.view.ViewGroup).getChildAt(0)
+				assertTrue("$style: ${selected.width}", selected.width > 48 * context.resources.displayMetrics.density)
+			}
 		}
 	}
 

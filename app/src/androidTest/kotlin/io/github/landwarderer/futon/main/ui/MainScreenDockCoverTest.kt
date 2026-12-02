@@ -75,7 +75,9 @@ class MainScreenDockCoverTest {
 		}
 		runBlocking {
 			database.clearAllTables()
-			history.addOrUpdate(SampleData.manga, 1L, 0, 0, 0.4f, force = true)
+			// The history stores a manga with its chapters.
+			val manga = SampleData.mangaDetails
+			history.addOrUpdate(manga, checkNotNull(manga.chapters).first().id, 0, 0, 0.4f, force = true)
 		}
 	}
 
