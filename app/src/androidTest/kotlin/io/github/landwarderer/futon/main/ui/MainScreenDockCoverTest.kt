@@ -124,10 +124,11 @@ class MainScreenDockCoverTest {
 					state = "dock manga=${(shown as? org.koitharu.kotatsu.parsers.model.Manga)?.coverUrl}, " +
 						"appearance=${dock.appearance}, button visible=${button.isVisible} alpha=${button.alpha} ${button.width}x${button.height}, " +
 						"cover=${cover?.let { "visible=${it.isVisible} alpha=${it.alpha} ${it.width}x${it.height} " +
-							"at ${it.left},${it.top} drawable=${it.drawable}" }}"
+							"at ${it.left},${it.top} drawable=${it.drawable} result=${coil3.util.CoilUtils.result(it)}" }}"
 					isShown = button.isVisible && button.alpha == 1f && cover != null && cover.isVisible &&
 						cover.width > 0 && cover.left == button.left && cover.top == button.top &&
-						cover.drawable != null && (cover.parent as ViewGroup) === dock
+						coil3.util.CoilUtils.result(cover) is coil3.request.SuccessResult &&
+						(cover.parent as ViewGroup) === dock
 				}
 				if (!isShown) SystemClock.sleep(100)
 			}

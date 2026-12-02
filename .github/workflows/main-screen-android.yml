@@ -32,7 +32,7 @@ concurrency:
 jobs:
   android-main-screen:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 110
     steps:
       - uses: actions/checkout@v4
         with:
@@ -67,6 +67,8 @@ jobs:
           sudo udevadm control --reload-rules
           sudo udevadm trigger --name-match=kvm
       - name: Build the dock and start the main screen on Android 16
+        # The results are published below even when this step runs out of time.
+        timeout-minutes: 85
         uses: reactivecircus/android-emulator-runner@v2
         with:
           api-level: 36

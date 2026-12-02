@@ -30,8 +30,11 @@ try:
 	root = ET.parse(sys.argv[1]).getroot()
 except Exception:
 	sys.exit(0)
+target = sys.argv[2]
 for n in root.iter('node'):
-	if sys.argv[2] in (n.get('content-desc'), n.get('text')):
+	desc, text = n.get('content-desc') or '', n.get('text') or ''
+	# Exact, or the start of it: a tab with a badge reads "Feed, 16 new".
+	if target in (desc, text) or desc.startswith(target + ',') or text.startswith(target + ','):
 		x1, y1, x2, y2 = map(int, re.findall(r'\d+', n.get('bounds')))
 		print((x1 + x2) // 2, (y1 + y2) // 2)
 		break
@@ -76,6 +79,8 @@ scroll_to_and_tap() {
 		sleep 1
 	done
 	log "could not find '$1'"
+	cp "$TMP/ui.xml" "$OUT/settings/not-found-${1// /_}.xml" 2>/dev/null
+	full_shot "$OUT/settings/not-found-${1// /_}.png"
 	return 1
 }
 
@@ -352,6 +357,7 @@ else
 	set_prefs dock_style=string:FLOATING nav_label_mode=string:SELECTED main_fab_round=boolean:true
 	launch 6
 	adb shell dumpsys activity top > "$OUT/dumpsys-cover.txt" 2>&1
+	adb logcat -d -s ClioDock > "$OUT/cliodock.txt" 2>&1
 
 	# Whole screens.
 	for style in FLOATING TUFTED MERGED; do
@@ -437,4 +443,33 @@ PY
 fi
 adb logcat -d > "$OUT/logcat-end.txt" 2>&1
 adb shell am force-stop $PKG
+
+# Contact sheets: every dock shot of a group side by side, History and Favorites tab in two columns.
+python3 - "$OUT" <<'PY'
+import os, sys, collections
+from PIL import Image, ImageDraw, ImageFont
+out = sys.argv[1]
+src = os.path.join(out, 'dock')
+groups = collections.OrderedDict()
+for f in sorted(os.listdir(src)):
+	key = f.split('_')[0]
+	groups.setdefault(key, []).append(f)
+font = ImageFont.load_default(size=26)
+os.makedirs(os.path.join(out, 'sheets'), exist_ok=True)
+for key, files in groups.items():
+	pairs = collections.OrderedDict()
+	for f in files:
+		name, _, tab = f[:-4].rpartition('__')
+		pairs.setdefault(name or f[:-4], {})[tab or 'shot'] = f
+	tw, th = 540, 380
+	sheet = Image.new('RGB', (tw * 2 + 10, (th + 34) * len(pairs)), 'white')
+	d = ImageDraw.Draw(sheet)
+	for row, (name, tabs) in enumerate(pairs.items()):
+		y = row * (th + 34)
+		d.text((6, y + 2), name, fill='black', font=font)
+		for col, f in enumerate(tabs.values()):
+			im = Image.open(os.path.join(src, f)).resize((tw, th))
+			sheet.paste(im, (col * (tw + 10), y + 32))
+	sheet.save(os.path.join(out, 'sheets', f'{key}.png'), optimize=True)
+PY
 log "done"
