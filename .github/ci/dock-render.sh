@@ -492,7 +492,8 @@ PY
 		full_shot "$OUT/details/${mode}_1_start.png"
 		dump_ui
 		cp "$TMP/ui.xml" "$OUT/details/${mode}_ui-start.xml"
-		read -r hx htop hbottom <<< "$(node_bounds headerBar)"
+		# The top of the sheet. Not its handle: open, the modern sheet has none, and the dump leaves it out.
+		read -r hx htop hbottom <<< "$(node_bounds container_bottom_sheet)"
 		if [ -z "$htop" ]; then
 			log "details $mode: no sheet header"
 			continue
@@ -502,7 +503,7 @@ PY
 		sleep 2
 		full_shot "$OUT/details/${mode}_2_half.png"
 		dump_ui
-		read -r hx htop hbottom <<< "$(node_bounds headerBar)"
+		read -r hx htop hbottom <<< "$(node_bounds container_bottom_sheet)"
 		# Fully open, recorded three times slower than normal: the read pill shrinks into the tools pill.
 		adb shell settings put global animator_duration_scale 3
 		adb shell screenrecord --time-limit 9 --bit-rate 8000000 /sdcard/details-$mode.mp4 &

@@ -155,7 +155,8 @@ class ChaptersPagesSheet : BaseAdaptiveSheet<SheetChaptersPagesBinding>(),
 		val isReadShown = newState != STATE_EXPANDED && !isActionModeStarted && viewModel is DetailsViewModel
 		if (isPillDock) {
 			binding.splitButtonRead.isVisible = false
-			if (dialog == null) {
+			// Settled at either end; in between (half open) the last slide offset already holds.
+			if (dialog == null && (newState == STATE_COLLAPSED || newState == STATE_EXPANDED)) {
 				revealPillPane(if (newState == STATE_COLLAPSED) 0f else 1f)
 			}
 			applyPillDockState(newState)
