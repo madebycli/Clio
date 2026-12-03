@@ -14,6 +14,7 @@ import android.animation.ValueAnimator
 import android.annotation.SuppressLint
 import android.content.Context
 import android.content.res.ColorStateList
+import android.graphics.Bitmap
 import android.graphics.Canvas
 import android.graphics.Outline
 import android.graphics.Paint
@@ -74,9 +75,6 @@ private const val SELECTION_COLOR_MS = 220L
 /** Material 3's fast effects (KototoroMotion.fadeFast) for the divider. */
 private const val DIVIDER_FADE_MS = 150L
 
-/** Material 3's default effects (KototoroMotion.fadeDefault): content fading in. */
-private const val CONTENT_FADE_IN_MS = 220L
-
 /** ModernDetailsDockToolsWidth: the tools pill of the expanded sheet. */
 const val DETAILS_DOCK_TOOLS_WIDTH_DP = 92f
 
@@ -135,19 +133,23 @@ class DetailsPillDock @JvmOverloads constructor(
 	private val readLabel = TextView(context)
 	private val moreIcon = ImageView(context)
 	private val divider = View(context)
-	private val readDock = LinearLayout(context)
+	/** The read pill and its menu part; while it is the shrinking tools pill it carries their picture at its end. */
+	private val readDock = object : LinearLayout(context) {
+		override fun dispatchDraw(canvas: Canvas) {
+			super.dispatchDraw(canvas)
+			toolsDrawable?.draw(canvas)
+		}
+	}
 	private val readContent = LinearLayout(context)
 	private val surfaceHigh = context.getThemeColor(materialR.attr.colorSurfaceContainerHigh)
 	private val readFill = ColorUtils.setAlphaComponent(primary, (READ_ALPHA * 255).roundToInt())
 
-	/**
-	 * 0 with the read pill, 1 with the tools pill: Kototoro's primary dock shrinks from the read pill to the 92 dp tools
-	 * pill when the sheet is fully expanded, and grows back when it leaves that state.
-	 */
-	private var toolsProgress = 0f
-	private var toolsAnimator: ValueAnimator? = null
-	private var contentAnimator: ValueAnimator? = null
+	/** Whether the primary dock is the tools pill of the fully expanded sheet (see [setToolsMode]). */
 	private var isTools = false
+	/** What [setReadVisible] last asked for, which the tools pill of the expanded sheet overrides while it shows. */
+	private var isReadShown = true
+	private var toolsAnimator: ValueAnimator? = null
+	private var toolsDrawable: android.graphics.drawable.Drawable? = null
 
 	/** 0 while the menu is closed, 1 while it is open; drives the corners and the gap. */
 	private var openProgress = 0f
@@ -329,7 +331,9 @@ class DetailsPillDock @JvmOverloads constructor(
 
 	/** Shows or hides the read pill, the tabs taking its place, with Kototoro's dock motion. */
 	fun setReadVisible(isVisible: Boolean) {
-		if (readDock.isVisible == isVisible) {
+		isReadShown = isVisible
+		if (isTools || readDock.isVisible == isVisible) {
+			// With the tools pill the read pill is away anyway and comes back, or not, when the tools pill goes.
 			return
 		}
 		if (isLaidOut) {
@@ -346,53 +350,104 @@ class DetailsPillDock @JvmOverloads constructor(
 	}
 
 	/**
-	 * Kototoro's primary dock in the fully expanded sheet: the read pill shrinks towards the end to the width of the
-	 * tools pill ([toolsWidth] px) over 380 ms FastOutSlowIn, taking the tools pill's colour, while its content fades
-	 * out (Material's fast effects). [onToolsShown] runs when it has arrived, to show the real tools in its place.
-	 * With [isTools] false the pill grows back from the tools pill's width and its content fades in again.
+	 * Kototoro's primary dock in the fully expanded sheet. Kototoro swaps the read pill for the tools pill at once, at
+	 * the read pill's width, and animates that width to the tools pill's (ModernDetailsDockToolsWidth) over 380 ms
+	 * FastOutSlowIn, the pill keeping its end. Here the swap shows [toolsImage], a picture of the real tools pill, at
+	 * the end of the shrinking pill; [onToolsShown] runs on arrival and puts the real tools in its place. With
+	 * [isTools] false the read pill comes back at once at the tools pill's width and grows to its own.
 	 */
-	fun setToolsMode(isTools: Boolean, toolsWidth: Int, onToolsShown: () -> Unit = {}) {
+	fun setToolsMode(isTools: Boolean, toolsWidth: Int, toolsImage: Bitmap? = null, onToolsShown: () -> Unit = {}) {
 		if (this.isTools == isTools) {
 			if (isTools) onToolsShown()
 			return
 		}
 		this.isTools = isTools
 		toolsAnimator?.cancel()
-		contentAnimator?.cancel()
-		if (!isLaidOut || !readDock.isVisible && !isTools) {
-			toolsProgress = if (isTools) 1f else 0f
-			readDock.isVisible = !isTools
-			applyToolsProgress(available = 0, toolsWidth = toolsWidth)
+		val canMorph = isLaidOut && isReadShown && (!isTools || readDock.isVisible)
+		if (!canMorph) {
+			showReadLook()
+			resetReadDockLayout()
+			readDock.alpha = 1f
+			readDock.isVisible = !isTools && isReadShown
 			if (isTools) onToolsShown()
 			return
 		}
 		if (isTools) {
-			startToolsMorph(available = readDock.width, toolsWidth = toolsWidth, target = 1f, onEnd = {
+			// The whole place of the read pill, also when its growing back was cut short.
+			val available = readDock.width + (readDock.layoutParams as LayoutParams).marginStart - dp(DOCK_GAP_DP)
+			readDock.alpha = 1f
+			showToolsLook(toolsImage)
+			startToolsMorph(available, from = readDock.width, to = toolsWidth) {
 				readDock.isVisible = false
+				showReadLook()
+				resetReadDockLayout()
 				onToolsShown()
-			})
+			}
 		} else {
-			// The tools pill has gone; the dock gets its full width back on the next layout, and the pill grows from there.
+			// The tools pill has gone and the dock gets its full width back on the next layout; the read pill grows from
+			// the tools pill's width to that.
+			showReadLook()
+			readLabel.ellipsize = null
+			readLabel.setHorizontallyScrolling(true)
 			readDock.alpha = 0f
 			readDock.isVisible = true
 			resetReadDockLayout()
 			doOnNextLayoutOnce {
+				if (this.isTools) return@doOnNextLayoutOnce
+				val available = readDock.width
+				applyReadDockWidth(available, toolsWidth)
 				readDock.alpha = 1f
-				startToolsMorph(available = readDock.width, toolsWidth = toolsWidth, target = 0f, onEnd = {
+				startToolsMorph(available, from = toolsWidth, to = available) {
+					readLabel.setHorizontallyScrolling(false)
+					readLabel.ellipsize = android.text.TextUtils.TruncateAt.END
 					resetReadDockLayout()
-				})
+				}
 			}
 		}
 	}
 
-	private fun startToolsMorph(available: Int, toolsWidth: Int, target: Float, onEnd: () -> Unit) {
-		toolsAnimator = ValueAnimator.ofFloat(toolsProgress, target).apply {
+	/** The read pill as the tools pill: its surface and shadow, its own content hidden, the tools at its end. */
+	private fun showToolsLook(toolsImage: Bitmap?) {
+		readPart.color = surfaceHigh
+		morePart.color = surfaceHigh
+		readPart.elevation = TABS_ELEVATION_DP * density
+		morePart.elevation = TABS_ELEVATION_DP * density
+		readContent.visibility = INVISIBLE
+		moreIcon.visibility = INVISIBLE
+		divider.visibility = INVISIBLE
+		toolsDrawable = toolsImage?.let { android.graphics.drawable.BitmapDrawable(resources, it) }
+		placeToolsDrawable(readDock.width)
+	}
+
+	private fun showReadLook() {
+		readPart.color = readFill
+		morePart.color = readFill
+		readPart.elevation = READ_ELEVATION_DP * density
+		morePart.elevation = READ_ELEVATION_DP * density
+		readContent.visibility = VISIBLE
+		moreIcon.visibility = VISIBLE
+		divider.visibility = VISIBLE
+		readLabel.setHorizontallyScrolling(false)
+		readLabel.ellipsize = android.text.TextUtils.TruncateAt.END
+		toolsDrawable = null
+		readDock.invalidate()
+	}
+
+	/** The picture of the tools sits at the end of the pill, as the tools sit at the end of Kototoro's tools pill. */
+	private fun placeToolsDrawable(width: Int) {
+		val drawable = toolsDrawable ?: return
+		val w = drawable.intrinsicWidth
+		val h = drawable.intrinsicHeight
+		val top = (readDock.height - h) / 2
+		drawable.setBounds(width - w, top, width, top + h)
+		readDock.invalidate()
+	}
+
+	private fun startToolsMorph(available: Int, from: Int, to: Int, onEnd: () -> Unit) {
+		toolsAnimator = ValueAnimator.ofInt(from, to).apply {
 			duration = DOCK_ANIMATION_MS
 			interpolator = FastOutSlowInInterpolator()
-			addUpdateListener {
-				toolsProgress = it.animatedValue as Float
-				applyToolsProgress(available, toolsWidth)
-			}
+			addUpdateListener { applyReadDockWidth(available, it.animatedValue as Int) }
 			addListener(object : android.animation.AnimatorListenerAdapter() {
 				private var isCancelled = false
 				override fun onAnimationCancel(animation: android.animation.Animator) {
@@ -405,38 +460,17 @@ class DetailsPillDock @JvmOverloads constructor(
 			})
 			start()
 		}
-		// The content fades out fast on the way to the tools, and back in with the default effects on the way back.
-		contentAnimator = ValueAnimator.ofFloat(readContent.alpha, if (target == 1f) 0f else 1f).apply {
-			duration = if (target == 1f) DIVIDER_FADE_MS else CONTENT_FADE_IN_MS
-			interpolator = FastOutSlowInInterpolator()
-			addUpdateListener {
-				val alpha = it.animatedValue as Float
-				readContent.alpha = alpha
-				moreIcon.alpha = alpha
-				divider.alpha = dividerAlpha * alpha
-			}
-			start()
-		}
 	}
 
-	/** Width, place and colour of the primary dock between the read pill (0) and the tools pill (1). */
-	private fun applyToolsProgress(available: Int, toolsWidth: Int) {
-		val progress = toolsProgress
-		val color = ArgbEvaluator().evaluate(progress, readFill, surfaceHigh) as Int
-		readPart.color = color
-		morePart.color = color
-		readPart.elevation = (READ_ELEVATION_DP + (TABS_ELEVATION_DP - READ_ELEVATION_DP) * progress) * density
-		morePart.elevation = readPart.elevation
-		if (available <= 0) {
-			return
-		}
-		val width = (available + (toolsWidth - available) * progress).roundToInt().coerceAtLeast(dp(MORE_WIDTH_DP))
+	/** The primary dock [width] px wide, its end where the full-width pill ends (Kototoro aligns it to CenterEnd). */
+	private fun applyReadDockWidth(available: Int, width: Int) {
+		val w = width.coerceIn(dp(MORE_WIDTH_DP), available.coerceAtLeast(dp(MORE_WIDTH_DP)))
 		val lp = readDock.layoutParams as LayoutParams
 		lp.weight = 0f
-		lp.width = width
-		// The pill keeps its end where it is and shrinks towards it, as Kototoro's dock aligned to CenterEnd.
-		lp.marginStart = dp(DOCK_GAP_DP) + (available - width)
+		lp.width = w
+		lp.marginStart = dp(DOCK_GAP_DP) + (available - w)
 		readDock.layoutParams = lp
+		placeToolsDrawable(w)
 	}
 
 	private fun resetReadDockLayout() {

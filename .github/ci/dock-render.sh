@@ -495,18 +495,21 @@ PY
 		full_shot "$OUT/details/${mode}_2_half.png"
 		dump_ui
 		read -r hx htop hbottom <<< "$(node_bounds headerBar)"
-		# Fully open, recorded: the read pill shrinks into the tools pill.
-		adb shell screenrecord --time-limit 5 --bit-rate 8000000 /sdcard/details-$mode.mp4 &
+		# Fully open, recorded three times slower than normal: the read pill shrinks into the tools pill.
+		adb shell settings put global animator_duration_scale 3
+		adb shell screenrecord --time-limit 9 --bit-rate 8000000 /sdcard/details-$mode.mp4 &
 		REC=$!
 		sleep 1
 		adb shell input swipe 540 $((htop + 10)) 540 150 350
-		sleep 2
+		sleep 3
 		full_shot "$OUT/details/${mode}_3_full.png"
-		# Back to half open: the pill grows back.
+		# Back to half open: the pill grows back. Fully open the handle has faded, so the drag starts on the pills.
 		dump_ui
-		read -r hx htop hbottom <<< "$(node_bounds headerBar)"
-		adb shell input swipe 540 $((htop + 10)) 540 1300 350
+		cp "$TMP/ui.xml" "$OUT/details/${mode}_ui-full.xml"
+		read -r tx ttop tbottom <<< "$(node_bounds toolbar)"
+		adb shell input swipe 540 $(((ttop + tbottom) / 2)) 540 1300 350
 		wait $REC 2> /dev/null
+		adb shell settings put global animator_duration_scale 1
 		sleep 1
 		full_shot "$OUT/details/${mode}_4_back.png"
 		adb pull /sdcard/details-$mode.mp4 "$OUT/details/${mode}.mp4" > /dev/null 2>&1

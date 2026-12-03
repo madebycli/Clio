@@ -6,6 +6,8 @@ import android.view.View
 import android.view.ViewGroup
 import androidx.appcompat.view.ActionMode
 import android.content.res.ColorStateList
+import android.graphics.Bitmap
+import android.graphics.Canvas
 import androidx.core.view.WindowInsetsCompat
 import androidx.core.view.doOnLayout
 import androidx.core.view.isVisible
@@ -184,17 +186,17 @@ class ChaptersPagesSheet : BaseAdaptiveSheet<SheetChaptersPagesBinding>(),
 					menuView?.isVisible = true
 					return
 				}
+				val toolsWidth = toolsPillWidth()
+				val toolsImage = toolsPillImage()
 				menuView?.isVisible = false
-				dock.setToolsMode(isTools = true, toolsWidth = toolsPillWidth()) {
-					val shown = viewBinding?.toolbar?.menuView ?: return@setToolsMode
-					shown.alpha = 0f
-					shown.isVisible = true
-					shown.animate().alpha(1f).setDuration(PILL_TOOLS_FADE_MS).start()
+				// Kototoro's swap: the read pill turns into the tools pill at once and shrinks to it; on arrival the real
+				// tools take the place of their picture, unseen.
+				dock.setToolsMode(isTools = true, toolsWidth = toolsWidth, toolsImage = toolsImage) {
+					viewBinding?.toolbar?.menuView?.isVisible = true
 				}
 			}
 
 			else -> {
-				menuView?.animate()?.cancel()
 				menuView?.isVisible = false
 				dock.setReadVisible(hasRead)
 				dock.setToolsMode(isTools = false, toolsWidth = toolsPillWidth())
@@ -208,17 +210,56 @@ class ChaptersPagesSheet : BaseAdaptiveSheet<SheetChaptersPagesBinding>(),
 		}
 	}
 
+	override fun onDestroyView() {
+		if (isPillDock && dialog == null) {
+			fadeDetailsContent(0f)
+		}
+		super.onDestroyView()
+	}
+
 	/**
 	 * Kototoro's pane under the modern dock fades in and rises 18 dp as the sheet opens:
 	 * reveal = (eased(progress) - 0.04) / 0.28, with the smoothstep easing of easedOpacityProgress.
 	 */
 	private fun revealPillPane(progress: Float) {
-		val pane = viewBinding?.layoutTouchBlock ?: return
+		val binding = viewBinding ?: return
+		val pane = binding.layoutTouchBlock
 		val p = progress.coerceIn(0f, 1f)
 		val eased = p * p * (3f - 2f * p)
 		val reveal = ((eased - 0.04f) / 0.28f).coerceIn(0f, 1f)
 		pane.alpha = reveal
 		pane.translationY = PILL_PANE_RISE_DP * resources.displayMetrics.density * (1f - reveal)
+		// The drag handle goes as the pane comes ((1 - paneOpacity) / 0.32 in Kototoro), so the open sheet has none.
+		binding.headerBar.alpha = ((1f - reveal) / 0.32f).coerceIn(0f, 1f)
+		fadeDetailsContent(p)
+	}
+
+	/** Kototoro fades the details screen under the sheet out as the sheet opens (alpha = 1 - expansion progress). */
+	private fun fadeDetailsContent(progress: Float) {
+		val activity = activity ?: return
+		val alpha = 1f - progress
+		activity.findViewById<View>(R.id.appbar)?.alpha = alpha
+		activity.findViewById<View>(R.id.swipeRefreshLayout)?.alpha = alpha
+	}
+
+	/** A picture of the toolbar's search and menu without their pill, which the shrinking read pill carries. */
+	private fun toolsPillImage(): Bitmap? {
+		val menuView = viewBinding?.toolbar?.menuView ?: return null
+		val width = menuView.measuredWidth
+		val height = menuView.measuredHeight
+		if (width <= 0 || height <= 0) {
+			return null
+		}
+		val wasShown = menuView.visibility
+		menuView.visibility = View.VISIBLE
+		menuView.layout(0, 0, width, height)
+		val background = menuView.background
+		menuView.background = null
+		val bitmap = Bitmap.createBitmap(width, height, Bitmap.Config.ARGB_8888)
+		menuView.draw(Canvas(bitmap))
+		menuView.background = background
+		menuView.visibility = wasShown
+		return bitmap
 	}
 
 	/** The width of the toolbar's search and menu as a pill, which the read pill shrinks to. */
@@ -424,6 +465,5 @@ class ChaptersPagesSheet : BaseAdaptiveSheet<SheetChaptersPagesBinding>(),
 		private const val PILL_HEIGHT_DP = 52f
 		private const val PILL_TOOLS_PADDING_DP = 4f
 		private const val PILL_TOOLS_ELEVATION_DP = 6f
-		private const val PILL_TOOLS_FADE_MS = 150L
 	}
 }
