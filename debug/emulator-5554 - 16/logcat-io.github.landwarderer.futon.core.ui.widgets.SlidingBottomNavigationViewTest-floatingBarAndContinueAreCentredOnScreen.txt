@@ -1,0 +1,148 @@
+12-03 10:31:14.443  4561  4600 I TestRunner: started: floatingBarAndContinueAreCentredOnScreen(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)
+12-03 10:31:14.444  2235  4594 D Backup  : [KeyValueSchedulerFrequencySetter] Target value already set: key_value_backup_interval_milliseconds=43200000
+12-03 10:31:14.459  3530  3736 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f62f/lottie.json
+12-03 10:31:14.459  3530  3736 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f62f/lottie.json)
+12-03 10:31:14.462  3530  3673 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f632/lottie.json
+12-03 10:31:14.462  3530  3673 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f632/lottie.json)
+12-03 10:31:14.463  2137  3000 W .gms.persistent: No such thread id 83 for suspend
+12-03 10:31:14.473  2235  4594 I FRP     : [FrpUpdateIntentOperation] Intent received: Intent { act=com.google.android.gms.auth.FRP_CONFIG_CHANGED cat=[targeted_intent_op_prefix:.auth.frp.FrpUpdateIntentOperation] xflg=0x4 cmp=com.google.android.gms/.chimera.GmsIntentOperationService } [CONTEXT service_id=341 ]
+12-03 10:31:14.474  2235  4594 W FRP     : [FrpUpdateIntentOperation] FRP is not supported for this device / user [CONTEXT service_id=341 ]
+12-03 10:31:14.476  3530  4121 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f633/lottie.json
+12-03 10:31:14.476  3530  4121 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f633/lottie.json)
+12-03 10:31:14.477  3530  3736 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f92f/lottie.json
+12-03 10:31:14.477  3530  3736 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f92f/lottie.json)
+12-03 10:31:14.480  2137  2526 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.clearcut.uploader.QosUploaderService started execution. cause:5 exec_start_elapsed_seconds: 162 [CONTEXT service_id=218 ]
+12-03 10:31:14.486  2235  4592 I NearbyFastPair: TaskSchedulerUtils cancelTask TAG_FOOTPRINTS_PERIODIC_SCHEDULE success. [CONTEXT service_id=265 ]
+12-03 10:31:14.491  2137  4485 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.com.google.android.gms.nearby.COMMITTED
+12-03 10:31:14.491   660  1253 I WifiService: getWifiEnabledState uid=10145 state=3
+12-03 10:31:14.491   660  1253 I WifiService: is5GHzBandSupported uid=10145
+12-03 10:31:14.491   660  1253 I WifiService: getWifiEnabledState uid=10145 state=3
+12-03 10:31:14.491   660  1253 I WifiService: is6GHzBandSupported uid=10145
+12-03 10:31:14.492  2137  4596 I NearbyConnections: Runtime state initialization complete. Nearby connections setting is disabled
+12-03 10:31:14.492  2137  3830 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.clearcut.uploader.QosUploaderService finished executing. cause:5 result: 1 elapsed_millis: 146 uptime_millis: 146 exec_start_elapsed_seconds: 161 [CONTEXT service_id=218 ]
+12-03 10:31:14.494  2137  2394 I Nearby  : Beginning attempt #1 out of 3 for RestoreDeviceName... [CONTEXT service_id=49 ]
+12-03 10:31:14.496  2235  4630 I NearbySharing: onBindSlice failed since shareTargets is empty
+12-03 10:31:14.497  2235  4630 I NearbySharing: Granted slice and uri permissions to android
+12-03 10:31:14.499  2235  4630 I NearbySharing: Granted slice and uri permissions to com.google.android.apps.nbu.files
+12-03 10:31:14.501  2235  4630 I NearbySharing: com.google.android.gms.nearby.sharing.receive.SamsungQrCodeActivity enable=false
+12-03 10:31:14.503  2235  4630 I NearbySharing: Runtime state initialization complete. Sharing is enabled.
+12-03 10:31:14.503  2137  2394 I NearbyMediums: BluetoothAdapter's name was not set by Nearby Connections, ignoring call to restore default scan mode.
+12-03 10:31:14.504  2137  2394 I NearbyMediums: BluetoothAdapter's name was not set by Nearby Connections, ignoring call to restore device name
+12-03 10:31:14.505  2137  2394 I NearbySharing: There is no account metadata, return default instance.
+12-03 10:31:14.508  2137  2137 I NearbySharing: ReceiveSurfaceService started
+12-03 10:31:14.508  2137  2137 I NearbySharing: SendSurfaceService started
+12-03 10:31:14.510  2235  4630 I Pay     : A Phenotype flag has been updated. [CONTEXT service_id=198 ]
+12-03 10:31:14.510  2235  4630 I Pay     : Requested check of feature migrations. [CONTEXT service_id=198 ]
+12-03 10:31:14.512  2235  4630 I Pay     : Scheduling sync auth setting task. [CONTEXT service_id=198 ]
+12-03 10:31:14.560  2137  2526 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 162 [CONTEXT service_id=218 ]
+12-03 10:31:14.563  2235  4483 W Pay     : Active account was null, notification task will be cancelled. [CONTEXT service_id=198 ]
+12-03 10:31:14.564  2235  4483 I Pay     : [SeTosMigration] walletJpEligibility is not enabled [CONTEXT service_id=198 ]
+12-03 10:31:14.564  2235  4483 I Pay     : Wallet install state NOT_INSTALLED [CONTEXT service_id=198 ]
+12-03 10:31:14.564  2235  4483 I Pay     : Migration flag not enabled. [CONTEXT service_id=198 ]
+12-03 10:31:14.565  2137  2526 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 21 uptime_millis: 21 exec_start_elapsed_seconds: 162 [CONTEXT service_id=218 ]
+12-03 10:31:14.612  2137  2137 I NearbyFastPair: DynamicSupportModule: doReceive update intent [CONTEXT service_id=265 ]
+12-03 10:31:14.613  2137  2137 I NearbyFastPair: DynamicSupportModule: doReceive update intent [CONTEXT service_id=265 ]
+12-03 10:31:14.613  2137  2380 I NearbyFastPair: DynamicSupportModule: onSupportStateUpdate start [CONTEXT service_id=265 ]
+12-03 10:31:14.614  2137  2380 I NearbyFastPair: DynamicSupportModule: onSupportStateUpdate end [CONTEXT service_id=265 ]
+12-03 10:31:14.614  2137  2380 I NearbyFastPair: DynamicSupportModule: onSupportStateUpdate start [CONTEXT service_id=265 ]
+12-03 10:31:14.614  2137  2380 I NearbyFastPair: DynamicSupportModule: onSupportStateUpdate end [CONTEXT service_id=265 ]
+12-03 10:31:14.658   461  4638 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10145 0}
+12-03 10:31:14.658   461  4639 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-03 10:31:14.659   461  4640 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-03 10:31:14.670   461  4640 I resolv  : res_nsend: used send_dg 165 terrno: 0
+12-03 10:31:14.670   461  4640 I resolv  : doQuery: rcode=0, ancount=8, return value=165
+12-03 10:31:14.677   461  4639 I resolv  : res_nsend: used send_dg 261 terrno: 0
+12-03 10:31:14.678   461  4639 I resolv  : doQuery: rcode=0, ancount=8, return value=261
+12-03 10:31:14.681  3530  3673 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f616/lottie.json
+12-03 10:31:14.683  3530  4121 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f623/lottie.json
+12-03 10:31:14.683  3530  3673 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f616/lottie.json)
+12-03 10:31:14.683  3530  4121 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f623/lottie.json)
+12-03 10:31:14.719  3530  3736 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f629/lottie.json
+12-03 10:31:14.719  3530  3736 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f629/lottie.json)
+12-03 10:31:14.720  3530  3673 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f62b/lottie.json
+12-03 10:31:14.720  3530  3673 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f62b/lottie.json)
+12-03 10:31:14.746  3530  4121 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f635/lottie.json
+12-03 10:31:14.746  3530  4121 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f635/lottie.json)
+12-03 10:31:14.756  3530  3673 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f635_200d_1f4ab/lottie.json
+12-03 10:31:14.756  3530  3673 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f635_200d_1f4ab/lottie.json)
+12-03 10:31:14.790  3530  3736 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1fae8/lottie.json
+12-03 10:31:14.790  3530  3736 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1fae8/lottie.json)
+12-03 10:31:14.790  3530  4121 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f976/lottie.json
+12-03 10:31:14.790  3530  4121 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f976/lottie.json)
+12-03 10:31:14.809  3530  3673 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f975/lottie.json
+12-03 10:31:14.809  3530  3673 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f975/lottie.json)
+12-03 10:31:14.810  3530  3736 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f922/lottie.json
+12-03 10:31:14.810  3530  3736 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f922/lottie.json)
+12-03 10:31:14.817   660   941 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-03 10:31:14.818   660   941 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-03 10:31:14.818   660   941 D InetDiagMessage: Destroyed live tcp sockets for uids={10192} in 1ms
+12-03 10:31:14.818   660   941 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-03 10:31:14.819   660   941 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-03 10:31:14.819   660   941 D InetDiagMessage: Destroyed live tcp sockets for uids={20192} in 1ms
+12-03 10:31:14.822  3530  4121 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f92e/lottie.json
+12-03 10:31:14.822  3530  4121 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f92e/lottie.json)
+12-03 10:31:14.825   461   493 I netd    : tetherGetStats() -> {[]} <0.31ms>
+12-03 10:31:14.829  3530  3736 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f634/lottie.json
+12-03 10:31:14.829  3530  3736 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f634/lottie.json)
+12-03 10:31:14.865  3530  3673 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f62a/lottie.json
+12-03 10:31:14.865  3530  3673 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f62a/lottie.json)
+12-03 10:31:14.871  3530  4121 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f927/lottie.json
+12-03 10:31:14.871  3530  4121 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f927/lottie.json)
+12-03 10:31:14.884  3530  3736 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f912/lottie.json
+12-03 10:31:14.884  3530  3736 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f912/lottie.json)
+12-03 10:31:14.888  3530  3673 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f915/lottie.json
+12-03 10:31:14.888  3530  3673 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f915/lottie.json)
+12-03 10:31:14.906  3530  4121 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f637/lottie.json
+12-03 10:31:14.906  3530  4121 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f637/lottie.json)
+12-03 10:31:14.912  3530  3736 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f925/lottie.json
+12-03 10:31:14.912  3530  3736 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f925/lottie.json)
+12-03 10:31:14.952  3530  3673 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f607/lottie.json
+12-03 10:31:14.952  3530  3673 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f607/lottie.json)
+12-03 10:31:14.979  3530  4121 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f920/lottie.json
+12-03 10:31:14.980  3530  4121 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f920/lottie.json)
+12-03 10:31:14.999  3530  3736 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f911/lottie.json
+12-03 10:31:14.999  3530  3736 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f911/lottie.json)
+12-03 10:31:15.025  3530  3673 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f913/lottie.json
+12-03 10:31:15.025  3530  3673 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f913/lottie.json)
+12-03 10:31:15.028  3530  3736 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f60e/lottie.json
+12-03 10:31:15.028  3530  3736 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f60e/lottie.json)
+12-03 10:31:15.051  3530  4121 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f978/lottie.json
+12-03 10:31:15.051  3530  4121 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f978/lottie.json)
+12-03 10:31:15.052  3530  3673 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f921/lottie.json
+12-03 10:31:15.052  3530  3673 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f921/lottie.json)
+12-03 10:31:15.069  3530  3736 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f4a9/lottie.json
+12-03 10:31:15.070  3530  3736 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f4a9/lottie.json)
+12-03 10:31:15.074  3530  3673 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f608/lottie.json
+12-03 10:31:15.075  3530  3673 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f608/lottie.json)
+12-03 10:31:15.096  3530  4121 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f47f/lottie.json
+12-03 10:31:15.096  3530  4121 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f47f/lottie.json)
+12-03 10:31:15.100  3530  3673 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f47b/lottie.json
+12-03 10:31:15.100  3530  3673 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f47b/lottie.json)
+12-03 10:31:15.113  3530  3736 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f480/lottie.json
+12-03 10:31:15.113  3530  3736 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f480/lottie.json)
+12-03 10:31:15.126  3530  4121 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f383/lottie.json
+12-03 10:31:15.126  3530  4121 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f383/lottie.json)
+12-03 10:31:15.145  3530  3673 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f916/lottie.json
+12-03 10:31:15.146  3530  3673 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f916/lottie.json)
+12-03 10:31:15.162  3530  4121 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f47d/lottie.json
+12-03 10:31:15.162  3530  4121 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f47d/lottie.json)
+12-03 10:31:15.177  3530  3736 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f31e/lottie.json
+12-03 10:31:15.177  3530  3736 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f31e/lottie.json)
+12-03 10:31:15.180  3530  3673 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f31b/lottie.json
+12-03 10:31:15.181  3530  3673 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f31b/lottie.json)
+12-03 10:31:15.187  3530  4121 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f31c/lottie.json
+12-03 10:31:15.187  3530  4121 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f31c/lottie.json)
+12-03 10:31:15.196  3530  3736 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f63a/lottie.json
+12-03 10:31:15.196  3530  3736 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f63a/lottie.json)
+12-03 10:31:15.203  3530  3673 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f638/lottie.json
+12-03 10:31:15.203  3530  3673 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f638/lottie.json)
+12-03 10:31:15.205   660   702 I WifiService: isFeatureSupported uid=1000 returns [WIFI_FEATURE_INFRA, WIFI_FEATURE_P2P, WIFI_FEATURE_MOBILE_HOTSPOT, WIFI_FEATURE_WPA3_SAE, WIFI_FEATURE_WPA3_SUITE_B, WIFI_FEATURE_OWE, WIFI_FEATURE_DPP, WIFI_FEATURE_AP_RAND_MAC, WIFI_FEATURE_MBO, WIFI_FEATURE_FILS_SHA256, WIFI_FEATURE_FILS_SHA384, WIFI_FEATURE_SAE_PK, WIFI_FEATURE_DPP_ENROLLEE_RESPONDER, WIFI_FEATURE_PASSPOINT_TERMS_AND_CONDITIONS, WIFI_FEATURE_WFD_R2, WIFI_FEATURE_DECORATED_IDENTITY, WIFI_FEATURE_TRUST_ON_FIRST_USE, WIFI_FEATURE_SET_TLS_MINIMUM_VERSION, WIFI_FEATURE_TLS_V1_3, WIFI_FEATURE_WEP, WIFI_FEATURE_WPA_PERSONAL]
+12-03 10:31:15.216  3530  4121 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f639/lottie.json
+12-03 10:31:15.217  3530  4121 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f639/lottie.json)
+12-03 10:31:15.220  3530  3736 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f63b/lottie.json
+12-03 10:31:15.220  3530  3736 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f63b/lottie.json)
+12-03 10:31:15.231  3530  3673 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f63c/lottie.json
+12-03 10:31:15.231  3530  3673 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f63c/lottie.json)
+12-03 10:31:15.236  3530  3736 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f63d/lottie.json
+12-03 10:31:15.236  3530  3736 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f63d/lottie.json)
+12-03 10:31:15.239  4561  4600 I TestRunner: finished: floatingBarAndContinueAreCentredOnScreen(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)

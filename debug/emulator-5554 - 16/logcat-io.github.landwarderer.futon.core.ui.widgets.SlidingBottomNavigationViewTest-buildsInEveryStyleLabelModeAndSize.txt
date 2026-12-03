@@ -1,0 +1,429 @@
+12-03 10:31:10.799  4561  4600 I TestRunner: started: buildsInEveryStyleLabelModeAndSize(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)
+12-03 10:31:10.808  1162  3212 I AdapterProperties: getBondedDevices: length=0
+12-03 10:31:10.810  2235  4184 I DckStubModuleInit: Loading stub module components [CONTEXT service_id=289 ]
+12-03 10:31:10.810  2235  4184 W Dck     : Disable DCK module - Android debug build without fullaccess [CONTEXT service_id=289 ]
+12-03 10:31:10.811  2235  4184 W Dck     : Dck module not eligible for asynchronous downloading [CONTEXT service_id=289 ]
+12-03 10:31:10.836  3530  3640 D eatg    : Starting download: https://www.gstatic.com/messages/smarts/smart_actions_sensitive_classifier_models/sgnn.w31c31.tflite_20211012
+12-03 10:31:10.836  3530  3640 V eatg    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_sensitive_classifier_models/sgnn.w31c31.tflite_20211012)
+12-03 10:31:10.888  3530  4121 D eatg    : Starting download: https://edgedl.me.gvt1.com/edgedl/mdi-serving/aicore-models/2991/07e653ddb7b51845cb126ee702819f5fefd9e9cb
+12-03 10:31:10.888  3530  4121 V eatg    : Is http uri, downloading (uri: https://edgedl.me.gvt1.com/edgedl/mdi-serving/aicore-models/2991/07e653ddb7b51845cb126ee702819f5fefd9e9cb)
+12-03 10:31:10.891   461  4620 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10144 0}
+12-03 10:31:10.891   461  4622 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-03 10:31:10.891   461  4622 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7c0c02622090
+12-03 10:31:10.891   461  4622 I resolv  : doQuery: rcode=0, ancount=1, return value=52
+12-03 10:31:10.892   461  4621 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-03 10:31:10.892   461  4621 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7c0b1261ffd0
+12-03 10:31:10.892   461  4621 I resolv  : doQuery: rcode=0, ancount=1, return value=64
+12-03 10:31:10.934  1194  1443 D SatelliteController: evaluateESOSProfilesPrioritization: allSubInfos.size()=1
+12-03 10:31:10.934  1194  1443 D SatelliteController: evaluateESOSProfilesPrioritization: newSubsInfoListPerPriority.size()=0
+12-03 10:31:10.934  1194  1443 D SatelliteController: evaluateESOSProfilesPrioritization: no satellite subscription available
+12-03 10:31:10.934  3530  3673 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f600/lottie.json
+12-03 10:31:10.934  3530  3673 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f600/lottie.json)
+12-03 10:31:10.936   461  4623 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10144 0}
+12-03 10:31:10.936   461  4624 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-03 10:31:10.936   461  4625 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-03 10:31:10.936   461  4624 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7c0b12620190
+12-03 10:31:10.936   461  4624 I resolv  : doQuery: rcode=0, ancount=1, return value=63
+12-03 10:31:10.936   461  4625 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7c0c02623650
+12-03 10:31:10.937   461  4625 I resolv  : doQuery: rcode=0, ancount=1, return value=51
+12-03 10:31:10.974   660   686 I system_server: AssetManager2(0x7329c2dfe3d8) locale list changing from [] to [en-US]
+12-03 10:31:10.982  1194  1443 I SatelliteAppTracker: onPackageModified : com.google.android.gms
+12-03 10:31:10.984   599   599 I AttributionAndPermissionUtils: checkPermission (forDataDelivery 0 startDataDelivery 0): Permission hard denied for client attribution [uid 10145, pid 2235, packageName "<unknown>"]
+12-03 10:31:10.984  2235  4184 W PrereqChecker: No rear-facing camera detected.
+12-03 10:31:10.986  1028  1028 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-03 10:31:10.986  1034  1061 I PermissionControllerServiceImpl: Updating user sensitive for uid 10145
+12-03 10:31:10.987   660   691 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 10:31:10.988  1311  1349 D PackageUpdatedTask: Package updated: mOp=UPDATE packages=[com.google.android.gms], user=UserHandle{0}
+12-03 10:31:10.991  3530  3640 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f603/lottie.json
+12-03 10:31:10.991  3530  3640 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f603/lottie.json)
+12-03 10:31:10.995  1608  2240 I AiAiEcho: AppIndexer Package:[com.google.android.gms] UserProfile:[0] Enabled:[true].
+12-03 10:31:10.995  1608  2240 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.gms], userId:[0], reason:[package is updated.].
+12-03 10:31:10.996  2235  4184 I OcrModelUpStIntentOp: Downloading text recognizer
+12-03 10:31:10.998   660   767 I RoleService: Granting default roles...
+12-03 10:31:10.999  1194  1194 D CarrierSvcBindHelper: onPackageModified: com.google.android.gms
+12-03 10:31:10.999  1194  1194 D CarrierSvcBindHelper: No carrier app for: 0
+12-03 10:31:11.000  1311  1349 W AllAppsList: updatePackage: no Activities matched updated package, removing any AppInfo with package=com.google.android.gms, user=UserHandle{0}
+12-03 10:31:11.009   660  1129 W SignedPackage: Package doesn't have required signing certificate: com.google.android.retaildemo
+12-03 10:31:11.013  1194  1194 E SmsApplication: com.google.android.apps.messaging lost android:read_cell_broadcasts:  (fixing)
+12-03 10:31:11.025  3530  3673 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f604/lottie.json
+12-03 10:31:11.026  3530  3673 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f604/lottie.json)
+12-03 10:31:11.039   660  1129 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-03 10:31:11.043   660   941 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-03 10:31:11.046  3530  3640 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f601/lottie.json
+12-03 10:31:11.046  3530  3640 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f601/lottie.json)
+12-03 10:31:11.053   660  1129 W SignedPackage: Package doesn't have required signing certificate: com.google.android.apps.work.clouddpc
+12-03 10:31:11.055  2235  2235 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.chimera.container.moduleinstall.ModuleInstallService.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+12-03 10:31:11.056  2235  2235 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.chimera.container.moduleinstall.ModuleInstallService.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+12-03 10:31:11.063   660   941 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-03 10:31:11.063   660   941 D InetDiagMessage: Destroyed live tcp sockets for uids={10150} in 20ms
+12-03 10:31:11.070  2235  4184 I Vision  : Supported ABIS: [x86_64, arm64-v8a]
+12-03 10:31:11.076   660   788 I system_server: AssetManager2(0x7329c2e06a38) locale list changing from [] to [en-US]
+12-03 10:31:11.079  3530  3673 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f606/lottie.json
+12-03 10:31:11.079  3530  3673 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f606/lottie.json)
+12-03 10:31:11.086  2235  2235 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.ocr.service.internal.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalApiService }
+12-03 10:31:11.086  2235  2235 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.ocr.service.internal.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalApiService }
+12-03 10:31:11.101  2235  4184 I GmsDebugLogger: [53] +vision.ocr:-1
+12-03 10:31:11.107  2235  4595 I ChimeraConfigurator: Starting update, reason: 4 urgentFeatures: vision.ocr:-1
+12-03 10:31:11.108  3530  3640 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f605/lottie.json
+12-03 10:31:11.108  3530  3640 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f605/lottie.json)
+12-03 10:31:11.132  1194  1440 D ImsResolver: maybeAddedImsService, packageName: com.google.android.gms
+12-03 10:31:11.132  1194  1440 V ImsResolver: searchForImsServices: package=com.google.android.gms, users=[UserHandle{0}]
+12-03 10:31:11.138  1194  1440 V ImsResolver: searchForImsServices: package=com.google.android.gms, users=[UserHandle{0}]
+12-03 10:31:11.141  1194  1194 D SatelliteController: packageStateChanged: package:com.google.android.gms DefaultSmsPackageName:com.google.android.apps.messaging
+12-03 10:31:11.141  1194  1194 V SatelliteController: Neither SMS or SatelliteGateway package
+12-03 10:31:11.145   660   691 I system_server: AssetManager2(0x7329c2e02898) locale list changing from [] to [en-US]
+12-03 10:31:11.146  3530  3673 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f602/lottie.json
+12-03 10:31:11.146  3530  3673 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f602/lottie.json)
+12-03 10:31:11.146  1194  1194 E SmsApplication: com.google.android.apps.messaging lost android:read_cell_broadcasts:  (fixing)
+12-03 10:31:11.148  1194  1194 D SatelliteAccessController: Current default SMS app:ComponentInfo{com.google.android.apps.messaging/com.google.android.apps.messaging.shared.receiver.SmsDeliverReceiver}
+12-03 10:31:11.148  1194  1194 D SatelliteController: getSelectedSatelliteSubId: subId=-1
+12-03 10:31:11.148  1194  1194 D SatelliteAccessController: supportedMsgApps:com.google.android.apps.messaging
+12-03 10:31:11.162   660   691 I system_server: AssetManager2(0x7329c2df34d8) locale list changing from [] to [en-US]
+12-03 10:31:11.163   660   691 I system_server: AssetManager2(0x7329c2dfea18) locale list changing from [] to [en-US]
+12-03 10:31:11.167   660  1129 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.WALLET
+12-03 10:31:11.171  2235  4472 I Pay     : A Phenotype flag has been updated. [CONTEXT service_id=198 ]
+12-03 10:31:11.172  2235  4472 I Pay     : Requested check of feature migrations. [CONTEXT service_id=198 ]
+12-03 10:31:11.173  3530  3640 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f923/lottie.json
+12-03 10:31:11.173  3530  3640 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f923/lottie.json)
+12-03 10:31:11.186  2235  4472 I Pay     : Scheduling sync auth setting task. [CONTEXT service_id=198 ]
+12-03 10:31:11.200  2235  4595 I ChimeraConfigurator: Detected pending changes for urgent request: [vision.ocr]. Pending module sets: container:2526359260800+mlkit.ocr.common+vision.ocr,tflite_dynamite:2640104055100800+tflite_dynamite
+12-03 10:31:11.213  2235  4595 I GmsDebugLogger: [73] 1801
+12-03 10:31:11.214  2235  4595 W ZappDownloader: No successful Zapp module downloads for requested modules [MlkitOcrCommon.optional:252635100800:permitMetered, VisionOcr.optional:252635100000:permitMetered, TfliteDynamiteDynamite.integ:264010405100800:permitMetered].
+12-03 10:31:11.214  2235  4595 I GmsDebugLogger: [30] [MlkitOcrCommon.optional:252635100800],[VisionOcr.optional:252635100000],[TfliteDynamiteDynamite.integ:264010405100800]
+12-03 10:31:11.216  2235  4494 I GmsDebugLogger: [101] +mlkit.ocr.common:1
+12-03 10:31:11.221  2235  4595 W ChimeraConfigService: Retry attempt was throttled. [CONTEXT service_id=264 ]
+12-03 10:31:11.222  2235  4595 I ChimeraConfigurator: Update complete: success
+12-03 10:31:11.234  2235  4595 I GmsModuleFndr: Beginning GMS chimera module scan
+12-03 10:31:11.236  2235  4595 I ModuleSetResolution: Computing pending module set with APKs: [[AdsFdrDynamite.integ:250505301100000], [Cronetdynamite:252635260800], [Dynamiteloader:252635260000], [Dynamitemodulesa:252635260000], [Dynamitemodulesc:252635260000], [Googlecertificates:252635260000], [Mapsdynamite:252635260000], [Measurementdynamite:252635260000]]
+12-03 10:31:11.246   660  1129 I system_server: AssetManager2(0x7329c2dfb4f8) locale list changing from [] to [en-US]
+12-03 10:31:11.248   660  1129 W SignedPackage: Cannot get ApplicationInfo for package: com.google.android.devicelockcontroller
+12-03 10:31:11.252  2235  4595 I ModuleSetResolution: Pending container module APKs: []
+12-03 10:31:11.252  2235  4595 I ModuleSetResolution: Pending non-container module APKs: []
+12-03 10:31:11.262  2235  4595 I gle.android.gms: AssetManager2(0x7329c2dde358) locale list changing from [] to [en-US]
+12-03 10:31:11.271  2235  4595 I gle.android.gms: AssetManager2(0x7329c2dde358) locale list changing from [] to [en-US]
+12-03 10:31:11.273  2137  4598 I PTCommittedOperation: Receive new configuration for com.google.android.gms.ulr
+12-03 10:31:11.274  2235  4595 I gle.android.gms: AssetManager2(0x7329c2dde358) locale list changing from [] to [en-US]
+12-03 10:31:11.278  2235  4595 I gle.android.gms: AssetManager2(0x7329c2dde358) locale list changing from [] to [en-US]
+12-03 10:31:11.279  3530  3673 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f62d/lottie.json
+12-03 10:31:11.279  3530  3673 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f62d/lottie.json)
+12-03 10:31:11.280   660   788 I system_server: AssetManager2(0x7329c2dfed38) locale list changing from [] to [en-US]
+12-03 10:31:11.281   660   788 I system_server: AssetManager2(0x7329c2dfcad8) locale list changing from [] to [en-US]
+12-03 10:31:11.281  2137  2635 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:11.288  2235  4595 I gle.android.gms: AssetManager2(0x7329c2dde358) locale list changing from [] to [en-US]
+12-03 10:31:11.289  2235  4595 I gle.android.gms: AssetManager2(0x7329c2dde358) locale list changing from [] to [en-US]
+12-03 10:31:11.294  2235  4595 I gle.android.gms: AssetManager2(0x7329c2daef18) locale list changing from [] to [en-US]
+12-03 10:31:11.301  2235  4595 I gle.android.gms: AssetManager2(0x7329c2daef18) locale list changing from [] to [en-US]
+12-03 10:31:11.301  2137  3830 I GCoreUlr: Unbound from all signal providers.
+12-03 10:31:11.304  2235  4595 I ChimeraConfigurator: Checking 1 listeners. All downloaded: false
+12-03 10:31:11.305  2235  4595 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-03 10:31:11.306   660   788 I system_server: AssetManager2(0x7329c2e018f8) locale list changing from [] to [en-US]
+12-03 10:31:11.317  2235  4591 W Vision  : Request for optional module download of ocr failed. Request again.
+12-03 10:31:11.318  2235  4591 W Vision  : Would have logged:
+12-03 10:31:11.318  2235  4591 W Vision  : # gptm@37884fe7
+12-03 10:31:11.318  2235  4591 I Vision  : Schedule retrying download ocr at 158970 with backoff 10 seconds
+12-03 10:31:11.324  2137  2137 I GCoreUlr: Unbound from all signal providers.
+12-03 10:31:11.324  2137  2137 I GCoreUlr: Stopping handler for UlrDispSvcFast
+12-03 10:31:11.396  3530  4121 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f609/lottie.json
+12-03 10:31:11.396  3530  4121 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f609/lottie.json)
+12-03 10:31:11.413  3530  3534 W .apps.messaging: Missing inline cache for java.lang.Object dyij.apply(java.lang.Object)
+12-03 10:31:11.413  3530  3534 W .apps.messaging: Missing inline cache for java.lang.Object dyij.apply(java.lang.Object)
+12-03 10:31:11.413  3530  3534 W .apps.messaging: Missing inline cache for java.lang.Object dyij.apply(java.lang.Object)
+12-03 10:31:11.414  3530  3640 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f617/lottie.json
+12-03 10:31:11.414  3530  3640 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f617/lottie.json)
+12-03 10:31:11.417  3530  3673 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f619/lottie.json
+12-03 10:31:11.417  3530  3673 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f619/lottie.json)
+12-03 10:31:11.436  3530  3640 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f618/lottie.json
+12-03 10:31:11.436  3530  3640 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f618/lottie.json)
+12-03 10:31:11.437  3530  4121 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f61a/lottie.json
+12-03 10:31:11.437  3530  4121 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f61a/lottie.json)
+12-03 10:31:11.438  2235  2949 W Pay     : Active account was null, notification task will be cancelled. [CONTEXT service_id=198 ]
+12-03 10:31:11.440  2137  3830 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 159 [CONTEXT service_id=218 ]
+12-03 10:31:11.446  2235  2949 I Pay     : [SeTosMigration] walletJpEligibility is not enabled [CONTEXT service_id=198 ]
+12-03 10:31:11.455   660   660 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 10:31:11.455   660   660 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 10:31:11.455   660   660 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 10:31:11.459  1606  1606 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.google.android.gms. Reason: package android.intent.action.PACKAGE_CHANGED
+12-03 10:31:11.460  3530  3670 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of cump@574b211
+12-03 10:31:11.460  2235  2949 I Pay     : Wallet install state NOT_INSTALLED [CONTEXT service_id=198 ]
+12-03 10:31:11.467  2235  2949 I Pay     : Migration flag not enabled. [CONTEXT service_id=198 ]
+12-03 10:31:11.479  2137  4216 I PTCommittedOperation: Receive new configuration for com.google.android.gms.appinvite
+12-03 10:31:11.484  2137  2635 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:11.489  2235  2439 I PeopleGalProvider: Gal directories started.
+12-03 10:31:11.504  2235  2439 I PeopleGalProvider: Method 1 completed.
+12-03 10:31:11.504  2235  2439 I PeopleGalProvider: Method 1 finished successfully.
+12-03 10:31:11.525  2137  3156 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 148 uptime_millis: 148 exec_start_elapsed_seconds: 159 [CONTEXT service_id=218 ]
+12-03 10:31:11.557   461   493 I netd    : tetherGetStats() -> {[]} <0.33ms>
+12-03 10:31:11.566   461   493 I netd    : bandwidthSetGlobalAlert(2097152) <0.12ms>
+12-03 10:31:11.575  1608  1978 I SP.AiAi : <==== Finishing job {W:b:u:l, bg}, 15366 ms. elapsed since start
+12-03 10:31:11.580  1608  1978 I SP.AiAi : Download stopped: manifests:captions_i18n_v0_background-20240825, succeeded, size: 19929
+12-03 10:31:11.590  1608  1978 I SP.AiAi : Scheduling job with delay of 0s for {W:C:I:l, bg}, 5 candidates
+12-03 10:31:11.620  1608  2038 I SP.AiAi : Successfully got manifest for captions_i18n_v0_background-manifest: manifests:captions_i18n_v0_background-20240825
+12-03 10:31:11.632  1608  1978 I SP.AiAi : Scheduling: download stopped, 0 started, 0 paused, 5 scheduled, 5 pending: manifests:kg_collections_table-21051103 * {W:C:I:l, bg}, manifests:text-classifier-annotator-272525175 * {W:C:I:l, bg}, manifests:text-classifier-actions-1140547708 * {W:C:I:l, bg}, manifests:text-classifier-langid-1941001461 * {W:C:I:l, bg}, manifests:spelling_correction-22110320 * {W:C:I:l, bg}
+12-03 10:31:11.633  1608  3489 I AiAiCaptions: loadManifest(): Successfully loaded embedded manifest of superpack 'captions_i18n_v0_background' (version 20240825)
+12-03 10:31:11.655  3530  3673 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f970/lottie.json
+12-03 10:31:11.656  3530  3673 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f970/lottie.json)
+12-03 10:31:11.657  3530  3640 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f60d/lottie.json
+12-03 10:31:11.657  3530  3640 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f60d/lottie.json)
+12-03 10:31:11.685  2235  4472 I ActiveUnlock_FeatureEna: enableSetupEnhancements: true isAllowlisted: false hash: 7984DE9EEFC53253D0A8B7E4F972A04B1ED2E77C1F8AFD2BF2B94E6EB2D160CA
+12-03 10:31:11.688  2235  4472 W ChimeraUtils: Module com.google.android.gms.activeunlock_primary missing resource null(0)
+12-03 10:31:11.688  2235  4472 I ActiveUnlock_FeatureEna: enableSetupEnhancements: true isAllowlisted: false hash: 7984DE9EEFC53253D0A8B7E4F972A04B1ED2E77C1F8AFD2BF2B94E6EB2D160CA
+12-03 10:31:11.709  2235  4619 W gle.android.gms: Long monitor contention with owner [com.google.android.gms.chimera.container.intentoperation.GmsIntentOperationChimeraService-Executor] processing com.google.android.gms.mdi.download.service.SystemEventIntentOperation for action com.google.android.gms.phenotype.com.google.android.gms.icing.mdd.COMMITTED (4536) at void vzd.run()(:com.google.android.gms@252635038@25.26.35 (260800-783060121):67) waiters=0 in void vzd.run() for 1.137s
+12-03 10:31:11.709  2235  4619 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:11.709  2235  4619 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:11.709  2235  4619 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 10:31:11.709  2235  4619 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:11.709  2235  4619 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 10:31:11.710  2235  4619 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 10:31:11.710  2235  4535 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 10:31:11.711  2235  4497 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 10:31:11.711  2235  4497 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.ulr [CONTEXT service_id=340 ]
+12-03 10:31:11.711  2235  4535 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:11.711  2235  4496 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 10:31:11.711  2235  4496 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 10:31:11.711  2235  4496 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 10:31:11.712  2235  4490 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 10:31:11.717  2235  4473 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:11.717  2235  4496 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:11.717  2235  4496 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 10:31:11.718  2235  4473 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:11.718  2235  4473 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 10:31:11.724  2235  4627 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 10:31:11.724  2235  4619 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 10:31:11.724  2235  4496 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 10:31:11.724  2235  4496 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.appinvite [CONTEXT service_id=340 ]
+12-03 10:31:11.724  2235  4496 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:11.725  2235  4628 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 10:31:11.725  2235  4628 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 10:31:11.725  2235  4628 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 10:31:11.725  2235  4628 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 10:31:11.788   660   691 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 10:31:11.868  3530  4121 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f929/lottie.json
+12-03 10:31:11.868  3530  4121 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f929/lottie.json)
+12-03 10:31:11.878  3530  3673 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f973/lottie.json
+12-03 10:31:11.878  3530  3673 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f973/lottie.json)
+12-03 10:31:11.885  3530  3640 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1fae0/lottie.json
+12-03 10:31:11.885  3530  3640 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1fae0/lottie.json)
+12-03 10:31:11.899  3530  4121 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f643/lottie.json
+12-03 10:31:11.900  3530  4121 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f643/lottie.json)
+12-03 10:31:11.914  3530  3673 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f642/lottie.json
+12-03 10:31:11.914  3530  3673 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f642/lottie.json)
+12-03 10:31:11.917  3530  3640 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f972/lottie.json
+12-03 10:31:11.917  3530  3640 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f972/lottie.json)
+12-03 10:31:11.922  2235  4627 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:11.925  2235  4627 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:11.926  2235  4627 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 10:31:11.928  2137  4216 I PTCommittedOperation: Receive new configuration for com.google.android.gms.feedback
+12-03 10:31:11.928  2235  4535 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 10:31:11.928  2235  4535 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 10:31:11.929  2235  4630 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:11.929  2235  4630 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 10:31:11.929  2235  4630 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.feedback [CONTEXT service_id=340 ]
+12-03 10:31:11.929  2235  4630 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:11.930  2235  4630 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 10:31:11.930  2235  4630 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 10:31:11.930  2235  4630 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 10:31:11.930  2235  4472 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 10:31:11.930  2235  4629 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 10:31:11.931  2137  4580 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:11.990  2235  4630 I AdservicesStatusTask: scheduling task by handle intent
+12-03 10:31:12.005  2235  4629 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:12.005  2235  4627 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:12.006  2235  4629 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 10:31:12.006  2235  4630 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 10:31:12.006  2235  4535 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:12.006  2235  4535 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 10:31:12.007  2235  4184 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 10:31:12.007  2235  4595 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 10:31:12.007  2235  4595 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.analytics [CONTEXT service_id=340 ]
+12-03 10:31:12.008  2235  4591 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:12.008  2235  4591 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 10:31:12.009  2235  4592 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 10:31:12.009  2235  4591 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 10:31:12.009  2235  4591 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 10:31:12.012  2137  4379 I PTCommittedOperation: Receive new configuration for com.google.android.gms.analytics
+12-03 10:31:12.012  2137  4379 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:12.139  3530  4121 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f979/lottie.json
+12-03 10:31:12.139  3530  4121 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f979/lottie.json)
+12-03 10:31:12.140  3530  3673 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f60a/lottie.json
+12-03 10:31:12.140  3530  3673 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f60a/lottie.json)
+12-03 10:31:12.234  2137  4486 I WestworldConfigOp: Received westworld committed action [CONTEXT service_id=251 ]
+12-03 10:31:12.271  2235  4497 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:12.272  2235  4473 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:12.272  2235  4630 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 10:31:12.272  2235  4629 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 10:31:12.275  2235  4630 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 10:31:12.275  2235  4497 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:12.278  2235  4630 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 10:31:12.279  2235  4630 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 10:31:12.279  2235  4630 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.subscribedfeeds [CONTEXT service_id=340 ]
+12-03 10:31:12.279  2235  4630 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:12.280  2235  4630 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 10:31:12.280  2235  4630 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 10:31:12.280  2235  4630 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 10:31:12.281  2235  4497 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 10:31:12.290  2137  4596 I PTCommittedOperation: Receive new configuration for com.google.android.gms.subscribedfeeds
+12-03 10:31:12.292  2137  4596 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:12.328  2235  4473 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 10:31:12.328  2235  4592 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:12.328  2235  4496 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 10:31:12.328  2235  4595 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:12.328  2235  4595 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 10:31:12.329  2235  4497 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 10:31:12.330  2235  4497 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 10:31:12.330  2235  4497 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.auth_cryptauth [CONTEXT service_id=340 ]
+12-03 10:31:12.330  2235  4496 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:12.330  2235  4184 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 10:31:12.330  2235  4496 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 10:31:12.331  2235  4496 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 10:31:12.331  2235  4496 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 10:31:12.332  2235  4473 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:12.333  2137  4485 I PTCommittedOperation: Receive new configuration for com.google.android.gms.auth_cryptauth
+12-03 10:31:12.333  2137  4485 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:12.354  3530  3640 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/263a_fe0f/lottie.json
+12-03 10:31:12.354  3530  3640 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/263a_fe0f/lottie.json)
+12-03 10:31:12.355  3530  3673 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f60c/lottie.json
+12-03 10:31:12.355  3530  3673 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f60c/lottie.json)
+12-03 10:31:12.372  2137  2137 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.pseudonymous.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-03 10:31:12.429  2137  4534 I MagicTether: [LaunchUtils] No accounts found for enabling Instant Wifi. [CONTEXT service_id=276 ]
+12-03 10:31:12.458  2137  4231 I MagicTether: [LaunchUtils] No accounts found for enabling Instant Wifi. [CONTEXT service_id=276 ]
+12-03 10:31:12.487  2137  4231 W MagicTether: [HostEnablementUtils] Invalid account list. [CONTEXT service_id=276 ]
+12-03 10:31:12.490  2137  2137 I MagicTether: [LaunchUtils] No accounts found for enabling Instant Wifi. [CONTEXT service_id=276 ]
+12-03 10:31:12.492  2137  2137 I MagicTether: [LaunchUtils] No accounts found for enabling Instant Wifi. [CONTEXT service_id=276 ]
+12-03 10:31:12.498  2137  2137 I MagicTether: [AutoDisconnectIntentOperation] Canceling task. [CONTEXT service_id=276 ]
+12-03 10:31:12.509  2137  4485 I MagicTether: [AutoDisconnectIntentOperation] Canceling task. [CONTEXT service_id=276 ]
+12-03 10:31:12.509  2137  4485 I MagicTether: [LaunchUtils] No accounts found for enabling Instant Wifi. [CONTEXT service_id=276 ]
+12-03 10:31:12.543  1608  2038 I SP.AiAi : Sync for captions_i18n_v0_en-US succeeded in 47184 ms: {added: [asr_en-US_v3003], metadata: false
+12-03 10:31:12.552   660   941 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-03 10:31:12.553   660   941 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-03 10:31:12.553   660   941 D InetDiagMessage: Destroyed live tcp sockets for uids={10106} in 1ms
+12-03 10:31:12.560  1608  2038 I SP.AiAi : GC for 'captions_i18n_v0_en-US' (10) with ttl of 0 ms took 0 ms (0/0/0)
+12-03 10:31:12.560  1608  2038 I AiAiNowPlaying: Superpacks changed. Refreshing FA controller
+12-03 10:31:12.561  1608  3489 I AiAiCaptions: downloadSuperpack(): Successfully downloaded superpack 'captions_i18n_v0_en-US' version 20210623.
+12-03 10:31:12.571  3530  4121 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f60f/lottie.json
+12-03 10:31:12.571  3530  4121 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f60f/lottie.json)
+12-03 10:31:12.576  3530  3673 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f924/lottie.json
+12-03 10:31:12.576  3530  3673 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f924/lottie.json)
+12-03 10:31:12.582  1608  2257 I AiAiCaptions: ComponentsManagerImpl::update()
+12-03 10:31:12.582  1608  2257 I AiAiCaptions: updateBasicComponents::updateBasicComponents()
+12-03 10:31:12.583  1608  2257 I AiAiCaptions: Would enable com.google.android.apps.miphone.aiai.captions.settingsui.settingsactivity.CaptionsSettingsActivity but already enabled
+12-03 10:31:12.584  1608  2257 I AiAiCaptions: Would enable com.google.android.apps.miphone.aiai.captions.CaptionsSettingsActivity but already enabled
+12-03 10:31:12.585  1608  2257 I AiAiCaptions: Would enable com.google.android.apps.miphone.aiai.captions.downloadservice.CaptionsDownloadService but already enabled
+12-03 10:31:12.585  1608  2257 I AiAiCaptions: getLongValueOrFallbackAndMigrate(): setting key download_start_time to: -1
+12-03 10:31:12.586  1608  2257 I AiAiCaptions: CaptionsPersistentProcessPrefsImpl::getDownloadTime: model is not being downloaded.
+12-03 10:31:12.586  1608  2257 I AiAiCaptions: ComponentsManagerImpl::update()
+12-03 10:31:12.586  1608  2257 I AiAiCaptions: updateBasicComponents::updateBasicComponents()
+12-03 10:31:12.586  1608  2257 I AiAiCaptions: Would enable com.google.android.apps.miphone.aiai.captions.settingsui.settingsactivity.CaptionsSettingsActivity but already enabled
+12-03 10:31:12.587  1608  2257 I AiAiCaptions: Would enable com.google.android.apps.miphone.aiai.captions.CaptionsSettingsActivity but already enabled
+12-03 10:31:12.587  1608  2257 I AiAiCaptions: Would enable com.google.android.apps.miphone.aiai.captions.downloadservice.CaptionsDownloadService but already enabled
+12-03 10:31:12.587  1608  2257 I AiAiCaptions: CaptionsPersistentProcessPrefsImpl::getDownloadTime: model is not being downloaded.
+12-03 10:31:12.588  1608  2257 I AiAiCaptions: CaptionsActivationOrchestrator::onDownloadTriggerFinished(): Components update is not required.
+12-03 10:31:12.597  1608  2257 I AiAiCaptions: initialize(): bound to superpacks service.
+12-03 10:31:12.597  1608  2257 I AiAiCaptions: initialize(): bound to superpacks service.
+12-03 10:31:12.601  1608  2257 I AiAiCaptions: Enable com.google.android.apps.miphone.aiai.captions.CaptionsForegroundService
+12-03 10:31:12.601  1608  1978 E SP.Service.AiAi: captions_i18n_v0_en-US is opened by other clients. It will stay open until all clients close it.
+12-03 10:31:12.605  1608  2257 I AiAiCaptions: Would enable com.google.android.apps.miphone.aiai.captions.CaptionsForegroundService but already enabled
+12-03 10:31:12.608  1608  2257 I AiAiCaptions: initialize(): bound to superpacks service.
+12-03 10:31:12.608  1608  2257 I AiAiCaptions: initialize(): bound to superpacks service.
+12-03 10:31:12.609  1608  2257 I AiAiCaptions: shouldEnableCaptionsForCalls: isCallCaptioningEnabled is true [CONTEXT ratelimit_period="1 MINUTES" ]
+12-03 10:31:12.610  1608  2257 I AiAiCaptions: Enable com.google.android.apps.miphone.aiai.captions.tulip.audiosource.impl.CIS
+12-03 10:31:12.611  1608  2257 I AiAiCaptions: Would enable com.google.android.apps.miphone.aiai.captions.tulip.audiosource.impl.CIS but already enabled
+12-03 10:31:12.612  1608  2257 I AiAiCaptions: initialize(): bound to superpacks service.
+12-03 10:31:12.613  1608  2257 I AiAiCaptions: initialize(): bound to superpacks service.
+12-03 10:31:12.614  1608  2257 I AiAiCaptions: Enable com.google.android.apps.miphone.aiai.captions.CaptionsOnboardingService
+12-03 10:31:12.617  1608  2257 I AiAiCaptions: Would enable com.google.android.apps.miphone.aiai.captions.CaptionsOnboardingService but already enabled
+12-03 10:31:12.617  1608  2257 I AiAiCaptions: initialize(): bound to superpacks service.
+12-03 10:31:12.618  1608  2257 I AiAiCaptions: initialize(): bound to superpacks service.
+12-03 10:31:12.619  1608  2257 I AiAiCaptions: Enable com.google.android.apps.miphone.aiai.captions.notificationbroadcastreceiver.CaptionsNotificationBroadcastReceiver
+12-03 10:31:12.623  1608  2257 I AiAiCaptions: Would enable com.google.android.apps.miphone.aiai.captions.notificationbroadcastreceiver.CaptionsNotificationBroadcastReceiver but already enabled
+12-03 10:31:12.625  1608  2257 I AiAiCaptions: initialize(): bound to superpacks service.
+12-03 10:31:12.625  1608  2257 I AiAiCaptions: initialize(): bound to superpacks service.
+12-03 10:31:12.628  1608  2257 I AiAiCaptions: Enable com.google.android.apps.miphone.aiai.captions.quicksetting.CaptionsTileService
+12-03 10:31:12.631  1608  2257 I AiAiCaptions: Would enable com.google.android.apps.miphone.aiai.captions.quicksetting.CaptionsTileService but already enabled
+12-03 10:31:12.632  1608  1979 I AiAiStatsd: Successfully logged feature enablement for LIVE_CAPTION.
+12-03 10:31:12.633  1608  2257 I AiAiCaptions: initialize(): bound to superpacks service.
+12-03 10:31:12.633  1608  2257 I AiAiCaptions: initialize(): bound to superpacks service.
+12-03 10:31:12.634  1608  2257 I AiAiCaptions: setVolumeControlEnabled() changing volume control state to enabled because: volume control behavior is: ENABLE
+12-03 10:31:12.635  2235  4595 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:12.636  2235  4627 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:12.636  2235  4627 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 10:31:12.636  2235  4473 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:12.636  1608  2257 I AiAiCaptions: updateComponents(): Updated components state
+12-03 10:31:12.636  2235  4473 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 10:31:12.636  1608  2257 I AiAiCaptions: updateTriggerState(): stopping trigger.
+12-03 10:31:12.636  1608  2257 I AiAiCaptions: stop(): stop is called but CaptionsTriggerImpl already stopped
+12-03 10:31:12.638  1608  4392 I AiAiEcho: Settings changed for uri: content://settings/secure/odi_captions_volume_ui_enabled
+12-03 10:31:12.638  1608  2257 I AiAiCaptions: setVolumeControlEnabled(): volume control is already enabled
+12-03 10:31:12.638  1608  2257 I AiAiCaptions: updateComponents(): Updated components state
+12-03 10:31:12.638  1608  2257 I AiAiCaptions: updateTriggerState(): stopping trigger.
+12-03 10:31:12.638  1608  2257 I AiAiCaptions: stop(): stop is called but CaptionsTriggerImpl already stopped
+12-03 10:31:12.640  2235  4535 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 10:31:12.640  2235  4496 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 10:31:12.641  2235  4592 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 10:31:12.642  2235  4630 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:12.642  2235  4630 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 10:31:12.642  2235  4630 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 10:31:12.642  2235  4630 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 10:31:12.642  2235  4630 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 10:31:12.642  2235  4496 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.clearcut.public [CONTEXT service_id=340 ]
+12-03 10:31:12.648  1608  1964 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-03 10:31:12.648  1608  1964 I AiAiEcho: EchoTargets:
+12-03 10:31:12.648  1608  1964 I AiAiEcho: Filtered by AiAi flag check:
+12-03 10:31:12.648  1608  1964 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-03 10:31:12.648  1608  1964 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-03 10:31:12.650  1608  1964 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-03 10:31:12.650  1608  1964 I AiAiEcho: EchoTargets:
+12-03 10:31:12.650  1608  1964 I AiAiEcho: Filtered by AiAi flag check:
+12-03 10:31:12.650  1608  1964 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-03 10:31:12.651  1608  1964 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-03 10:31:12.651  2137  4579 I PTCommittedOperation: Receive new configuration for com.google.android.gms.clearcut.public
+12-03 10:31:12.651  2137  4579 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:12.653  1608  1964 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-03 10:31:12.653  1608  1964 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-03 10:31:12.654  1311  1311 D SsBaseTemplateCard: No text view can be set up
+12-03 10:31:12.654  1311  1311 D SsBaseTemplateCard: Passed-in item info is null
+12-03 10:31:12.654  1311  1311 D SsBaseTemplateCard: Passed-in item info is null
+12-03 10:31:12.654  1311  1311 D SsBaseTemplateCard: Passed-in item info is null
+12-03 10:31:12.654  1311  1311 I SsBaseTemplateCard: Secondary card pane is null
+12-03 10:31:12.654  1028  1028 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-03 10:31:12.737  2235  4535 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:12.738  2235  4592 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:12.738  2235  4592 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:12.738  2235  4592 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 10:31:12.739  2235  4628 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 10:31:12.739  2235  4628 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 10:31:12.739  2235  4628 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 10:31:12.740  2235  4627 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:12.740  2235  4496 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 10:31:12.741  2235  4627 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 10:31:12.741  2235  4627 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 10:31:12.741  2235  4627 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 10:31:12.741  2235  4628 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 10:31:12.741  2235  4628 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.auth_api_early_update [CONTEXT service_id=340 ]
+12-03 10:31:12.746  2137  4534 I PTCommittedOperation: Receive new configuration for com.google.android.gms.auth_api_early_update
+12-03 10:31:12.746  2137  4583 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:12.772   660   935 D WifiClientModeImpl[43069:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=1 freq=2437 RxLinkSpeed=2
+12-03 10:31:12.772   660   935 D WifiDataStall: tx tput in kbps: 37000
+12-03 10:31:12.772   660   935 D WifiDataStall: rx tput in kbps: 37000
+12-03 10:31:12.773   660   935 V WifiConfigManager: Updating scan detail cache freq=2437 BSSID=02:15:b2:00:00:01 RSSI=-50 for "AndroidWifi"NONE
+12-03 10:31:12.773   660   935 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-03 10:31:12.773   660   935 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-03 10:31:12.773   660   935 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-03 10:31:12.773   660   935 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-03 10:31:12.774   660   935 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-03 10:31:12.774   660   935 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-03 10:31:12.774   660   935 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-03 10:31:12.774   660   935 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-03 10:31:12.774   660   935 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 470719280 SSID: "AndroidWifi", BSSID: 02:15:b2:00:00:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 1Mbps, Tx Link speed: 1Mbps, Max Supported Tx Link speed: 54Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 54Mbps, Frequency: 2437MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-03 10:31:12.774   660   935 D WifiScoreCard: txRate: 322 txSpeed: 1
+12-03 10:31:12.774   660   935 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 1535710253 RSSI -50 txSpeed 1
+12-03 10:31:12.775   660   935 D WifiClientModeImpl[43069:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 02:15:b2:00:00:01 rssi=-50 f=2437 sc=60 link=1 tx=321.6, 0.0, 0.0 rx=1868.1 bcn=0 [on:0 tx:0 rx:0 period:3007] from screen [on:0 period:997543047] score=60
+12-03 10:31:12.782  2137  4534 I Auth    : [AuthManaged, PasswordComplexityHelperImpl] Updating password complexity components state.
+12-03 10:31:12.782  2137  4534 I Auth    : [AuthManaged, PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-03 10:31:12.784  2137  4534 I Auth    : [AuthManaged, PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-03 10:31:12.795  3530  3640 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f60b/lottie.json
+12-03 10:31:12.795  3530  3640 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f60b/lottie.json)
+12-03 10:31:12.800  3530  4121 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f61b/lottie.json
+12-03 10:31:12.800  3530  4121 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f61b/lottie.json)
+12-03 10:31:12.847  2137  4632 I FA-SVC  : App measurement initialized, version: 252635
+12-03 10:31:12.895  2235  4628 I GmsThreadNetwork: [ThreadNetworkModuleInitIntentOperation] phenotype flags updated [CONTEXT service_id=305 ]
+12-03 10:31:12.900  4561  4600 I TestRunner: finished: buildsInEveryStyleLabelModeAndSize(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)

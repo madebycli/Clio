@@ -1,0 +1,322 @@
+12-03 10:31:09.422  4561  4600 I TestRunner: started: theLabelBesideTheIconKeepsTheBarsHeight(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)
+12-03 10:31:09.430  2137  2170 I .gms.persistent: WaitForGcToComplete blocked ProfileSaver on Background for 54.432ms
+12-03 10:31:09.449  2235  4454 I NearbyFastPair: TaskSchedulerUtils cancelTask TAG_FOOTPRINTS_PERIODIC_SCHEDULE success. [CONTEXT service_id=265 ]
+12-03 10:31:09.456  2137  4386 I NearbyConnections: Runtime state initialization complete. Nearby connections setting is disabled
+12-03 10:31:09.456  2137  3814 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.com.google.android.gms.nearby.COMMITTED
+12-03 10:31:09.460   660  1838 I WifiService: getWifiEnabledState uid=10145 state=3
+12-03 10:31:09.460   660  1103 I WifiService: is5GHzBandSupported uid=10145
+12-03 10:31:09.460   660  1103 I WifiService: getWifiEnabledState uid=10145 state=3
+12-03 10:31:09.461   660  1103 I WifiService: is6GHzBandSupported uid=10145
+12-03 10:31:09.471  2235  4594 I NearbySharing: onBindSlice failed since shareTargets is empty
+12-03 10:31:09.477  2235  2235 I NearbySharing: SharingTileService created.
+12-03 10:31:09.480  2235  4594 I NearbySharing: Granted slice and uri permissions to android
+12-03 10:31:09.482  2235  4594 I NearbySharing: Granted slice and uri permissions to com.google.android.apps.nbu.files
+12-03 10:31:09.485  2137  2380 I Nearby  : Beginning attempt #1 out of 3 for RestoreDeviceName... [CONTEXT service_id=49 ]
+12-03 10:31:09.487  2137  2380 I NearbyMediums: BluetoothAdapter's name was not set by Nearby Connections, ignoring call to restore default scan mode.
+12-03 10:31:09.492  2235  4594 I NearbySharing: com.google.android.gms.nearby.sharing.receive.SamsungQrCodeActivity enable=false
+12-03 10:31:09.494  2137  2380 I NearbyMediums: BluetoothAdapter's name was not set by Nearby Connections, ignoring call to restore device name
+12-03 10:31:09.494  2137  2137 I NearbySharing: ReceiveSurfaceService started
+12-03 10:31:09.496  2137  2137 I NearbySharing: SendSurfaceService started
+12-03 10:31:09.497  2235  4594 I NearbySharing: Runtime state initialization complete. Sharing is enabled.
+12-03 10:31:09.514  2137  2375 I NearbySharing: A new client has bound to the NearbySharingService ClientBridge for calling package com.google.android.gms and PID 2235
+12-03 10:31:09.524  2137  2394 I NearbySharing: There is no account metadata, return default instance.
+12-03 10:31:09.533  2137  4216 I PTCommittedOperation: Receive new configuration for com.google.android.gms.tapandpay
+12-03 10:31:09.534  2137  3814 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:09.536  2137  4386 I TapAndPay: OffHostSessionManager not initializing - flag is off [CONTEXT service_id=79 ]
+12-03 10:31:09.559  2235  4454 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:09.560  2235  4536 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:09.562  2235  4536 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 10:31:09.562  2235  4591 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:09.562  2235  4537 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 10:31:09.563  2235  4489 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 10:31:09.564  2235  4591 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 10:31:09.565  2235  4489 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 10:31:09.565  2235  4489 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.tapandpay [CONTEXT service_id=340 ]
+12-03 10:31:09.567  2235  4489 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:09.572  2235  4537 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 10:31:09.575  2235  4593 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 10:31:09.575  2235  4593 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 10:31:09.575  2235  4593 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 10:31:09.576  2235  4594 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:09.576  2235  4489 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:09.576  2235  4489 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 10:31:09.576  2235  4489 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:09.577  2235  4592 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 10:31:09.577  2235  4592 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 10:31:09.577  2235  4494 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 10:31:09.578  2235  4494 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 10:31:09.578  2235  4494 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.places [CONTEXT service_id=340 ]
+12-03 10:31:09.578  2235  4489 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:09.578  2235  4489 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 10:31:09.579  2235  4489 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 10:31:09.579  2235  4489 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 10:31:09.579  2235  4489 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 10:31:09.580  2137  4216 I PTCommittedOperation: Receive new configuration for com.google.android.gms.places
+12-03 10:31:09.582  2137  4597 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:09.606   660   685 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10192, packageName = null, attributionTag = null, token = android.os.Binder@5e532b5, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-03 10:31:09.619  2137  3830 I TapAndPay: deviceSupportsHce has detected emulator [CONTEXT service_id=79 ]
+12-03 10:31:09.619  2137  3830 I .gms.persistent: AssetManager2(0x7329c2dc6c58) locale list changing from [] to [en-US]
+12-03 10:31:09.621   464   464 D Zygote  : Forked child process 4605
+12-03 10:31:09.624  2137  3830 I TapAndPay: NfcAdapter is null while obtaining CardEmulation instance. [CONTEXT service_id=79 ]
+12-03 10:31:09.628  2137  4231 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 157 [CONTEXT service_id=218 ]
+12-03 10:31:09.628  2137  4231 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 157 [CONTEXT service_id=218 ]
+12-03 10:31:09.632  2137  3156 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:7 result: 3 elapsed_millis: 48 uptime_millis: 48 exec_start_elapsed_seconds: 157 [CONTEXT service_id=218 ]
+12-03 10:31:09.643  4605  4605 I id.ext.services: Using CollectorTypeCMC GC.
+12-03 10:31:09.643  4605  4605 W id.ext.services: Unexpected CPU variant for x86: x86_64.
+12-03 10:31:09.643  4605  4605 W id.ext.services: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+12-03 10:31:09.644  2137  3156 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 19 uptime_millis: 19 exec_start_elapsed_seconds: 157 [CONTEXT service_id=218 ]
+12-03 10:31:09.646  4605  4605 E id.ext.services: Not starting debugger since process cannot load the jdwp agent.
+12-03 10:31:09.649  4605  4605 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-03 10:31:09.649  3530  3640 D eatg    : Starting download: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/emotion_complete_individual_013_confidence.pb
+12-03 10:31:09.649  3530  3640 V eatg    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/emotion_complete_individual_013_confidence.pb)
+12-03 10:31:09.650  3530  3673 D eatg    : Starting download: https://www.gstatic.com/messages/smarts/smart_actions_emotive_models/emotion_complete_model_replicate.tflite_1589263783992
+12-03 10:31:09.650  3530  3673 V eatg    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_emotive_models/emotion_complete_model_replicate.tflite_1589263783992)
+12-03 10:31:09.653  2062  3325 I HttpGrpcBindableService: [pfd-write] DOWNLOAD COMPLETE: Downloaded 38498810 bytes from URL [https://storage.googleapis.com/captions/aiai-en-US-v3003.zip].
+12-03 10:31:09.653  2062  3325 W System.err: val in interceptor: null
+12-03 10:31:09.657  1608  2340 I AstreaHttpConnection: DOWNLOAD COMPLETE: Downloaded unknown number of bytes from https://storage.googleapis.com/captions/aiai-en-US-v3003.zip.
+12-03 10:31:09.661  1608  1978 I SP.AiAi : Download stopped: captions_i18n_v0_en-US:asr_en-US_v3003, succeeded, size: 38498810
+12-03 10:31:09.680  3530  4121 D eatg    : Starting download: https://www.gstatic.com/messages/smarts/smart_actions_emotive_models/Sticker_android.far_1693340267672
+12-03 10:31:09.680  3530  4121 V eatg    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_emotive_models/Sticker_android.far_1693340267672)
+12-03 10:31:09.687  4605  4605 D nativeloader: Configuring clns-shared-9 for other apk /apex/com.android.extservices/priv-app/GoogleExtServices@360527520/GoogleExtServices.apk. target_sdk_version=36, uses_libraries=, library_path=/apex/com.android.extservices/priv-app/GoogleExtServices@360527520/lib/x86_64:/apex/com.android.extservices/priv-app/GoogleExtServices@360527520/GoogleExtServices.apk!/lib/x86_64:/system/lib64:/system_ext/lib64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.ext.services:/apex/com.android.extservices/priv-app/GoogleExtServices@360527520:/system/lib64:/system_ext/lib64
+12-03 10:31:09.690  4605  4605 D nativeloader: InitApexLibraries:
+12-03 10:31:09.690  4605  4605 D nativeloader:   com_android_adservices: libhpke_jni.so:libtflite_support_classifiers_native.so
+12-03 10:31:09.690  4605  4605 D nativeloader:   com_android_appsearch: libicing.so
+12-03 10:31:09.690  4605  4605 D nativeloader:   com_android_art: libartservice.so
+12-03 10:31:09.690  4605  4605 D nativeloader:   com_android_bt: libbluetooth_jni.so
+12-03 10:31:09.690  4605  4605 D nativeloader:   com_android_conscrypt: libjavacrypto.so
+12-03 10:31:09.690  4605  4605 D nativeloader:   com_android_mediaprovider: libpdfclient.so
+12-03 10:31:09.690  4605  4605 D nativeloader:   com_android_nfcservices: libnfc_nci_jni.so
+12-03 10:31:09.690  4605  4605 D nativeloader:   com_android_ondevicepersonalization: libfcp_cpp_dep_jni.so:libfcp_hpke_jni.so
+12-03 10:31:09.690  4605  4605 D nativeloader:   com_android_os_statsd: libstats_jni.so
+12-03 10:31:09.690  4605  4605 D nativeloader:   com_android_tethering: libandroid_net_connectivity_com_android_net_module_util_jni.so:libframework-connectivity-jni.so:libframework-connectivity-tiramisu-jni.so:libmainlinecronet.133.0.6876.3.so:libservice-connectivity.so:libservice-thread-jni.so:stable_cronet_libcrypto.so:stable_cronet_libssl.so
+12-03 10:31:09.690  4605  4605 D nativeloader:   com_android_uwb: libuwb_uci_jni_rust.so
+12-03 10:31:09.690  4605  4605 D nativeloader:   com_android_virt: libvirtualizationservice_jni.so:libvirtualmachine_jni.so
+12-03 10:31:09.690  4605  4605 D nativeloader:   com_android_wifi: libservice-wifi-jni.so
+12-03 10:31:09.735  3530  3640 D eatg    : Starting download: https://www.gstatic.com/messages/smarts/smart_actions_grammars/pumpkin_model_config_sticker.pb
+12-03 10:31:09.735  3530  3640 V eatg    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_grammars/pumpkin_model_config_sticker.pb)
+12-03 10:31:09.742  3530  4121 D eatg    : Starting download: https://www.gstatic.com/messages/smarts/smart_actions_grammars/model_based_providers_configs_pumpkin_sticker.pb
+12-03 10:31:09.742  3530  4121 V eatg    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_grammars/model_based_providers_configs_pumpkin_sticker.pb)
+12-03 10:31:09.745  4605  4605 I id.ext.services: AssetManager2(0x7329c2dadf78) locale list changing from [] to [en-US]
+12-03 10:31:09.747  2137  2554 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 157 [CONTEXT service_id=218 ]
+12-03 10:31:09.749  4605  4605 V GraphicsEnvironment: Currently set values for:
+12-03 10:31:09.749  4605  4605 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-03 10:31:09.750  4605  4605 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-03 10:31:09.750  4605  4605 V GraphicsEnvironment: com.google.android.ext.services is not listed in per-application setting
+12-03 10:31:09.750  4605  4605 V GraphicsEnvironment: ANGLE allowlist from config: com.dreamgames.royalmatch com.dts.freefiremax com.dxx.firenow com.gramgames.mergedragons com.ludo.king com.mojang.minecraftpe com.my.defense com.nintendo.zaka com.os.airforce com.playrix.fishdomdd.gplay io.teslatech.callbreak jp.konami.prospia net.peakgames.toonblast
+12-03 10:31:09.750  4605  4605 V GraphicsEnvironment: com.google.android.ext.services is not listed in ANGLE allowlist or settings, returning default
+12-03 10:31:09.750  4605  4605 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-03 10:31:09.766   660   935 D WifiClientModeImpl[43069:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=6 freq=2437 RxLinkSpeed=2
+12-03 10:31:09.766   660   935 D WifiDataStall: tx tput in kbps: 37000
+12-03 10:31:09.766   660   935 D WifiDataStall: rx tput in kbps: 37000
+12-03 10:31:09.766   660   935 V WifiConfigManager: Updating scan detail cache freq=2437 BSSID=02:15:b2:00:00:01 RSSI=-50 for "AndroidWifi"NONE
+12-03 10:31:09.766   660   935 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-03 10:31:09.766   660   935 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-03 10:31:09.766   660   935 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-03 10:31:09.766   660   935 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-03 10:31:09.766   660   935 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-03 10:31:09.766   660   935 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-03 10:31:09.766   660   935 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-03 10:31:09.766   660   935 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-03 10:31:09.767   660   935 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 470719280 SSID: "AndroidWifi", BSSID: 02:15:b2:00:00:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 6Mbps, Tx Link speed: 6Mbps, Max Supported Tx Link speed: 54Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 54Mbps, Frequency: 2437MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-03 10:31:09.767   660   935 D WifiScoreCard: txRate: 281 txSpeed: 6
+12-03 10:31:09.767   660   935 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 1535710253 RSSI -50 txSpeed 6
+12-03 10:31:09.768   660   935 D WifiClientModeImpl[43069:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 02:15:b2:00:00:01 rssi=-50 f=2437 sc=60 link=6 tx=280.2, 0.0, 0.0 rx=2192.0 bcn=0 [on:0 tx:0 rx:0 period:3004] from screen [on:0 period:997540040] score=60
+12-03 10:31:09.768  3530  3673 D eatg    : Starting download: https://www.gstatic.com/messages/smarts/smart_actions_emotive_models/emotion_complete_model_replicate_extended.tflite
+12-03 10:31:09.768  3530  3673 V eatg    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_emotive_models/emotion_complete_model_replicate_extended.tflite)
+12-03 10:31:09.771  3530  3640 D eatg    : Starting download: https://www.gstatic.com/messages/smarts/smart_actions_emotive_models/emotion_complete_model_replicate_winter.tflite
+12-03 10:31:09.771  3530  3640 V eatg    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_emotive_models/emotion_complete_model_replicate_winter.tflite)
+12-03 10:31:09.783  4605  4605 E ashmem  : Pinning is deprecated since Android Q. Please use trim or other methods.
+12-03 10:31:09.791  2235  2949 I ChimeraPrvdrProxy: Shutting down chimera ContentProvider com.google.android.gms.reminders.provider.RemindersChimeraProvider
+12-03 10:31:09.839  2137  3156 I TapAndPay: Sending QUICK_ACCESS_WALLET_STATE_CHANGED broadcast to wallet app. [CONTEXT service_id=79 ]
+12-03 10:31:09.843  2137  4231 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 182 uptime_millis: 182 exec_start_elapsed_seconds: 157 [CONTEXT service_id=218 ]
+12-03 10:31:09.849  2062  2283 W System.err: Seeding context with ref: 59635560
+12-03 10:31:09.849  2062  2283 I HttpGrpcBindableService: Downloading requested for URL 'https://storage.googleapis.com/captions/captions_i18n_v0_20240825_manifest.json'
+12-03 10:31:09.861   461   493 I netd    : tetherGetStats() -> {[]} <0.32ms>
+12-03 10:31:09.863  2062  2283 I HttpGrpcBindableService: Responding with header information for URL 'https://storage.googleapis.com/captions/captions_i18n_v0_20240825_manifest.json'
+12-03 10:31:09.867  1608  2333 I AstreaHttpConnection: Started download from url='https://storage.googleapis.com/captions/captions_i18n_v0_20240825_manifest.json'
+12-03 10:31:09.869  2062  3325 I HttpGrpcBindableService: [pfd-write] DOWNLOAD COMPLETE: Downloaded 19929 bytes from URL [https://storage.googleapis.com/captions/captions_i18n_v0_20240825_manifest.json].
+12-03 10:31:09.869  2062  3325 W System.err: val in interceptor: null
+12-03 10:31:09.871  1608  2333 I AstreaHttpConnection: DOWNLOAD COMPLETE: Downloaded unknown number of bytes from https://storage.googleapis.com/captions/captions_i18n_v0_20240825_manifest.json.
+12-03 10:31:09.878  1608  1978 I SP.AiAi : Scheduling: download stopped, 0 started, 0 paused, 0 scheduled, 6 pending: manifests:kg_collections_table-21051103 {W:C:I:l, bg}, manifests:text-classifier-annotator-272525175 {W:C:I:l, bg}, manifests:text-classifier-actions-1140547708 {W:C:I:l, bg}, manifests:text-classifier-langid-1941001461 {W:C:I:l, bg}, manifests:spelling_correction-22110320 {W:C:I:l, bg}, manifests:captions_i18n_v0_background-20240825 @ {W:b:u:l, bg}
+12-03 10:31:09.932  2137  4379 I ProximityAuth: [FeatureLoader] auth_easyunlock module load status: 2
+12-03 10:31:09.945  2137  2137 I ProximityAuth: [PhoneHubService] Handling intent for PhoneHubChimeraService.
+12-03 10:31:09.952  2137  2178 I fkev    : Shared storage file not found for com.google.android.gms.permissions
+12-03 10:31:09.953  3530  4121 D eatg    : Starting download: https://www.gstatic.com/messages/smarts/smart_actions_ml_models//emotions_tflite_model_1579310142.tflite
+12-03 10:31:09.953  3530  4121 V eatg    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_ml_models//emotions_tflite_model_1579310142.tflite)
+12-03 10:31:09.960  2137  4231 I ProximityAuth: [PhoneHubService] No enabled account, stopping service
+12-03 10:31:09.967  2137  2137 I NearbyFastPair: DynamicSupportModule: doReceive update intent [CONTEXT service_id=265 ]
+12-03 10:31:09.969  2137  2137 I ProximityAuth: [PhoneHubService] Destroying PhoneHubChimeraService.
+12-03 10:31:09.969  2137  2137 W ProximityAuth: [PhoneHubNotificationProcessor] shutdown(): context is null.
+12-03 10:31:09.969  2137  2137 I ProximityAuth: [PhoneHubService] All devices have disconnected. Performing cleanup...
+12-03 10:31:09.970  2137  2137 W ChimeraUtils: Module com.google.android.gms.auth_proximity missing resource null(0)
+12-03 10:31:09.972  2235  3126 D nativeloader: Load /product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64/libleveldbjni.so using class loader ns product-clns-9 (caller=/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk): ok
+12-03 10:31:09.980  2137  2394 I NearbyFastPair: DynamicSupportModule: onSupportStateUpdate start [CONTEXT service_id=265 ]
+12-03 10:31:09.992  2137  2178 I fkev    : Unable to retrieve flag snapshot for com.google.android.gms.permissions, using defaults.
+12-03 10:31:10.001  2137  4379 W ProximityAuth: [GetSyncedDevices] Attestation: No devices out of 0 passed verification.
+12-03 10:31:10.006  3530  3673 D eatg    : Starting download: https://www.gstatic.com/messages/smarts/smart_actions_emotive_models/halloween_templates.pb
+12-03 10:31:10.006  3530  3673 V eatg    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_emotive_models/halloween_templates.pb)
+12-03 10:31:10.029  3530  3640 D eatg    : Starting download: https://www.gstatic.com/messages/smarts/smart_actions_grammars/Halloween_android.far
+12-03 10:31:10.029  3530  3640 V eatg    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_grammars/Halloween_android.far)
+12-03 10:31:10.034  3530  4121 D eatg    : Starting download: https://www.gstatic.com/messages/smarts/smart_actions_grammars/pumpkin_model_config_sticker_halloween.pb
+12-03 10:31:10.034  3530  4121 V eatg    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_grammars/pumpkin_model_config_sticker_halloween.pb)
+12-03 10:31:10.042  2137  2394 I NearbyFastPair: DynamicSupportModule: onSupportStateUpdate end [CONTEXT service_id=265 ]
+12-03 10:31:10.068  3530  3673 D eatg    : Starting download: https://www.gstatic.com/messages/smarts/smart_actions_grammars/model_based_providers_configs_pumpkin_sticker_halloween.pb
+12-03 10:31:10.068  3530  3673 V eatg    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_grammars/model_based_providers_configs_pumpkin_sticker_halloween.pb)
+12-03 10:31:10.074  2235  4537 I SystemUpdate: [Installation,ReceiverIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.com.google.android.gms.update.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-03 10:31:10.078  2235  4594 I SystemUpdate: [Execution,InstallationEventIntentOperation] Handling event of type 2.
+12-03 10:31:10.079  3530  4121 D eatg    : Starting download: https://www.gstatic.com/messages/smarts/smart_actions_grammars/Thanksgiving_android.far
+12-03 10:31:10.079  3530  4121 V eatg    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_grammars/Thanksgiving_android.far)
+12-03 10:31:10.084  2235  4594 I SystemUpdate: [Execution,InstallationIntentOperation] Received intent: Intent { act=com.google.android.gms.update.INSTALL_UPDATE cat=[targeted_intent_op_prefix:.update.execution.InstallationIntentOperation] xflg=0x4 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-03 10:31:10.084  2235  4594 I SystemUpdate: [Execution,ExecutionManager] Start action execution: finished-execution
+12-03 10:31:10.084  2235  4594 I SystemUpdate: [Execution,ExecutionManager] Action finished-execution executed for 0.00 seconds.
+12-03 10:31:10.094  2235  4594 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:10.098  2235  4489 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 10:31:10.098  2235  4489 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:10.098  2235  4489 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 10:31:10.098  2235  4494 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 10:31:10.099  2235  4472 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 10:31:10.099  2235  4472 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 10:31:10.099  2235  4472 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.auth_authzen [CONTEXT service_id=340 ]
+12-03 10:31:10.099  2235  4490 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:10.100  2235  4490 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 10:31:10.100  2235  4490 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 10:31:10.101  2235  4490 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 10:31:10.101  3530  3640 D eatg    : Starting download: https://www.gstatic.com/messages/smarts/smart_actions_grammars/pumpkin_model_config_sticker_thanksgiving.pb
+12-03 10:31:10.101  3530  3640 V eatg    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_grammars/pumpkin_model_config_sticker_thanksgiving.pb)
+12-03 10:31:10.101  2235  4474 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 10:31:10.102  2235  4537 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:10.107  2137  4534 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:10.108  2137  4486 I PTCommittedOperation: Receive new configuration for com.google.android.gms.auth_authzen
+12-03 10:31:10.108  3530  3673 D eatg    : Starting download: https://www.gstatic.com/messages/smarts/smart_actions_grammars/model_based_providers_config_pumpkin_sticker_thanksgiving.pb
+12-03 10:31:10.108  3530  3673 V eatg    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_grammars/model_based_providers_config_pumpkin_sticker_thanksgiving.pb)
+12-03 10:31:10.125  3530  4121 D eatg    : Starting download: https://www.gstatic.com/messages/smarts/smart_actions_emotive_models/thanksgiving_templates.pb
+12-03 10:31:10.125  3530  4121 V eatg    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_emotive_models/thanksgiving_templates.pb)
+12-03 10:31:10.132  3530  3640 D eatg    : Starting download: https://www.gstatic.com/messages/smarts/smart_actions_grammars/Hanukkah_android.far
+12-03 10:31:10.132  3530  3640 V eatg    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_grammars/Hanukkah_android.far)
+12-03 10:31:10.142  3530  3673 D eatg    : Starting download: https://www.gstatic.com/messages/smarts/smart_actions_emotive_models/hanukkah_templates.pb
+12-03 10:31:10.142  3530  3673 V eatg    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_emotive_models/hanukkah_templates.pb)
+12-03 10:31:10.157  3530  4121 D eatg    : Starting download: https://www.gstatic.com/messages/smarts/smart_actions_grammars/pumpkin_model_config_sticker_hanukkah.pb
+12-03 10:31:10.157  3530  4121 V eatg    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_grammars/pumpkin_model_config_sticker_hanukkah.pb)
+12-03 10:31:10.181  3530  3640 D eatg    : Starting download: https://www.gstatic.com/messages/smarts/smart_actions_grammars/model_based_providers_config_pumpkin_sticker_hanukkah.pb
+12-03 10:31:10.181  3530  3640 V eatg    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_grammars/model_based_providers_config_pumpkin_sticker_hanukkah.pb)
+12-03 10:31:10.182  1194  1443 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+12-03 10:31:10.199  3530  3673 D eatg    : Starting download: https://www.gstatic.com/messages/smarts/smart_actions_grammars/Winter_android.far
+12-03 10:31:10.199  3530  3673 V eatg    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_grammars/Winter_android.far)
+12-03 10:31:10.217  3530  4121 D eatg    : Starting download: https://www.gstatic.com/messages/smarts/smart_actions_emotive_models/winter_templates.pb
+12-03 10:31:10.217  3530  4121 V eatg    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_emotive_models/winter_templates.pb)
+12-03 10:31:10.235  3530  3640 D eatg    : Starting download: https://www.gstatic.com/messages/smarts/smart_actions_grammars/pumpkin_model_config_sticker_winter.pb
+12-03 10:31:10.235  3530  3640 V eatg    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_grammars/pumpkin_model_config_sticker_winter.pb)
+12-03 10:31:10.242  3530  3673 D eatg    : Starting download: https://www.gstatic.com/messages/smarts/smart_actions_grammars/model_based_providers_config_pumpkin_sticker_winter.pb
+12-03 10:31:10.243  3530  3673 V eatg    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_grammars/model_based_providers_config_pumpkin_sticker_winter.pb)
+12-03 10:31:10.264  3530  4121 D eatg    : Starting download: https://www.gstatic.com/messages/smarts/smart_actions_grammars/Valentines_android.far
+12-03 10:31:10.264  3530  4121 V eatg    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_grammars/Valentines_android.far)
+12-03 10:31:10.273  3530  3640 D eatg    : Starting download: https://www.gstatic.com/messages/smarts/smart_actions_emotive_models/valentines_templates_1.pb
+12-03 10:31:10.273  3530  3640 V eatg    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_emotive_models/valentines_templates_1.pb)
+12-03 10:31:10.287  3530  3673 D eatg    : Starting download: https://www.gstatic.com/messages/smarts/smart_actions_grammars/pumpkin_model_config_sticker_valentines.pb
+12-03 10:31:10.287  3530  3673 V eatg    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_grammars/pumpkin_model_config_sticker_valentines.pb)
+12-03 10:31:10.304  3530  4121 D eatg    : Starting download: https://www.gstatic.com/messages/smarts/smart_actions_grammars/model_based_providers_config_valentines.pb
+12-03 10:31:10.304  3530  4121 V eatg    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_grammars/model_based_providers_config_valentines.pb)
+12-03 10:31:10.321  3530  3640 D eatg    : Starting download: https://www.gstatic.com/messages/smarts/smart_actions_emotive_models/Back_To_School_android.far_1692662523829
+12-03 10:31:10.321  3530  3640 V eatg    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_emotive_models/Back_To_School_android.far_1692662523829)
+12-03 10:31:10.324  2235  4537 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:10.324  2235  4537 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:10.324  2235  4537 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 10:31:10.324  2235  4537 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:10.325  2235  4454 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 10:31:10.325  2235  4454 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 10:31:10.326  2235  4473 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 10:31:10.326  2137  4598 I PTCommittedOperation: Receive new configuration for com.google.android.gms.tron.metrics
+12-03 10:31:10.326  2235  4475 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:10.327  2235  4536 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 10:31:10.327  2235  4536 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 10:31:10.327  2235  4536 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 10:31:10.327  2235  4536 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 10:31:10.328  2235  4497 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 10:31:10.328  2235  4497 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.tron.metrics [CONTEXT service_id=340 ]
+12-03 10:31:10.328  2137  4596 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:10.331  3530  3673 D eatg    : Starting download: https://www.gstatic.com/messages/smarts/smart_actions_emotive_models/back_to_school_templates.pb_1692146826909
+12-03 10:31:10.331  3530  3673 V eatg    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_emotive_models/back_to_school_templates.pb_1692146826909)
+12-03 10:31:10.349  3530  4121 D eatg    : Starting download: https://www.gstatic.com/messages/smarts/smart_actions_emotive_models/pumpkin_model_config_sticker_back_to_school.pb_1691774075224
+12-03 10:31:10.349  3530  4121 V eatg    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_emotive_models/pumpkin_model_config_sticker_back_to_school.pb_1691774075224)
+12-03 10:31:10.351  2235  4536 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:10.351  2235  4536 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:10.351  2235  4592 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 10:31:10.351  2235  4454 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:10.352  2235  4454 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 10:31:10.353  2235  4591 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 10:31:10.353  2235  4494 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 10:31:10.353  2235  4494 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.wearable [CONTEXT service_id=340 ]
+12-03 10:31:10.353  2235  4184 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:10.354  2235  4184 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 10:31:10.354  2235  4184 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 10:31:10.354  2235  4184 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 10:31:10.354  2235  4184 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 10:31:10.355  2235  4595 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 10:31:10.358  2137  4598 I PTCommittedOperation: Receive new configuration for com.google.android.gms.wearable
+12-03 10:31:10.358  2137  2635 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:10.366  3530  3640 D eatg    : Starting download: https://www.gstatic.com/messages/smarts/smart_actions_emotive_models/model_based_provider_configs_pumpkin_sticker_back_to_school.pb_1691530161128
+12-03 10:31:10.366  3530  3640 V eatg    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_emotive_models/model_based_provider_configs_pumpkin_sticker_back_to_school.pb_1691530161128)
+12-03 10:31:10.373  2235  4536 I PhoneskyRecoveryLogs: Experiments updated. Start recovery checks. [CONTEXT service_id=242 ]
+12-03 10:31:10.374  2235  4536 W ChimeraUtils: Module com.google.android.gms.phonesky_recovery missing resource null(0)
+12-03 10:31:10.383  3530  3673 D eatg    : Starting download: https://www.gstatic.com/messages/voice/backgrounds/love_09272023.svg
+12-03 10:31:10.383  3530  3673 V eatg    : Is http uri, downloading (uri: https://www.gstatic.com/messages/voice/backgrounds/love_09272023.svg)
+12-03 10:31:10.398  3530  4121 D eatg    : Starting download: https://www.gstatic.com/messages/voice/backgrounds/celebrate_09272023.svg
+12-03 10:31:10.398  3530  4121 V eatg    : Is http uri, downloading (uri: https://www.gstatic.com/messages/voice/backgrounds/celebrate_09272023.svg)
+12-03 10:31:10.406  3530  3640 D eatg    : Starting download: https://www.gstatic.com/messages/voice/backgrounds/annoyed_09272023.svg
+12-03 10:31:10.406  3530  3640 V eatg    : Is http uri, downloading (uri: https://www.gstatic.com/messages/voice/backgrounds/annoyed_09272023.svg)
+12-03 10:31:10.412  3530  3673 D eatg    : Starting download: https://www.gstatic.com/messages/voice/backgrounds/happy_09272023.svg
+12-03 10:31:10.412  3530  3673 V eatg    : Is http uri, downloading (uri: https://www.gstatic.com/messages/voice/backgrounds/happy_09272023.svg)
+12-03 10:31:10.419  3530  4121 D eatg    : Starting download: https://www.gstatic.com/messages/voice/backgrounds/angry_10112023.svg
+12-03 10:31:10.419  3530  4121 V eatg    : Is http uri, downloading (uri: https://www.gstatic.com/messages/voice/backgrounds/angry_10112023.svg)
+12-03 10:31:10.425  3530  3640 D eatg    : Starting download: https://www.gstatic.com/messages/smarts/birthday_grammars/SaveBirthday_android.far_1651275803119
+12-03 10:31:10.425  3530  3640 V eatg    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/birthday_grammars/SaveBirthday_android.far_1651275803119)
+12-03 10:31:10.432  3530  3673 D eatg    : Starting download: https://www.gstatic.com/messages/smarts/birthday_grammars/save_birthday_template.pb_1651275803119
+12-03 10:31:10.432  3530  3673 V eatg    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/birthday_grammars/save_birthday_template.pb_1651275803119)
+12-03 10:31:10.450  3530  4121 D eatg    : Starting download: https://www.gstatic.com/messages/smarts/birthday_grammars/pumpkin_model_config_save_birthday.pb_1644528477274
+12-03 10:31:10.450  3530  4121 V eatg    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/birthday_grammars/pumpkin_model_config_save_birthday.pb_1644528477274)
+12-03 10:31:10.467  3530  3640 D eatg    : Starting download: https://www.gstatic.com/messages/smarts/birthday_grammars/save_birthday_model_config.pb_1644528477274
+12-03 10:31:10.468  3530  3640 V eatg    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/birthday_grammars/save_birthday_model_config.pb_1644528477274)
+12-03 10:31:10.475  2235  3126 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 10:31:10.478  2235  3126 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 10:31:10.479  3530  3673 D eatg    : Starting download: https://www.gstatic.com/messages/smarts/nudge/nudge_question_classifier_v2.tflite_1639164115205
+12-03 10:31:10.479  3530  3673 V eatg    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/nudge/nudge_question_classifier_v2.tflite_1639164115205)
+12-03 10:31:10.482  2235  3126 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 10:31:10.482  2235  3126 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 10:31:10.482  2235  3126 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 10:31:10.482  2235  3126 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 10:31:10.482  2235  3126 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 10:31:10.482  2235  3126 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 10:31:10.482  2235  3126 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 10:31:10.482  2235  3126 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 10:31:10.482  2235  3126 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 10:31:10.493  3530  4121 D eatg    : Starting download: https://www.gstatic.com/messages/smarts/nudge/templater_configs_lingua_nudge.pb_1629476577421
+12-03 10:31:10.493  3530  4121 V eatg    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/nudge/templater_configs_lingua_nudge.pb_1629476577421)
+12-03 10:31:10.495  2235  3126 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 10:31:10.495  2235  3126 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 10:31:10.495  2235  3126 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 10:31:10.495  2235  3126 E feyh    : FileGroupManager: Trying to add expired group enpromo-state-config.
+12-03 10:31:10.495  2235  3126 W feyh    : MDDManager class fegg
+12-03 10:31:10.495  2235  3126 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 10:31:10.495  2235  3126 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 10:31:10.515  2137  2635 I AppDoctorConfigChanged: Refreshing configuration on flag commit.
+12-03 10:31:10.543  2235  4592 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:10.553  2137  4596 I PTCommittedOperation: Receive new configuration for com.google.android.gms.firebase.auth
+12-03 10:31:10.555  2137  2526 I AppDoctorManager: Updating appdoctor Uri Permissions. [CONTEXT service_id=256 ]
+12-03 10:31:10.555  2137  4216 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:10.556  2137  3156 E ctxmgr  : [WorkManager] Ongoing task not found: HandleSystemStateOnReceive [CONTEXT service_id=47 ]
+12-03 10:31:10.559  2235  4592 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:10.560  2235  4619 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 10:31:10.562  2235  4595 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:10.563  2235  4454 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 10:31:10.567  2235  4619 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 10:31:10.567  2235  4537 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 10:31:10.567  2235  4454 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 10:31:10.567  2235  4454 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.firebase.auth [CONTEXT service_id=340 ]
+12-03 10:31:10.568  2235  4595 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 10:31:10.568  2235  4595 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 10:31:10.568  2235  4595 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 10:31:10.568  2235  4595 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 10:31:10.568  2235  4595 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 10:31:10.687  3530  3640 D eatg    : Starting download: https://www.gstatic.com/messages/smarts/nudge/nudge_model_based_provider_config_09_threshold.pb_1646328111753
+12-03 10:31:10.688  3530  3640 V eatg    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/nudge/nudge_model_based_provider_config_09_threshold.pb_1646328111753)
+12-03 10:31:10.708  4561  4600 I TestRunner: finished: theLabelBesideTheIconKeepsTheBarsHeight(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)

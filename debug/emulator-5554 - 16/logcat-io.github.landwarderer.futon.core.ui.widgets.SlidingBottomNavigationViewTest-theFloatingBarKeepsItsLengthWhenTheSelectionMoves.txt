@@ -1,0 +1,8 @@
+12-03 10:31:10.709  4561  4600 I TestRunner: started: theFloatingBarKeepsItsLengthWhenTheSelectionMoves(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)
+12-03 10:31:10.722  3530  4121 D eatg    : Starting download: https://www.gstatic.com/messages/smarts/nudge/nudge_model_based_provider_config_12_threshold.pb_1646327751669
+12-03 10:31:10.722  3530  4121 V eatg    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/nudge/nudge_model_based_provider_config_12_threshold.pb_1646327751669)
+12-03 10:31:10.745  3530  3640 D eatg    : Starting download: https://www.gstatic.com/messages/smarts/nudge/nudge_model_based_provider_config_15_threshold.pb_1646327339502
+12-03 10:31:10.746  3530  3640 V eatg    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/nudge/nudge_model_based_provider_config_15_threshold.pb_1646327339502)
+12-03 10:31:10.769  3530  4121 D eatg    : Starting download: https://www.gstatic.com/messages/smarts/smart_actions_sensitive_classifier_models/en_sensitive_model_pqrnn_hobbes.tflite_1702409662028
+12-03 10:31:10.770  3530  4121 V eatg    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_sensitive_classifier_models/en_sensitive_model_pqrnn_hobbes.tflite_1702409662028)
+12-03 10:31:10.796  4561  4600 I TestRunner: finished: theFloatingBarKeepsItsLengthWhenTheSelectionMoves(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)
