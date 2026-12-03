@@ -75,8 +75,14 @@ class MainScreenDockCoverTest {
 		}
 		runBlocking {
 			database.clearAllTables()
-			// The history stores a manga with its chapters.
-			val manga = SampleData.mangaDetails
+			// The history stores a manga with its chapters. Its cover is a local file: the sample's own cover lives on a
+			// host that no longer answers, and the test is about the dock, not the network.
+			val file = java.io.File(context.filesDir, "dock-cover-test.png")
+			android.graphics.Bitmap.createBitmap(130, 180, android.graphics.Bitmap.Config.ARGB_8888).run {
+				eraseColor(android.graphics.Color.rgb(200, 60, 60))
+				file.outputStream().use { compress(android.graphics.Bitmap.CompressFormat.PNG, 100, it) }
+			}
+			val manga = SampleData.mangaDetails.copy(coverUrl = "file://${file.absolutePath}")
 			history.addOrUpdate(manga, checkNotNull(manga.chapters).first().id, 0, 0, 0.4f, force = true)
 		}
 	}
