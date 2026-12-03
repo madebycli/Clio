@@ -1,0 +1,107 @@
+[07:29:04] device: sdk_gphone64_x86_64 API 34
+Performing Streamed Install
+Success
+seeded
+[07:30:03] app version 11.0
+[07:30:14] dock FLOATING_NONE_full-false_cover-false__history
+[07:30:21] dock FLOATING_NONE_full-false_cover-false__favorites
+[07:30:35] dock FLOATING_NONE_full-false_cover-true__history
+[07:30:40] dock FLOATING_NONE_full-false_cover-true__favorites
+[07:30:51] dock FLOATING_NONE_full-true_cover-false__history
+[07:30:56] dock FLOATING_NONE_full-true_cover-false__favorites
+[07:31:09] dock FLOATING_NONE_full-true_cover-true__history
+[07:31:14] dock FLOATING_NONE_full-true_cover-true__favorites
+[07:31:25] dock FLOATING_ALL_full-false_cover-false__history
+[07:31:30] dock FLOATING_ALL_full-false_cover-false__favorites
+[07:31:43] dock FLOATING_ALL_full-false_cover-true__history
+[07:31:48] dock FLOATING_ALL_full-false_cover-true__favorites
+[07:31:57] dock FLOATING_ALL_full-true_cover-false__history
+[07:32:02] dock FLOATING_ALL_full-true_cover-false__favorites
+[07:32:12] dock FLOATING_ALL_full-true_cover-true__history
+[07:32:17] dock FLOATING_ALL_full-true_cover-true__favorites
+[07:32:26] dock FLOATING_SELECTED_full-false_cover-false__history
+[07:32:31] dock FLOATING_SELECTED_full-false_cover-false__favorites
+[07:32:40] dock FLOATING_SELECTED_full-false_cover-true__history
+[07:32:45] dock FLOATING_SELECTED_full-false_cover-true__favorites
+[07:32:54] dock FLOATING_SELECTED_full-true_cover-false__history
+[07:32:59] dock FLOATING_SELECTED_full-true_cover-false__favorites
+[07:33:09] dock FLOATING_SELECTED_full-true_cover-true__history
+[07:33:14] dock FLOATING_SELECTED_full-true_cover-true__favorites
+[07:33:23] dock FLOATING_SELECTED_BESIDE_full-false_cover-false__history
+[07:33:28] dock FLOATING_SELECTED_BESIDE_full-false_cover-false__favorites
+[07:33:37] dock FLOATING_SELECTED_BESIDE_full-false_cover-true__history
+[07:33:42] dock FLOATING_SELECTED_BESIDE_full-false_cover-true__favorites
+[07:33:51] dock FLOATING_SELECTED_BESIDE_full-true_cover-false__history
+[07:33:56] dock FLOATING_SELECTED_BESIDE_full-true_cover-false__favorites
+[07:34:05] dock FLOATING_SELECTED_BESIDE_full-true_cover-true__history
+[07:34:10] dock FLOATING_SELECTED_BESIDE_full-true_cover-true__favorites
+[07:34:19] dock TUFTED_NONE_compact-false__history
+[07:34:24] dock TUFTED_NONE_compact-false__favorites
+[07:34:33] dock TUFTED_NONE_compact-true__history
+[07:34:38] dock TUFTED_NONE_compact-true__favorites
+[07:34:48] dock TUFTED_ALL_compact-false__history
+[07:34:52] dock TUFTED_ALL_compact-false__favorites
+[07:35:01] dock TUFTED_ALL_compact-true__history
+[07:35:07] dock TUFTED_ALL_compact-true__favorites
+[07:35:17] dock TUFTED_SELECTED_compact-false__history
+[07:35:22] dock TUFTED_SELECTED_compact-false__favorites
+[07:35:31] dock TUFTED_SELECTED_compact-true__history
+[07:35:37] dock TUFTED_SELECTED_compact-true__favorites
+[07:35:46] dock MERGED_NONE_compact-false__history
+[07:35:51] dock MERGED_NONE_compact-false__favorites
+[07:36:00] dock MERGED_NONE_compact-true__history
+[07:36:05] dock MERGED_NONE_compact-true__favorites
+[07:36:14] dock MERGED_ALL_compact-false__history
+[07:36:19] dock MERGED_ALL_compact-false__favorites
+[07:36:28] dock MERGED_ALL_compact-true__history
+[07:36:33] dock MERGED_ALL_compact-true__favorites
+[07:36:42] dock MERGED_SELECTED_compact-false__history
+[07:36:48] dock MERGED_SELECTED_compact-false__favorites
+[07:36:57] dock MERGED_SELECTED_compact-true__history
+[07:37:02] dock MERGED_SELECTED_compact-true__favorites
+[07:37:12] dock CLASSIC_NONE_compact-false__history
+[07:37:27] dock CLASSIC_NONE_compact-false__favorites
+[07:37:38] dock CLASSIC_ALL_compact-false__history
+[07:37:53] dock CLASSIC_ALL_compact-false__favorites
+[07:38:03] dock CLASSIC_SELECTED_compact-false__history
+[07:38:18] dock CLASSIC_SELECTED_compact-false__favorites
+[07:38:27] dock TUFTED_clio-options-set__history
+[07:38:33] dock TUFTED_clio-options-set__favorites
+[07:38:42] dock MERGED_clio-options-set__history
+[07:38:46] dock MERGED_clio-options-set__favorites
+[07:38:57] dock CLASSIC_clio-options-set__history
+[07:39:11] dock CLASSIC_clio-options-set__favorites
+[07:39:21] dock FLOATING_SELECTED_BESIDE_left_full__history
+[07:39:26] dock FLOATING_SELECTED_BESIDE_left_full__favorites
+[07:39:36] dock FLOATING_SELECTED_BESIDE_h72_r12_gap24_side4_op70__history
+[07:39:41] dock FLOATING_SELECTED_BESIDE_h72_r12_gap24_side4_op70__favorites
+[07:39:50] dock FLOATING_SELECTED_capsule-off__history
+[07:39:55] dock FLOATING_SELECTED_capsule-off__favorites
+[07:40:04] dock FLOATING_SELECTED_BESIDE_capsule-off__history
+[07:40:09] dock FLOATING_SELECTED_BESIDE_capsule-off__favorites
+[07:40:18] dock FLOATING_SELECTED_accent__history
+[07:40:24] dock FLOATING_SELECTED_accent__favorites
+[07:40:33] dock FLOATING_SELECTED_BESIDE_cover-true_rtl__history
+[07:40:38] dock FLOATING_SELECTED_BESIDE_cover-true_rtl__favorites
+[07:40:47] dock FLOATING_SELECTED_full_cover-true_rtl__history
+[07:40:52] dock FLOATING_SELECTED_full_cover-true_rtl__favorites
+[07:41:02] dock TUFTED_SELECTED_rtl__history
+[07:41:07] dock TUFTED_SELECTED_rtl__favorites
+[07:41:16] dock MERGED_SELECTED_rtl__history
+[07:41:21] dock MERGED_SELECTED_rtl__favorites
+[07:41:33] dock FLOATING_SELECTED_BESIDE_cover-true_light__history
+[07:41:38] dock FLOATING_SELECTED_BESIDE_cover-true_light__favorites
+[07:41:48] dock TUFTED_SELECTED_light__history
+[07:41:53] dock TUFTED_SELECTED_light__favorites
+[07:42:06] dock anim_FLOATING_SELECTED_BESIDE_to-explore_f1
+[07:42:07] dock anim_FLOATING_SELECTED_BESIDE_to-explore_f2
+[07:42:08] dock anim_FLOATING_SELECTED_BESIDE_to-explore_f3
+[07:42:09] dock anim_FLOATING_SELECTED_BESIDE_to-explore_f4
+[07:42:11] dock anim_FLOATING_SELECTED_BESIDE_to-explore_f5
+[07:42:13] dock anim_FLOATING_SELECTED_BESIDE_to-explore_f6
+[07:43:03] view history RECENT
+[07:43:15] view history CALENDAR
+[07:43:27] view history SHELF
+[07:43:39] view history WHEEL
+[07:43:50] view history LIST
+[07:47:37] sliders: [42,2248][1020,2338] [42,2420][1020,2510] 
