@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <boolean name="description_collapse" value="true" />
+    <string name="home_background_font">BOLD</string>
+    <boolean name="main_fab" value="true" />
+    <string name="screenshots_policy">allow</string>
+    <string name="details_tab">-1</string>
+    <boolean name="tracker_progress_refresh" value="true" />
+    <string name="list_mode_2">GRID</string>
+    <boolean name="dock_full_width" value="false" />
+    <boolean name="tracker_unstuck_migration" value="true" />
+    <boolean name="pref_seen_appearance" value="true" />
+    <boolean name="quick_filter" value="true" />
+    <boolean name="main_fab_round" value="true" />
+    <boolean name="details_pill_dock" value="false" />
+    <set name="search_suggest_types">
+        <string>SOURCES</string>
+        <string>GENRES</string>
+        <string>QUERIES_RECENT</string>
+        <string>AUTHORS</string>
+        <string>QUERIES_SUGGEST</string>
+        <string>RECENT_SOURCES</string>
+        <string>MANGA</string>
+    </set>
+    <string name="app_mode">MANGA</string>
+    <boolean name="nav_press_effect" value="true" />
+    <string name="theme">-1</string>
+    <int name="onboarding_version" value="1" />
+    <boolean name="pref_seen_nav_bar" value="true" />
+    <boolean name="mode_switcher_spotlight_shown" value="true" />
+    <boolean name="nav_pinned" value="false" />
+    <boolean name="pages_tab" value="true" />
+    <set name="manga_list_badges">
+        <string>1</string>
+        <string>4</string>
+    </set>
+    <string name="progress_indicators">PERCENT_READ</string>
+    <int name="nav_height_floating" value="88" />
+    <boolean name="top_bar_floating" value="false" />
+    <boolean name="shortcuts_no_nsfw" value="true" />
+    <boolean name="amoled_theme" value="false" />
+    <boolean name="dynamic_shortcuts" value="true" />
+    <boolean name="exit_confirm" value="false" />
+    <boolean name="dock_beside_right" value="true" />
+    <boolean name="nav_capsule" value="true" />
+    <string name="nav_label_mode">SELECTED</string>
+    <boolean name="disable_mode_switcher" value="false" />
+    <string name="app_locale"></string>
+    <int name="sources_version" value="1" />
+    <string name="history_view_mode">LIST</string>
+    <string name="dock_style">FLOATING</string>
+    <boolean name="nav_accent" value="false" />
+    <boolean name="merge_repeated_chapters" value="true" />
+    <boolean name="minimal_theme" value="false" />
+    <long name="extension_update_last_check" value="1796339083103" />
+    <string name="extension_update_pending"></string>
+    <boolean name="mode_reset_migration_done" value="true" />
+</map>
