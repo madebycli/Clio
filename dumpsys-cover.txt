@@ -1,0 +1,949 @@
+TASK null id=7 userId=0 displayId=0(type=INTERNAL)
+  ACTIVITY com.google.android.apps.nexuslauncher/.NexusLauncherActivity cd612d pid=1121 userId=0 uid=10169 displayId=0(type=INTERNAL)
+    Local Activity 2217c62 State:
+      mResumed=false mStopped=true mFinished=false
+      mIsInMultiWindowMode=false mIsInPictureInPictureMode=false
+      mChangingConfigurations=false
+      mCurrentConfig={1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port night finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 128 - 1080, 2337) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=home mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.14 fontWeightAdjustment=0}
+      mLoadersStarted=true
+      FragmentManager misc state:
+        mHost=android.app.Activity$HostCallbacks@f625622
+        mContainer=android.app.Activity$HostCallbacks@f625622
+        mCurState=3 mStateSaved=true mDestroyed=false
+    ViewRoot:
+      mAdded=true
+      mRemoved=false
+      mStopped=true
+      mPausedForTransition=false
+      mConsumeBatchedInputScheduled=false
+      mConsumeBatchedInputImmediatelyScheduled=false
+      mPendingInputEventCount=0
+      mProcessInputEventsScheduled=false
+      mTraversalScheduled=false
+      mReportNextDraw=false
+      mLastPerformTraversalsFailedReason=view_not_visible
+      mLastReportedMergedConfiguration={mGlobalConfig={1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port night finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 128 - 1080, 2337) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.541 fontWeightAdjustment=0} mOverrideConfig={1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port night finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 128 - 1080, 2337) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=home mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.16 fontWeightAdjustment=0}}
+      mLastConfigurationFromResources={1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port night finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 128 - 1080, 2337) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=home mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.8 fontWeightAdjustment=0}
+      mIsAmbientMode=false
+      mUnbufferedInputSource=0
+      mAttachInfo=       AttachInfo:
+        mHasWindowFocus=false
+        mWindowVisibility=8
+        mInTouchMode=true
+        mUnbufferedDispatchRequested=false
+      android.view.ViewRootImpl$NativePreImeInputStage: mQueueLength=0
+      android.view.ViewRootImpl$ImeInputStage: mQueueLength=0
+      android.view.ViewRootImpl$NativePostImeInputStage: mQueueLength=0
+      android.view.ViewRootImpl$WindowInputEventReceiver
+       mInputChannel: 6387be2 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity (client)
+       mSeqMap: {}
+       mReceiverPtr:
+        mInputConsumer:
+          mResampleTouch = true
+          mChannel = 6387be2 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity (client)
+          mMsgDeferred: false
+          Batches:
+              <empty>
+          mSeqChains:
+              <empty>
+          mConsumeTimes:
+              <empty>
+          
+        mBatchedInputEventPending: false
+        mOutboundQueue:
+          <empty>
+        
+    Choreographer:
+      mFrameScheduled=false
+      mLastFrameTime=834964 (5472 ms ago)
+    InsetsController:
+      InsetsState
+        mDisplayFrame=Rect(0, 0 - 1080, 2400)
+        mDisplayCutout=DisplayCutout{insets=Rect(0, 128 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(492, 0 - 610, 128), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]} cutoutPathParserInfo={CutoutPathParserInfo{displayWidth=1080 displayHeight=2400 physicalDisplayWidth=1080 physicalDisplayHeight=2400 density={2.625} cutoutSpec={M 507,64 a 33,33 0 1 0 66,0 33,33 0 1 0 -66,0 Z @left} rotation={0} scale={1.0} physicalPixelDisplaySizeRatio={1.0}}}}
+        mRoundedCorners=RoundedCorners{[RoundedCorner{position=TopLeft, radius=28, center=Point(28, 28)}, RoundedCorner{position=TopRight, radius=28, center=Point(1052, 28)}, RoundedCorner{position=BottomRight, radius=28, center=Point(1052, 2372)}, RoundedCorner{position=BottomLeft, radius=28, center=Point(28, 2372)}]}
+        mRoundedCornerFrame=Rect(0, 0 - 1080, 2400)
+        mPrivacyIndicatorBounds=PrivacyIndicatorBounds {static bounds=Rect(827, 0 - 1043, 128) rotation=0}
+        mDisplayShape=DisplayShape{ spec=-1893857183 displayWidth=1080 displayHeight=2400 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}
+          InsetsSource id=3 type=ime frame=[0,0][0,0] visible=false flags= insetsRoundedCornerFrame=false
+          InsetsSource id=27 type=displayCutout frame=[0,0][1080,128] visible=true flags= insetsRoundedCornerFrame=false
+          InsetsSource id=2e7d0001 type=navigationBars frame=[0,2337][1080,2400] visible=true flags=SUPPRESS_SCRIM insetsRoundedCornerFrame=false
+          InsetsSource id=2e7d0004 type=systemGestures frame=[0,0][78,2400] visible=true flags= insetsRoundedCornerFrame=false
+          InsetsSource id=2e7d0005 type=mandatorySystemGestures frame=[0,2316][1080,2400] visible=true flags= insetsRoundedCornerFrame=false
+          InsetsSource id=2e7d0006 type=tappableElement frame=[0,0][0,0] visible=true flags= insetsRoundedCornerFrame=false
+          InsetsSource id=2e7d0024 type=systemGestures frame=[1002,0][1080,2400] visible=true flags= insetsRoundedCornerFrame=false
+          InsetsSource id=37540000 type=statusBars frame=[0,0][1080,128] visible=true flags= insetsRoundedCornerFrame=false
+          InsetsSource id=37540005 type=mandatorySystemGestures frame=[0,0][1080,160] visible=true flags= insetsRoundedCornerFrame=false
+          InsetsSource id=37540006 type=tappableElement frame=[0,0][1080,128] visible=true flags= insetsRoundedCornerFrame=false
+    WindowOnBackDispatcher:
+        Top Callback: android.view.ViewRootImpl$$ExternalSyntheticLambda17@7059646
+        Callbacks: 
+          Callback: android.view.ViewRootImpl$$ExternalSyntheticLambda17@7059646 Priority=0
+    View Hierarchy:
+      DecorView@36938b3[NexusLauncherActivity]
+        android.widget.LinearLayout{85de70 V.E...... .......D 0,0-1080,2400 aid=1073741942}
+          android.view.ViewStub{d6605e9 G.E...... ......I. 0,0-0,0 #10201ca android:id/action_mode_bar_stub}
+          android.widget.FrameLayout{573b26e V.E...... .......D 0,0-1080,2400 #1020002 android:id/content aid=1073741827}
+            com.android.launcher3.LauncherRootView{1b4ad0f V.E...... .......D 0,0-1080,2400 #7f0a01e5 app:id/launcher aid=1073741828}
+              com.android.launcher3.dragndrop.DragLayer{f42719c V.E...... .......D 0,0-1080,2400 #7f0a0139 app:id/drag_layer aid=1073741829}
+                com.android.launcher3.views.AccessibilityActionsView{89017a5 V.E...... ........ 0,128-1080,2337}
+                com.android.launcher3.Workspace{b2c877a V.ED..... .......D 0,0-1080,2400 #7f0a03fa app:id/workspace aid=1073741943}
+                  com.android.launcher3.CellLayout{5990b2b V.ED..... .......D 29,195-1051,1779 aid=1073741944}
+                    com.android.launcher3.ShortcutAndWidgetContainer{1d30b88 V.E...... .......D 28,28-994,1556 aid=1073741945}
+                      com.google.android.apps.nexuslauncher.qsb.SmartspaceViewContainer{ba7fcca V.E...... ........ 0,0-966,272 #7f0a02cf app:id/search_container_workspace aid=1073741833}
+                        com.google.android.systemui.smartspace.BcSmartspaceView{26f0eb0 V.E...... ........ 42,0-969,273 #7f0a00a5 app:id/bc_smartspace_view aid=1073741834}
+                          com.google.android.systemui.smartspace.InterceptingViewPager{78f8921 VFED...L. ........ 0,0-927,273 #7f0a0307 app:id/smartspace_card_pager aid=1073741835}
+                            com.google.android.systemui.smartspace.BcSmartspaceCard{46ba146 VFE...C.. ........ 0,0-927,273 aid=1073741946}
+                              android.widget.RelativeLayout{f1b2f07 V.E...... ........ 0,69-927,204 #7f0a0378 app:id/text_group aid=1073741947}
+                                com.google.android.systemui.smartspace.IcuDateTextView{d515834 VFED..C.. ........ 0,0-927,62 #7f0a010f app:id/date aid=1073741948}
+                                androidx.constraintlayout.widget.ConstraintLayout{ba965d V.E...... ........ 0,86-21,135 #7f0a030a app:id/smartspace_subtitle_group aid=1073741949}
+                                  com.google.android.systemui.smartspace.DoubleShadowTextView{2308bd2 VFED..C.. ......ID 0,0-0,49 #7f0a0337 app:id/subtitle_text aid=1073741950}
+                                  com.google.android.systemui.smartspace.DoubleShadowTextView{fb1b4a3 IFED..C.. ......ID 21,0-21,49 #7f0a00a3 app:id/base_action_icon_subtitle aid=1073741951}
+                                android.widget.LinearLayout{cc5c3a0 G.E...... ......I. 0,0-0,0 #7f0a0308 app:id/smartspace_extras_group aid=1073741952}
+                                  android.widget.ImageView{f8f3b59 G.ED..... ......I. 0,0-0,0 #7f0a006e app:id/alarm_icon}
+                                  com.google.android.systemui.smartspace.DoubleShadowTextView{3e7931e G.ED..... ......I. 0,0-0,0 #7f0a006f app:id/alarm_text}
+                                  com.google.android.systemui.smartspace.DoubleShadowTextView{fa0f7ff G.ED..... ......I. 0,0-0,0 #7f0a033d app:id/supplemental_line_text}
+                                  android.widget.ImageView{15379cc G.ED..... ......I. 0,0-0,0 #7f0a012e app:id/dnd_icon}
+                          com.google.android.systemui.smartspace.PageIndicator{f6f3415 G.E...... ......I. 0,0-0,0 #7f0a0309 app:id/smartspace_page_indicator}
+                      com.android.launcher3.views.DoubleShadowBubbleTextView{175c32a VFED..CL. ......ID 252,1256-462,1528 #4 aid=1073741843}
+                      com.android.launcher3.views.DoubleShadowBubbleTextView{d17151b VFED..CL. ......ID 504,1256-714,1528 #5 aid=1073741844}
+                      com.android.launcher3.views.DoubleShadowBubbleTextView{92466b8 VFED..CL. ......ID 756,1256-966,1528 #6 aid=1073741845}
+                com.android.launcher3.Hotseat{61bfc91 V.ED..... .......D 0,1873-1080,2400 #7f0a01b5 app:id/hotseat aid=1073741846}
+                  com.android.launcher3.ShortcutAndWidgetContainer{a04e7f6 V.E...... .......D 76,0-1004,195 aid=1073741953}
+                    com.android.launcher3.views.DoubleShadowBubbleTextView{107e7f7 VFED..CL. ......ID 0,0-173,195 #1 aid=1073741848}
+                    com.android.launcher3.views.DoubleShadowBubbleTextView{9153664 VFED..CL. ......ID 252,0-425,195 #2 aid=1073741849}
+                    com.android.launcher3.views.DoubleShadowBubbleTextView{9f2d0cd VFED..CL. ......ID 504,0-677,195 #3 aid=1073741850}
+                    com.android.launcher3.uioverrides.PredictedAppIcon{38f8d82 VFED..CL. ......ID 756,0-929,195 aid=1073741954}
+                  com.google.android.apps.nexuslauncher.qsb.SearchDelegateView{5a84958 VFE...CL. ......ID 75,252-1004,417 #7f0a02ce app:id/search_container_hotseat aid=1073741852}
+                    android.widget.ImageView{5c90c93 VFED..C.. ......ID 11,19-137,145 #7f0a0180 app:id/g_icon aid=1073741853}
+                    android.widget.LinearLayout{52154d0 V.E...... .......D 666,-1-918,166 #7f0a0153 app:id/end_part aid=1073741854}
+                      com.google.android.apps.nexuslauncher.qsb.AssistantIconView{cd4a317 V.ED..C.. ......ID 0,0-126,167 #7f0a021e app:id/mic_icon aid=1073741855}
+                      android.widget.ImageButton{fe8acc9 VFED..C.. ......ID 126,0-252,167 #7f0a01ea app:id/lens_icon aid=1073741856}
+                com.android.launcher3.pageindicators.PageIndicatorDots{72cffce V.ED..... ........ 0,1810-1080,1873 #7f0a0275 app:id/page_indicator}
+                com.android.launcher3.DropTargetBar{b6ddeef I.E...... ......ID 11,212-1069,359 #7f0a013b app:id/drop_target_bar aid=1073741857}
+                  com.android.launcher3.DeleteDropTarget{38eedfc V.ED..... ......ID 177,0-486,147 #7f0a011a app:id/delete_target_text aid=1073741858}
+                  com.android.launcher3.SecondaryDropTarget{d464c85 V.ED..... ......ID 560,0-880,147 #7f0a03b0 app:id/uninstall_target_text aid=1073741859}
+                com.android.launcher3.views.ScrimView{61d4ada V.ED..... ......ID 0,0-1080,2400 #7f0a02c0 app:id/scrim_view}
+                com.android.quickstep.views.LauncherRecentsView{5e37b0b I.ED..... ......I. 0,0-1080,2400 #7f0a0273 app:id/overview_panel}
+                com.google.android.apps.nexuslauncher.overview.NexusOverviewActionsView{6daede8 V.E...... ........ 0,2006-1080,2400 #7f0a0272 app:id/overview_actions_view aid=1073741860}
+                  android.widget.LinearLayout{9242c01 I.E...... ......ID 0,63-1080,189 #7f0a0044 app:id/action_buttons aid=1073741861}
+                    android.widget.Space{3953aa6 I.ED..... ......I. 0,0-212,3}
+                    android.widget.Button{ccbce7 VFED..C.. ......ID 212,0-534,126 #7f0a005f app:id/action_screenshot aid=1073741862}
+                    android.widget.Space{a650094 I.ED..... ......I. 534,0-629,3}
+                    android.widget.Button{9a6873d VFED..C.. ......ID 629,0-867,126 #7f0a0060 app:id/action_select aid=1073741863}
+                    android.widget.Space{f4a5b32 G.ED..... ......I. 0,0-0,0 #7f0a0064 app:id/action_split_space}
+                    android.widget.Button{51e4083 GFED..C.. ......I. 0,0-0,0 #7f0a0063 app:id/action_split aid=1073741864}
+                    android.widget.Space{ddb9200 I.ED..... ......I. 867,0-1080,3}
+                    android.widget.Space{8f95a39 G.ED..... ......I. 0,0-0,0 #7f0a0269 app:id/oav_three_button_space}
+                  android.widget.FrameLayout{cbef87e G.E...... ......I. 0,0-0,0 #7f0a02e8 app:id/select_mode_buttons aid=1073741865}
+                    android.widget.ImageButton{c7a61df VFED..C.. ......I. 0,0-0,0 #7f0a00e2 app:id/close}
+                  com.google.android.apps.nexuslauncher.overview.ShareTargetsView{b67ce2c I.E...... ......I. 0,42-1080,42 #7f0a02f3 app:id/share_targets_view}
+                com.google.android.apps.nexuslauncher.allapps.SearchContainerView{e0c60f5 I.ED..... ......ID 0,0-1080,2400 #7f0a0094 app:id/apps_view aid=1073741955}
+                  android.widget.FrameLayout{34e1e8a G.E...... ......I. 0,0-0,0 #7f0a00af app:id/bottom_sheet_background}
+                    android.view.View{e4d3cfb V.ED..... ......I. 0,0-0,0 #7f0a00b1 app:id/bottom_sheet_handle_area}
+                    android.view.View{499a118 V.ED..... ......I. 0,0-0,0 #7f0a00b0 app:id/bottom_sheet_handle}
+                  com.android.launcher3.allapps.SearchRecyclerView{50f1771 GFED..... ......I. 0,0-0,0 #7f0a02d7 app:id/search_results_list_view}
+                  com.android.launcher3.allapps.AllAppsRecyclerView{2f79956 VFED..... ......ID 0,233-1080,2400 #7f0a0092 app:id/apps_list_view aid=1073741886}
+                    com.android.launcher3.BubbleTextView{2a8add7 VFED..CL. ......ID 57,492-298,807 #7f0a01c2 app:id/icon aid=1073741961}
+                    com.android.launcher3.BubbleTextView{213b6c4 VFED..CL. ......ID 298,492-540,807 #7f0a01c2 app:id/icon aid=1073741962}
+                    com.android.launcher3.BubbleTextView{3acb9ad VFED..CL. ......ID 540,492-781,807 #7f0a01c2 app:id/icon aid=1073741963}
+                    com.android.launcher3.BubbleTextView{9ebf4e2 VFED..CL. ......ID 781,492-1023,807 #7f0a01c2 app:id/icon aid=1073741964}
+                    com.android.launcher3.BubbleTextView{6e05073 VFED..CL. ......ID 57,807-298,1122 #7f0a01c2 app:id/icon aid=1073741965}
+                    com.android.launcher3.BubbleTextView{1f77b30 VFED..CL. ......ID 298,807-540,1122 #7f0a01c2 app:id/icon aid=1073741966}
+                    com.android.launcher3.BubbleTextView{50843a9 VFED..CL. ......ID 540,807-781,1122 #7f0a01c2 app:id/icon aid=1073741967}
+                    com.android.launcher3.BubbleTextView{6d87d2e VFED..CL. ......ID 781,807-1023,1122 #7f0a01c2 app:id/icon aid=1073741968}
+                    com.android.launcher3.BubbleTextView{fe580cf VFED..CL. ......ID 57,1122-298,1437 #7f0a01c2 app:id/icon aid=1073741969}
+                    com.android.launcher3.BubbleTextView{1111a5c VFED..CL. ......ID 298,1122-540,1437 #7f0a01c2 app:id/icon aid=1073741970}
+                    com.android.launcher3.BubbleTextView{9787165 VFED..CL. ......ID 540,1122-781,1437 #7f0a01c2 app:id/icon aid=1073741971}
+                    com.android.launcher3.BubbleTextView{3f33e3a VFED..CL. ......ID 781,1122-1023,1437 #7f0a01c2 app:id/icon aid=1073741972}
+                    com.android.launcher3.BubbleTextView{6635aeb VFED..CL. ......ID 57,1437-298,1752 #7f0a01c2 app:id/icon aid=1073741973}
+                    com.android.launcher3.BubbleTextView{ac38048 VFED..CL. ......ID 298,1437-540,1752 #7f0a01c2 app:id/icon aid=1073741974}
+                    com.android.launcher3.BubbleTextView{603bee1 VFED..CL. ......ID 540,1437-781,1752 #7f0a01c2 app:id/icon aid=1073741975}
+                    com.android.launcher3.BubbleTextView{6c70406 VFED..CL. ......ID 781,1437-1023,1752 #7f0a01c2 app:id/icon aid=1073741976}
+                    com.android.launcher3.BubbleTextView{89abac7 VFED..CL. ......ID 57,1752-298,2067 #7f0a01c2 app:id/icon aid=1073741977}
+                    com.android.launcher3.BubbleTextView{bb458f4 VFED..CL. ......ID 298,1752-540,2067 #7f0a01c2 app:id/icon aid=1073741978}
+                  com.android.launcher3.allapps.FloatingHeaderView{8aaeb70 V.E...... ......ID 0,233-1080,762 #7f0a0077 app:id/all_apps_header aid=1073741867}
+                    com.android.launcher3.appprediction.PredictionRowView{f9c681d V.E...... ......ID 57,95-1023,378 #7f0a028a app:id/prediction_row aid=1073741868}
+                      com.android.launcher3.BubbleTextView{bf5a92 VFED..CL. ......ID 0,-16-241,299 #7f0a01c2 app:id/icon aid=1073741921}
+                      com.android.launcher3.BubbleTextView{dfe3c63 VFED..CL. ......ID 241,-16-482,299 #7f0a01c2 app:id/icon aid=1073741956}
+                      com.android.launcher3.BubbleTextView{3381060 VFED..CL. ......ID 482,-16-724,299 #7f0a01c2 app:id/icon aid=1073741957}
+                      com.android.launcher3.BubbleTextView{e1c6919 VFED..CL. ......ID 724,-16-966,299 #7f0a01c2 app:id/icon aid=1073741958}
+                    com.android.launcher3.appprediction.AppsDividerView{c748dde V.ED..... ......ID 57,378-1023,492 #7f0a0091 app:id/apps_divider_view}
+                    com.android.launcher3.workprofile.PersonalWorkSlidingTabStrip{88e3bbf G.E...... ......I. 0,0-0,0 #7f0a0348 app:id/tabs aid=1073741873}
+                      android.widget.Button{f7dd28c VFED..C.. ......I. 0,0-0,0 #7f0a0345 app:id/tab_personal}
+                      android.widget.Button{3017dd5 VFED..C.. ......I. 0,0-0,0 #7f0a0346 app:id/tab_work}
+                  android.widget.TextView{3b7a9ea V.ED..... ......ID 833,270-1030,433 #7f0a015f app:id/fast_scroller_popup aid=1073741960}
+                  com.android.launcher3.views.RecyclerViewFastScroller{ff4d4db V.ED..... ......ID 996,270-1148,2400 #7f0a015e app:id/fast_scroller}
+                  com.google.android.apps.nexuslauncher.allapps.UniversalSearchInputView{20c30a5 V.E...... ......ID 98,146-982,311 #7f0a02cd app:id/search_container_all_apps aid=1073741874}
+                    android.widget.RelativeLayout{7b8b78 V.E...... ......ID 0,10-873,155 aid=1073741959}
+                      android.widget.FrameLayout{fe92251 V.E...... ......ID 736,4-873,141 #7f0a0041 app:id/action_btn_container aid=1073741876}
+                        android.widget.ImageButton{a5e7ab6 IFED..C.. ......I. 0,0-137,137 #7f0a00db app:id/clear_btn aid=1073741877}
+                        android.widget.ImageButton{261e3b7 IFED..C.. ......I. 0,0-137,137 #7f0a0216 app:id/menu_btn aid=1073741878}
+                      android.widget.ImageView{d99e724 VFED..C.. ......ID 11,9-137,135 #7f0a0180 app:id/g_icon aid=1073741879}
+                      com.google.android.apps.nexuslauncher.search.TypeAheadSearchInputView{8cc928d V.E...... ......ID 148,0-736,145 #7f0a03ad app:id/typeahead_input aid=1073741880}
+                        android.widget.TextView{9cf8c42 I.ED..... ......ID 0,0-588,145 #7f0a01af app:id/hint aid=1073741881}
+                        com.google.android.apps.nexuslauncher.search.SearchEditText{7270453 VFED..CL. ......ID 0,0-588,145 #7f0a01d9 app:id/input aid=1073741824}
+                      android.widget.LinearLayout{a205190 V.E...... ......ID 621,9-873,135 #7f0a0151 app:id/end_icons aid=1073741882}
+                        com.google.android.apps.nexuslauncher.qsb.AssistantIconView{decb888 V.ED..C.. ......ID 0,0-126,126 #7f0a021e app:id/mic_icon aid=1073741883}
+                        android.widget.ImageButton{dfcca89 VFED..C.. ......ID 126,0-252,126 #7f0a01ea app:id/lens_icon aid=1073741884}
+                    android.view.View{94e2a8e V.ED..... ......ID 0,-1-884,164 #7f0a02ae app:id/ripple}
+    Looper (main, tid 2) {f1392af}
+      (Total messages: 0, polling=false, quitting=false)
+    ResourcesManager:
+      total apks: 6
+      resources: 9
+      resource impls: 6
+    2 dumpables:
+    #0: AutofillManager
+        AutofillManager:
+          sessionId: 2147483647
+          state: UNKNOWN
+          context: com.google.android.apps.nexuslauncher.NexusLauncherActivity@2217c62
+          service client: null
+          client: android.view.autofill.AutofillClientController@460f6bc (android.os.BinderProxy@3cc50fe)
+          enabled: false
+          enabledAugmentedOnly: false
+          hasService: true
+          hasCallback: false
+          onInvisibleCalled false
+          last autofilled data: null
+          id of last fill UI shown: null
+          tracked views: null
+          fillable ids: null
+          entered ids: null
+          save trigger id: null
+          save on finish(): false
+          options: logLvl=2, compatMode=false, augmented=false, appDisabledExpiration=0
+          compat mode enabled:   fill dialog enabled: false
+          fill dialog enabled hints: [password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+        false
+          debug: true verbose: false
+        Autofill Compat Mode: false
+    #1: ContentCaptureManager
+        ContentCaptureManager
+          isContentCaptureEnabled(): true
+          Debug: true Verbose: false
+          Context: com.google.android.apps.nexuslauncher.NexusLauncherActivity@2217c62
+          User: 0
+          Service: android.view.contentcapture.IContentCaptureManager$Stub$Proxy@9de8645
+          Flags: 0
+          Options: logLvl=1, bufferSize=500, idle=5000, textIdle=1000, logSize=20, disableFlushForViewTreeAppearing=false
+          Main session:
+            id: 941428035
+            destroyed: false
+            mContext: com.google.android.apps.nexuslauncher.NexusLauncherActivity@2217c62
+            user: 0
+            mDirectServiceInterface: android.view.contentcapture.IContentCaptureDirectManager$Stub$Proxy@f06619a
+            mDisabled: false
+            isEnabled(): true
+            state: 2 (ACTIVE)
+            app token: android.os.BinderProxy@3cc50fe
+            sharable activity token: android.os.BinderProxy@e90aacb
+            component name: com.google.android.apps.nexuslauncher/.NexusLauncherActivity
+            flush history:
+        2026-12-03T10:14:25.215908 - r=VIEW_TREE_APPEARED s=2 m=500 i=5000
+        2026-12-03T10:14:25.215510 - r=VIEW_TREE_APPEARING s=2 m=500 i=5000
+        2026-12-03T10:14:24.608724 - r=FORCE_FLUSH s=1 m=500 i=5000
+        2026-12-03T10:14:23.866786 - r=VIEW_TREE_APPEARED s=32 m=500 i=5000
+        2026-12-03T10:14:23.866709 - r=VIEW_TREE_APPEARING s=2 m=500 i=5000
+        2026-12-03T10:14:23.860506 - r=FORCE_FLUSH s=1 m=500 i=5000
+        2026-12-03T10:14:09.156025 - r=VIEW_TREE_APPEARED s=2 m=500 i=5000
+        2026-12-03T10:14:09.145508 - r=VIEW_TREE_APPEARING s=2 m=500 i=5000
+        2026-12-03T10:14:05.575571 - r=VIEW_TREE_APPEARED s=20 m=500 i=5000
+        2026-12-03T10:14:05.575492 - r=VIEW_TREE_APPEARING s=1 m=500 i=5000
+        2026-12-03T10:14:05.505842 - r=FORCE_FLUSH s=1 m=500 i=5000
+        2026-12-03T10:14:05.505573 - r=FORCE_FLUSH s=1 m=500 i=5000
+        2026-12-03T10:14:05.503415 - r=VIEW_TREE_APPEARED s=63 m=500 i=5000
+        2026-12-03T10:14:05.499877 - r=VIEW_TREE_APPEARING s=2 m=500 i=5000
+        2026-12-03T10:14:05.460263 - r=FORCE_FLUSH s=1 m=500 i=5000
+        2026-12-03T10:14:05.457943 - r=FORCE_FLUSH s=1 m=500 i=5000
+        
+            id: 941428035
+            destroyed: false
+    Misc:
+    	deviceProfile isTransposed=false
+    	orientation=1
+    	mSystemUiController: mStates=[10, 0, 0, 0, 0]
+    	mActivityFlags: 
+    	mForceInvisible: 0
+    	mWorkspaceLoading=false
+    	mPendingRequestArgs=null mPendingActivityResult=null
+    	mRotationHelper: [mStateHandlerRequest=0, mCurrentStateRequest=0, mLastActivityFlags=5, mIgnoreAutoRotateSettings=false, mHomeRotationEnabled=false, mForceAllowRotationForTesting=false]
+    	mAppWidgetHolder.isListening: false
+    DragLayer:
+    	dragLayerAlpha : [1.0]
+    StateManager:
+    	mLastStableState:Normal
+    	mCurrentStableState:Normal
+    	mState:Normal
+    	mRestState:null
+    	isInTransition:false
+    PopupDataProvider:
+    	mPackageUserToDotInfos:{}
+    DeviceProfile:
+    	1 dp = 2.625 px
+    	isTablet:false
+    	isPhone:true
+    	transposeLayoutWithOrientation:true
+    	isGestureMode:true
+    	isLandscape:false
+    	isMultiWindowMode:false
+    	isTwoPanels:false
+    	windowX: 0.0px (0.0dp)
+    	windowY: 0.0px (0.0dp)
+    	widthPx: 1080.0px (411.42856dp)
+    	heightPx: 2400.0px (914.2857dp)
+    	availableWidthPx: 1080.0px (411.42856dp)
+    	availableHeightPx: 2209.0px (841.5238dp)
+    	mInsets.left: 0.0px (0.0dp)
+    	mInsets.top: 128.0px (48.761906dp)
+    	mInsets.right: 0.0px (0.0dp)
+    	mInsets.bottom: 63.0px (24.0dp)
+    	aspectRatio:2.2222223
+    	isResponsiveGrid:false
+    	isScalableGrid:true
+    	inv.numRows: 5
+    	inv.numColumns: 4
+    	inv.numSearchContainerColumns: 4
+    	minCellSize: PointF(80.0, 104.0)dp
+    	cellWidthPx: 210.0px (80.0dp)
+    	cellHeightPx: 272.0px (103.61905dp)
+    	getCellSize().x: 210.0px (80.0dp)
+    	getCellSize().y: 272.0px (103.61905dp)
+    	cellLayoutBorderSpacePx Horizontal: 42.0px (16.0dp)
+    	cellLayoutBorderSpacePx Vertical: 42.0px (16.0dp)
+    	cellLayoutPaddingPx.left: 28.0px (10.666667dp)
+    	cellLayoutPaddingPx.top: 28.0px (10.666667dp)
+    	cellLayoutPaddingPx.right: 28.0px (10.666667dp)
+    	cellLayoutPaddingPx.bottom: 28.0px (10.666667dp)
+    	iconSizePx: 173.0px (65.90476dp)
+    	iconTextSizePx: 37.0px (14.095238dp)
+    	iconDrawablePaddingPx: 17.0px (6.4761906dp)
+    	inv.numFolderRows: 3
+    	inv.numFolderColumns: 3
+    	folderCellWidthPx: 210.0px (80.0dp)
+    	folderCellHeightPx: 247.0px (94.09524dp)
+    	folderChildIconSizePx: 173.0px (65.90476dp)
+    	folderChildTextSizePx: 37.0px (14.095238dp)
+    	folderChildDrawablePaddingPx: 8.0px (3.047619dp)
+    	folderCellLayoutBorderSpacePx: 42.0px (16.0dp)
+    	folderContentPaddingLeftRight: 42.0px (16.0dp)
+    	folderTopPadding: 63.0px (24.0dp)
+    	folderFooterHeight: 147.0px (56.0dp)
+    	bottomSheetTopPadding: 156.0px (59.42857dp)
+    	bottomSheetOpenDuration: 267
+    	bottomSheetCloseDuration: 267
+    	bottomSheetWorkspaceScale: 1.0
+    	bottomSheetDepth: 0.0
+    	allAppsShiftRange: 788.0px (300.1905dp)
+    	allAppsTopPadding: 0.0px (0.0dp)
+    	allAppsOpenDuration: 600
+    	allAppsCloseDuration: 300
+    	allAppsIconSizePx: 173.0px (65.90476dp)
+    	allAppsIconTextSizePx: 37.0px (14.095238dp)
+    	allAppsIconDrawablePaddingPx: 18.0px (6.857143dp)
+    	allAppsCellHeightPx: 315.0px (120.0dp)
+    	allAppsCellWidthPx: 210.0px (80.0dp)
+    	allAppsBorderSpacePxX: 42.0px (16.0dp)
+    	allAppsBorderSpacePxY: 42.0px (16.0dp)
+    	numShownAllAppsColumns: 4
+    	allAppsLeftRightPadding: 57.0px (21.714285dp)
+    	allAppsLeftRightMargin: 0.0px (0.0dp)
+    	hotseatBarSizePx: 527.0px (200.7619dp)
+    	inv.hotseatColumnSpan: 4
+    	hotseatCellHeightPx: 195.0px (74.28571dp)
+    	hotseatBarBottomSpacePx: 126.0px (48.0dp)
+    	hotseatBarSidePaddingStartPx: 0.0px (0.0dp)
+    	hotseatBarSidePaddingEndPx: 0.0px (0.0dp)
+    	hotseatBarEndOffset: 0.0px (0.0dp)
+    	hotseatQsbSpace: 95.0px (36.190475dp)
+    	hotseatQsbHeight: 165.0px (62.857143dp)
+    	springLoadedHotseatBarTopMarginPx: 200.0px (76.190475dp)
+    	getHotseatLayoutPadding(context).top: 0.0px (0.0dp)
+    	getHotseatLayoutPadding(context).bottom: 332.0px (126.47619dp)
+    	getHotseatLayoutPadding(context).left: 75.0px (28.571428dp)
+    	getHotseatLayoutPadding(context).right: 75.0px (28.571428dp)
+    	numShownHotseatIcons: 4
+    	hotseatBorderSpace: 79.0px (30.095238dp)
+    	isQsbInline: false
+    	hotseatQsbWidth: 929.0px (353.90475dp)
+    	isTaskbarPresent:false
+    	isTaskbarPresentInApps:false
+    	taskbarHeight: 158.0px (60.190475dp)
+    	stashedTaskbarHeight: 63.0px (24.0dp)
+    	taskbarBottomMargin: 0.0px (0.0dp)
+    	taskbarIconSize: 127.0px (48.38095dp)
+    	desiredWorkspaceHorizontalMarginPx: 57.0px (21.714285dp)
+    	workspacePadding.left: 29.0px (11.047619dp)
+    	workspacePadding.top: 67.0px (25.52381dp)
+    	workspacePadding.right: 29.0px (11.047619dp)
+    	workspacePadding.bottom: 558.0px (212.57143dp)
+    	iconScale: 0.9981516px (0.38024822dp)
+    	cellScaleToFit : 0.9981516px (0.38024822dp)
+    	extraSpace: 186.0px (70.85714dp)
+    	unscaled extraSpace: 186.34444px (70.98836dp)
+    	maxEmptySpace: 299.0px (113.90476dp)
+    	workspaceTopPadding: 95.0px (36.190475dp)
+    	workspaceBottomPadding: 91.0px (34.666668dp)
+    	overviewTaskMarginPx: 42.0px (16.0dp)
+    	overviewTaskIconSizePx: 126.0px (48.0dp)
+    	overviewTaskIconDrawableSizePx: 116.0px (44.190475dp)
+    	overviewTaskIconDrawableSizeGridPx: 0.0px (0.0dp)
+    	overviewTaskThumbnailTopMarginPx: 168.0px (64.0dp)
+    	overviewActionsTopMarginPx: 63.0px (24.0dp)
+    	overviewActionsHeight: 126.0px (48.0dp)
+    	overviewActionsClaimedSpaceBelow: 63.0px (24.0dp)
+    	overviewActionsButtonSpacing: 95.0px (36.190475dp)
+    	overviewPageSpacing: 42.0px (16.0dp)
+    	overviewRowSpacing: 0.0px (0.0dp)
+    	overviewGridSideMargin: 0.0px (0.0dp)
+    	dropTargetBarTopMarginPx: 84.0px (32.0dp)
+    	dropTargetBarSizePx: 147.0px (56.0dp)
+    	dropTargetBarBottomMarginPx: 42.0px (16.0dp)
+    	getCellLayoutSpringLoadShrunkTop(): 401.0px (152.7619dp)
+    	getCellLayoutSpringLoadShrunkBottom(): 1673.0px (637.3333dp)
+    	workspaceSpringLoadedMinNextPageVisiblePx: 63.0px (24.0dp)
+    	getWorkspaceSpringLoadScale(): 0.8030303px (0.3059163dp)
+    	getCellLayoutHeight(): 1584.0px (603.4286dp)
+    	getCellLayoutWidth(): 1022.0px (389.33334dp)
+
+--- logfile: log-1 ---
+12/3/26 10:01 AM DisplayController Unexpected normalizedDisplayInfo found, invalidating cache: CachedDisplayInfo{size=Point(1080, 2400), cutout=Rect(0, 128 - 0, 0), rotation=0}
+12/3/26 10:01 AM DisplayController (Invalid Cache) perDisplayBounds - CachedDisplayInfo{size=Point(1080, 2400), cutout=Rect(0, 0 - 0, 0), rotation=0}: [WindowBounds{bounds=Rect(0, 0 - 1080, 2400), insets=Rect(0, 63 - 0, 63), availableSize=Point(1080, 2274), rotationHint=0}, WindowBounds{bounds=Rect(0, 0 - 2400, 1080), insets=Rect(0, 63 - 0, 63), availableSize=Point(2400, 954), rotationHint=1}, WindowBounds{bounds=Rect(0, 0 - 1080, 2400), insets=Rect(0, 63 - 0, 63), availableSize=Point(1080, 2274), rotationHint=2}, WindowBounds{bounds=Rect(0, 0 - 2400, 1080), insets=Rect(0, 63 - 0, 63), availableSize=Point(2400, 954), rotationHint=3}]
+12/3/26 10:01 AM b/283944974 possibleMaximumWindowMetrics: [WindowMetrics:{bounds=Rect(0, 0 - 1080, 2400), windowInsets=WindowInsets{
+    statusBars=Insets{left=0, top=63, right=0, bottom=0} max=Insets{left=0, top=63, right=0, bottom=0} vis=true
+    navigationBars=Insets{left=0, top=0, right=0, bottom=63} max=Insets{left=0, top=0, right=0, bottom=63} vis=true
+    captionBar=null max=null vis=false
+    ime=Insets{left=0, top=0, right=0, bottom=0} max=null vis=false
+    systemGestures=Insets{left=78, top=160, right=78, bottom=84} max=Insets{left=78, top=160, right=78, bottom=84} vis=true
+    mandatorySystemGestures=Insets{left=0, top=160, right=0, bottom=84} max=Insets{left=0, top=160, right=0, bottom=84} vis=true
+    tappableElement=Insets{left=0, top=63, right=0, bottom=0} max=Insets{left=0, top=63, right=0, bottom=0} vis=true
+    displayCutout=Insets{left=0, top=128, right=0, bottom=0} max=Insets{left=0, top=128, right=0, bottom=0} vis=true
+    windowDecor=null max=null vis=false
+    systemOverlays=null max=null vis=false
+    cutout=DisplayCutout{insets=Rect(0, 128 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(492, 0 - 610, 128), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]} cutoutPathParserInfo={CutoutPathParserInfo{displayWidth=1080 displayHeight=2400 physicalDisplayWidth=1080 physicalDisplayHeight=2400 density={2.625} cutoutSpec={M 507,64 a 33,33 0 1 0 66,0 33,33 0 1 0 -66,0 Z @left} rotation={0} scale={1.0} physicalPixelDisplaySizeRatio={1.0}}}}
+    roundedCorners=RoundedCorners{[RoundedCorner{position=TopLeft, radius=28, center=Point(28, 28)}, RoundedCorner{position=TopRight, radius=28, center=Point(1052, 28)}, RoundedCorner{position=BottomRight, radius=28, center=Point(1052, 2372)}, RoundedCorner{position=BottomLeft, radius=28, center=Point(28, 2372)}]}
+    privacyIndicatorBounds=PrivacyIndicatorBounds {static bounds=Rect(827, 0 - 1043, 128) rotation=0}
+    displayShape=DisplayShape{ spec=-1893857183 displayWidth=1080 displayHeight=2400 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}
+    suppressScrimTypes=navigationBars
+    compatInsetsTypes=statusBars navigationBars captionBar systemOverlays
+    compatIgnoreVisibility=false
+    systemWindowInsetsConsumed=false
+    stableInsetsConsumed=false
+    displayCutoutConsumed=false
+    }, density=2.625}]
+12/3/26 10:01 AM DisplayController (CHANGE_SUPPORTED_BOUNDS) perDisplayBounds - CachedDisplayInfo{size=Point(1080, 2400), cutout=Rect(0, 128 - 0, 0), rotation=0}: [WindowBounds{bounds=Rect(0, 0 - 1080, 2400), insets=Rect(0, 128 - 0, 63), availableSize=Point(1080, 2209), rotationHint=0}, WindowBounds{bounds=Rect(0, 0 - 2400, 1080), insets=Rect(128, 63 - 0, 63), availableSize=Point(2272, 954), rotationHint=1}, WindowBounds{bounds=Rect(0, 0 - 1080, 2400), insets=Rect(0, 63 - 0, 128), availableSize=Point(1080, 2209), rotationHint=2}, WindowBounds{bounds=Rect(0, 0 - 2400, 1080), insets=Rect(0, 63 - 128, 63), availableSize=Point(2272, 954), rotationHint=3}]
+12/3/26 10:01 AM ModelWriter removing items from db . Reason: [removed because the corresponding package or component is removed. mOp=2 removedPackages=[com.android.nfc] removedComponents=[]]
+    Recent BC Smartspace Targets (most recent first)
+       Number of targets: 0
+
+       Number of targets: 0
+
+       Number of targets: 0
+
+       Number of targets: 0
+
+       Number of targets: 0
+
+    Data Model:
+     ---- workspace items 
+    	WorkspaceItemInfo(id=1 type=APP container=# com.android.launcher3.logger.LauncherAtom$ContainerInfo@1a1bf6a targetComponent=ComponentInfo{com.google.android.dialer/com.google.android.dialer.extensions.GoogleDialtactsActivity} screen=0 cell(0,0) span(1,1) minSpan(1,1) rank=0 user=UserHandle{0} title=Phone)
+    	WorkspaceItemInfo(id=2 type=APP container=# com.android.launcher3.logger.LauncherAtom$ContainerInfo@1a1ca63 targetComponent=ComponentInfo{com.google.android.apps.messaging/com.google.android.apps.messaging.ui.ConversationListActivity} screen=1 cell(1,0) span(1,1) minSpan(1,1) rank=0 user=UserHandle{0} title=Messages)
+    	WorkspaceItemInfo(id=3 type=APP container=# com.android.launcher3.logger.LauncherAtom$ContainerInfo@1a1d55c targetComponent=ComponentInfo{com.android.chrome/com.google.android.apps.chrome.Main} screen=2 cell(2,0) span(1,1) minSpan(1,1) rank=0 user=UserHandle{0} title=Chrome)
+    	WorkspaceItemInfo(id=4 type=APP container=# com.android.launcher3.logger.LauncherAtom$ContainerInfo@1a430db targetComponent=ComponentInfo{com.google.android.gm/com.google.android.gm.ConversationListActivityGmail} screen=0 cell(1,4) span(1,1) minSpan(1,1) rank=0 user=UserHandle{0} title=Gmail)
+    	WorkspaceItemInfo(id=5 type=APP container=# com.android.launcher3.logger.LauncherAtom$ContainerInfo@1a67668 targetComponent=ComponentInfo{com.google.android.apps.photos/com.google.android.apps.photos.home.HomeActivity} screen=0 cell(2,4) span(1,1) minSpan(1,1) rank=0 user=UserHandle{0} title=Photos)
+    	WorkspaceItemInfo(id=6 type=APP container=# com.android.launcher3.logger.LauncherAtom$ContainerInfo@1a8bbf5 targetComponent=ComponentInfo{com.google.android.youtube/com.google.android.youtube.app.honeycomb.Shell$HomeActivity} screen=0 cell(3,4) span(1,1) minSpan(1,1) rank=0 user=UserHandle{0} title=YouTube)
+     ---- appwidget items 
+     ---- folder items 
+     ---- items id map 
+    	WorkspaceItemInfo(id=1 type=APP container=# com.android.launcher3.logger.LauncherAtom$ContainerInfo@1a1bf6a targetComponent=ComponentInfo{com.google.android.dialer/com.google.android.dialer.extensions.GoogleDialtactsActivity} screen=0 cell(0,0) span(1,1) minSpan(1,1) rank=0 user=UserHandle{0} title=Phone)
+    	WorkspaceItemInfo(id=2 type=APP container=# com.android.launcher3.logger.LauncherAtom$ContainerInfo@1a1ca63 targetComponent=ComponentInfo{com.google.android.apps.messaging/com.google.android.apps.messaging.ui.ConversationListActivity} screen=1 cell(1,0) span(1,1) minSpan(1,1) rank=0 user=UserHandle{0} title=Messages)
+    	WorkspaceItemInfo(id=3 type=APP container=# com.android.launcher3.logger.LauncherAtom$ContainerInfo@1a1d55c targetComponent=ComponentInfo{com.android.chrome/com.google.android.apps.chrome.Main} screen=2 cell(2,0) span(1,1) minSpan(1,1) rank=0 user=UserHandle{0} title=Chrome)
+    	WorkspaceItemInfo(id=4 type=APP container=# com.android.launcher3.logger.LauncherAtom$ContainerInfo@1a430db targetComponent=ComponentInfo{com.google.android.gm/com.google.android.gm.ConversationListActivityGmail} screen=0 cell(1,4) span(1,1) minSpan(1,1) rank=0 user=UserHandle{0} title=Gmail)
+    	WorkspaceItemInfo(id=5 type=APP container=# com.android.launcher3.logger.LauncherAtom$ContainerInfo@1a67668 targetComponent=ComponentInfo{com.google.android.apps.photos/com.google.android.apps.photos.home.HomeActivity} screen=0 cell(2,4) span(1,1) minSpan(1,1) rank=0 user=UserHandle{0} title=Photos)
+    	WorkspaceItemInfo(id=6 type=APP container=# com.android.launcher3.logger.LauncherAtom$ContainerInfo@1a8bbf5 targetComponent=ComponentInfo{com.google.android.youtube/com.google.android.youtube.app.honeycomb.Shell$HomeActivity} screen=0 cell(3,4) span(1,1) minSpan(1,1) rank=0 user=UserHandle{0} title=YouTube)
+    DeviceSearchSettings:
+      ShortcutResult:true
+      PixelTipsResult:true
+      WebResult:true
+      PlaySearchResult:true
+      SettingsResult:true
+      PeopleResult:true
+    LauncherClient
+      isConnected: true
+      act.isBound: false
+      app.isBound: true
+      serviceVersion: 11
+      clientVersion: 20
+      isGoogleOverlayDefault: false
+      partnerOverlayProductName: 
+      isPartnerOverlayIconPresent: false
+      mActivityState: 0
+      mServiceStatus: 27
+      mCurrentServiceConnectionOptions: 15
+      Client event history:
+        10:14:27.919+0000  stateChanged : 0
+        10:14:05.445+0000  stateChanged : 3 & 5 similar events
+        10:14:05.180+0000  attachedToWindow
+        10:14:05.173+0000  stateChanged : 1
+        10:14:05.159+0000  stateChanged : 1 & 1 similar events
+        10:14:05.156+0000  setPrivateOptions : background_secondary_color_hint,override_bottom_inset,is_background_dark,system_ui_visibility,background_color_hint
+      Service event history:
+        10:14:05.499+0000  onScroll 0, overlay closed
+        10:14:05.482+0000  stateChanged: 0
+    DepthController
+    	mMaxBlurRadius=23
+    	mCrossWindowBlursEnabled=true
+    	mSurface=null
+    	mStateDepth=0.0
+    	mWidgetDepth=0.0
+    	mCurrentBlur=0
+    	mInEarlyWakeUp=false
+    	mIgnoreStateChangesDuringMultiWindowAnimation=false
+    	mPauseBlurs=false
+
+QuickstepLauncher:
+    	mOrientationState: [this=RecentsOrientedState@184853252 mOrientationHandler=PortraitPagedViewHandler@98106726 mDisplayRotation=0 mTouchRotation=0 mRecentsActivityRotation=0 mRecentsRotation=0 isRecentsActivityRotationAllowed=false mSystemRotation=true mStateId=38272 mFlags=299]
+     SplitSelectDataHolder
+    	initialStagePosition= -1
+    	initialTaskId= -1
+    	secondTaskId= -1
+    	initialUser= null
+    	secondUser= null
+    	initialIntent= null
+    	secondIntent= null
+    	secondPendingIntent= null
+    	itemInfo= null
+    	splitEvent= null
+    	initialShortcut= null
+    	secondShortcut= null
+    	RingAppearAnimation	DreamAnimationController event history:
+NexusLauncher
+    OneSearch:
+    		shouldShowSuggest=true
+    		SearchRequestTimeout=200
+    		mEnableOneSearch=true
+    		mUseFallbackAppSearch=false
+    		mShowThreeDotMenuInQsb=false
+    		mLaunchOnDefaultBrowser=false
+    		mUseAppSearchForWeb=true
+    		mEnableQuickSearch=true
+    		mShowSearchEducardQsb=true
+    		mEnableImeLatencyLogger=true
+    		mEnableKeyboardSync=true
+    		mEnablePeekAndMatch=false
+    		mPeekStateCharlen=3
+    		mMatchStateCharlen=6
+    		mPeekBlocklen=4
+    		mEnableRichAnswer=true
+    		mEnableQuickLaunchV2=false
+    		mEnableQuickLaunchV3Qsb=false
+    		mEnableQuickLaunchV3AA=false
+    		mGboardUpdateEnterKey=false
+    		mEnableImpressionLogging=true
+    		mEnableHideGboardHeaderStatic=false
+    		mUninstalledAppsQueryLenLowerBound=2
+    		mUninstalledAppsQueryLenUpperBound=20
+    		mUninstalledAppsCount=2
+    		mIsTrampolineActivityEnabled=false
+    		mIsOpenSrpInBrowserSupported=false
+    		mIsZeroStateDeviceResultsEnabled=true
+    LauncherSmartspace:
+    		mUpdatesPaused=false
+    		mIsAodEnabled=false
+    		mLastReceivedTargetIds={date_card_794317_92634}
+    		mAnimateSmartspaceUpdate=false
+    		mScrollState=0
+    		mCardPosition=0
+    		mPendingTargetIds=[]
+    	RingAppearAnimation	LauncherUnlock event history:
+
+TASK 10192:io.github.landwarderer.futon.debug id=56 userId=0 displayId=0(type=INTERNAL)
+  ACTIVITY io.github.landwarderer.futon.debug/io.github.landwarderer.futon.main.ui.MainActivity 8b3f4bb pid=15496 userId=0 uid=10192 displayId=0(type=INTERNAL)
+    Local Activity 13ecc8a State:
+      mResumed=true mStopped=false mFinished=false
+      mIsInMultiWindowMode=false mIsInPictureInPictureMode=false
+      mChangingConfigurations=false
+      mCurrentConfig={1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port night finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 128 - 1080, 2337) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.2 fontWeightAdjustment=0}
+      mLoadersStarted=true
+      Active Fragments in ebb1d46:
+        #0: ReportFragment{2bafb07 #0 androidx.lifecycle.LifecycleDispatcher.report_fragment_tag}
+          mFragmentId=#0 mContainerId=#0 mTag=androidx.lifecycle.LifecycleDispatcher.report_fragment_tag
+          mState=5 mIndex=0 mWho=android:fragment:0 mBackStackNesting=0
+          mAdded=true mRemoving=false mFromLayout=false mInLayout=false
+          mHidden=false mDetached=false mMenuVisible=true mHasMenu=false
+          mRetainInstance=false mRetaining=false mUserVisibleHint=true
+          mFragmentManager=FragmentManager{ebb1d46 in HostCallbacks{833434}}
+          mHost=android.app.Activity$HostCallbacks@833434
+          Child FragmentManager{5fd425d in ReportFragment{2bafb07}}:
+            FragmentManager misc state:
+              mHost=android.app.Activity$HostCallbacks@833434
+              mContainer=android.app.Fragment$1@7fbc7d2
+              mParent=ReportFragment{2bafb07 #0 androidx.lifecycle.LifecycleDispatcher.report_fragment_tag}
+              mCurState=5 mStateSaved=false mDestroyed=false
+      Added Fragments:
+        #0: ReportFragment{2bafb07 #0 androidx.lifecycle.LifecycleDispatcher.report_fragment_tag}
+      FragmentManager misc state:
+        mHost=android.app.Activity$HostCallbacks@833434
+        mContainer=android.app.Activity$HostCallbacks@833434
+        mCurState=5 mStateSaved=false mDestroyed=false
+    ViewRoot:
+      mAdded=true
+      mRemoved=false
+      mStopped=false
+      mPausedForTransition=false
+      mConsumeBatchedInputScheduled=false
+      mConsumeBatchedInputImmediatelyScheduled=false
+      mPendingInputEventCount=0
+      mProcessInputEventsScheduled=false
+      mTraversalScheduled=false
+      mReportNextDraw=false
+      mLastReportedMergedConfiguration={mGlobalConfig={1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port night finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 128 - 1080, 2337) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.509 fontWeightAdjustment=0} mOverrideConfig={1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port night finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 128 - 1080, 2337) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.2 fontWeightAdjustment=0}}
+      mLastConfigurationFromResources={1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port night finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 128 - 1080, 2337) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.2 fontWeightAdjustment=0}
+      mIsAmbientMode=false
+      mUnbufferedInputSource=0
+      mAttachInfo=       AttachInfo:
+        mHasWindowFocus=true
+        mWindowVisibility=0
+        mInTouchMode=true
+        mUnbufferedDispatchRequested=false
+      android.view.ViewRootImpl$NativePreImeInputStage: mQueueLength=0
+      android.view.ViewRootImpl$ImeInputStage: mQueueLength=0
+      android.view.ViewRootImpl$NativePostImeInputStage: mQueueLength=0
+      android.view.ViewRootImpl$WindowInputEventReceiver
+       mInputChannel: 818ec67 io.github.landwarderer.futon.debug/io.github.landwarderer.futon.main.ui.MainActivity (client)
+       mSeqMap: {}
+       mReceiverPtr:
+        mInputConsumer:
+          mResampleTouch = true
+          mChannel = 818ec67 io.github.landwarderer.futon.debug/io.github.landwarderer.futon.main.ui.MainActivity (client)
+          mMsgDeferred: false
+          Batches:
+              <empty>
+          mSeqChains:
+              <empty>
+          mConsumeTimes:
+              <empty>
+          
+        mBatchedInputEventPending: false
+        mOutboundQueue:
+          <empty>
+        
+    Choreographer:
+      mFrameScheduled=false
+      mLastFrameTime=837764 (2682 ms ago)
+    InsetsController:
+      InsetsState
+        mDisplayFrame=Rect(0, 0 - 1080, 2400)
+        mDisplayCutout=DisplayCutout{insets=Rect(0, 128 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(492, 0 - 610, 128), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]} cutoutPathParserInfo={CutoutPathParserInfo{displayWidth=1080 displayHeight=2400 physicalDisplayWidth=1080 physicalDisplayHeight=2400 density={2.625} cutoutSpec={M 507,64 a 33,33 0 1 0 66,0 33,33 0 1 0 -66,0 Z @left} rotation={0} scale={1.0} physicalPixelDisplaySizeRatio={1.0}}}}
+        mRoundedCorners=RoundedCorners{[RoundedCorner{position=TopLeft, radius=28, center=Point(28, 28)}, RoundedCorner{position=TopRight, radius=28, center=Point(1052, 28)}, RoundedCorner{position=BottomRight, radius=28, center=Point(1052, 2372)}, RoundedCorner{position=BottomLeft, radius=28, center=Point(28, 2372)}]}
+        mRoundedCornerFrame=Rect(0, 0 - 1080, 2400)
+        mPrivacyIndicatorBounds=PrivacyIndicatorBounds {static bounds=Rect(827, 0 - 1043, 128) rotation=0}
+        mDisplayShape=DisplayShape{ spec=-1893857183 displayWidth=1080 displayHeight=2400 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}
+          InsetsSource id=3 type=ime frame=[0,0][0,0] visible=false flags= insetsRoundedCornerFrame=false
+          InsetsSource id=27 type=displayCutout frame=[0,0][1080,128] visible=true flags= insetsRoundedCornerFrame=false
+          InsetsSource id=2e7d0001 type=navigationBars frame=[0,2337][1080,2400] visible=true flags=SUPPRESS_SCRIM insetsRoundedCornerFrame=false
+          InsetsSource id=2e7d0004 type=systemGestures frame=[0,0][78,2400] visible=true flags= insetsRoundedCornerFrame=false
+          InsetsSource id=2e7d0005 type=mandatorySystemGestures frame=[0,2316][1080,2400] visible=true flags= insetsRoundedCornerFrame=false
+          InsetsSource id=2e7d0006 type=tappableElement frame=[0,0][0,0] visible=true flags= insetsRoundedCornerFrame=false
+          InsetsSource id=2e7d0024 type=systemGestures frame=[1002,0][1080,2400] visible=true flags= insetsRoundedCornerFrame=false
+          InsetsSource id=37540000 type=statusBars frame=[0,0][1080,128] visible=true flags= insetsRoundedCornerFrame=false
+          InsetsSource id=37540005 type=mandatorySystemGestures frame=[0,0][1080,160] visible=true flags= insetsRoundedCornerFrame=false
+          InsetsSource id=37540006 type=tappableElement frame=[0,0][1080,128] visible=true flags= insetsRoundedCornerFrame=false
+    WindowOnBackDispatcher:
+        Top Callback: android.app.Activity$$ExternalSyntheticLambda0@859c1a9
+        Callbacks: 
+          Callback: android.app.Activity$$ExternalSyntheticLambda0@859c1a9 Priority=-1
+    View Hierarchy:
+      DecorView@b8240a3[MainActivity]
+        android.widget.LinearLayout{7395fa0 V.E...... ........ 0,0-1080,2400}
+          android.view.ViewStub{450a759 G.E...... ......I. 0,0-0,0 #10201ca android:id/action_mode_bar_stub}
+          android.widget.FrameLayout{12a8f1e V.E...... ........ 0,0-1080,2400}
+            androidx.appcompat.widget.FitWindowsFrameLayout{5ee43ff V.E...... ........ 0,0-1080,2400 #7f090045 app:id/action_bar_root}
+              androidx.appcompat.widget.ContentFrameLayout{564d5cc V.E...... ........ 0,0-1080,2400 #1020002 android:id/content}
+                androidx.coordinatorlayout.widget.CoordinatorLayout{cdb6015 V.E...... ........ 0,0-1080,2400}
+                  com.google.android.material.textview.MaterialTextView{542d242 V.ED..... ........ 369,876-710,1524 #7f090461 app:id/textViewWatermark}
+                  androidx.fragment.app.FragmentContainerView{a8fd253 V.E...... ........ 0,359-1080,2759 #7f090190 app:id/container}
+                    android.widget.FrameLayout{5ec7f2a V.E...... ........ 0,0-1080,2400}
+                      androidx.swiperefreshlayout.widget.SwipeRefreshLayout{8ed211b G..D..... ......I. 0,0-0,0 #7f09041c app:id/swipeRefreshLayout}
+                        io.github.landwarderer.futon.core.ui.list.fastscroll.FastScrollRecyclerView{2ef82b8 VFED..... ......I. 0,0-0,0 #7f09038e app:id/recyclerView}
+                        androidx.swiperefreshlayout.widget.CircleImageView{c1ee891 G.ED..... ......ID 0,-105-0,-105}
+                      io.github.landwarderer.futon.core.ui.list.fastscroll.FastScroller{52b63f6 V.E...... ........ 938,21-1075,2379 #7f0901ee app:id/fast_scroller}
+                        com.google.android.material.textview.MaterialTextView{232b3f7 I.ED..... ......I. 21,21-116,116 #7f0900db app:id/bubble}
+                        android.widget.FrameLayout{a761264 G.E...... ......I. 0,0-0,0 #7f0903b1 app:id/scrollbar}
+                          androidx.appcompat.widget.AppCompatImageView{b387ccd G.ED..... ......ID 0,0-0,0 #7f0904df app:id/track}
+                          androidx.appcompat.widget.AppCompatImageView{a1c982 V.ED..... ......I. 0,0-0,0 #7f0904ca app:id/thumb}
+                      android.widget.FrameLayout{cd49893 V.E...... ........ 0,0-1080,2400}
+                        android.widget.FrameLayout{1b3f0d0 V.E...... ........ 0,0-1080,2400 #7f090196 app:id/container_mode}
+                          io.github.landwarderer.futon.history.ui.views.HistoryRecentView{ddd18c9 VFED..... ........ 0,0-1080,2400}
+                            android.widget.LinearLayout{926fbce V.E...... ........ 31,10-1049,941}
+                              com.google.android.material.card.MaterialCardView{5a62aef VFE...C.. ........ 11,11-675,920 #7f0904cd app:id/tile_hero}
+                                io.github.landwarderer.futon.image.ui.CoverImageView{888d488 V.ED..... ........ 0,0-664,909 #7f09024c app:id/imageView_cover}
+                                io.github.landwarderer.futon.history.ui.util.ReadingProgressView{caf49fc V.ED..... ........ 564,16-648,100 #7f09037e app:id/progressView}
+                                android.widget.LinearLayout{4157885 V.E...... ........ 0,757-664,909 #7f09028a app:id/layout_caption}
+                                  android.widget.LinearLayout{3bb06da V.E...... ........ 21,21-643,131}
+                                    com.google.android.material.textview.MaterialTextView{954870b V.ED..... ........ 0,0-622,71 #7f0904ab app:id/textView_title}
+                                    com.google.android.material.textview.MaterialTextView{7a509e8 V.ED..... ........ 0,71-622,110 #7f09048a app:id/textView_meta}
+                                  io.github.landwarderer.futon.history.ui.views.SparkBarsView{bba1801 G.ED..... ......I. 0,0-0,0 #7f0903f4 app:id/sparkBars}
+                              android.widget.LinearLayout{352b6a6 V.E...... ........ 686,0-1018,931}
+                                com.google.android.material.card.MaterialCardView{84288e7 VFE...C.. ........ 11,11-321,454 #7f0904cc app:id/tile_first}
+                                  io.github.landwarderer.futon.image.ui.CoverImageView{23e4c07 V.ED..... ........ 0,0-310,443 #7f09024c app:id/imageView_cover}
+                                  io.github.landwarderer.futon.history.ui.util.ReadingProgressView{3b4dc94 V.ED..... ........ 210,16-294,100 #7f09037e app:id/progressView}
+                                  android.widget.LinearLayout{daf333d V.E...... ........ 0,319-310,443 #7f09028a app:id/layout_caption}
+                                    android.widget.LinearLayout{3639732 V.E...... ........ 21,21-289,103}
+                                      com.google.android.material.textview.MaterialTextView{c24cc83 V.ED..... ........ 0,0-268,43 #7f0904ab app:id/textView_title}
+                                      com.google.android.material.textview.MaterialTextView{24d2e00 V.ED..... ........ 0,43-268,82 #7f09048a app:id/textView_meta}
+                                    io.github.landwarderer.futon.history.ui.views.SparkBarsView{2e0c639 G.ED..... ......I. 0,0-0,0 #7f0903f4 app:id/sparkBars}
+                                com.google.android.material.card.MaterialCardView{f2ff47e VFE...C.. ........ 11,476-321,920 #7f0904ce app:id/tile_second}
+                                  io.github.landwarderer.futon.image.ui.CoverImageView{c500cd2 V.ED..... ........ 0,0-310,444 #7f09024c app:id/imageView_cover}
+                                  io.github.landwarderer.futon.history.ui.util.ReadingProgressView{b5daddf V.ED..... ........ 210,16-294,100 #7f09037e app:id/progressView}
+                                  android.widget.LinearLayout{b572a2c V.E...... ........ 0,320-310,444 #7f09028a app:id/layout_caption}
+                                    android.widget.LinearLayout{cfe8cf5 V.E...... ........ 21,21-289,103}
+                                      com.google.android.material.textview.MaterialTextView{1d2da8a V.ED..... ........ 0,0-268,43 #7f0904ab app:id/textView_title}
+                                      com.google.android.material.textview.MaterialTextView{61948fb V.ED..... ........ 0,43-268,82 #7f09048a app:id/textView_meta}
+                                    io.github.landwarderer.futon.history.ui.views.SparkBarsView{a22bd18 G.ED..... ......I. 0,0-0,0 #7f0903f4 app:id/sparkBars}
+                            com.google.android.material.card.MaterialCardView{ef80371 VFE...C.. ........ 42,952-360,1393}
+                              io.github.landwarderer.futon.image.ui.CoverImageView{6fe241e V.ED..... ........ 0,0-318,441 #7f09024c app:id/imageView_cover}
+                              io.github.landwarderer.futon.history.ui.util.ReadingProgressView{b0c1556 V.ED..... ........ 218,16-302,100 #7f09037e app:id/progressView}
+                              android.widget.LinearLayout{92979d7 V.E...... ........ 0,317-318,441 #7f09028a app:id/layout_caption}
+                                android.widget.LinearLayout{d1292c4 V.E...... ........ 21,21-297,103}
+                                  com.google.android.material.textview.MaterialTextView{13865ad V.ED..... ........ 0,0-276,43 #7f0904ab app:id/textView_title}
+                                  com.google.android.material.textview.MaterialTextView{4cc30e2 V.ED..... ........ 0,43-276,82 #7f09048a app:id/textView_meta}
+                                io.github.landwarderer.futon.history.ui.views.SparkBarsView{2a1dc73 G.ED..... ......I. 0,0-0,0 #7f0903f4 app:id/sparkBars}
+                            com.google.android.material.card.MaterialCardView{4081730 VFE...C.. ........ 382,952-699,1393}
+                              io.github.landwarderer.futon.image.ui.CoverImageView{de4642a V.ED..... ........ 0,0-317,441 #7f09024c app:id/imageView_cover}
+                              io.github.landwarderer.futon.history.ui.util.ReadingProgressView{da2afa9 V.ED..... ........ 217,16-301,100 #7f09037e app:id/progressView}
+                              android.widget.LinearLayout{580792e V.E...... ........ 0,317-317,441 #7f09028a app:id/layout_caption}
+                                android.widget.LinearLayout{433cccf V.E...... ........ 21,21-296,103}
+                                  com.google.android.material.textview.MaterialTextView{98f765c V.ED..... ........ 0,0-275,43 #7f0904ab app:id/textView_title}
+                                  com.google.android.material.textview.MaterialTextView{f4d9d65 V.ED..... ........ 0,43-275,82 #7f09048a app:id/textView_meta}
+                                io.github.landwarderer.futon.history.ui.views.SparkBarsView{b1efa3a G.ED..... ......I. 0,0-0,0 #7f0903f4 app:id/sparkBars}
+                            com.google.android.material.card.MaterialCardView{f4a66eb VFE...C.. ........ 721,952-1038,1393}
+                              io.github.landwarderer.futon.image.ui.CoverImageView{53c98f6 V.ED..... ........ 0,0-317,441 #7f09024c app:id/imageView_cover}
+                              io.github.landwarderer.futon.history.ui.util.ReadingProgressView{2cb9c48 V.ED..... ........ 217,16-301,100 #7f09037e app:id/progressView}
+                              android.widget.LinearLayout{1ffaae1 V.E...... ........ 0,317-317,441 #7f09028a app:id/layout_caption}
+                                android.widget.LinearLayout{af28006 V.E...... ........ 21,21-296,103}
+                                  com.google.android.material.textview.MaterialTextView{6e686c7 V.ED..... ........ 0,0-275,43 #7f0904ab app:id/textView_title}
+                                  com.google.android.material.textview.MaterialTextView{22234f4 V.ED..... ........ 0,43-275,82 #7f09048a app:id/textView_meta}
+                                io.github.landwarderer.futon.history.ui.views.SparkBarsView{d6b141d G.ED..... ......I. 0,0-0,0 #7f0903f4 app:id/sparkBars}
+                            com.google.android.material.card.MaterialCardView{2269692 VFE...C.. ........ 42,1415-360,1856}
+                              io.github.landwarderer.futon.image.ui.CoverImageView{9114e82 V.ED..... ........ 0,0-318,441 #7f09024c app:id/imageView_cover}
+                              io.github.landwarderer.futon.history.ui.util.ReadingProgressView{33ac863 V.ED..... ........ 218,16-302,100 #7f09037e app:id/progressView}
+                              android.widget.LinearLayout{8a7ac60 V.E...... ........ 0,317-318,441 #7f09028a app:id/layout_caption}
+                                android.widget.LinearLayout{829d519 V.E...... ........ 21,21-297,103}
+                                  com.google.android.material.textview.MaterialTextView{31389de V.ED..... ........ 0,0-276,43 #7f0904ab app:id/textView_title}
+                                  com.google.android.material.textview.MaterialTextView{30787bf V.ED..... ........ 0,43-276,82 #7f09048a app:id/textView_meta}
+                                io.github.landwarderer.futon.history.ui.views.SparkBarsView{24b2e8c G.ED..... ......I. 0,0-0,0 #7f0903f4 app:id/sparkBars}
+                            com.google.android.material.card.MaterialCardView{e79a9d5 VFE...C.. ........ 382,1415-699,1856}
+                              io.github.landwarderer.futon.image.ui.CoverImageView{989d0ce V.ED..... ........ 0,0-317,441 #7f09024c app:id/imageView_cover}
+                              io.github.landwarderer.futon.history.ui.util.ReadingProgressView{b4a65ea V.ED..... ........ 217,16-301,100 #7f09037e app:id/progressView}
+                              android.widget.LinearLayout{6b6e0db V.E...... ........ 0,317-317,441 #7f09028a app:id/layout_caption}
+                                android.widget.LinearLayout{8c2a778 V.E...... ........ 21,21-296,103}
+                                  com.google.android.material.textview.MaterialTextView{8b80e51 V.ED..... ........ 0,0-275,43 #7f0904ab app:id/textView_title}
+                                  com.google.android.material.textview.MaterialTextView{e60f6b6 V.ED..... ........ 0,43-275,82 #7f09048a app:id/textView_meta}
+                                io.github.landwarderer.futon.history.ui.views.SparkBarsView{138afb7 G.ED..... ......I. 0,0-0,0 #7f0903f4 app:id/sparkBars}
+                            com.google.android.material.card.MaterialCardView{936c324 VFE...C.. ........ 721,1415-1038,1856}
+                              io.github.landwarderer.futon.image.ui.CoverImageView{ff62bda V.ED..... ........ 0,0-317,441 #7f09024c app:id/imageView_cover}
+                              io.github.landwarderer.futon.history.ui.util.ReadingProgressView{d9e3e8d V.ED..... ........ 217,16-301,100 #7f09037e app:id/progressView}
+                              android.widget.LinearLayout{17dc842 V.E...... ........ 0,317-317,441 #7f09028a app:id/layout_caption}
+                                android.widget.LinearLayout{a9e9053 V.E...... ........ 21,21-296,103}
+                                  com.google.android.material.textview.MaterialTextView{8aeed90 V.ED..... ........ 0,0-275,43 #7f0904ab app:id/textView_title}
+                                  com.google.android.material.textview.MaterialTextView{c3d3689 V.ED..... ........ 0,43-275,82 #7f09048a app:id/textView_meta}
+                                io.github.landwarderer.futon.history.ui.views.SparkBarsView{3a4268e G.ED..... ......I. 0,0-0,0 #7f0903f4 app:id/sparkBars}
+                            com.google.android.material.textview.MaterialTextView{77deaf V.ED..... ........ 31,1867-1049,1961}
+                            com.google.android.material.card.MaterialCardView{33d52bc VFE...C.. ........ 42,1972-275,2296}
+                              io.github.landwarderer.futon.image.ui.CoverImageView{eced994 V.ED..... ........ 0,0-233,324 #7f09024c app:id/imageView_cover}
+                              io.github.landwarderer.futon.history.ui.util.ReadingProgressView{9b9b245 V.ED..... ........ 133,16-217,100 #7f09037e app:id/progressView}
+                              android.widget.LinearLayout{ec01d9a G.E...... ......I. 0,0-0,0 #7f09028a app:id/layout_caption}
+                                android.widget.LinearLayout{fedb6cb V.E...... ......I. 0,0-0,0}
+                                  com.google.android.material.textview.MaterialTextView{1eadea8 V.ED..... ......I. 0,0-0,0 #7f0904ab app:id/textView_title}
+                                  com.google.android.material.textview.MaterialTextView{ec82dc1 V.ED..... ......I. 0,0-0,0 #7f09048a app:id/textView_meta}
+                                io.github.landwarderer.futon.history.ui.views.SparkBarsView{d727966 G.ED..... ......I. 0,0-0,0 #7f0903f4 app:id/sparkBars}
+                            com.google.android.material.card.MaterialCardView{59ef4a7 VFE...C.. ........ 297,1972-529,2296}
+                              io.github.landwarderer.futon.image.ui.CoverImageView{189fb00 V.ED..... ........ 0,0-232,324 #7f09024c app:id/imageView_cover}
+                              io.github.landwarderer.futon.history.ui.util.ReadingProgressView{3633d54 V.ED..... ........ 132,16-216,100 #7f09037e app:id/progressView}
+                              android.widget.LinearLayout{e8e4fd G.E...... ......I. 0,0-0,0 #7f09028a app:id/layout_caption}
+                                android.widget.LinearLayout{19cc5f2 V.E...... ......I. 0,0-0,0}
+                                  com.google.android.material.textview.MaterialTextView{f3c3443 V.ED..... ......I. 0,0-0,0 #7f0904ab app:id/textView_title}
+                                  com.google.android.material.textview.MaterialTextView{360dac0 V.ED..... ......I. 0,0-0,0 #7f09048a app:id/textView_meta}
+                                io.github.landwarderer.futon.history.ui.views.SparkBarsView{363d3f9 G.ED..... ......I. 0,0-0,0 #7f0903f4 app:id/sparkBars}
+                            com.google.android.material.card.MaterialCardView{7ad4f3e VFE...C.. ........ 551,1972-784,2296}
+                              io.github.landwarderer.futon.image.ui.CoverImageView{613c72c V.ED..... ........ 0,0-233,324 #7f09024c app:id/imageView_cover}
+                              io.github.landwarderer.futon.history.ui.util.ReadingProgressView{ae3d19f V.ED..... ........ 133,16-217,100 #7f09037e app:id/progressView}
+                              android.widget.LinearLayout{cd8e2ec G.E...... ......I. 0,0-0,0 #7f09028a app:id/layout_caption}
+                                android.widget.LinearLayout{c04b6b5 V.E...... ......I. 0,0-0,0}
+                                  com.google.android.material.textview.MaterialTextView{2ab214a V.ED..... ......I. 0,0-0,0 #7f0904ab app:id/textView_title}
+                                  com.google.android.material.textview.MaterialTextView{3de8bb V.ED..... ......I. 0,0-0,0 #7f09048a app:id/textView_meta}
+                                io.github.landwarderer.futon.history.ui.views.SparkBarsView{2e741d8 G.ED..... ......I. 0,0-0,0 #7f0903f4 app:id/sparkBars}
+                            com.google.android.material.card.MaterialCardView{7970931 VFE...C.. ........ 806,1972-1038,2296}
+                              io.github.landwarderer.futon.image.ui.CoverImageView{8c2a18 V.ED..... ........ 0,0-232,324 #7f09024c app:id/imageView_cover}
+                              io.github.landwarderer.futon.history.ui.util.ReadingProgressView{d020816 V.ED..... ........ 132,16-216,100 #7f09037e app:id/progressView}
+                              android.widget.LinearLayout{f585597 G.E...... ......I. 0,0-0,0 #7f09028a app:id/layout_caption}
+                                android.widget.LinearLayout{c7aa384 V.E...... ......I. 0,0-0,0}
+                                  com.google.android.material.textview.MaterialTextView{a22076d V.ED..... ......I. 0,0-0,0 #7f0904ab app:id/textView_title}
+                                  com.google.android.material.textview.MaterialTextView{a0e8fa2 V.ED..... ......I. 0,0-0,0 #7f09048a app:id/textView_meta}
+                                io.github.landwarderer.futon.history.ui.views.SparkBarsView{142b433 G.ED..... ......I. 0,0-0,0 #7f0903f4 app:id/sparkBars}
+                            com.google.android.material.card.MaterialCardView{ec073f0 VFE...C.. ........ 42,2318-275,2642}
+                              io.github.landwarderer.futon.image.ui.CoverImageView{525cfc4 V.ED..... ........ 0,0-233,324 #7f09024c app:id/imageView_cover}
+                              io.github.landwarderer.futon.history.ui.util.ReadingProgressView{6e4ad69 V.ED..... ........ 133,16-217,100 #7f09037e app:id/progressView}
+                              android.widget.LinearLayout{46a03ee G.E...... ......I. 0,0-0,0 #7f09028a app:id/layout_caption}
+                                android.widget.LinearLayout{66a608f V.E...... ......I. 0,0-0,0}
+                                  com.google.android.material.textview.MaterialTextView{250df1c V.ED..... ......I. 0,0-0,0 #7f0904ab app:id/textView_title}
+                                  com.google.android.material.textview.MaterialTextView{c11b725 V.ED..... ......I. 0,0-0,0 #7f09048a app:id/textView_meta}
+                                io.github.landwarderer.futon.history.ui.views.SparkBarsView{4f670fa G.ED..... ......I. 0,0-0,0 #7f0903f4 app:id/sparkBars}
+                            com.google.android.material.card.MaterialCardView{eb676ab VFE...C.. ........ 297,2318-529,2642}
+                              io.github.landwarderer.futon.image.ui.CoverImageView{6922430 V.ED..... ........ 0,0-232,324 #7f09024c app:id/imageView_cover}
+                              io.github.landwarderer.futon.history.ui.util.ReadingProgressView{f1ad108 V.ED..... ........ 132,16-216,100 #7f09037e app:id/progressView}
+                              android.widget.LinearLayout{e4ba0a1 G.E...... ......I. 0,0-0,0 #7f09028a app:id/layout_caption}
+                                android.widget.LinearLayout{eaaa2c6 V.E...... ......I. 0,0-0,0}
+                                  com.google.android.material.textview.MaterialTextView{763d287 V.ED..... ......I. 0,0-0,0 #7f0904ab app:id/textView_title}
+                                  com.google.android.material.textview.MaterialTextView{b0ff5b4 V.ED..... ......I. 0,0-0,0 #7f09048a app:id/textView_meta}
+                                io.github.landwarderer.futon.history.ui.views.SparkBarsView{fe0a5dd G.ED..... ......I. 0,0-0,0 #7f0903f4 app:id/sparkBars}
+                            com.google.android.material.card.MaterialCardView{b1e2552 VFE...C.. ........ 551,2318-784,2642}
+                              io.github.landwarderer.futon.image.ui.CoverImageView{f2d535c V.ED..... ........ 0,0-233,324 #7f09024c app:id/imageView_cover}
+                              io.github.landwarderer.futon.history.ui.util.ReadingProgressView{aa11023 V.ED..... ........ 133,16-217,100 #7f09037e app:id/progressView}
+                              android.widget.LinearLayout{790b920 G.E...... ......I. 0,0-0,0 #7f09028a app:id/layout_caption}
+                                android.widget.LinearLayout{fc6c2d9 V.E...... ......I. 0,0-0,0}
+                                  com.google.android.material.textview.MaterialTextView{3d5449e V.ED..... ......I. 0,0-0,0 #7f0904ab app:id/textView_title}
+                                  com.google.android.material.textview.MaterialTextView{cea8b7f V.ED..... ......I. 0,0-0,0 #7f09048a app:id/textView_meta}
+                                io.github.landwarderer.futon.history.ui.views.SparkBarsView{998474c G.ED..... ......I. 0,0-0,0 #7f0903f4 app:id/sparkBars}
+                        com.google.android.material.textview.MaterialTextView{c57b395 G.ED..... ......I. 0,0-0,0 #7f09047c app:id/textView_empty}
+                  com.google.android.material.appbar.AppBarLayout{840790 V.E...... ........ 0,0-1080,359 #7f0900b5 app:id/appbar}
+                    io.github.landwarderer.futon.core.ui.widgets.WindowInsetHolder{44d0caa V.ED..... ........ 0,0-1080,128 #7f09026b app:id/insetsHolder}
+                    com.google.android.material.search.SearchBar{426609b VFE...C.. ........ 42,170-1038,317 #7f0903b3 app:id/search_bar}
+                      androidx.appcompat.widget.AppCompatImageButton{8a88c38 V.ED..... ........ 11,0-137,147}
+                      android.widget.FrameLayout{5ccf411 V.E...... ........ 137,45-406,102 #7f090345 app:id/open_search_bar_text_view_container}
+                        com.google.android.material.textview.MaterialTextView{c74976 V.ED..... ........ 0,0-269,57 #7f090344 app:id/open_search_bar_text_view}
+                        com.google.android.material.textview.MaterialTextView{4806b77 I.ED..... ......I. 0,0-0,57 #7f090343 app:id/open_search_bar_placeholder_text_view}
+                      androidx.appcompat.widget.ActionMenuView{7633e4 V.E...... ........ 616,0-996,147}
+                        androidx.appcompat.view.menu.ActionMenuItemView{c7bc04d VFED..C.. ........ 0,10-127,136 #7f090040 app:id/action_app_mode}
+                        androidx.appcompat.view.menu.ActionMenuItemView{dd68702 VFED..C.. ........ 127,10-254,136 #7f09005c app:id/action_downloads}
+                        androidx.appcompat.widget.ActionMenuPresenter$OverflowMenuButton{f064813 VFED..CL. ........ 254,10-380,136}
+                  com.google.android.material.search.SearchView{be54889 V.E...... ........ 0,0-1080,2400 #7f0903bb app:id/search_view}
+                    android.view.View{154aa50 V.ED..... ........ 0,0-1080,2400 #7f09034e app:id/open_search_view_scrim}
+                    com.google.android.material.internal.ClippableRoundedCornerLayout{6d11449 GFE...... ......I. 0,0-0,0 #7f09034d app:id/open_search_view_root}
+                      android.widget.LinearLayout{4aa114e V.E...... ......ID 0,0-0,0 #7f090346 app:id/open_search_view_background}
+                        android.view.View{e03526f V.ED..... ......I. 0,0-0,0 #7f090350 app:id/open_search_view_status_bar_spacer}
+                        android.widget.FrameLayout{b621b7c G.E...... ......I. 0,0-0,0 #7f09034c app:id/open_search_view_header_container}
+                        android.widget.FrameLayout{b0dac05 V.E...... ......I. 0,0-0,0 #7f090353 app:id/open_search_view_toolbar_container}
+                          com.google.android.material.appbar.MaterialToolbar{19f45a G.E...... ......ID 0,0-0,0 #7f09034a app:id/open_search_view_dummy_toolbar}
+                          com.google.android.material.appbar.MaterialToolbar{b1ca68b V.E...... ......ID 0,0-0,0 #7f090352 app:id/open_search_view_toolbar}
+                            androidx.appcompat.widget.AppCompatImageButton{737368 VFED..C.. ......I. 0,0-0,0}
+                            android.widget.LinearLayout{8c20381 V.E...... ......I. 0,0-0,0 #7f090351 app:id/open_search_view_text_container}
+                              com.google.android.material.textview.MaterialTextView{e72fc26 G.ED..... ......I. 0,0-0,0 #7f09034f app:id/open_search_view_search_prefix}
+                              androidx.appcompat.widget.AppCompatEditText{b2d2067 VFED..CL. ......ID 0,0-0,0 #7f09034b app:id/open_search_view_edit_text}
+                              androidx.appcompat.widget.AppCompatImageButton{8c05e14 GFED..C.. ......I. 0,0-0,0 #7f090347 app:id/open_search_view_clear_button}
+                            androidx.appcompat.widget.ActionMenuView{e0a56bd V.E...... ......I. 0,0-0,0}
+                              androidx.appcompat.view.menu.ActionMenuItemView{402b4b2 VFED..C.. ......I. 0,0-0,0 #7f0900a1 app:id/action_voice_search}
+                              androidx.appcompat.widget.ActionMenuPresenter$OverflowMenuButton{be15c03 VFED..CL. ......I. 0,0-0,0}
+                        android.view.View{64f4780 V.ED..... ......ID 0,0-0,0 #7f090349 app:id/open_search_view_divider}
+                        com.google.android.material.internal.TouchObserverFrameLayout{48aa1b9 V.E...... ......I. 0,0-0,0 #7f090348 app:id/open_search_view_content_container}
+                          androidx.recyclerview.widget.RecyclerView{a6369fe VFED.V... ......I. 0,0-0,0 #7f090394 app:id/recyclerView_search}
+                  com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton{fafd08e GFED..C.. ......I. 0,0-0,0 #7f0901ea app:id/fab}
+                  io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationView{b3b40af V.E...... ........ 0,2095-1080,2400 #7f0900d5 app:id/bottomNav}
+                    io.github.landwarderer.futon.core.ui.widgets.DockMenuView{f13b55f V.E...... ........ 41,10-872,200}
+                      com.google.android.material.bottomnavigation.BottomNavigationItemView{3215bac VFE...C.. ..S..... 17,0-205,190 #7f090325 app:id/nav_history}
+                        android.widget.LinearLayout{22aa075 V.E...... ..S..... 36,32-151,190 #7f09032b app:id/navigation_bar_item_content_container}
+                          android.widget.FrameLayout{888280a V.E...... ..S..... 26,0-89,63 #7f09032c app:id/navigation_bar_item_icon_container}
+                            android.view.View{fe8487b G.ED..... ..S...I. 0,0-0,0 #7f09032a app:id/navigation_bar_item_active_indicator_view}
+                            android.widget.LinearLayout{61e8698 V.E...... ..S..... 0,0-63,63 #7f09032e app:id/navigation_bar_item_inner_content_container}
+                              androidx.appcompat.widget.AppCompatImageView{991cef1 V.ED..... ..S..... 0,0-63,63 #7f09032d app:id/navigation_bar_item_icon_view}
+                          com.google.android.material.internal.BaselineLayout{f88bad6 V.E...... ..S..... 0,74-115,158 #7f09032f app:id/navigation_bar_item_labels_group}
+                            com.google.android.material.textview.MaterialTextView{da8f157 I.ED..... ..S...ID 1,0-114,42 #7f090331 app:id/navigation_bar_item_small_label_view}
+                            com.google.android.material.textview.MaterialTextView{ac17444 V.ED..... ..S..... 0,0-115,42 #7f090330 app:id/navigation_bar_item_large_label_view}
+                      com.google.android.material.bottomnavigation.BottomNavigationItemView{663692d VFE...C.. ........ 220,0-408,190 #7f090323 app:id/nav_favorites}
+                        android.widget.LinearLayout{82dae62 V.E...... ........ 62,63-125,126 #7f09032b app:id/navigation_bar_item_content_container}
+                          android.widget.FrameLayout{8614bf3 V.E...... ........ 0,0-63,63 #7f09032c app:id/navigation_bar_item_icon_container}
+                            android.view.View{78390b0 G.ED..... ......I. 0,0-0,0 #7f09032a app:id/navigation_bar_item_active_indicator_view}
+                            android.widget.LinearLayout{13a6b29 V.E...... ........ 0,0-63,63 #7f09032e app:id/navigation_bar_item_inner_content_container}
+                              androidx.appcompat.widget.AppCompatImageView{d3c4eae V.ED..... ........ 0,0-63,63 #7f09032d app:id/navigation_bar_item_icon_view}
+                          com.google.android.material.internal.BaselineLayout{b3ab44f G.E...... ......I. 0,0-0,0 #7f09032f app:id/navigation_bar_item_labels_group}
+                            com.google.android.material.textview.MaterialTextView{f0907dc V.ED..... ......ID 0,0-0,0 #7f090331 app:id/navigation_bar_item_small_label_view}
+                            com.google.android.material.textview.MaterialTextView{76590e5 I.ED..... ......I. 0,0-0,0 #7f090330 app:id/navigation_bar_item_large_label_view}
+                      com.google.android.material.bottomnavigation.BottomNavigationItemView{e82a7ba VFE...C.. ........ 423,0-611,190 #7f090322 app:id/nav_explore}
+                        android.widget.LinearLayout{98466b V.E...... ........ 62,63-125,126 #7f09032b app:id/navigation_bar_item_content_container}
+                          android.widget.FrameLayout{80cc5c8 V.E...... ........ 0,0-63,63 #7f09032c app:id/navigation_bar_item_icon_container}
+                            android.view.View{2635661 G.ED..... ......I. 0,0-0,0 #7f09032a app:id/navigation_bar_item_active_indicator_view}
+                            android.widget.LinearLayout{8a38586 V.E...... ........ 0,0-63,63 #7f09032e app:id/navigation_bar_item_inner_content_container}
+                              androidx.appcompat.widget.AppCompatImageView{bf2de47 V.ED..... ........ 0,0-63,63 #7f09032d app:id/navigation_bar_item_icon_view}
+                          com.google.android.material.internal.BaselineLayout{80c7674 G.E...... ......I. 0,0-0,0 #7f09032f app:id/navigation_bar_item_labels_group}
+                            com.google.android.material.textview.MaterialTextView{b1df79d V.ED..... ......ID 0,0-0,0 #7f090331 app:id/navigation_bar_item_small_label_view}
+                            com.google.android.material.textview.MaterialTextView{da27412 I.ED..... ......I. 0,0-0,0 #7f090330 app:id/navigation_bar_item_large_label_view}
+                      com.google.android.material.bottomnavigation.BottomNavigationItemView{57517e3 VFE...C.. ........ 626,0-814,190 #7f090324 app:id/nav_feed}
+                        android.widget.LinearLayout{cb485e0 V.E...... ........ 62,63-125,126 #7f09032b app:id/navigation_bar_item_content_container}
+                          android.widget.FrameLayout{4e77099 V.E...... ........ 0,0-63,63 #7f09032c app:id/navigation_bar_item_icon_container}
+                            android.view.View{a2fbf5e G.ED..... ......I. 0,0-0,0 #7f09032a app:id/navigation_bar_item_active_indicator_view}
+                            android.widget.LinearLayout{3574f3f V.E...... ........ 0,0-63,63 #7f09032e app:id/navigation_bar_item_inner_content_container}
+                              androidx.appcompat.widget.AppCompatImageView{c200c V.ED..... ........ 0,0-63,63 #7f09032d app:id/navigation_bar_item_icon_view}
+                          com.google.android.material.internal.BaselineLayout{c357d55 G.E...... ......I. 0,0-0,0 #7f09032f app:id/navigation_bar_item_labels_group}
+                            com.google.android.material.textview.MaterialTextView{3b4736a V.ED..... ......ID 0,0-0,0 #7f090331 app:id/navigation_bar_item_small_label_view}
+                            com.google.android.material.textview.MaterialTextView{cfba05b I.ED..... ......I. 0,0-0,0 #7f090330 app:id/navigation_bar_item_large_label_view}
+                    io.github.landwarderer.futon.image.ui.CoverImageView{7a24660 V.ED..... ........ 893,31-1040,178}
+                    com.google.android.material.button.MaterialButton{36130f8 VFED..C.. ........ 893,31-1040,178 #7f0901bd app:id/dock_continue}
+              androidx.appcompat.widget.ViewStubCompat{51d99d1 G.E...... ......I. 0,0-0,0 #7f090079 app:id/action_mode_bar_stub}
+        androidx.activity.EdgeToEdge$enableEdgeToEdge$1$2{b1e5c36 G.E...... ......I. 0,0-0,0}
+    Looper (main, tid 2) {2b16b7a}
+      Message 0: { when=+222ms callback=leakcanary.ObjectWatcher$$ExternalSyntheticLambda1 target=android.os.Handler }
+      Message 1: { when=+223ms callback=leakcanary.ObjectWatcher$$ExternalSyntheticLambda1 target=android.os.Handler }
+      Message 2: { when=+224ms callback=leakcanary.ObjectWatcher$$ExternalSyntheticLambda1 target=android.os.Handler }
+      Message 3: { when=+225ms callback=leakcanary.ObjectWatcher$$ExternalSyntheticLambda1 target=android.os.Handler }
+      Message 4: { when=+719ms callback=leakcanary.ObjectWatcher$$ExternalSyntheticLambda1 target=android.os.Handler }
+      Message 5: { when=+17h47m3s312ms callback=androidx.work.impl.background.greedy.DelayedWorkTracker$1 target=android.os.Handler }
+      (Total messages: 6, polling=false, quitting=false)
+    ResourcesManager:
+      total apks: 8
+      resources: 9
+      resource impls: 10
+    1 dumpables:
+    #0: AutofillManager
+        AutofillManager:
+          sessionId: 2147483647
+          state: UNKNOWN
+          context: io.github.landwarderer.futon.main.ui.MainActivity@13ecc8a
+          service client: null
+          client: android.view.autofill.AutofillClientController@3c9e737 (android.os.BinderProxy@3bdf496)
+          enabled: false
+          enabledAugmentedOnly: false
+          hasService: true
+          hasCallback: false
+          onInvisibleCalled false
+          last autofilled data: null
+          id of last fill UI shown: null
+          tracked views: null
+          fillable ids: null
+          entered ids: null
+          save trigger id: null
+          save on finish(): false
+          options: logLvl=2, compatMode=false, augmented=false, appDisabledExpiration=0
+          compat mode enabled:   fill dialog enabled: false
+          fill dialog enabled hints: [password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+        false
+          debug: true verbose: false
+        Autofill Compat Mode: false
+    Local FragmentActivity 13ecc8a State:
+      mCreated=true mResumed=true mStopped=false    Active Fragments:
+    HistoryListFragment{591020d} (cc8bdf86-159f-49cf-9919-c944f8e34f17 id=0x7f090190 tag=primary:io.github.landwarderer.futon.history.ui.HistoryListFragment)
+        mFragmentId=#7f090190 mContainerId=#7f090190 mTag=primary:io.github.landwarderer.futon.history.ui.HistoryListFragment
+        mState=7 mWho=cc8bdf86-159f-49cf-9919-c944f8e34f17 mBackStackNesting=0
+        mAdded=true mRemoving=false mFromLayout=false mInLayout=false
+        mHidden=false mDetached=false mMenuVisible=true mHasMenu=false
+        mRetainInstance=false mUserVisibleHint=true
+        mFragmentManager=FragmentManager{6c05c2 in HostCallbacks{dcbbfd3}}}
+        mHost=androidx.fragment.app.FragmentActivity$HostCallbacks@dcbbfd3
+        mArguments=Bundle[{is_btab=true}]
+        mPopDirection=false
+        mContainer=androidx.fragment.app.FragmentContainerView{a8fd253 V.E...... ........ 0,359-1080,2759 #7f090190 app:id/container}
+        mView=android.widget.FrameLayout{5ec7f2a V.E...... ........ 0,0-1080,2400}
+        Child FragmentManager{4652710 in HistoryListFragment{591020d}}}:
+          Back Stack Index: 0
+          FragmentManager misc state:
+            mHost=androidx.fragment.app.FragmentActivity$HostCallbacks@dcbbfd3
+            mContainer=androidx.fragment.app.Fragment$5@758b209
+            mParent=HistoryListFragment{591020d} (cc8bdf86-159f-49cf-9919-c944f8e34f17 id=0x7f090190 tag=primary:io.github.landwarderer.futon.history.ui.HistoryListFragment)
+            mCurState=7 mStateSaved=false mStopped=false mDestroyed=false
+    Added Fragments:
+      #0: HistoryListFragment{591020d} (cc8bdf86-159f-49cf-9919-c944f8e34f17 id=0x7f090190 tag=primary:io.github.landwarderer.futon.history.ui.HistoryListFragment)
+    Back Stack Index: 0
+    FragmentManager misc state:
+      mHost=androidx.fragment.app.FragmentActivity$HostCallbacks@dcbbfd3
+      mContainer=androidx.fragment.app.FragmentActivity$HostCallbacks@dcbbfd3
+      mCurState=7 mStateSaved=false mStopped=false mDestroyed=false
