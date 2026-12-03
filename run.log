@@ -1,0 +1,24 @@
+[01:00:26] device: sdk_gphone64_x86_64 API 34
+Performing Streamed Install
+Success
+seeded
+[01:01:30] app version 11.0
+[01:01:42] dock FLOATING_NONE_full-false_cover-false__history
+[01:01:47] dock FLOATING_NONE_full-false_cover-false__favorites
+[01:02:04] dock FLOATING_NONE_full-false_cover-true__history
+[01:02:13] dock FLOATING_NONE_full-false_cover-true__favorites
+[01:02:30] dock FLOATING_NONE_full-true_cover-false__history
+[01:02:37] dock FLOATING_NONE_full-true_cover-false__favorites
+[01:02:56] dock FLOATING_NONE_full-true_cover-true__history
+[01:03:03] dock FLOATING_NONE_full-true_cover-true__favorites
+[01:03:17] dock FLOATING_ALL_full-false_cover-false__history
+[01:03:23] dock FLOATING_ALL_full-false_cover-false__favorites
+[01:03:35] dock FLOATING_ALL_full-false_cover-true__history
+[01:03:42] dock FLOATING_ALL_full-false_cover-true__favorites
+[01:03:52] dock FLOATING_ALL_full-true_cover-false__history
+[01:03:57] dock FLOATING_ALL_full-true_cover-false__favorites
+[01:04:07] dock FLOATING_ALL_full-true_cover-true__history
+[01:04:12] dock FLOATING_ALL_full-true_cover-true__favorites
+[01:04:22] dock FLOATING_SELECTED_full-false_cover-false__history
+[01:04:27] dock FLOATING_SELECTED_full-false_cover-false__favorites
+[01:04:38] dock FLOATING_SELECTED_full-false_cover-true__history
