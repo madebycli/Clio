@@ -1,0 +1,298 @@
+12-03 09:28:02.490  4772  4802 I TestRunner: started: theContinueButtonShowsTheCoverOnTheFloatingDock(io.github.landwarderer.futon.main.ui.MainScreenDockCoverTest)
+12-03 09:28:02.516  4772  4802 I ExtraCerts: Loaded cert isrgrootx1.pem
+12-03 09:28:02.568  4772  4997 D MihonInjektBridge: Creating MihonNetworkHelper with offscreenCloudflareSolver=true, webViewExecutorPresent=true
+12-03 09:28:02.569  4772  4997 D MihonInjektBridge: Injekt initialized with app dependencies
+12-03 09:28:02.589  4772  4802 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-03 09:28:02.592   641   656 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10216, packageName = null, attributionTag = null, token = android.os.Binder@37eb68c, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-03 09:28:02.597   516   540 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-03 09:28:02.603  1300  1300 W SplitSelectStateCtor: Missing session instanceIds
+12-03 09:28:02.603  1300  1300 D StatsLog: LAUNCHER_SPLIT_SELECTION_EXIT_INTERRUPTED
+12-03 09:28:02.608   641   667 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 09:28:02.608   641   667 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 09:28:02.612  4772  4772 I rer.futon.debug: AssetManager2(0x71e8a763bf58) locale list changing from [] to [en-US]
+12-03 09:28:02.615   516   516 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-03 09:28:02.617  1019  1161 D SplashScreenView: Build android.window.SplashScreenView{b37c62f V.E...... ......ID 0,0-0,0}
+12-03 09:28:02.617  1019  1161 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-03 09:28:02.617  1019  1161 D SplashScreenView: Branding: view: android.view.View{c7be43c G.ED..... ......I. 0,0-0,0 #1020541 android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-03 09:28:02.617  4772  4772 D LifecycleMonitor: Lifecycle status change: io.github.landwarderer.futon.main.ui.MainActivity@609e0f1 in: PRE_ON_CREATE
+12-03 09:28:02.618  4772  4772 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-03 09:28:02.677  4772  4997 D MihonExtensionLoader: No Mihon extensions found
+12-03 09:28:02.715  4772  4772 D AutofillManager: Fill dialog is enabled:false, hints=[]
+12-03 09:28:02.731  4772  4997 D MihonExtensionManager: load_start ecosystem=mihon
+12-03 09:28:02.742  4772  4997 D MihonExtensionManager: load_complete ecosystem=mihon success=0 failed=0 untrusted=0 sources=0
+12-03 09:28:02.750  4772  4997 I ExtensionRuntime: external results=0 load_ms=163 total_ms=182
+12-03 09:28:02.970   641   930 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-03 09:28:02.970   641   930 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-03 09:28:02.970   641   930 D InetDiagMessage: Destroyed live tcp sockets for uids={10206} in 2ms
+12-03 09:28:03.046  4772  4772 D LifecycleMonitor: Lifecycle status change: io.github.landwarderer.futon.main.ui.MainActivity@609e0f1 in: CREATED
+12-03 09:28:03.046  4772  4772 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=io.github.landwarderer.futon.main.ui.MainActivity@609e0f1
+12-03 09:28:03.050  4772  4772 D LifecycleMonitor: Lifecycle status change: io.github.landwarderer.futon.main.ui.MainActivity@609e0f1 in: STARTED
+12-03 09:28:03.050  4772  4772 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=io.github.landwarderer.futon.main.ui.MainActivity@609e0f1
+12-03 09:28:03.051  4772  4772 D LifecycleMonitor: Lifecycle status change: io.github.landwarderer.futon.main.ui.MainActivity@609e0f1 in: RESUMED
+12-03 09:28:03.054  4772  4772 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=io.github.landwarderer.futon.main.ui.MainActivity@609e0f1
+12-03 09:28:03.081  1300  1300 D VRI[NexusLauncherActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-03 09:28:03.097  1300  1300 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=7}
+12-03 09:28:03.155   641   924 D WifiClientModeImpl[46217:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=6 freq=2437 RxLinkSpeed=2
+12-03 09:28:03.156   641   924 D WifiDataStall: tx tput in kbps: 37000
+12-03 09:28:03.157   641   924 D WifiDataStall: rx tput in kbps: 37000
+12-03 09:28:03.158   641   924 V WifiConfigManager: Updating scan detail cache freq=2437 BSSID=02:15:b2:00:00:01 RSSI=-50 for "AndroidWifi"NONE
+12-03 09:28:03.158   641   924 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-03 09:28:03.158   641   924 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-03 09:28:03.159   641   924 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-03 09:28:03.159   641   924 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-03 09:28:03.160   641   924 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-03 09:28:03.167   641   924 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-03 09:28:03.167   641   924 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-03 09:28:03.167   641   924 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-03 09:28:03.181   641   924 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 601248278 SSID: "AndroidWifi", BSSID: 02:15:b2:00:00:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 6Mbps, Tx Link speed: 6Mbps, Max Supported Tx Link speed: 54Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 54Mbps, Frequency: 2437MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-03 09:28:03.181   641   924 D WifiScoreCard: txRate: 1 txSpeed: 6
+12-03 09:28:03.181   641   924 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 1290613127 RSSI -50 txSpeed -1
+12-03 09:28:03.181   641   924 D WifiClientModeImpl[46217:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 02:15:b2:00:00:01 rssi=-50 f=2437 sc=60 link=6 tx=0.0, 0.0, 0.0 rx=0.1 bcn=0 [on:0 tx:0 rx:0 period:3035] from screen [on:0 period:993753453] score=60
+12-03 09:28:03.248   641   930 D ConnectivityService: NetReassign [no changes] [c 0] [a 5] [i 1]
+12-03 09:28:03.360   440   475 I netd    : tetherGetStats() -> {[]} <0.35ms>
+12-03 09:28:03.535   641   652 I system_server: NativeAlloc concurrent mark compact GC freed 9307KB AllocSpace bytes, 7(136KB) LOS objects, 45% free, 28MB/52MB, paused 1.026ms,1.411ms total 959.742ms
+12-03 09:28:03.638   641  3153 W system_server: Long monitor contention with owner android.anim (668) at void com.android.server.wm.StartingSurfaceController$StartingSurface.remove(boolean, boolean)(StartingSurfaceController.java:275) waiters=2 in void com.android.server.wm.TaskPersister$TaskWriteQueueItem.process() for 104ms
+12-03 09:28:03.640   641   664 I ActivityTaskManager: Displayed io.github.landwarderer.futon.debug/io.github.landwarderer.futon.main.ui.MainActivity for user 0: +989ms
+12-03 09:28:03.641  4772  4919 D WM-SystemJobScheduler: Scheduling work ID ef5f6292-ce4c-4334-ab6a-d97e3478385fJob ID 2
+12-03 09:28:03.766  4772  4919 D WM-GreedyScheduler: Starting work for ef5f6292-ce4c-4334-ab6a-d97e3478385f
+12-03 09:28:03.786  1300  1300 D BaseDepthController: setSurface:
+12-03 09:28:03.786  1300  1300 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-03 09:28:03.786  1300  1300 D BaseDepthController: 	mBaseSurface: null
+12-03 09:28:03.786  1300  1300 D BaseDepthController: mSurface is null and mCurrentBlur is: 0
+12-03 09:28:03.787  1300  1300 D StateManager: goToState - fromState: Normal, toState: Normal, partial trace:
+12-03 09:28:03.787  1300  1300 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 43e00d9cd0eb17b3d9dd30fc1741b1c71445c4c0f7c8c9b81300265c86c5b873:4)
+12-03 09:28:03.787  1300  1300 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 43e00d9cd0eb17b3d9dd30fc1741b1c71445c4c0f7c8c9b81300265c86c5b873:1)
+12-03 09:28:03.787  1300  1300 D StateManager: 	at com.android.launcher3.statemanager.StatefulActivity.onStop(go/retraceme 43e00d9cd0eb17b3d9dd30fc1741b1c71445c4c0f7c8c9b81300265c86c5b873:34)
+12-03 09:28:03.787  1300  1300 D StatsLog: LAUNCHER_ONSTOP
+12-03 09:28:03.808  1300  1300 D StatsLog: LAUNCHER_GOOGLE_SEARCH_RESTORE_LIST_SIZE_AFTER_ACTIVITY_RESTART
+12-03 09:28:03.830   641   657 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 09:28:04.055  4772  4919 D WM-Processor: Processor: processing WorkGenerationalId(workSpecId=ef5f6292-ce4c-4334-ab6a-d97e3478385f, generation=0)
+12-03 09:28:04.140   641   769 I ImeTracker: io.github.landwarderer.futon.debug:919905a7: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-03 09:28:04.149  4772  5055 W HWUI    : Image decoding logging dropped!
+12-03 09:28:04.158  4772  4991 I HWUI    : Davey! duration=800ms; Flags=0, FrameTimelineVsyncId=10837, IntendedVsync=249962867179, Vsync=250279533833, InputEventId=0, HandleInputStart=250291084248, AnimationStart=250291085680, PerformTraversalsStart=250291187672, DrawStart=250293344288, FrameDeadline=250312867165, FrameStartTime=250290817650, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=250295138584, SyncStart=250295158173, IssueDrawCommandsStart=250295255057, SwapBuffers=250720660923, FrameCompleted=250763049220, DequeueBufferDuration=3886, QueueBufferDuration=529459, GpuCompleted=250763049220, SwapBuffersCompleted=250759747777, DisplayPresentTime=28992399349842023, CommandSubmissionCompleted=250720660923,
+12-03 09:28:04.185  1468  1468 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2043
+12-03 09:28:04.189  4772  4920 E WM-WorkerFactory: Could not instantiate io.github.landwarderer.futon.local.ui.LocalStorageCleanupWorker
+12-03 09:28:04.189  4772  4920 E WM-WorkerFactory: java.lang.NoSuchMethodException: io.github.landwarderer.futon.local.ui.LocalStorageCleanupWorker.<init> [class android.content.Context, class androidx.work.WorkerParameters]
+12-03 09:28:04.189  4772  4920 E WM-WorkerFactory: 	at java.lang.Class.getConstructor0(Class.java:3385)
+12-03 09:28:04.189  4772  4920 E WM-WorkerFactory: 	at java.lang.Class.getDeclaredConstructor(Class.java:3067)
+12-03 09:28:04.189  4772  4920 E WM-WorkerFactory: 	at androidx.work.WorkerFactory.createWorkerWithDefaultFallback$fallbackToReflection(WorkerFactory.kt:87)
+12-03 09:28:04.189  4772  4920 E WM-WorkerFactory: 	at androidx.work.WorkerFactory.createWorkerWithDefaultFallback(WorkerFactory.kt:96)
+12-03 09:28:04.189  4772  4920 E WM-WorkerFactory: 	at androidx.work.impl.WorkerWrapper.runWorker(WorkerWrapper.kt:234)
+12-03 09:28:04.189  4772  4920 E WM-WorkerFactory: 	at androidx.work.impl.WorkerWrapper.access$runWorker(WorkerWrapper.kt:67)
+12-03 09:28:04.189  4772  4920 E WM-WorkerFactory: 	at androidx.work.impl.WorkerWrapper$launch$1$resolution$1.invokeSuspend(WorkerWrapper.kt:98)
+12-03 09:28:04.189  4772  4920 E WM-WorkerFactory: 	at androidx.work.impl.WorkerWrapper$launch$1$resolution$1.invoke(Unknown Source:8)
+12-03 09:28:04.189  4772  4920 E WM-WorkerFactory: 	at androidx.work.impl.WorkerWrapper$launch$1$resolution$1.invoke(Unknown Source:4)
+12-03 09:28:04.189  4772  4920 E WM-WorkerFactory: 	at kotlinx.coroutines.intrinsics.UndispatchedKt.startUndispatched(Undispatched.kt:66)
+12-03 09:28:04.189  4772  4920 E WM-WorkerFactory: 	at kotlinx.coroutines.intrinsics.UndispatchedKt.startUndispatchedOrReturn(Undispatched.kt:43)
+12-03 09:28:04.189  4772  4920 E WM-WorkerFactory: 	at kotlinx.coroutines.BuildersKt__Builders_commonKt.withContext(Builders.common.kt:497)
+12-03 09:28:04.189  4772  4920 E WM-WorkerFactory: 	at kotlinx.coroutines.BuildersKt.withContext(Unknown Source:1)
+12-03 09:28:04.189  4772  4920 E WM-WorkerFactory: 	at androidx.work.impl.WorkerWrapper$launch$1.invokeSuspend(WorkerWrapper.kt:98)
+12-03 09:28:04.189  4772  4920 E WM-WorkerFactory: 	at androidx.work.impl.WorkerWrapper$launch$1.invoke(Unknown Source:8)
+12-03 09:28:04.189  4772  4920 E WM-WorkerFactory: 	at androidx.work.impl.WorkerWrapper$launch$1.invoke(Unknown Source:4)
+12-03 09:28:04.189  4772  4920 E WM-WorkerFactory: 	at androidx.work.ListenableFutureKt$launchFuture$1$2.invokeSuspend(ListenableFuture.kt:42)
+12-03 09:28:04.189  4772  4920 E WM-WorkerFactory: 	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+12-03 09:28:04.189  4772  4920 E WM-WorkerFactory: 	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)
+12-03 09:28:04.189  4772  4920 E WM-WorkerFactory: 	at androidx.work.impl.utils.SerialExecutorImpl$Task.run(SerialExecutorImpl.java:96)
+12-03 09:28:04.189  4772  4920 E WM-WorkerFactory: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-03 09:28:04.189  4772  4920 E WM-WorkerFactory: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-03 09:28:04.189  4772  4920 E WM-WorkerFactory: 	at java.lang.Thread.run(Thread.java:1119)
+12-03 09:28:04.189  4772  4920 E WM-WorkerWrapper: Could not create Worker io.github.landwarderer.futon.local.ui.LocalStorageCleanupWorker
+12-03 09:28:04.199   641   657 I ImeTracker: system_server:2dded3a0: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+12-03 09:28:04.202   641   667 I ImeTracker: system_server:2dded3a0: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-03 09:28:04.207  1468  1468 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 0, locked = false
+12-03 09:28:04.207  1468  1468 W NotificationCenter: NotificationCenter$NotificationQueue.notifyPendingNotificationsOnExecutor():877 Heavy notify work detected on UI thread: [kig->ilu, kig->fcb, kig->ilu, kig->fro, kig->ilu, kig->ilu, kig->khg, kig->ilu, kig->ilu, kig->ilu, kig->ilu, kig->khc, kig->ilu, kig->fef, kig->ilu, kig->jnx, kig->ilu, kig->ilu, kig->ilu, kig->lux, kig->imt, kig->ijm] takes 22ms
+12-03 09:28:04.207  1468  1468 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=io.github.landwarderer.futon.debug, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-03 09:28:04.211  1468  1468 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():100 repeatCheckTimes = 1, locked = false
+12-03 09:28:04.211  1468  1468 I EmojiCompatManager: EmojiCompatManager.getEmojiCompatIfLoaded():343 EmojiCompat.init() was never called.
+12-03 09:28:04.211  1468  1468 I EmojiCompatManager: java.lang.IllegalStateException: EmojiCompat is not initialized. Please call EmojiCompat.init() first
+12-03 09:28:04.211  1468  1468 I EmojiCompatManager: 	at asx.p(PG:6)
+12-03 09:28:04.211  1468  1468 I EmojiCompatManager: 	at axb.b(PG:13)
+12-03 09:28:04.211  1468  1468 I EmojiCompatManager: 	at jnr.b(PG:2)
+12-03 09:28:04.211  1468  1468 I EmojiCompatManager: 	at jnr.c(PG:4)
+12-03 09:28:04.211  1468  1468 I EmojiCompatManager: 	at jnr.f(PG:3)
+12-03 09:28:04.211  1468  1468 I EmojiCompatManager: 	at jnx.c(PG:3)
+12-03 09:28:04.211  1468  1468 I EmojiCompatManager: 	at kif.cz(PG:47)
+12-03 09:28:04.211  1468  1468 I EmojiCompatManager: 	at lhl.run(PG:1025)
+12-03 09:28:04.211  1468  1468 I EmojiCompatManager: 	at jaf.execute(PG:12)
+12-03 09:28:04.211  1468  1468 I EmojiCompatManager: 	at nco.v(PG:13)
+12-03 09:28:04.211  1468  1468 I EmojiCompatManager: 	at lhn.m(PG:96)
+12-03 09:28:04.211  1468  1468 I EmojiCompatManager: 	at lhn.k(PG:25)
+12-03 09:28:04.211  1468  1468 I EmojiCompatManager: 	at kgn.onStartInput(PG:250)
+12-03 09:28:04.211  1468  1468 I EmojiCompatManager: 	at android.inputmethodservice.InputMethodService.doStartInput(InputMethodService.java:3521)
+12-03 09:28:04.211  1468  1468 I EmojiCompatManager: 	at android.inputmethodservice.InputMethodService$InputMethodImpl.startInput(InputMethodService.java:879)
+12-03 09:28:04.211  1468  1468 I EmojiCompatManager: 	at android.inputmethodservice.InputMethodService$InputMethodImpl.dispatchStartInput(InputMethodService.java:908)
+12-03 09:28:04.211  1468  1468 I EmojiCompatManager: 	at android.inputmethodservice.IInputMethodWrapper.executeMessage(IInputMethodWrapper.java:201)
+12-03 09:28:04.211  1468  1468 I EmojiCompatManager: 	at com.android.internal.os.HandlerCaller$MyHandler.handleMessage(HandlerCaller.java:44)
+12-03 09:28:04.211  1468  1468 I EmojiCompatManager: 	at android.os.Handler.dispatchMessage(Handler.java:110)
+12-03 09:28:04.211  1468  1468 I EmojiCompatManager: 	at android.os.Looper.loopOnce(Looper.java:248)
+12-03 09:28:04.211  1468  1468 I EmojiCompatManager: 	at android.os.Looper.loop(Looper.java:338)
+12-03 09:28:04.211  1468  1468 I EmojiCompatManager: 	at android.app.ActivityThread.main(ActivityThread.java:9067)
+12-03 09:28:04.211  1468  1468 I EmojiCompatManager: 	at java.lang.reflect.Method.invoke(Native Method)
+12-03 09:28:04.211  1468  1468 I EmojiCompatManager: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:593)
+12-03 09:28:04.211  1468  1468 I EmojiCompatManager: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:932)
+12-03 09:28:04.218  4772  4772 D WM-SystemJobService: onStartJob for WorkGenerationalId(workSpecId=ef5f6292-ce4c-4334-ab6a-d97e3478385f, generation=0)
+12-03 09:28:04.241  4772  4920 D WM-Processor: Work WorkGenerationalId(workSpecId=ef5f6292-ce4c-4334-ab6a-d97e3478385f, generation=0) is already enqueued for processing
+12-03 09:28:04.259  4772  4772 D InsetsController: hide(ime(), fromIme=false)
+12-03 09:28:04.260  4772  4772 I ImeTracker: io.github.landwarderer.futon.debug:919905a7: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-03 09:28:04.264  4772  4772 D WM-Processor: Processor ef5f6292-ce4c-4334-ab6a-d97e3478385f executed; reschedule = false
+12-03 09:28:04.264  4772  4772 D WM-SystemJobService: ef5f6292-ce4c-4334-ab6a-d97e3478385f executed on JobScheduler
+12-03 09:28:04.273  4772  4999 I System.out: LocalMangaIndex: Starting update
+12-03 09:28:04.338   641   930 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-03 09:28:04.353   641   930 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-03 09:28:04.365   641   930 D InetDiagMessage: Destroyed live tcp sockets for uids={10140} in 27ms
+12-03 09:28:04.402  4772  4920 D WM-GreedyScheduler: Cancelling work ID ef5f6292-ce4c-4334-ab6a-d97e3478385f
+12-03 09:28:04.422  4772  4939 I System.out: LocalMangaIndex: Update completed
+12-03 09:28:04.441  4772  5034 W HWUI    : Image decoding logging dropped!
+12-03 09:28:04.478  4772  4772 D WM-SystemJobService: onStopJob for WorkGenerationalId(workSpecId=ef5f6292-ce4c-4334-ab6a-d97e3478385f, generation=0)
+12-03 09:28:04.480  4772  4772 D LeakCanary: Watching instance of io.github.landwarderer.futon.backups.ui.periodical.PeriodicalBackupService (PeriodicalBackupService service received Service#onDestroy() callback) with key 0fe36981-bdd9-4603-9277-82c088a12d55
+12-03 09:28:04.480  4772  4772 D LeakCanary: Watching instance of io.github.landwarderer.futon.backups.ui.periodical.PeriodicalBackupService (io.github.landwarderer.futon.backups.ui.periodical.PeriodicalBackupService received Service#onDestroy() callback) with key b7afcdfb-1eec-4872-b028-6ee50eddbe23
+12-03 09:28:04.483  4772  4772 D LeakCanary: Watching instance of androidx.work.impl.background.systemjob.SystemJobService (androidx.work.impl.background.systemjob.SystemJobService received Service#onDestroy() callback) with key 4ab05890-8123-4cf5-ab21-7330758f341c
+12-03 09:28:04.560  4772  4772 D LeakCanary: Watching instance of io.github.landwarderer.futon.local.ui.LocalIndexUpdateService (LocalIndexUpdateService service received Service#onDestroy() callback) with key e49f13e8-5810-417d-afaf-7d16b03bd075
+12-03 09:28:04.564  4772  4772 D LeakCanary: Watching instance of io.github.landwarderer.futon.local.ui.LocalIndexUpdateService (io.github.landwarderer.futon.local.ui.LocalIndexUpdateService received Service#onDestroy() callback) with key 5b9c06b6-4c0d-4da7-bd89-005fd8dd8f23
+12-03 09:28:04.662  4772  4772 I RealImageLoader: 💾 Successful (DISK) - file:///data/user/0/io.github.landwarderer.futon.debug/files/dock-cover-test.png
+12-03 09:28:04.663  4772  4772 I RealImageLoader: 💾 Successful (DISK) - file:///data/user/0/io.github.landwarderer.futon.debug/files/dock-cover-test.png
+12-03 09:28:04.721   641   667 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 09:28:04.721   641   667 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 09:28:04.721   641   667 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 09:28:04.721   641   667 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 09:28:04.721   641   667 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 09:28:04.722   641   667 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 09:28:04.722   641   667 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 09:28:04.722   641   667 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 09:28:04.722   641   667 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 09:28:04.722   641   667 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 09:28:04.723   641   667 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 09:28:04.723   641   667 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 09:28:04.726   641   667 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 09:28:04.726   641   667 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 09:28:04.726   641   667 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 09:28:04.726   641   667 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 09:28:04.726   641   667 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 09:28:04.726   641   667 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 09:28:04.726   641   667 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 09:28:04.726   641   667 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 09:28:04.726   641   667 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 09:28:04.726   641   667 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 09:28:04.726   641   667 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 09:28:04.727   641   667 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 09:28:04.727   641   667 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 09:28:04.727   641   667 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 09:28:04.727   641   667 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 09:28:04.727   641   667 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 09:28:04.727   641   667 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 09:28:04.727   641   667 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 09:28:04.727   641   667 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 09:28:04.727   641   667 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 09:28:04.727   641   667 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 09:28:04.727   641   667 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 09:28:04.727   641   667 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 09:28:04.727   641   667 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 09:28:04.727   641   667 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 09:28:04.727   641   667 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 09:28:04.727   641   667 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 09:28:04.790   641  1142 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10217, packageName = null, attributionTag = null, token = android.os.Binder@37eb68c, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-03 09:28:04.793   516   540 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-03 09:28:04.803  1019  1161 D SplashScreenView: Build android.window.SplashScreenView{55c0c21 V.E...... ......ID 0,0-0,0}
+12-03 09:28:04.803  1019  1161 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-03 09:28:04.803  1019  1161 D SplashScreenView: Branding: view: android.view.View{6696846 G.ED..... ......I. 0,0-0,0 #1020541 android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-03 09:28:04.812  4772  4772 D LifecycleMonitor: Lifecycle status change: io.github.landwarderer.futon.main.ui.MainActivity@609e0f1 in: PAUSED
+12-03 09:28:04.812  4772  4772 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=io.github.landwarderer.futon.main.ui.MainActivity@609e0f1
+12-03 09:28:04.828  5015  5029 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+12-03 09:28:04.828  5015  5029 I EGL_emulation: Opening libGLESv2_emulation.so
+12-03 09:28:04.842   516   516 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-03 09:28:04.878  5015  5015 D AutofillManager: Fill dialog is enabled:false, hints=[]
+12-03 09:28:04.954   440   475 I netd    : tetherGetStats() -> {[]} <2.73ms>
+12-03 09:28:04.972  5015  5029 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-03 09:28:05.183  1300  1318 W System  : A resource failed to call release.
+12-03 09:28:05.183  1300  1318 W System  : A resource failed to call release.
+12-03 09:28:05.183  1300  1318 W System  : A resource failed to call release.
+12-03 09:28:05.226   641   657 W system_server: Long monitor contention with owner android.anim (668) at void com.android.server.wm.AbsAppSnapshotController.lambda$recordSnapshotInner$0(com.android.server.wm.WindowContainer, java.util.function.Consumer, android.window.TaskSnapshot)(AbsAppSnapshotController.java:208) waiters=3 in void com.android.server.wm.WindowOrganizerController.finishTransition(android.os.IBinder, android.window.WindowContainerTransaction) for 149ms
+12-03 09:28:05.235  4772  4772 D VRI[MainActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-03 09:28:05.281  2573  2573 I NearbySharing: SharingTileService destroyed
+12-03 09:28:05.723  4772  4772 D LifecycleMonitor: Lifecycle status change: io.github.landwarderer.futon.main.ui.MainActivity@609e0f1 in: STOPPED
+12-03 09:28:05.723  4772  4772 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=io.github.landwarderer.futon.main.ui.MainActivity@609e0f1
+12-03 09:28:05.747  4772  4798 D LeakCanary: LeakCanary is currently disabled: test class org.junit.Test was found in classpath, see https://square.github.io/leakcanary/recipes/#leakcanary-test-environment-detection.
+12-03 09:28:05.760  4772  4772 D LeakCanary: Watching instance of androidx.fragment.app.FragmentManagerViewModel (androidx.fragment.app.FragmentManagerViewModel received ViewModel#onCleared() callback) with key 3abdbe9b-1dcb-47de-9dca-14b06bab9517
+12-03 09:28:05.760  4772  4772 D LeakCanary: Watching instance of dagger.hilt.android.internal.managers.ActivityRetainedComponentManager$ActivityRetainedComponentViewModel (dagger.hilt.android.internal.managers.ActivityRetainedComponentManager$ActivityRetainedComponentViewModel received ViewModel#onCleared() callback) with key c4a757a9-a32c-4703-8179-a4672892a49a
+12-03 09:28:05.760  4772  4772 D LeakCanary: Watching instance of leakcanary.internal.ViewModelClearedWatcher (leakcanary.internal.ViewModelClearedWatcher received ViewModel#onCleared() callback) with key c06255b4-cfd4-4f04-a155-6e4f23c353b8
+12-03 09:28:05.761  4772  4772 D LeakCanary: Watching instance of androidx.lifecycle.SavedStateHandlesVM (androidx.lifecycle.SavedStateHandlesVM received ViewModel#onCleared() callback) with key f42f4bd0-fcb4-4353-94e7-517dac436d76
+12-03 09:28:05.761  4772  4772 D LeakCanary: Watching instance of io.github.landwarderer.futon.main.ui.MainViewModel (io.github.landwarderer.futon.main.ui.MainViewModel received ViewModel#onCleared() callback) with key 565134e4-5fe1-483a-8899-acf3aa0aaa62
+12-03 09:28:05.761  4772  4772 D LeakCanary: Watching instance of io.github.landwarderer.futon.search.ui.suggestion.SearchSuggestionViewModel (io.github.landwarderer.futon.search.ui.suggestion.SearchSuggestionViewModel received ViewModel#onCleared() callback) with key a7d26d56-b1e6-40d5-b335-9c165e80f3d7
+12-03 09:28:05.778  1019  1035 I ndroid.systemui: NativeAlloc concurrent mark compact GC freed 2316KB AllocSpace bytes, 1(20KB) LOS objects, 49% free, 20MB/41MB, paused 359us,3.121ms total 565.368ms
+12-03 09:28:05.823  4772  4772 D LeakCanary: Watching instance of androidx.lifecycle.ReportFragment (androidx.lifecycle.ReportFragment received Fragment#onDestroy() callback) with key 98e2038c-9928-470a-ab9c-a70ad1faee29
+12-03 09:28:05.824  4772  4772 D LeakCanary: Watching instance of io.github.landwarderer.futon.main.ui.MainActivity (io.github.landwarderer.futon.main.ui.MainActivity received Activity#onDestroy() callback) with key 5cb38e36-7685-4b8f-b55f-bd1f38f12038
+12-03 09:28:05.824  4772  4772 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.app.Activity$$ExternalSyntheticLambda0@ab5b87c
+12-03 09:28:05.829  1300  1300 D ViewRootImpl: Skipping stats log for color mode
+12-03 09:28:05.830  1300  1300 D StatsLog: LAUNCHER_ONRESUME
+12-03 09:28:05.831   516   610 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-03 09:28:05.833   516   516 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-03 09:28:05.850  1300  1300 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=6}
+12-03 09:28:05.862  1300  1333 D QuickstepModelDelegate: notifyAppTargetEvent action=1 launchLocation=workspace/0/[-1,-1]/[1,1]
+12-03 09:28:05.863  4772  4777 W rer.futon.debug: Suspending all threads took: 23.785ms
+12-03 09:28:05.883  1300  1300 D BaseDepthController: setSurface:
+12-03 09:28:05.883  1300  1300 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-03 09:28:05.883  1300  1300 D BaseDepthController: 	mBaseSurface: Surface(name=com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity)/@0xe62135d
+12-03 09:28:05.905  2238  2331 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-03 09:28:05.905  2238  2331 I AiAiEcho: EchoTargets:
+12-03 09:28:05.905  2238  2331 I AiAiEcho: Filtered by AiAi flag check:
+12-03 09:28:05.905  2238  2331 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-03 09:28:05.905  2238  2331 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-03 09:28:05.910  2238  2331 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-03 09:28:06.065  1300  1300 D SsBaseTemplateCard: No text view can be set up
+12-03 09:28:06.070  1300  1300 D SsBaseTemplateCard: Passed-in item info is null
+12-03 09:28:06.070  1300  1300 D SsBaseTemplateCard: Passed-in item info is null
+12-03 09:28:06.070  1300  1300 D SsBaseTemplateCard: Passed-in item info is null
+12-03 09:28:06.070  1300  1300 I SsBaseTemplateCard: Secondary card pane is null
+12-03 09:28:06.095  1300  1300 D StateManager: createAtomicAnimation - fromState: Background, toState: Normal, partial trace:
+12-03 09:28:06.095  1300  1300 D StateManager: 	at com.android.quickstep.util.WorkspaceRevealAnim.prepareToAnimate(go/retraceme 43e00d9cd0eb17b3d9dd30fc1741b1c71445c4c0f7c8c9b81300265c86c5b873:22)
+12-03 09:28:06.095  1300  1300 D StateManager: 	at com.android.quickstep.util.WorkspaceRevealAnim.<init>(go/retraceme 43e00d9cd0eb17b3d9dd30fc1741b1c71445c4c0f7c8c9b81300265c86c5b873:11)
+12-03 09:28:06.095  1300  1300 D StateManager: 	at com.android.launcher3.QuickstepTransitionManager.createWallpaperOpenAnimations(go/retraceme 43e00d9cd0eb17b3d9dd30fc1741b1c71445c4c0f7c8c9b81300265c86c5b873:339)
+12-03 09:28:06.096  1300  1300 D b/311077782: LauncherAnimationRunner.setAnimation
+12-03 09:28:06.096  1300  1300 D WorkspaceRevealAnim: onAnimationEnd: workspace alpha = 1.0
+12-03 09:28:06.109  4772  4772 D LeakCanary: Watching instance of android.widget.FrameLayout (io.github.landwarderer.futon.history.ui.HistoryListFragment received Fragment#onDestroyView() callback (references to its views should be cleared to prevent leaks)) with key 1fcd0696-fcd2-4875-a134-b07787f77fb4
+12-03 09:28:06.109  4772  4772 D LeakCanary: Watching instance of androidx.lifecycle.SavedStateHandlesVM (androidx.lifecycle.SavedStateHandlesVM received ViewModel#onCleared() callback) with key 96a05de8-40a9-490f-811d-bf8b09a5f1ee
+12-03 09:28:06.114  4772  4772 D LeakCanary: Watching instance of leakcanary.internal.ViewModelClearedWatcher (leakcanary.internal.ViewModelClearedWatcher received ViewModel#onCleared() callback) with key 38dc15e0-6285-4bd2-a4b1-23a60cbf2de9
+12-03 09:28:06.114  4772  4772 D LeakCanary: Watching instance of io.github.landwarderer.futon.history.ui.HistoryListViewModel (io.github.landwarderer.futon.history.ui.HistoryListViewModel received ViewModel#onCleared() callback) with key cbe4233f-fdfb-446c-afd4-8722ce6dce7c
+12-03 09:28:06.114  4772  4772 D LeakCanary: Watching instance of io.github.landwarderer.futon.history.ui.views.HistoryViewsViewModel (io.github.landwarderer.futon.history.ui.views.HistoryViewsViewModel received ViewModel#onCleared() callback) with key e3f70772-562f-42c0-b931-b879c7c3e462
+12-03 09:28:06.114  4772  4772 D LeakCanary: Watching instance of androidx.loader.app.LoaderManagerImpl$LoaderViewModel (androidx.loader.app.LoaderManagerImpl$LoaderViewModel received ViewModel#onCleared() callback) with key b0fb0a3d-a8e5-4538-8ece-729d149dd926
+12-03 09:28:06.387   641   667 W system_server: Long monitor contention with owner android.anim (668) at void com.android.server.wm.AbsAppSnapshotController.lambda$recordSnapshotInner$0(com.android.server.wm.WindowContainer, java.util.function.Consumer, android.window.TaskSnapshot)(AbsAppSnapshotController.java:208) waiters=2 in void com.android.server.wm.ActivityTaskSupervisor$ActivityTaskSupervisorHandler.handleMessage(android.os.Message) for 307ms
+12-03 09:28:06.388   641  1264 W system_server: Long monitor contention with owner android.anim (668) at void com.android.server.wm.AbsAppSnapshotController.lambda$recordSnapshotInner$0(com.android.server.wm.WindowContainer, java.util.function.Consumer, android.window.TaskSnapshot)(AbsAppSnapshotController.java:208) waiters=3 in android.app.ActivityTaskManager$RootTaskInfo com.android.server.wm.ActivityTaskManagerService.getFocusedRootTaskInfo() for 302ms
+12-03 09:28:06.389   641  1936 W system_server: Long monitor contention with owner android.anim (668) at void com.android.server.wm.AbsAppSnapshotController.lambda$recordSnapshotInner$0(com.android.server.wm.WindowContainer, java.util.function.Consumer, android.window.TaskSnapshot)(AbsAppSnapshotController.java:208) waiters=4 in int com.android.server.wm.WindowManagerService$LocalService.getDisplayIdForWindow(android.os.IBinder) for 291ms
+12-03 09:28:06.389   641   656 W system_server: Long monitor contention with owner android.anim (668) at void com.android.server.wm.AbsAppSnapshotController.lambda$recordSnapshotInner$0(com.android.server.wm.WindowContainer, java.util.function.Consumer, android.window.TaskSnapshot)(AbsAppSnapshotController.java:208) waiters=5 in void com.android.server.wm.ActivityTaskManagerService.setRunningRemoteTransitionDelegate(android.app.IApplicationThread) for 273ms
+12-03 09:28:06.393  5015  5015 D VRI[InstrumentationActivityInvoker$EmptyActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-03 09:28:06.531   641   924 D WifiClientModeImpl[46217:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=6 freq=2437 RxLinkSpeed=2
+12-03 09:28:06.531   641   924 D WifiDataStall: tx tput in kbps: 37000
+12-03 09:28:06.531   641   924 D WifiDataStall: rx tput in kbps: 37000
+12-03 09:28:06.532   641   924 V WifiConfigManager: Updating scan detail cache freq=2437 BSSID=02:15:b2:00:00:01 RSSI=-50 for "AndroidWifi"NONE
+12-03 09:28:06.532   641   924 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-03 09:28:06.532   641   924 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-03 09:28:06.532   641   924 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-03 09:28:06.532   641   924 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-03 09:28:06.532   641   924 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-03 09:28:06.532   641   924 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-03 09:28:06.532   641   924 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-03 09:28:06.532   641   924 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-03 09:28:06.558   641  1264 W system_server: Long monitor contention with owner android.display (667) at void com.android.server.wm.ActivityTaskSupervisor$ActivityTaskSupervisorHandler.handleMessage(android.os.Message)(ActivityTaskSupervisor.java:2683) waiters=2 in int com.android.server.wm.ActivityTaskManagerService.getLastResumedActivityUserId() for 161ms
+12-03 09:28:06.559   641   924 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 601248278 SSID: "AndroidWifi", BSSID: 02:15:b2:00:00:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 6Mbps, Tx Link speed: 6Mbps, Max Supported Tx Link speed: 54Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 54Mbps, Frequency: 2437MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-03 09:28:06.559   641   924 D WifiScoreCard: txRate: 1 txSpeed: 6
+12-03 09:28:06.559   641   924 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 1290613127 RSSI -50 txSpeed -1
+12-03 09:28:06.560   641   924 D WifiClientModeImpl[46217:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 02:15:b2:00:00:01 rssi=-50 f=2437 sc=60 link=6 tx=0.0, 0.0, 0.0 rx=0.0 bcn=0 [on:0 tx:0 rx:0 period:3379] from screen [on:0 period:993756832] score=60
+12-03 09:28:06.661  4772  4772 D LeakCanary: Watching instance of io.github.landwarderer.futon.history.ui.HistoryListFragment (io.github.landwarderer.futon.history.ui.HistoryListFragment received Fragment#onDestroy() callback) with key b7c15fc3-7c00-465d-ab73-4053c3403853
+12-03 09:28:06.667  4772  4772 D LifecycleMonitor: Lifecycle status change: io.github.landwarderer.futon.main.ui.MainActivity@609e0f1 in: DESTROYED
+12-03 09:28:06.667  4772  4772 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-03 09:28:06.670  5015  5015 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.app.Activity$$ExternalSyntheticLambda0@e1350fa
+12-03 09:28:06.682  4772  4772 D ViewRootImpl: Skipping stats log for color mode
+12-03 09:28:06.683   641  1387 I ImeTracker: system_server:9135a228: onRequestHide at ORIGIN_SERVER reason IME_REQUESTED_CHANGED_LISTENER fromUser false
+12-03 09:28:06.684   641   667 I ImeTracker: system_server:9135a228: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-03 09:28:06.703  4772  4772 I Choreographer: Skipped 58 frames!  The application may be doing too much work on its main thread.
+12-03 09:28:06.727  4772  4798 D LeakCanary: LeakCanary is currently disabled: test class org.junit.Test was found in classpath, see https://square.github.io/leakcanary/recipes/#leakcanary-test-environment-detection.
+12-03 09:28:06.771  5015  5015 D ViewRootImpl: Skipping stats log for color mode
+12-03 09:28:07.004  1300  1316 I s.nexuslauncher: NativeAlloc concurrent mark compact GC freed 476KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 6645KB/12MB, paused 126.071ms,7.141ms total 1.764s
+12-03 09:28:07.005  1300  1318 W System  : A resource failed to call release.
+12-03 09:28:07.005  1300  1318 W System  : A resource failed to call release.
+12-03 09:28:07.005  1300  1318 W System  : A resource failed to call release.
+12-03 09:28:07.009  1300  1679 D SharedPreferencesImpl: Time required to fsync /data/user/0/com.google.android.apps.nexuslauncher/shared_prefs/com.android.launcher3.prefs.xml: [<1: 0, <2: 2, <4: 1, <8: 0, <16: 2, <32: 0, <64: 2, <128: 2, <256: 1, <512: 2, <1024: 4, <2048: 0, <4096: 0, <8192: 0, <16384: 0, >=16384: 0]
+12-03 09:28:07.031  1602  1944 I bbax    : (REDACTED) getHotwordActive::active query: %s, watch: %s, devices connected: %s
+12-03 09:28:07.045   641   667 W system_server: Long monitor contention with owner android.anim (668) at void com.android.server.wm.WindowAnimator.lambda$animate$2(java.util.ArrayList)(WindowAnimator.java:212) waiters=0 in void com.android.server.wm.RootWindowContainer$RankTaskLayersRunnable.run() for 225ms
+12-03 09:28:07.061   440   475 I netd    : tetherGetStats() -> {[]} <0.39ms>
+12-03 09:28:07.072  4772  4802 I TestRunner: finished: theContinueButtonShowsTheCoverOnTheFloatingDock(io.github.landwarderer.futon.main.ui.MainScreenDockCoverTest)

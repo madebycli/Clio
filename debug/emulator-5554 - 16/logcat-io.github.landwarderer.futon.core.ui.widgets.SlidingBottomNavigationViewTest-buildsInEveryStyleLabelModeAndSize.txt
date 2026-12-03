@@ -1,0 +1,784 @@
+12-03 09:27:34.914  4772  4802 I TestRunner: started: buildsInEveryStyleLabelModeAndSize(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)
+12-03 09:27:34.915  2215  4881 I Blockstore: [PhenotypeIntentOperation] Blockstore feature flags are updated. [CONTEXT service_id=258 ]
+12-03 09:27:34.915  2215  4881 I Blockstore: [PhenotypeIntentOperation] Scheduling periodic backup task to reflect the config changes from feature flags. [CONTEXT service_id=258 ]
+12-03 09:27:34.916  2215  4881 I Blockstore: [CloudSyncBackupTaskService] scheduling a periodic backup task. [CONTEXT service_id=258 ]
+12-03 09:27:34.932  2215  2273 I .gms.persistent: Waiting for a blocking GC ProfileSaver
+12-03 09:27:34.958  2573  4884 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:34.960  2573  4886 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:34.960  2573  4886 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:34.961  2573  4886 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 09:27:34.961  2573  4886 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 09:27:34.962  2215  4875 I PTCommittedOperation: Receive new configuration for com.google.android.gms.notifications
+12-03 09:27:34.962  2215  4875 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:34.962  2573  4868 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 09:27:34.963  2573  4868 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 09:27:34.963  2573  4868 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 09:27:34.963  2573  4868 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.notifications [CONTEXT service_id=340 ]
+12-03 09:27:34.965  2573  4863 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:34.967  2573  4885 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 09:27:34.967  2573  4885 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 09:27:34.967  2573  4885 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 09:27:34.967  2573  4639 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 09:27:35.029  2215  4880 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.com.google.android.gms.nearby.COMMITTED
+12-03 09:27:35.029  2215  4882 I NearbyConnections: Runtime state initialization complete. Nearby connections setting is disabled
+12-03 09:27:35.031  2573  4885 I NearbyFastPair: TaskSchedulerUtils cancelTask TAG_FOOTPRINTS_PERIODIC_SCHEDULE success. [CONTEXT service_id=265 ]
+12-03 09:27:35.031   641   657 I WifiService: getWifiEnabledState uid=10147 state=3
+12-03 09:27:35.031   641   657 I WifiService: is5GHzBandSupported uid=10147
+12-03 09:27:35.032   641   657 I WifiService: getWifiEnabledState uid=10147 state=3
+12-03 09:27:35.032   641   657 I WifiService: is6GHzBandSupported uid=10147
+12-03 09:27:35.034  2215  2764 I Nearby  : Beginning attempt #1 out of 3 for RestoreDeviceName... [CONTEXT service_id=49 ]
+12-03 09:27:35.035  2215  2764 I NearbyMediums: BluetoothAdapter's name was not set by Nearby Connections, ignoring call to restore default scan mode.
+12-03 09:27:35.036  2215  2764 I NearbyMediums: BluetoothAdapter's name was not set by Nearby Connections, ignoring call to restore device name
+12-03 09:27:35.039   440   475 I netd    : tetherGetStats() -> {[]} <0.68ms>
+12-03 09:27:35.043  2573  4868 I NearbySharing: onBindSlice failed since shareTargets is empty
+12-03 09:27:35.045  2573  4868 I NearbySharing: Granted slice and uri permissions to android
+12-03 09:27:35.045  2573  4868 I NearbySharing: Granted slice and uri permissions to com.google.android.apps.nbu.files
+12-03 09:27:35.048  2573  4868 I NearbySharing: com.google.android.gms.nearby.sharing.receive.SamsungQrCodeActivity enable=false
+12-03 09:27:35.050  2573  2573 I NearbySharing: SharingTileService created.
+12-03 09:27:35.055  2215  2215 I NearbySharing: ReceiveSurfaceService started
+12-03 09:27:35.055  2215  2215 I NearbySharing: SendSurfaceService started
+12-03 09:27:35.055  2573  4868 I NearbySharing: Runtime state initialization complete. Sharing is enabled.
+12-03 09:27:35.060  2573  4868 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:35.064  2573  4868 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:35.065  2573  4868 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 09:27:35.066  2573  4885 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 09:27:35.066  2573  4639 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:35.067  2573  4885 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 09:27:35.068  2215  4882 I PTCommittedOperation: Receive new configuration for com.google.android.gms.tapandpay
+12-03 09:27:35.069  2215  4875 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:35.071  2215  4643 I TapAndPay: OffHostSessionManager not initializing - flag is off [CONTEXT service_id=79 ]
+12-03 09:27:35.074  2573  4639 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 09:27:35.075  2573  4639 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 09:27:35.076  2573  4862 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:35.076  2573  4862 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 09:27:35.076  2573  4885 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 09:27:35.076  2573  4885 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.tapandpay [CONTEXT service_id=340 ]
+12-03 09:27:35.078  2573  4639 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 09:27:35.078  2573  4639 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 09:27:35.112  2573  4886 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:35.112  2573  4639 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:35.113  2573  4868 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 09:27:35.115  2573  4887 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 09:27:35.115  2573  4886 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:35.116  2573  4639 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 09:27:35.117  2573  4865 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 09:27:35.117  2573  4886 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 09:27:35.117  2573  4886 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.places [CONTEXT service_id=340 ]
+12-03 09:27:35.118  2215  2705 I NearbySharing: A new client has bound to the NearbySharingService ClientBridge for calling package com.google.android.gms and PID 2573
+12-03 09:27:35.119  2215  2764 I NearbySharing: There is no account metadata, return default instance.
+12-03 09:27:35.121  2215  4643 I PTCommittedOperation: Receive new configuration for com.google.android.gms.places
+12-03 09:27:35.125  2573  4889 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:35.125  2573  4889 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 09:27:35.128  2573  4889 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 09:27:35.130  2215  4873 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:35.130  2573  4889 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 09:27:35.134  2573  4865 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 09:27:35.213  2215  2764 I .gms.persistent: IncrementDisableThreadFlip blocked for 5.920ms
+12-03 09:27:35.231  2215  2769 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 221 [CONTEXT service_id=218 ]
+12-03 09:27:35.291  2215  2273 I .gms.persistent: WaitForGcToComplete blocked ProfileSaver on Background for 359.796ms
+12-03 09:27:35.304  2215  2215 I ProximityAuth: [PhoneHubService] Handling intent for PhoneHubChimeraService.
+12-03 09:27:35.306  2215  4443 I ProximityAuth: [PhoneHubService] No enabled account, stopping service
+12-03 09:27:35.307  2215  4306 I ProximityAuth: [FeatureLoader] auth_easyunlock module load status: 2
+12-03 09:27:35.309  2215  2215 I ProximityAuth: [PhoneHubService] Destroying PhoneHubChimeraService.
+12-03 09:27:35.309  2215  2215 W ProximityAuth: [PhoneHubNotificationProcessor] shutdown(): context is null.
+12-03 09:27:35.309  2215  2215 I ProximityAuth: [PhoneHubService] All devices have disconnected. Performing cleanup...
+12-03 09:27:35.309  2215  2215 W ChimeraUtils: Module com.google.android.gms.auth_proximity missing resource null(0)
+12-03 09:27:35.331  2215  4517 I TapAndPay: Sending QUICK_ACCESS_WALLET_STATE_CHANGED broadcast to wallet app. [CONTEXT service_id=79 ]
+12-03 09:27:35.368  2215  4517 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 161 uptime_millis: 161 exec_start_elapsed_seconds: 221 [CONTEXT service_id=218 ]
+12-03 09:27:35.375  2215  4306 W ProximityAuth: [GetSyncedDevices] Attestation: No devices out of 0 passed verification.
+12-03 09:27:35.516  2215  2873 I HeterodyneSyncer: Sync completed. fetchReason: NEW_APP_PROPERTIES, fetchPackageName: com.google.android.platform.rotation_resolver, syncErrorType: UNSET, individual sync errors: . [CONTEXT service_id=51 ]
+12-03 09:27:35.525  2215  2873 I .gms.persistent: AssetManager2(0x71e8a763afb8) locale list changing from [] to [en-US]
+12-03 09:27:35.528  1468  1468 I PhenotypeModule: PhenotypeModule.receiveBroadcast():535 onReceive() urgent = false
+12-03 09:27:35.529  1468  1468 I PhenotypeModule: PhenotypeModule.maybeFetchAndUpdate():220 maybeFetchAndUpdate: start new task to fetch
+12-03 09:27:35.531  1468  1468 I PhenotypeBackgroundRecv: Skipping com.google.android.inputmethod.latin#com.google.android.inputmethod.latin which doesn't use ProcessStable flags.
+12-03 09:27:35.532  2215  2873 I .gms.persistent: AssetManager2(0x71e8a763c598) locale list changing from [] to [en-US]
+12-03 09:27:35.532  2215  2215 I NearbyFastPair: DynamicSupportModule: doReceive update intent [CONTEXT service_id=265 ]
+12-03 09:27:35.554  3838  3952 I ForwardSyncCache: reclaimMemory: Clearing caches
+12-03 09:27:35.556  3838  3838 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of cump@982ede2
+12-03 09:27:35.558  3838  3952 W BugleSpam: trimming memory: closing msg model.
+12-03 09:27:35.558  3838  3952 W Bugle   : TextClassifierLibManagerImpl: Reclaiming memory at level: 40
+12-03 09:27:35.559  3838  3952 I ForwardSyncCache: reclaimMemory: Clearing caches
+12-03 09:27:35.559  3838  3952 W BugleSpam: trimming memory: closing msg model.
+12-03 09:27:35.559  3838  3952 W Bugle   : TextClassifierLibManagerImpl: Reclaiming memory at level: 40
+12-03 09:27:35.563  2215  2913 I NearbyFastPair: DynamicSupportModule: onSupportStateUpdate start [CONTEXT service_id=265 ]
+12-03 09:27:35.565  2215  2873 I HeterodyneSyncer: Finished notifying packages after sync. syncLatency: 903 [CONTEXT service_id=51 ]
+12-03 09:27:35.571  3838  4014 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of cump@982ede2
+12-03 09:27:35.571  3838  4014 I BuglePhenotype: onReceive for bugle package [CONTEXT package_name="com.google.android.apps.messaging#com.google.android.apps.messaging" ]
+12-03 09:27:35.571  2215  2873 I HeterodyneSyncScheduler: Scheduling adaptive one off task with window [14400, 604800] in seconds [CONTEXT service_id=51 ]
+12-03 09:27:35.572  3838  4014 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of com.google.android.apps.messaging.shared.experiments.receiver.BuglePhenotypeBroadcastReceiver@5a611c6
+12-03 09:27:35.580  2215  2913 I NearbyFastPair: DynamicSupportModule: onSupportStateUpdate end [CONTEXT service_id=265 ]
+12-03 09:27:35.582  2573  4865 I SystemUpdate: [Installation,ReceiverIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.com.google.android.gms.update.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-03 09:27:35.587  3838  3838 I PhenotypeBackgroundRecv: Skipping com.google.android.apps.messaging#com.google.android.apps.messaging which doesn't use ProcessStable flags.
+12-03 09:27:35.597  1468  1949 E PhenotypeModule: PhenotypeModule.handlePhenotypeConfigurationUpdates():440 Get empty configurations.
+12-03 09:27:35.597  1468  1892 E PhenotypeModule: PhenotypeModule.commitConfigurationInternal():519 Failed to update configurations.
+12-03 09:27:35.597  1468  1892 E PhenotypeModule: java.lang.IllegalStateException: Get empty configurations.
+12-03 09:27:35.597  1468  1892 E PhenotypeModule: 	at lkv.a(PG:401)
+12-03 09:27:35.597  1468  1892 E PhenotypeModule: 	at hjg.run(PG:114)
+12-03 09:27:35.597  1468  1892 E PhenotypeModule: 	at jab.run(PG:51)
+12-03 09:27:35.597  1468  1892 E PhenotypeModule: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-03 09:27:35.597  1468  1892 E PhenotypeModule: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-03 09:27:35.597  1468  1892 E PhenotypeModule: 	at java.lang.Thread.run(Thread.java:1119)
+12-03 09:27:35.597  1468  1892 E PhenotypeModule: 	at izq.run(PG:8)
+12-03 09:27:35.600  1468  1949 E PhenotypeModule: PhenotypeModule.fetchAndUpdate():268
+12-03 09:27:35.600  1468  1949 E PhenotypeModule: java.lang.IllegalStateException: Get empty configurations.
+12-03 09:27:35.600  1468  1949 E PhenotypeModule: 	at lkv.a(PG:401)
+12-03 09:27:35.600  1468  1949 E PhenotypeModule: 	at hjg.run(PG:114)
+12-03 09:27:35.600  1468  1949 E PhenotypeModule: 	at jab.run(PG:51)
+12-03 09:27:35.600  1468  1949 E PhenotypeModule: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-03 09:27:35.600  1468  1949 E PhenotypeModule: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-03 09:27:35.600  1468  1949 E PhenotypeModule: 	at java.lang.Thread.run(Thread.java:1119)
+12-03 09:27:35.600  1468  1949 E PhenotypeModule: 	at izq.run(PG:8)
+12-03 09:27:35.600  1468  1949 I PhenotypeModule: PhenotypeModule.handleResult():322 fetchAndUpdate() : Failure, hasFlags=false, fetchStatus=PhenotypeFetchStatus{reason=BROADCAST, timestamp=1796290055529, isFullFetch=false, success=false, fetchedFlagsCount=-1, deletedFlagsCount=-1, isEmpty=false, isDelta=true, totalTime=71, failureMessage=Unknown, registeredFormFactor=phone, fetchedFormFactor=phone, serverToken=CAMSMw0215vyAAPvD8cZz37JEwP-BfINzzPXyN0DBNoEBAYEzAAEAQS7FwQpBAEEuh-BBgThBA==}
+12-03 09:27:35.611  3838  4014 I BuglePhenotype: onReceive for cslib package [CONTEXT package_name="com.google.android.ims.library" ]
+12-03 09:27:35.615  3838  4014 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of com.google.android.apps.messaging.shared.experiments.receiver.BuglePhenotypeBroadcastReceiver@2ef939e
+12-03 09:27:35.621  3838  3838 I PhenotypeBackgroundRecv: Skipping com.google.android.ims.library which doesn't use ProcessStable flags.
+12-03 09:27:35.626  3838  3952 I ForwardSyncCache: reclaimMemory: Clearing caches
+12-03 09:27:35.627  3838  3952 W BugleSpam: trimming memory: closing msg model.
+12-03 09:27:35.628  3838  3952 W Bugle   : TextClassifierLibManagerImpl: Reclaiming memory at level: 40
+12-03 09:27:35.630  2573  4889 I SystemUpdate: [Execution,InstallationEventIntentOperation] Handling event of type 2.
+12-03 09:27:35.634  2573  4889 I SystemUpdate: [Execution,InstallationIntentOperation] Received intent: Intent { act=com.google.android.gms.update.INSTALL_UPDATE cat=[targeted_intent_op_prefix:.update.execution.InstallationIntentOperation] xflg=0x4 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-03 09:27:35.634  2573  4889 I SystemUpdate: [Execution,ExecutionManager] Start action execution: finished-execution
+12-03 09:27:35.634  2573  4889 I SystemUpdate: [Execution,ExecutionManager] Action finished-execution executed for 0.00 seconds.
+12-03 09:27:35.693  2573  4889 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:35.694  2573  4865 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:35.694  2573  4865 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 09:27:35.695  2573  4864 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:35.695  2573  4639 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 09:27:35.696  2573  4864 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 09:27:35.698  2573  4886 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 09:27:35.700  2573  4863 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:35.700  2573  4863 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 09:27:35.700  2573  4885 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 09:27:35.700  2573  4885 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.auth_authzen [CONTEXT service_id=340 ]
+12-03 09:27:35.701  2573  4885 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 09:27:35.704  2573  4863 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 09:27:35.705  2573  4863 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 09:27:35.711  2215  4873 I PTCommittedOperation: Receive new configuration for com.google.android.gms.auth_authzen
+12-03 09:27:35.713  2215  4873 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:35.717  2215  2765 W BpBinder: Large outgoing transaction of 401300 bytes, interface descriptor , code 4 was sent
+12-03 09:27:35.729  2215  4517 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.phenotype.service.sync.PhenotypeConfigurator finished executing. cause:5 result: 1 elapsed_millis: 4555 uptime_millis: 4555 exec_start_elapsed_seconds: 217 [CONTEXT service_id=218 ]
+12-03 09:27:35.740  3838  3952 I BuglePhenotype: Notify about updates in current package [CONTEXT current_package_name="com.google.android.ims.library" ]
+12-03 09:27:35.750  3838  3952 I Bugle   : RcsAvailabilityUtilForProvisioningEngineV2: onCsLibPhenotypeUpdated
+12-03 09:27:35.755  3838  3962 I BugleRcsEngine: SystemBinding enabled: true [CONTEXT log_prefix="SystemBindingManager" thread_id=56 ]
+12-03 09:27:35.755  3838  4007 W BugleRcsEngine: Unable to send diagnostic log [CONTEXT thread_id=65 ]
+12-03 09:27:35.758  3838  4026 W BugleRcsEngine: Unable to send diagnostic log [CONTEXT thread_id=70 ]
+12-03 09:27:35.762  3838  3951 I BugleRcsEngine: System Binding updated [CONTEXT thread_id=53 ]
+12-03 09:27:35.773  3838  4275 I BugleRcsProvisioning: BugleSystemBindingManager: onBuglePhenotypeFlagChanged
+12-03 09:27:35.774  3838  4029 W BugleRcsEngine: Unable to send diagnostic log [CONTEXT thread_id=72 ]
+12-03 09:27:35.779  3838  4007 I BugleTransport: Retrieved RCS available simIds: []
+12-03 09:27:35.782  3838  4026 I BugleTransport: Deregister all SIMs except for SIMs with subIds: [] from chat transport: SINGLE_REGISTRATION.
+12-03 09:27:35.786  3838  3963 I BugleTransport: Deregister all SIMs except for SIMs with subIds: [] from chat transport: DUAL_REGISTRATION.
+12-03 09:27:35.786  3838  3931 I BugleRcsEngine: SystemBinding enabled: true [CONTEXT log_prefix="SystemBindingManager" thread_id=43 ]
+12-03 09:27:35.790  3838  4008 W BugleRcsEngine: Unable to send diagnostic log [CONTEXT thread_id=66 ]
+12-03 09:27:35.790  3838  4029 I BugleTransport: Deregister all SIMs except for SIMs with subIds: [] from chat transport: TACHYGRAM.
+12-03 09:27:35.794  3838  3931 I BugleRcsEngine: System Binding updated [CONTEXT thread_id=43 ]
+12-03 09:27:35.804  3838  4014 I BugleDataModel: 2 not running because already up to date, upgradeCommand: EXECUTE_UPGRADE, version: 2
+12-03 09:27:35.808  3838  4014 I BugleDataModel: 3 not running because already up to date, upgradeCommand: EXECUTE_UPGRADE, version: 2
+12-03 09:27:35.845  3838  3961 I ForwardSyncCache: reclaimMemory: Clearing caches
+12-03 09:27:35.845  3838  3961 W BugleSpam: trimming memory: closing msg model.
+12-03 09:27:35.845  3838  3961 W Bugle   : TextClassifierLibManagerImpl: Reclaiming memory at level: 40
+12-03 09:27:35.856  3838  4030 W JobInfo : Requested important-while-foreground flag for job1019 is ignored and takes no effect
+12-03 09:27:35.856  3838  4030 D WM-SystemJobScheduler: Scheduling work ID cd49c56c-1c33-41ff-b89f-f39e386edf91Job ID 1019
+12-03 09:27:35.869   641   924 D WifiClientModeImpl[46217:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=5 freq=2437 RxLinkSpeed=2
+12-03 09:27:35.870   641   924 D WifiDataStall: tx tput in kbps: 37000
+12-03 09:27:35.870   641   924 D WifiDataStall: rx tput in kbps: 37000
+12-03 09:27:35.870  3838  4030 D WM-GreedyScheduler: Ignoring {WorkSpec: e63e385d-f467-4278-94ad-45e849e3179e}. Requires device idle.
+12-03 09:27:35.870  3838  4030 D WM-GreedyScheduler: Ignoring {WorkSpec: 5e56f896-06da-48b4-9cac-89169b48b099}. Requires device idle.
+12-03 09:27:35.870  3838  4030 D WM-GreedyScheduler: Starting work for cd49c56c-1c33-41ff-b89f-f39e386edf91
+12-03 09:27:35.874  3838  3948 D WM-Processor: pst: processing WorkGenerationalId(workSpecId=cd49c56c-1c33-41ff-b89f-f39e386edf91, generation=0)
+12-03 09:27:35.875  3838  4030 D MddListenableWorkerFactory: createWorker for class: com.google.android.apps.messaging.shared.datamodel.workqueue.WorkQueueWorkerShim
+12-03 09:27:35.877   641   924 V WifiConfigManager: Updating scan detail cache freq=2437 BSSID=02:15:b2:00:00:01 RSSI=-50 for "AndroidWifi"NONE
+12-03 09:27:35.877   641   924 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-03 09:27:35.878   641   924 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-03 09:27:35.878   641   924 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-03 09:27:35.878   641   924 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-03 09:27:35.878   641   924 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-03 09:27:35.878   641   924 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-03 09:27:35.878   641   924 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-03 09:27:35.878   641   924 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-03 09:27:35.878   641   924 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 601248278 SSID: "AndroidWifi", BSSID: 02:15:b2:00:00:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 5Mbps, Tx Link speed: 5Mbps, Max Supported Tx Link speed: 54Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 54Mbps, Frequency: 2437MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-03 09:27:35.878   641   924 D WifiScoreCard: txRate: 148 txSpeed: 5
+12-03 09:27:35.878   641   924 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 1290613127 RSSI -50 txSpeed 5
+12-03 09:27:35.878   641   924 D WifiClientModeImpl[46217:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 02:15:b2:00:00:01 rssi=-50 f=2437 sc=60 link=5 tx=147.2, 0.0, 0.0 rx=978.0 bcn=0 [on:0 tx:0 rx:0 period:3002] from screen [on:0 period:993726150] score=60
+12-03 09:27:35.880  3838  3838 D WM-WorkerWrapper: Starting work for com.google.android.apps.messaging.shared.datamodel.workqueue.WorkQueueWorkerShim
+12-03 09:27:35.885  3838  3838 D WM-SystemJobService: onStartJob for WorkGenerationalId(workSpecId=cd49c56c-1c33-41ff-b89f-f39e386edf91, generation=0)
+12-03 09:27:35.886  3838  3952 I BugleRcsProvisioning: RcsProvisioningTrigger: onCsLibPhenotypeUpdated, enableProvisioningTaskInBugle = true
+12-03 09:27:35.886  3838  4275 I BugleSatellite: Processing Phenotype flag changes.
+12-03 09:27:35.890  3838  3948 W RcsClientLib: Service is deprecated skipping connection attempt: RcsEngineLifecycleServiceV2
+12-03 09:27:35.891  3838  4008 I BugleSatellite: Reporting to Telephony: SMS supported = false
+12-03 09:27:35.891  3838  3952 I BugleRcsProvisioning: RcsProvisioningTrigger: updateAvailabilityForAllSimsAsync : hint = CSLIB_PHENOTYPE_UPDATE logTriggerEvent = true
+12-03 09:27:35.892  3838  4272 D WM-Processor: Work WorkGenerationalId(workSpecId=cd49c56c-1c33-41ff-b89f-f39e386edf91, generation=0) is already enqueued for processing
+12-03 09:27:35.894  3838  4029 W RcsClientLib: Service is deprecated skipping connection attempt: RcsEngineLifecycleServiceV2
+12-03 09:27:35.894  3838  3952 I Bugle   : RcsAvailabilityUtilForProvisioningEngineV2: updateAvailabilityForAllSimsAsync, hint: CSLIB_PHENOTYPE_UPDATE
+12-03 09:27:35.895  3838  4014 E BugleRcs: RcsEngineLifecycleManagerV2: RcsServiceConnectionException was raised while waiting to connect to RcsEngineLifecycleServiceV2
+12-03 09:27:35.895  3838  4014 E BugleRcs: cumf: RcsServiceConnectionException:com.google.android.rcs.client.lifecycle.RcsEngineLifecycleServiceV2:UNKNOWN
+12-03 09:27:35.895  3838  4014 E BugleRcs: 	at culm.a(PG:54)
+12-03 09:27:35.895  3838  4014 E BugleRcs: 	at kho.a(PG:19)
+12-03 09:27:35.895  3838  4014 E BugleRcs: 	at culn.a(PG:14)
+12-03 09:27:35.895  3838  4014 E BugleRcs: 	at elsk.a(PG:13)
+12-03 09:27:35.895  3838  4014 E BugleRcs: 	at esfd.a(PG:3)
+12-03 09:27:35.895  3838  4014 E BugleRcs: 	at eseb.run(PG:19)
+12-03 09:27:35.895  3838  4014 E BugleRcs: 	at esff.run(PG:5)
+12-03 09:27:35.895  3838  4014 E BugleRcs: 	at dubu.run(PG:7)
+12-03 09:27:35.895  3838  4014 E BugleRcs: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-03 09:27:35.895  3838  4014 E BugleRcs: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-03 09:27:35.895  3838  4014 E BugleRcs: 	at dubb.run(PG:6)
+12-03 09:27:35.895  3838  4014 E BugleRcs: 	at java.lang.Thread.run(Thread.java:1119)
+12-03 09:27:35.895  3838  4014 E BugleRcs: 	at ducv.run(PG:61)
+12-03 09:27:35.895  3838  4014 E BugleRcs: RcsEngineLifecycleManagerV2: RcsServiceConnectionException was raised while waiting to connect to RcsEngineLifecycleServiceV2
+12-03 09:27:35.895  3838  4014 E BugleRcs: cumf: RcsServiceConnectionException:com.google.android.rcs.client.lifecycle.RcsEngineLifecycleServiceV2:UNKNOWN
+12-03 09:27:35.895  3838  4014 E BugleRcs: 	at culm.a(PG:54)
+12-03 09:27:35.895  3838  4014 E BugleRcs: 	at kho.a(PG:19)
+12-03 09:27:35.895  3838  4014 E BugleRcs: 	at culn.a(PG:14)
+12-03 09:27:35.895  3838  4014 E BugleRcs: 	at elsk.a(PG:13)
+12-03 09:27:35.895  3838  4014 E BugleRcs: 	at esfd.a(PG:3)
+12-03 09:27:35.895  3838  4014 E BugleRcs: 	at eseb.run(PG:19)
+12-03 09:27:35.895  3838  4014 E BugleRcs: 	at esff.run(PG:5)
+12-03 09:27:35.895  3838  4014 E BugleRcs: 	at dubu.run(PG:7)
+12-03 09:27:35.895  3838  4014 E BugleRcs: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-03 09:27:35.895  3838  4014 E BugleRcs: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-03 09:27:35.895  3838  4014 E BugleRcs: 	at dubb.run(PG:6)
+12-03 09:27:35.895  3838  4014 E BugleRcs: 	at java.lang.Thread.run(Thread.java:1119)
+12-03 09:27:35.895  3838  4014 E BugleRcs: 	at ducv.run(PG:61)
+12-03 09:27:35.896  3838  3952 I BugleRcsProvisioning: updateAvailabilityForAllSimsAsync: scheduling updateAvailabilityForRcsProvisioningId call. Hint: CSLIB_PHENOTYPE_UPDATE, enableWelcomePopupWithoutGoogleTos: false, reshowSuccessPopup: false
+12-03 09:27:35.896  3838  4030 I BugleRcsProvisioning: updateRcsAvailabilityForDefaultCallSim: hint: CSLIB_PHENOTYPE_UPDATE, canReshowWelcomeMessage: false
+12-03 09:27:35.897  3838  4029 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=cd49c56c-1c33-41ff-b89f-f39e386edf91, tags={ com.google.android.apps.messaging.shared.datamodel.workqueue.WorkQueueWorkerShim,data_upgrade- } ]
+12-03 09:27:35.897  3838  3838 D WM-Processor: pst cd49c56c-1c33-41ff-b89f-f39e386edf91 executed; reschedule = false
+12-03 09:27:35.897  3838  3838 D WM-SystemJobService: cd49c56c-1c33-41ff-b89f-f39e386edf91 executed on JobScheduler
+12-03 09:27:35.898  3838  4008 W BugleRcsEngine: Unable to send diagnostic log [CONTEXT thread_id=66 ]
+12-03 09:27:35.900  3838  3952 I BugleRcsEngine: SystemBinding enabled: true [CONTEXT log_prefix="SystemBindingManager" thread_id=54 ]
+12-03 09:27:35.901  3838  3961 I BugleRcsEngine: System Binding updated [CONTEXT thread_id=55 ]
+12-03 09:27:35.902  3838  4008 W BugleRcsEngine: Unable to send diagnostic log [CONTEXT thread_id=66 ]
+12-03 09:27:35.902  3838  4007 D WM-GreedyScheduler: Cancelling work ID cd49c56c-1c33-41ff-b89f-f39e386edf91
+12-03 09:27:35.903  3838  4007 D WM-GreedyScheduler: Ignoring {WorkSpec: e63e385d-f467-4278-94ad-45e849e3179e}. Requires device idle.
+12-03 09:27:35.903  3838  4007 D WM-GreedyScheduler: Ignoring {WorkSpec: 5e56f896-06da-48b4-9cac-89169b48b099}. Requires device idle.
+12-03 09:27:35.905  3838  3931 I ForwardSyncCache: reclaimMemory: Clearing caches
+12-03 09:27:35.906  3838  3931 W BugleSpam: trimming memory: closing msg model.
+12-03 09:27:35.906  3838  3931 W Bugle   : TextClassifierLibManagerImpl: Reclaiming memory at level: 40
+12-03 09:27:35.912  3838  4030 I BugleRcsEngine: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false] [CONTEXT thread_id=73 ]
+12-03 09:27:35.914  3838  4030 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=73 ]
+12-03 09:27:35.915  3838  4030 I BugleRcsProvisioning: RcsAvailability configuration availability and enabled status: simId: redacted-pii:sim_id[chars:20,last3:897], SipConnectionType: DUAL_REG, isConfigurationAvailableAndEnabled: false
+12-03 09:27:35.915  3838  4030 I BugleRcsProvisioning: Checking isConfigServerUrlAvailable with simId: redacted-pii:sim_id[chars:20,last3:897],
+12-03 09:27:35.918  3838  4030 I BugleRcsEngine: getConfigServerUrl with simId: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningServerUtil" thread_id=73 ]
+12-03 09:27:35.918  3838  4030 I BugleRcsEngine: Using config server URL from chgq [CONTEXT log_prefix="ProvisioningServerUtil" thread_id=73 ]
+12-03 09:27:35.939  3838  4030 I BugleRcsProvisioning: RcsAvailability: Subscription Id: 1, simId: redacted-pii:sim_id[chars:20,last3:897], sipConnectionType: DUAL_REG, isRcsAvailable: false
+12-03 09:27:35.954  3838  4030 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=73 ]
+12-03 09:27:35.954  3838  4030 I BugleRcsProvisioning: updateAvailabilityForRcsProvisioningId. SimId: redacted-pii:sim_id[chars:20,last3:897], currentAvailability: 2, newAvailability: 10, hint: CSLIB_PHENOTYPE_UPDATE
+12-03 09:27:35.955  3838  4030 I RcsProvisioningManager: Receive onRcsAvailabilityUpdate, SIM = redacted-pii:sim_id[chars:20,last3:897], availability = RcsAvailability{mAvailability=CARRIER_SETUP_PENDING (Carrier RCS is not set up)}
+12-03 09:27:35.956  3838  4026 I BugleTransport: Retrieved RCS available simIds: []
+12-03 09:27:35.957  3838  4007 I RcsProvisioningManager: AvailabilityObserver.onUpdate : Notify RcsAvailabilityListener crrt@d2bb2ce onRcsAvailabilityUpdate, SIM = redacted-pii:sim_id[chars:20,last3:897], availability = 10
+12-03 09:27:35.957  3838  4272 I BugleTransport: Deregister all SIMs except for SIMs with subIds: [] from chat transport: SINGLE_REGISTRATION.
+12-03 09:27:35.957  3838  4007 W RcsClientLib: Service is deprecated skipping connection attempt: RcsEngineLifecycleServiceV2
+12-03 09:27:35.959  3838  3965 E BugleRcs: RcsEngineLifecycleManagerV2: RcsServiceConnectionException was raised while waiting to connect to RcsEngineLifecycleServiceV2
+12-03 09:27:35.959  3838  3965 E BugleRcs: cumf: RcsServiceConnectionException:com.google.android.rcs.client.lifecycle.RcsEngineLifecycleServiceV2:UNKNOWN
+12-03 09:27:35.959  3838  3965 E BugleRcs: 	at culm.a(PG:54)
+12-03 09:27:35.959  3838  3965 E BugleRcs: 	at kho.a(PG:19)
+12-03 09:27:35.959  3838  3965 E BugleRcs: 	at culn.a(PG:14)
+12-03 09:27:35.959  3838  3965 E BugleRcs: 	at elsk.a(PG:13)
+12-03 09:27:35.959  3838  3965 E BugleRcs: 	at esfd.a(PG:3)
+12-03 09:27:35.959  3838  3965 E BugleRcs: 	at eseb.run(PG:19)
+12-03 09:27:35.959  3838  3965 E BugleRcs: 	at esff.run(PG:5)
+12-03 09:27:35.959  3838  3965 E BugleRcs: 	at dubu.run(PG:7)
+12-03 09:27:35.959  3838  3965 E BugleRcs: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-03 09:27:35.959  3838  3965 E BugleRcs: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-03 09:27:35.959  3838  3965 E BugleRcs: 	at dubb.run(PG:6)
+12-03 09:27:35.959  3838  3965 E BugleRcs: 	at java.lang.Thread.run(Thread.java:1119)
+12-03 09:27:35.959  3838  3965 E BugleRcs: 	at ducv.run(PG:61)
+12-03 09:27:35.959  3838  4029 I RcsProvisioningManager: CommonRcsProvisioningChangeListenerHandler.notifyListener : Notify RcsProvisioningChangeListener deym@ccedb85 onRcsProvisioningChange, SIM = redacted-pii:sim_id[chars:35,last3:97)], available rcs provisioning ids  =
+12-03 09:27:35.959  3838  4008 I RcsProvisioningManager: CommonRcsProvisioningChangeListenerHandler.notifyListener : Notify RcsProvisioningChangeListener chop@8d42dda onRcsProvisioningChange, SIM = redacted-pii:sim_id[chars:35,last3:97)], available rcs provisioning ids  =
+12-03 09:27:35.960  3838  4008 I BugleTransport: Deregister all SIMs except for SIMs with subIds: [] from chat transport: DUAL_REGISTRATION.
+12-03 09:27:35.960  3838  4026 W RcsClientLib: Service is deprecated skipping connection attempt: RcsEngineLifecycleServiceV2
+12-03 09:27:35.960  3838  4014 E BugleRcs: RcsEngineLifecycleManagerV2: RcsServiceConnectionException was raised while waiting to connect to RcsEngineLifecycleServiceV2
+12-03 09:27:35.960  3838  4014 E BugleRcs: cumf: RcsServiceConnectionException:com.google.android.rcs.client.lifecycle.RcsEngineLifecycleServiceV2:UNKNOWN
+12-03 09:27:35.960  3838  4014 E BugleRcs: 	at culm.a(PG:54)
+12-03 09:27:35.960  3838  4014 E BugleRcs: 	at kho.a(PG:19)
+12-03 09:27:35.960  3838  4014 E BugleRcs: 	at culn.a(PG:14)
+12-03 09:27:35.960  3838  4014 E BugleRcs: 	at elsk.a(PG:13)
+12-03 09:27:35.960  3838  4014 E BugleRcs: 	at esfd.a(PG:3)
+12-03 09:27:35.960  3838  4014 E BugleRcs: 	at eseb.run(PG:19)
+12-03 09:27:35.960  3838  4014 E BugleRcs: 	at esff.run(PG:5)
+12-03 09:27:35.960  3838  4014 E BugleRcs: 	at dubu.run(PG:7)
+12-03 09:27:35.960  3838  4014 E BugleRcs: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-03 09:27:35.960  3838  4014 E BugleRcs: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-03 09:27:35.960  3838  4014 E BugleRcs: 	at dubb.run(PG:6)
+12-03 09:27:35.960  3838  4014 E BugleRcs: 	at java.lang.Thread.run(Thread.java:1119)
+12-03 09:27:35.960  3838  4014 E BugleRcs: 	at ducv.run(PG:61)
+12-03 09:27:35.961  3838  4272 I BugleTransport: Deregister all SIMs except for SIMs with subIds: [] from chat transport: TACHYGRAM.
+12-03 09:27:35.963  3838  3948 I RcsProvisioningManager: Cannot notify RcsVerifiedPhoneNumberListener because current availability is CARRIER_SETUP_PENDING instead of AVAILABLE.
+12-03 09:27:35.966  3838  4007 I BugleRcsProvisioning: RcsProvisioningTrigger: onRcsAvailabilityUpdate : availability is updated to Carrier RCS is not set up, lastAvailabilityLocal is RCS is disabled for this carrier by Google, simId hash = -5747564984710784987, simId = redacted-pii:sim_id[chars:20,last3:897], isPev3Enabled = true
+12-03 09:27:35.968  3838  3948 I BugleRcsProvisioning: scheduleProvisioningForEligibleSims
+12-03 09:27:35.969  3838  4029 I cnab    : scheduleProvisioningForEligibleSims: operationTrigger: 2 bugle trigger event: 9
+12-03 09:27:35.969  3838  4029 I cnab    : scheduleProvisioningForAllEligibleSims: operationTrigger: 2 bugle trigger event: 9
+12-03 09:27:35.969  3838  4030 I cnab    : scheduleProvisioningForRcsProvisioningId: rcsProvisioningId: redacted-pii:sim_id[chars:20,last3:897] operationTrigger: 2 bugle trigger event: 9
+12-03 09:27:35.970  3838  4030 I BugleRcsEngine: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false] [CONTEXT thread_id=73 ]
+12-03 09:27:35.970  3838  4030 I cnab    : RcsProvisioningTrigger: DR is active, initializing DR provisioning. DUAL_REG
+12-03 09:27:35.971  3838  4007 I BugleRcsEngine: getRcsProvisioningGoogleTosConfiguration # cmrh@5d5fcd, consentState = 0, ServerUpdateTime = 0 [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=65 ]
+12-03 09:27:35.971  3838  4029 I BugleRcsEngine: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false] [CONTEXT thread_id=72 ]
+12-03 09:27:35.973  3838  4029 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=72 ]
+12-03 09:27:35.974  3838  4007 I BugleRcsProvisioning: RcsProvisioningTrigger: Should not schedule Revoke Google Consent Task because both the consent types are empty in the Storage
+12-03 09:27:35.975  3838  3948 I BugleRcsProvisioning: RcsProvisioningTrigger: Did not schedule RevokeGoogleConsentTask
+12-03 09:27:35.975  3838  4007 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=65 ]
+12-03 09:27:35.977  3838  4007 I BugleClearcutLogger: qosTierResolver for LOG_SPEC_LEGACY_LOGGING is null. Using DEFAULT QoS tier as there's no specific QoS configuration for this log spec.
+12-03 09:27:35.978  3838  4029 I BugleRcsEngine: Scheduled provisioning task with 0 seconds delay, KEEP policy, trigger is CSLIB_PHENOTYPE_UPDATE, workerId is 2a20fdfa-d5f0-4764-9461-f470119cdee0, simId is redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="provisioning" thread_id=72 ]
+12-03 09:27:35.979  3838  4007 I RcsProvisioningManager: Receive onRcsAvailabilityUpdate, SIM = redacted-pii:sim_id[chars:20,last3:897], availability = RcsAvailability{mAvailability=CARRIER_SETUP_PENDING (Carrier RCS is not set up)}
+12-03 09:27:35.981  3838  4026 W JobInfo : Requested important-while-foreground flag for job1020 is ignored and takes no effect
+12-03 09:27:35.982  3838  4026 D WM-SystemJobScheduler: Scheduling work ID fc9c15a4-2e68-4c4f-8082-0edadba47de3Job ID 1020
+12-03 09:27:35.982  3838  4007 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=65 ]
+12-03 09:27:35.982  3838  4007 I BugleRcsProvisioning: RcsProvisioningTrigger: onRcsAvailabilityUpdate : isPreviousDisabled = true, isCurrentDisabled = false, config[simId:redacted-pii:sim_id[chars:20,last3:897]] = [Type: 0, Version: 0, Validity: 0, Last updated: 0, Remaining validity: 0, Reconfiguration requested: false, Messaging technology: SIMPLE_IM, rcsVolteSingleRegistration: falseInvalid configreason: INVALID_CONFIG_REASON_UNSPECIFIED], hasToken: false, isValidAndUpdated: false
+12-03 09:27:35.982  3838  4007 I BugleRcsProvisioning: RcsProvisioningTrigger: Schedule KEEP provision when trigger configuration not valid
+12-03 09:27:35.982  3838  4007 I BugleRcsProvisioning: scheduleProvisioningForRcsProvisioningId rcsProvisioningId: redacted-pii:sim_id[chars:35,last3:97)], provisioningTriggerEvent: 9
+12-03 09:27:35.982  3838  3948 I RcsProvisioningManager: CommonRcsProvisioningChangeListenerHandler.notifyListener : Notify RcsProvisioningChangeListener deym@ccedb85 onRcsProvisioningChange, SIM = redacted-pii:sim_id[chars:35,last3:97)], available rcs provisioning ids  =
+12-03 09:27:35.983  3838  4029 I RcsProvisioningManager: AvailabilityObserver.onUpdate : Notify RcsAvailabilityListener crrt@d2bb2ce onRcsAvailabilityUpdate, SIM = redacted-pii:sim_id[chars:20,last3:897], availability = 10
+12-03 09:27:35.983  3838  3963 I RcsProvisioningManager: CommonRcsProvisioningChangeListenerHandler.notifyListener : Notify RcsProvisioningChangeListener chop@8d42dda onRcsProvisioningChange, SIM = redacted-pii:sim_id[chars:35,last3:97)], available rcs provisioning ids  =
+12-03 09:27:35.983  3838  4272 I cnab    : scheduleProvisioningForRcsProvisioningId: rcsProvisioningId: redacted-pii:sim_id[chars:20,last3:897] operationTrigger: 6 bugle trigger event: 9
+12-03 09:27:35.983  3838  4272 I BugleRcsEngine: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false] [CONTEXT thread_id=111 ]
+12-03 09:27:35.984  3838  4272 I cnab    : RcsProvisioningTrigger: DR is active, initializing DR provisioning. DUAL_REG
+12-03 09:27:35.984  3838  4030 I RcsProvisioningManager: Cannot notify RcsVerifiedPhoneNumberListener because current availability is CARRIER_SETUP_PENDING instead of AVAILABLE.
+12-03 09:27:35.985  3838  3963 I BugleRcsEngine: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false] [CONTEXT thread_id=57 ]
+12-03 09:27:35.985  3838  3963 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=57 ]
+12-03 09:27:35.987  3838  4030 I BugleTransport: Retrieved RCS available simIds: []
+12-03 09:27:35.987  3838  4029 I BugleTransport: Deregister all SIMs except for SIMs with subIds: [] from chat transport: SINGLE_REGISTRATION.
+12-03 09:27:35.987  3838  3948 I BugleTransport: Deregister all SIMs except for SIMs with subIds: [] from chat transport: DUAL_REGISTRATION.
+12-03 09:27:35.988  3838  4008 W RcsClientLib: Service is deprecated skipping connection attempt: RcsEngineLifecycleServiceV2
+12-03 09:27:35.988  3838  4014 E BugleRcs: RcsEngineLifecycleManagerV2: RcsServiceConnectionException was raised while waiting to connect to RcsEngineLifecycleServiceV2
+12-03 09:27:35.988  3838  4014 E BugleRcs: cumf: RcsServiceConnectionException:com.google.android.rcs.client.lifecycle.RcsEngineLifecycleServiceV2:UNKNOWN
+12-03 09:27:35.988  3838  4014 E BugleRcs: 	at culm.a(PG:54)
+12-03 09:27:35.988  3838  4014 E BugleRcs: 	at kho.a(PG:19)
+12-03 09:27:35.988  3838  4014 E BugleRcs: 	at culn.a(PG:14)
+12-03 09:27:35.988  3838  4014 E BugleRcs: 	at elsk.a(PG:13)
+12-03 09:27:35.988  3838  4014 E BugleRcs: 	at esfd.a(PG:3)
+12-03 09:27:35.988  3838  4014 E BugleRcs: 	at eseb.run(PG:19)
+12-03 09:27:35.988  3838  4014 E BugleRcs: 	at esff.run(PG:5)
+12-03 09:27:35.988  3838  4014 E BugleRcs: 	at dubu.run(PG:7)
+12-03 09:27:35.988  3838  4014 E BugleRcs: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-03 09:27:35.988  3838  4014 E BugleRcs: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-03 09:27:35.988  3838  4014 E BugleRcs: 	at dubb.run(PG:6)
+12-03 09:27:35.988  3838  4014 E BugleRcs: 	at java.lang.Thread.run(Thread.java:1119)
+12-03 09:27:35.988  3838  4014 E BugleRcs: 	at ducv.run(PG:61)
+12-03 09:27:35.989  3838  4272 I BugleTransport: Deregister all SIMs except for SIMs with subIds: [] from chat transport: TACHYGRAM.
+12-03 09:27:35.989  3838  4030 W RcsClientLib: Service is deprecated skipping connection attempt: RcsEngineLifecycleServiceV2
+12-03 09:27:35.989  3838  4014 E BugleRcs: RcsEngineLifecycleManagerV2: RcsServiceConnectionException was raised while waiting to connect to RcsEngineLifecycleServiceV2
+12-03 09:27:35.989  3838  4014 E BugleRcs: cumf: RcsServiceConnectionException:com.google.android.rcs.client.lifecycle.RcsEngineLifecycleServiceV2:UNKNOWN
+12-03 09:27:35.989  3838  4014 E BugleRcs: 	at culm.a(PG:54)
+12-03 09:27:35.989  3838  4014 E BugleRcs: 	at kho.a(PG:19)
+12-03 09:27:35.989  3838  4014 E BugleRcs: 	at culn.a(PG:14)
+12-03 09:27:35.989  3838  4014 E BugleRcs: 	at elsk.a(PG:13)
+12-03 09:27:35.989  3838  4014 E BugleRcs: 	at esfd.a(PG:3)
+12-03 09:27:35.989  3838  4014 E BugleRcs: 	at eseb.run(PG:19)
+12-03 09:27:35.989  3838  4014 E BugleRcs: 	at esff.run(PG:5)
+12-03 09:27:35.989  3838  4014 E BugleRcs: 	at dubu.run(PG:7)
+12-03 09:27:35.989  3838  4014 E BugleRcs: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-03 09:27:35.989  3838  4014 E BugleRcs: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-03 09:27:35.989  3838  4014 E BugleRcs: 	at dubb.run(PG:6)
+12-03 09:27:35.989  3838  4014 E BugleRcs: 	at java.lang.Thread.run(Thread.java:1119)
+12-03 09:27:35.989  3838  4014 E BugleRcs: 	at ducv.run(PG:61)
+12-03 09:27:35.992  3838  3963 I BugleRcsEngine: Scheduled provisioning task with 0 seconds delay, KEEP policy, trigger is CSLIB_PHENOTYPE_UPDATE, workerId is 753516be-0fce-4238-b6cb-95d29916b1c0, simId is redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="provisioning" thread_id=57 ]
+12-03 09:27:35.993  3838  4026 D WM-GreedyScheduler: Ignoring {WorkSpec: e63e385d-f467-4278-94ad-45e849e3179e}. Requires device idle.
+12-03 09:27:35.993  3838  4026 D WM-GreedyScheduler: Ignoring {WorkSpec: 5e56f896-06da-48b4-9cac-89169b48b099}. Requires device idle.
+12-03 09:27:35.993  3838  4026 D WM-GreedyScheduler: Starting tracking for fc9c15a4-2e68-4c4f-8082-0edadba47de3
+12-03 09:27:35.994  3838  3838 D WM-SystemJobService: onStartJob for WorkGenerationalId(workSpecId=fc9c15a4-2e68-4c4f-8082-0edadba47de3, generation=0)
+12-03 09:27:36.005  3838  4007 D WM-Processor: pst: processing WorkGenerationalId(workSpecId=fc9c15a4-2e68-4c4f-8082-0edadba47de3, generation=0)
+12-03 09:27:36.008  3838  4030 D MddListenableWorkerFactory: createWorker for class: com.google.android.apps.messaging.shared.rcsprovisioning.RcsProvisioningListenableWorker
+12-03 09:27:36.012  2573  4889 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:36.019  2573  4889 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:36.019  2573  4889 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 09:27:36.019  2573  4889 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:36.019  2573  4889 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 09:27:36.020  2573  4863 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 09:27:36.027  2573  4888 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 09:27:36.027  2573  4888 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 09:27:36.027  2573  4888 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.tron.metrics [CONTEXT service_id=340 ]
+12-03 09:27:36.028  2573  4868 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:36.030  2573  4862 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 09:27:36.030  2573  4862 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 09:27:36.030  2573  4862 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 09:27:36.030  2573  4862 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 09:27:36.031  3838  3838 D WM-WorkerWrapper: Starting work for com.google.android.apps.messaging.shared.rcsprovisioning.RcsProvisioningListenableWorker
+12-03 09:27:36.031  3838  3838 I BugleRcsWorker: [seqId=0][workId=2a20fdfa-d5f0-4764-9461-f470119cdee0] RCS provisioning task has started
+12-03 09:27:36.037  3838  4030 D WM-ConstraintTracker: pxn: initial state = NetworkState(isConnected=true, isValidated=true, isMetered=false, isNotRoaming=true)
+12-03 09:27:36.037  3838  4030 D WM-NetworkStateTracker: Registering network callback
+12-03 09:27:36.038   641  1828 D ConnectivityService: requestNetwork for uid/pid:10146/3838 activeRequest: null callbackRequest: 175 [NetworkRequest [ TRACK_DEFAULT id=176, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10146 RequestorUid: 10146 RequestorPkg: com.google.android.apps.messaging UnderlyingNetworks: Null] ], NetworkRequest [ REQUEST id=177, [ Transports: SATELLITE Capabilities: INTERNET&TRUSTED&NOT_VCN_MANAGED Uid: 10146 RequestorUid: 10146 RequestorPkg: com.google.android.apps.messaging UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647 isUidTracked: false declaredMethods: AVAIL|LOST|NC
+12-03 09:27:36.043   641   930 D ConnectivityService: NetReassign [176 : null → 100] [c 0] [a 4] [i 1]
+12-03 09:27:36.047  3838  4281 D WM-NetworkStateTracker: Network capabilities changed: [ Transports: WIFI Capabilities: NOT_METERED&INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN&VALIDATED&NOT_ROAMING&FOREGROUND&NOT_CONGESTED&NOT_SUSPENDED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED LinkUpBandwidth>=12000Kbps LinkDnBandwidth>=30000Kbps TransportInfo: <SSID: <unknown ssid>, BSSID: 02:00:00:00:00:00, MAC: 02:00:00:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 1Mbps, Tx Link speed: 1Mbps, Max Supported Tx Link speed: 54Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 54Mbps, Frequency: 2437MHz, Net ID: -1, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: -1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none><none>MLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>> SignalStrength: -50 UnderlyingNetworks: Null]
+12-03 09:27:36.049  3838  4007 D WM-GreedyScheduler: Constraints met: Scheduling work ID WorkGenerationalId(workSpecId=fc9c15a4-2e68-4c4f-8082-0edadba47de3, generation=0)
+12-03 09:27:36.051  3838  4026 D WM-Processor: Work WorkGenerationalId(workSpecId=fc9c15a4-2e68-4c4f-8082-0edadba47de3, generation=0) is already enqueued for processing
+12-03 09:27:36.051  3838  4272 I BugleRcsWorker: [seqId=0][workId=2a20fdfa-d5f0-4764-9461-f470119cdee0] Starting StateMachine, trigger is CSLIB_PHENOTYPE_UPDATE
+12-03 09:27:36.052  3838  4272 I BugleRcsEngine: start PEv2, trigger is CSLIB_PHENOTYPE_UPDATE, workerId is 2a20fdfa-d5f0-4764-9461-f470119cdee0 [null] [CONTEXT log_prefix="(PEv2-SM36049916-DefaultCallSmsData-1-f6a)" thread_id=111 ]
+12-03 09:27:36.053  3838  4272 I BugleRcsEngine: Created new RcsProvisioningProtoDataStorage for sim redacted-pii:sim_id[chars:20,last3:897] [CONTEXT thread_id=111 ]
+12-03 09:27:36.054  3838  4272 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=111 ]
+12-03 09:27:36.055  3838  4272 I BugleRcsEngine: start [null] [CONTEXT log_prefix="(PEv2-SM36049916-DefaultCallSmsData-1-f6a)" thread_id=111 ]
+12-03 09:27:36.056  3838  4894 I BugleRcsEngine: Enter EnabledState [null] [CONTEXT log_prefix="(PEv2-SM36049916-DefaultCallSmsData-1-f6a)" thread_id=128 ]
+12-03 09:27:36.057  3838  4026 I StateMachineV2: State transition requested, from null to 1
+12-03 09:27:36.057  3838  4026 I StateMachineV2: Pretend entering dkii@6a49721
+12-03 09:27:36.058  3838  4026 I StateMachineV2: Initialized StateMachineV2 to 1
+12-03 09:27:36.062  2215  4873 I PTCommittedOperation: Receive new configuration for com.google.android.gms.tron.metrics
+12-03 09:27:36.066  2215  4873 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:36.076  3838  4894 W BugleRcsEngine: Unable to send diagnostic log [CONTEXT thread_id=128 ]
+12-03 09:27:36.077  3838  4894 I StateMachineV2: Queuing delayed 9 for PT5M
+12-03 09:27:36.114  3838  4894 I BugleRcsEngine: Sending ProvisioningEvent to Bugle [Send Provisioning Session ID (18)], redacted-pii:[chars:97] [CONTEXT thread_id=128 ]
+12-03 09:27:36.114  3838  4894 I BugleRcsEngine: Broadcasting provisioning intent com.google.android.ims.provisioning.engine.provisioningEventAction to Bugle with extras redacted-pii:[chars:255] from source PROVISIONING_EVENT [CONTEXT log_prefix="EngineBroadcaster" thread_id=128 ]
+12-03 09:27:36.132  3838  4272 I BugleRcsProvisioning: RcsProvisioningEventReceiver: Received ProvisioningEvent: Send Provisioning Session ID
+12-03 09:27:36.133  3838  4272 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of com.google.android.apps.messaging.shared.receiver.RcsProvisioningEventReceiver@9127ae7
+12-03 09:27:36.160  3838  4894 I BugleRcsEngine: Start a new provisioning session [af3feaf1-2046-4a80-b1f9-b300552d7b2f] [CONTEXT log_prefix="(PEv2-SM36049916-DefaultCallSmsData-1-f6a)" thread_id=128 ]
+12-03 09:27:36.166  3838  4894 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=128 ]
+12-03 09:27:36.225  3838  4894 I BugleRcsEngine: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false] [CONTEXT thread_id=128 ]
+12-03 09:27:36.226  3838  4894 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=128 ]
+12-03 09:27:36.239  3838  4894 I BugleRcsProvisioning: RcsAvailability configuration availability and enabled status: simId: redacted-pii:sim_id[chars:20,last3:897], SipConnectionType: DUAL_REG, isConfigurationAvailableAndEnabled: false
+12-03 09:27:36.240  3838  4894 I BugleRcsProvisioning: Checking isConfigServerUrlAvailable with simId: redacted-pii:sim_id[chars:20,last3:897],
+12-03 09:27:36.240  3838  4894 I BugleRcsEngine: getConfigServerUrl with simId: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningServerUtil" thread_id=128 ]
+12-03 09:27:36.240  3838  4894 I BugleRcsEngine: Using config server URL from chgq [CONTEXT log_prefix="ProvisioningServerUtil" thread_id=128 ]
+12-03 09:27:36.245  3838  4894 I BugleRcsProvisioning: RcsAvailability: Subscription Id: 1, simId: redacted-pii:sim_id[chars:20,last3:897], sipConnectionType: DUAL_REG, isRcsAvailable: false
+12-03 09:27:36.246  3838  4894 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=128 ]
+12-03 09:27:36.246  3838  4894 I BugleRcsProvisioning: updateAvailabilityForRcsProvisioningId. SimId: redacted-pii:sim_id[chars:20,last3:897], currentAvailability: 10, newAvailability: 10, hint: NO_HINT
+12-03 09:27:36.251  3838  4272 I BugleRcsProvisioning: RcsProvisioningTrigger: onRcsAvailabilityUpdate : availability is updated to Carrier RCS is not set up, lastAvailabilityLocal is Carrier RCS is not set up, simId hash = -5747564984710784987, simId = redacted-pii:sim_id[chars:20,last3:897], isPev3Enabled = true
+12-03 09:27:36.274  3838  4894 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=128 ]
+12-03 09:27:36.274  3838  4894 I BugleRcsEngine: transitionViaMessage, srcState=EnabledState, destState = CheckPreconditionsState [af3feaf1-2046-4a80-b1f9-b300552d7b2f] [CONTEXT log_prefix="(PEv2-SM36049916-DefaultCallSmsData-1-f6a)" thread_id=128 ]
+12-03 09:27:36.275  3838  4894 I BugleRcsEngine: Sending ProvisioningEvent to Bugle [Update provisioning status (11)], redacted-pii:[chars:85] [CONTEXT thread_id=128 ]
+12-03 09:27:36.275  3838  4894 I BugleRcsEngine: Broadcasting provisioning intent com.google.android.ims.provisioning.engine.provisioningEventAction to Bugle with extras redacted-pii:[chars:243] from source PROVISIONING_EVENT [CONTEXT log_prefix="EngineBroadcaster" thread_id=128 ]
+12-03 09:27:36.278  3838  4272 I StateMachineV2: State transition requested, from 1 to 14
+12-03 09:27:36.278  3838  4272 I StateMachineV2: Pretend entering dkib@ea69746
+12-03 09:27:36.280  3838  4026 I StateMachineV2: Pretend sent message 2004 to dkib@ea69746
+12-03 09:27:36.297  3838  4272 I BugleRcsProvisioning: RcsProvisioningEventReceiver: Received ProvisioningEvent: Update provisioning status
+12-03 09:27:36.297  3838  4272 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of com.google.android.apps.messaging.shared.receiver.RcsProvisioningEventReceiver@9833719
+12-03 09:27:36.300  3838  4894 I BugleRcsEngine: EnabledState: Transition to check preconditions [af3feaf1-2046-4a80-b1f9-b300552d7b2f] [CONTEXT log_prefix="(PEv2-SM36049916-DefaultCallSmsData-1-f6a)" thread_id=128 ]
+12-03 09:27:36.302  3838  4894 W StateMachineV2: Current state 14 and its parents requested to transition to more than 1 state. Requests: [(1, 14), (14, 14)]
+12-03 09:27:36.306  3838  4026 I StateMachineV2: Ignoring transitioning request to 14, state machine is already at that state
+12-03 09:27:36.307  3838  4894 I BugleRcsEngine: transitionTo: destState=CheckPreconditionsState [af3feaf1-2046-4a80-b1f9-b300552d7b2f] [CONTEXT log_prefix="(PEv2-SM36049916-DefaultCallSmsData-1-f6a)" thread_id=128 ]
+12-03 09:27:36.312  3838  4894 I BugleRcsEngine: onTransitionRequested EnabledState [af3feaf1-2046-4a80-b1f9-b300552d7b2f] [CONTEXT log_prefix="(PEv2-SM36049916-DefaultCallSmsData-1-f6a)" thread_id=128 ]
+12-03 09:27:36.313  3838  4894 I BugleRcsEngine: Enter CheckPreconditionsState [af3feaf1-2046-4a80-b1f9-b300552d7b2f] [CONTEXT log_prefix="(PEv2-SM36049916-DefaultCallSmsData-1-f6a)" thread_id=128 ]
+12-03 09:27:36.330  3838  4894 I StateMachineV2: Queuing delayed 9 for PT5M
+12-03 09:27:36.331  3838  4894 W BugleRcsEngine: Unable to send diagnostic log [CONTEXT thread_id=128 ]
+12-03 09:27:36.331  3838  4894 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=128 ]
+12-03 09:27:36.331  3838  4894 I BugleRcsEngine: transitionViaMessage, srcState=CheckPreconditionsState, destState = ReadyState [af3feaf1-2046-4a80-b1f9-b300552d7b2f] [CONTEXT log_prefix="(PEv2-SM36049916-DefaultCallSmsData-1-f6a)" thread_id=128 ]
+12-03 09:27:36.332  3838  4894 W StateMachineV2: Current state 14 and its parents requested to transition to more than 1 state. Requests: [(1, 14), (14, 14), (14, 3)]
+12-03 09:27:36.336  3838  4272 I StateMachineV2: State transition requested, from 14 to 3
+12-03 09:27:36.336  3838  4272 I StateMachineV2: Pretend exiting dkib@ea69746
+12-03 09:27:36.336  3838  4272 I StateMachineV2: Pretend exiting dkii@6a49721
+12-03 09:27:36.336  3838  4272 I StateMachineV2: Pretend entering dkio@e780959
+12-03 09:27:36.336  3838  4272 I StateMachineV2: Pretend entering dkiq@f16e215
+12-03 09:27:36.338  3838  4894 I BugleRcsEngine: CheckPreconditionsState: Transition to ready [af3feaf1-2046-4a80-b1f9-b300552d7b2f] [CONTEXT log_prefix="(PEv2-SM36049916-DefaultCallSmsData-1-f6a)" thread_id=128 ]
+12-03 09:27:36.339  3838  4894 W StateMachineV2: Current state 3 and its parents requested to transition to more than 1 state. Requests: [(1, 14), (14, 14), (14, 3), (3, 3)]
+12-03 09:27:36.339  3838  4894 I BugleRcsEngine: transitionTo: destState=ReadyState [af3feaf1-2046-4a80-b1f9-b300552d7b2f] [CONTEXT log_prefix="(PEv2-SM36049916-DefaultCallSmsData-1-f6a)" thread_id=128 ]
+12-03 09:27:36.339  3838  4894 I BugleRcsEngine: onTransitionRequested CheckPreconditionsState [af3feaf1-2046-4a80-b1f9-b300552d7b2f] [CONTEXT log_prefix="(PEv2-SM36049916-DefaultCallSmsData-1-f6a)" thread_id=128 ]
+12-03 09:27:36.339  3838  4894 I BugleRcsEngine: Exit CheckPreconditionsState [af3feaf1-2046-4a80-b1f9-b300552d7b2f] [CONTEXT log_prefix="(PEv2-SM36049916-DefaultCallSmsData-1-f6a)" thread_id=128 ]
+12-03 09:27:36.339  3838  4894 I BugleRcsEngine: Exit EnabledState [af3feaf1-2046-4a80-b1f9-b300552d7b2f] [CONTEXT log_prefix="(PEv2-SM36049916-DefaultCallSmsData-1-f6a)" thread_id=128 ]
+12-03 09:27:36.340  3838  4894 W BugleRcsEngine: Unable to send diagnostic log [CONTEXT thread_id=128 ]
+12-03 09:27:36.340  3838  4894 I BugleRcsEngine: Enter InProgressState [af3feaf1-2046-4a80-b1f9-b300552d7b2f] [CONTEXT log_prefix="(PEv2-SM36049916-DefaultCallSmsData-1-f6a)" thread_id=128 ]
+12-03 09:27:36.345  3838  4272 I StateMachineV2: Pretend sent message 2005 to dkiq@f16e215
+12-03 09:27:36.346  3838  4026 I StateMachineV2: Ignoring transitioning request to 3, state machine is already at that state
+12-03 09:27:36.352  3838  4894 W BugleRcsEngine: Unable to send diagnostic log [CONTEXT thread_id=128 ]
+12-03 09:27:36.352  3838  4894 I StateMachineV2: Queuing delayed 9 for PT5M
+12-03 09:27:36.357  3838  4894 I BugleRcsEngine: Enter ReadyState [af3feaf1-2046-4a80-b1f9-b300552d7b2f] [CONTEXT log_prefix="(PEv2-SM36049916-DefaultCallSmsData-1-f6a)" thread_id=128 ]
+12-03 09:27:36.360  3838  4894 W BugleRcsEngine: Unable to send diagnostic log [CONTEXT thread_id=128 ]
+12-03 09:27:36.360  3838  4894 I StateMachineV2: Queuing delayed 9 for PT5M
+12-03 09:27:36.364  3838  4272 W BugleRcsEngine: Unable to send diagnostic log [CONTEXT thread_id=111 ]
+12-03 09:27:36.364  3838  4894 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=128 ]
+12-03 09:27:36.374  2573  4868 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:36.375  3838  4894 I BugleRcsEngine: transitionViaMessage, srcState=ReadyState, destState = RequestWithImsiState [af3feaf1-2046-4a80-b1f9-b300552d7b2f] [CONTEXT log_prefix="(PEv2-SM36049916-DefaultCallSmsData-1-f6a)" thread_id=128 ]
+12-03 09:27:36.375  3838  4894 W StateMachineV2: Current state 3 and its parents requested to transition to more than 1 state. Requests: [(1, 14), (14, 14), (14, 3), (3, 3), (3, 19)]
+12-03 09:27:36.376  3838  4272 I StateMachineV2: State transition requested, from 3 to 19
+12-03 09:27:36.376  3838  4272 I StateMachineV2: Pretend exiting dkiq@f16e215
+12-03 09:27:36.377  2573  4863 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:36.377  3838  4272 I StateMachineV2: Pretend entering dkiu@47a6cb8
+12-03 09:27:36.379  3838  4030 I StateMachineV2: Pretend sent message 2007 to dkiu@47a6cb8
+12-03 09:27:36.379  2573  4868 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 09:27:36.381  3838  4894 I BugleRcsEngine: ReadyState: Transition to request with imsi [af3feaf1-2046-4a80-b1f9-b300552d7b2f] [CONTEXT log_prefix="(PEv2-SM36049916-DefaultCallSmsData-1-f6a)" thread_id=128 ]
+12-03 09:27:36.381  3838  4894 W StateMachineV2: Current state 19 and its parents requested to transition to more than 1 state. Requests: [(1, 14), (14, 14), (14, 3), (3, 3), (3, 19), (19, 19)]
+12-03 09:27:36.381  3838  4026 I StateMachineV2: Ignoring transitioning request to 19, state machine is already at that state
+12-03 09:27:36.382  3838  4894 I BugleRcsEngine: transitionTo: destState=RequestWithImsiState [af3feaf1-2046-4a80-b1f9-b300552d7b2f] [CONTEXT log_prefix="(PEv2-SM36049916-DefaultCallSmsData-1-f6a)" thread_id=128 ]
+12-03 09:27:36.382  3838  4894 I BugleRcsEngine: onTransitionRequested ReadyState [af3feaf1-2046-4a80-b1f9-b300552d7b2f] [CONTEXT log_prefix="(PEv2-SM36049916-DefaultCallSmsData-1-f6a)" thread_id=128 ]
+12-03 09:27:36.384  2215  4873 I PTCommittedOperation: Receive new configuration for com.google.android.gms.wearable
+12-03 09:27:36.384  2215  4873 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:36.384  3838  4894 I BugleRcsEngine: Exit ReadyState [af3feaf1-2046-4a80-b1f9-b300552d7b2f] [CONTEXT log_prefix="(PEv2-SM36049916-DefaultCallSmsData-1-f6a)" thread_id=128 ]
+12-03 09:27:36.385  3838  4894 W BugleRcsEngine: Unable to send diagnostic log [CONTEXT thread_id=128 ]
+12-03 09:27:36.385  3838  4894 I BugleRcsEngine: Enter RequestWithImsiState [af3feaf1-2046-4a80-b1f9-b300552d7b2f] [CONTEXT log_prefix="(PEv2-SM36049916-DefaultCallSmsData-1-f6a)" thread_id=128 ]
+12-03 09:27:36.392  3838  4894 W BugleRcsEngine: Unable to send diagnostic log [CONTEXT thread_id=128 ]
+12-03 09:27:36.393  3838  4894 I StateMachineV2: Queuing delayed 9 for PT5M
+12-03 09:27:36.397  2573  4888 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:36.397  2573  4863 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 09:27:36.399  2573  4886 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 09:27:36.400  3838  4026 W BugleRcsEngine: Unable to send diagnostic log [CONTEXT thread_id=70 ]
+12-03 09:27:36.401  2573  4865 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 09:27:36.401  2573  4868 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 09:27:36.401  2573  4868 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.wearable [CONTEXT service_id=340 ]
+12-03 09:27:36.402  2573  4886 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:36.402  2573  4889 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 09:27:36.402  2573  4889 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 09:27:36.404  2573  4884 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 09:27:36.406  3838  4894 I BugleRcsEngine: getConfigServerUrl with simId: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningServerUtil" thread_id=128 ]
+12-03 09:27:36.406  3838  4894 I BugleRcsEngine: Using config server URL from chgq [CONTEXT log_prefix="ProvisioningServerUtil" thread_id=128 ]
+12-03 09:27:36.407  2573  4889 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 09:27:36.411  3838  4894 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=128 ]
+12-03 09:27:36.428  3838  4894 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=128 ]
+12-03 09:27:36.429  3838  4894 W BugleRcsEngine: Could not retrieve MSISDN from configuration. Configuration is empty. [af3feaf1-2046-4a80-b1f9-b300552d7b2f] [CONTEXT log_prefix="(PEv2-SM36049916-DefaultCallSmsData-1-f6a)" thread_id=128 ]
+12-03 09:27:36.431  3838  4894 W BugleRcsEngine: Skipping adding Tachyon identity key to request. Null/empty RCS msisdn from configuration for sim ID: redacted-pii:sim_id[chars:20,last3:897]. [af3feaf1-2046-4a80-b1f9-b300552d7b2f] [CONTEXT log_prefix="(PEv2-SM36049916-DefaultCallSmsData-1-f6a)" thread_id=128 ]
+12-03 09:27:36.465   641   930 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-03 09:27:36.466   641   930 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-03 09:27:36.466   641   930 D InetDiagMessage: Destroyed live tcp sockets for uids={10104} in 1ms
+12-03 09:27:36.484  2573  4889 I PhoneskyRecoveryLogs: Experiments updated. Start recovery checks. [CONTEXT service_id=242 ]
+12-03 09:27:36.484  3477  3485 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-03 09:27:36.484  3477  3485 W libc    : Access denied finding property "service.adb.tls.port"
+12-03 09:27:36.490  2573  4889 W ChimeraUtils: Module com.google.android.gms.phonesky_recovery missing resource null(0)
+12-03 09:27:36.494   440  4897 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10147 0}
+12-03 09:27:36.480  3477  3477 W binder:3477_1: type=1400 audit(0.0:46): avc:  denied  { read } for  name="u:object_r:system_adbd_prop:s0" dev="tmpfs" ino=338 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:system_adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-03 09:27:36.480  3477  3477 W binder:3477_1: type=1400 audit(0.0:47): avc:  denied  { read } for  name="u:object_r:adbd_prop:s0" dev="tmpfs" ino=63 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-03 09:27:36.527   641  1828 D FileUtils: Rounded bytes from 4110626816 to 8000000000
+12-03 09:27:36.546  3838  4894 E BugleRcsEngine: Could not create DroidGuard token creation event [CONTEXT log_prefix="DroidGuardLogger" thread_id=128 ]
+12-03 09:27:36.548  3838  4894 I BugleRcsEngine: RequestWithImsiState: event Send config request [af3feaf1-2046-4a80-b1f9-b300552d7b2f] [CONTEXT log_prefix="(PEv2-SM36049916-DefaultCallSmsData-1-f6a)" thread_id=128 ]
+12-03 09:27:36.548  3838  4894 I BugleRcsEngine: InProgressState: event Send config request [af3feaf1-2046-4a80-b1f9-b300552d7b2f] [CONTEXT log_prefix="(PEv2-SM36049916-DefaultCallSmsData-1-f6a)" thread_id=128 ]
+12-03 09:27:36.551  3838  4026 I StateMachineV2: Pretend sent message 7 to dkiu@47a6cb8
+12-03 09:27:36.551  3838  4894 W BugleRcsEngine: Unable to send diagnostic log [CONTEXT thread_id=128 ]
+12-03 09:27:36.552  3838  4030 W BugleRcsEngine: Unable to send diagnostic log [CONTEXT thread_id=73 ]
+12-03 09:27:36.554   440  4898 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10146 0}
+12-03 09:27:36.555   440  4899 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-03 09:27:36.556   440  4900 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-03 09:27:36.584   641   672 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 09:27:36.592   440  4899 I resolv  : res_nsend: used send_dg 76 terrno: 0
+12-03 09:27:36.593   440  4899 I resolv  : doQuery: rcode=0, ancount=1, return value=76
+12-03 09:27:36.596   440  4900 I resolv  : res_nsend: used send_dg 64 terrno: 0
+12-03 09:27:36.596   440  4900 I resolv  : doQuery: rcode=0, ancount=1, return value=64
+12-03 09:27:36.614  2573  4046 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 09:27:36.615  2573  4046 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 09:27:36.616  2573  4046 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 09:27:36.616  2573  4046 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 09:27:36.616  2573  4046 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 09:27:36.616  2573  4046 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 09:27:36.616  2573  4046 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 09:27:36.617  2573  4046 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 09:27:36.617  2573  4046 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 09:27:36.617  2573  4046 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 09:27:36.618  2573  4046 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 09:27:36.618  2573  4046 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 09:27:36.618  2573  4046 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 09:27:36.619  2573  4046 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 09:27:36.619  2573  4046 E feyh    : FileGroupManager: Trying to add expired group enpromo-state-config.
+12-03 09:27:36.619  2573  4046 W feyh    : MDDManager class fegg
+12-03 09:27:36.619  2573  4046 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 09:27:36.619  2573  4046 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 09:27:36.699  2215  4306 I AppDoctorConfigChanged: Refreshing configuration on flag commit.
+12-03 09:27:36.708  2573  4864 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:36.711  2573  4889 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:36.712  2573  4886 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:36.712  2573  4865 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 09:27:36.713  2573  4886 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 09:27:36.713  2573  4887 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 09:27:36.714  2215  4869 I PTCommittedOperation: Receive new configuration for com.google.android.gms.firebase.auth
+12-03 09:27:36.715  2573  4886 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 09:27:36.717  2215  4873 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:36.719  2573  4886 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.firebase.auth [CONTEXT service_id=340 ]
+12-03 09:27:36.719  2573  4865 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 09:27:36.719  2573  4861 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:36.720  2573  4861 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 09:27:36.723  2573  4861 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 09:27:36.723  2573  4861 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 09:27:36.723  2573  4865 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 09:27:36.734  2215  4443 I AppDoctorManager: Updating appdoctor Uri Permissions. [CONTEXT service_id=256 ]
+12-03 09:27:36.937  1179  1290 I AdapterProperties: getBondedDevices: length=0
+12-03 09:27:36.940  2573  4889 I DckStubModuleInit: Loading stub module components [CONTEXT service_id=289 ]
+12-03 09:27:36.940  2573  4889 W Dck     : Disable DCK module - Android debug build without fullaccess [CONTEXT service_id=289 ]
+12-03 09:27:36.941  2573  4889 W Dck     : Dck module not eligible for asynchronous downloading [CONTEXT service_id=289 ]
+12-03 09:27:36.971   583  2575 I AttributionAndPermissionUtils: checkPermission (forDataDelivery 0 startDataDelivery 0): Permission hard denied for client attribution [uid 10147, pid 2573, packageName "<unknown>"]
+12-03 09:27:36.972  2573  4865 W PrereqChecker: No rear-facing camera detected.
+12-03 09:27:36.973  2573  4865 I OcrModelUpStIntentOp: Downloading text recognizer
+12-03 09:27:36.985  2573  2573 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.chimera.container.moduleinstall.ModuleInstallService.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+12-03 09:27:36.985  2573  2573 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.chimera.container.moduleinstall.ModuleInstallService.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+12-03 09:27:36.992  2573  2573 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.ocr.service.internal.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalApiService }
+12-03 09:27:36.998  2573  2573 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.ocr.service.internal.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalApiService }
+12-03 09:27:37.002  2573  4861 I ChimeraConfigurator: Starting update, reason: 4 urgentFeatures: vision.ocr:-1
+12-03 09:27:37.041  2573  4861 I ChimeraConfigurator: Detected pending changes for urgent request: [vision.ocr]. Pending module sets: container:2526359260800+mlkit.ocr.common+vision.ocr,tflite_dynamite:2640104055100800+tflite_dynamite
+12-03 09:27:37.046  2573  4861 I GmsDebugLogger: [73] 1801
+12-03 09:27:37.051  2573  4861 W ZappDownloader: No successful Zapp module downloads for requested modules [MlkitOcrCommon.optional:252635100800:permitMetered, VisionOcr.optional:252635100000:permitMetered, TfliteDynamiteDynamite.integ:264010405100800:permitMetered].
+12-03 09:27:37.054  2573  4861 I GmsDebugLogger: [30] [MlkitOcrCommon.optional:252635100800],[VisionOcr.optional:252635100000],[TfliteDynamiteDynamite.integ:264010405100800]
+12-03 09:27:37.060  2573  4861 W ChimeraConfigService: Retry attempt was throttled. [CONTEXT service_id=264 ]
+12-03 09:27:37.060  2573  4861 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-03 09:27:37.069  2573  4865 W Vision  : Request for optional module download of ocr failed. Request again.
+12-03 09:27:37.069  2573  4865 W Vision  : Would have logged:
+12-03 09:27:37.069  2573  4865 W Vision  : # gptm@37884fe7
+12-03 09:27:37.069  2573  4865 I Vision  : Schedule retrying download ocr at 223767 with backoff 10 seconds
+12-03 09:27:37.109  2573  4889 I Pay     : A Phenotype flag has been updated. [CONTEXT service_id=198 ]
+12-03 09:27:37.110  2573  4889 I Pay     : Requested check of feature migrations. [CONTEXT service_id=198 ]
+12-03 09:27:37.113  2573  4889 I Pay     : Scheduling sync auth setting task. [CONTEXT service_id=198 ]
+12-03 09:27:37.237  2215  4872 I PTCommittedOperation: Receive new configuration for com.google.android.gms.ulr
+12-03 09:27:37.238  2215  4872 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:37.287  3838  4030 W BugleRcsEngine: Unable to send diagnostic log [CONTEXT thread_id=73 ]
+12-03 09:27:37.288  3838  4026 I StateMachineV2: Pretend sent message 5 to dkiu@47a6cb8
+12-03 09:27:37.290  3838  4894 I BugleRcsEngine: RequestWithImsiState: event HTTP Response [af3feaf1-2046-4a80-b1f9-b300552d7b2f] [CONTEXT log_prefix="(PEv2-SM36049916-DefaultCallSmsData-1-f6a)" thread_id=128 ]
+12-03 09:27:37.292  3838  4894 I BugleRcsEngine: InProgressState: event HTTP Response [af3feaf1-2046-4a80-b1f9-b300552d7b2f] [CONTEXT log_prefix="(PEv2-SM36049916-DefaultCallSmsData-1-f6a)" thread_id=128 ]
+12-03 09:27:37.294  3838  4894 W BugleRcsEngine: Unable to send diagnostic log [CONTEXT thread_id=128 ]
+12-03 09:27:37.301  3838  4894 I BugleRcsEngine: RequestWithImsiState: event HTTP 503 (Unavailable) [af3feaf1-2046-4a80-b1f9-b300552d7b2f] [CONTEXT log_prefix="(PEv2-SM36049916-DefaultCallSmsData-1-f6a)" thread_id=128 ]
+12-03 09:27:37.302  3838  4894 I BugleRcsEngine: InProgressState: event HTTP 503 (Unavailable) [af3feaf1-2046-4a80-b1f9-b300552d7b2f] [CONTEXT log_prefix="(PEv2-SM36049916-DefaultCallSmsData-1-f6a)" thread_id=128 ]
+12-03 09:27:37.302  3838  4894 I BugleRcsEngine: Connection unavailable. Retry in 714 seconds [af3feaf1-2046-4a80-b1f9-b300552d7b2f] [CONTEXT log_prefix="(PEv2-SM36049916-DefaultCallSmsData-1-f6a)" thread_id=128 ]
+12-03 09:27:37.302  3838  4894 I StateMachineV2: Added deferred 11
+12-03 09:27:37.302  3838  4894 W StateMachineV2: Current state 19 and its parents requested to transition to more than 1 state. Requests: [(1, 14), (14, 14), (14, 3), (3, 3), (3, 19), (19, 19), (19, 24)]
+12-03 09:27:37.302  3838  4894 I BugleRcsEngine: transitionTo: destState=ReplayRequestState [af3feaf1-2046-4a80-b1f9-b300552d7b2f] [CONTEXT log_prefix="(PEv2-SM36049916-DefaultCallSmsData-1-f6a)" thread_id=128 ]
+12-03 09:27:37.303  3838  4894 I BugleRcsEngine: onTransitionRequested RequestWithImsiState [af3feaf1-2046-4a80-b1f9-b300552d7b2f] [CONTEXT log_prefix="(PEv2-SM36049916-DefaultCallSmsData-1-f6a)" thread_id=128 ]
+12-03 09:27:37.303  3838  4894 I BugleRcsEngine: Exit RequestWithImsiState [af3feaf1-2046-4a80-b1f9-b300552d7b2f] [CONTEXT log_prefix="(PEv2-SM36049916-DefaultCallSmsData-1-f6a)" thread_id=128 ]
+12-03 09:27:37.304  3838  4894 W BugleRcsEngine: Unable to send diagnostic log [CONTEXT thread_id=128 ]
+12-03 09:27:37.304  3838  4894 I BugleRcsEngine: Exit InProgressState [af3feaf1-2046-4a80-b1f9-b300552d7b2f] [CONTEXT log_prefix="(PEv2-SM36049916-DefaultCallSmsData-1-f6a)" thread_id=128 ]
+12-03 09:27:37.304  3838  4894 W BugleRcsEngine: Unable to send diagnostic log [CONTEXT thread_id=128 ]
+12-03 09:27:37.304  3838  4894 I BugleRcsEngine: Enter ReplayRequestState [af3feaf1-2046-4a80-b1f9-b300552d7b2f] [CONTEXT log_prefix="(PEv2-SM36049916-DefaultCallSmsData-1-f6a)" thread_id=128 ]
+12-03 09:27:37.306  3838  4894 W BugleRcsEngine: Unable to send diagnostic log [CONTEXT thread_id=128 ]
+12-03 09:27:37.306  3838  4894 I StateMachineV2: Queuing delayed 9 for PT5M
+12-03 09:27:37.306  3838  4026 I StateMachineV2: Pretend sent message 1004 to dkiu@47a6cb8
+12-03 09:27:37.306  3838  4894 I BugleRcsEngine: ReplayRequestState: event Retry after [af3feaf1-2046-4a80-b1f9-b300552d7b2f] [CONTEXT log_prefix="(PEv2-SM36049916-DefaultCallSmsData-1-f6a)" thread_id=128 ]
+12-03 09:27:37.307  3838  4007 I StateMachineV2: State transition requested, from 19 to 24
+12-03 09:27:37.307  3838  4007 I StateMachineV2: Pretend exiting dkiu@47a6cb8
+12-03 09:27:37.308  3838  4007 I StateMachineV2: Pretend exiting dkio@e780959
+12-03 09:27:37.308  3838  4007 I StateMachineV2: Pretend entering dkir@50975ff
+12-03 09:27:37.308  3838  4007 I StateMachineV2: Sending deferred 11 to dkkq@89b3f52
+12-03 09:27:37.308  3838  4007 I StateMachineV2: Pretend sent message 11 to dkir@50975ff
+12-03 09:27:37.309  3838  4894 I BugleRcsWorker: [seqId=0][workId=2a20fdfa-d5f0-4764-9461-f470119cdee0] Provisioning Engine entered ReplayRequestState, request will be re-attempted in 714
+12-03 09:27:37.310  3838  4894 I BugleRcsWorker: [seqId=0][workId=2a20fdfa-d5f0-4764-9461-f470119cdee0] finish provisioning task with result Success {mOutputData=Data {}}
+12-03 09:27:37.310  3838  4894 I BugleRcsWorker: [seqId=0][workId=2a20fdfa-d5f0-4764-9461-f470119cdee0] RCS provisioning task has finished with result Success {mOutputData=Data {}}
+12-03 09:27:37.310  3838  4030 W BugleRcsEngine: Unable to send diagnostic log [CONTEXT thread_id=73 ]
+12-03 09:27:37.311  3838  4894 I BugleClearcutLogger: qosTierResolver for LOG_SPEC_LEGACY_LOGGING is null. Using DEFAULT QoS tier as there's no specific QoS configuration for this log spec.
+12-03 09:27:37.311  3838  4030 I BugleRcsEngine: quit [af3feaf1-2046-4a80-b1f9-b300552d7b2f] [CONTEXT log_prefix="(PEv2-SM36049916-DefaultCallSmsData-1-f6a)" thread_id=73 ]
+12-03 09:27:37.312  3838  4894 I BugleRcsEngine: transitionTo: destState=djko [af3feaf1-2046-4a80-b1f9-b300552d7b2f] [CONTEXT log_prefix="(PEv2-SM36049916-DefaultCallSmsData-1-f6a)" thread_id=128 ]
+12-03 09:27:37.312  3838  4007 I BugleRcsEngine: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false] [CONTEXT thread_id=65 ]
+12-03 09:27:37.312  3838  4894 I BugleRcsEngine: Exit ReplayRequestState [af3feaf1-2046-4a80-b1f9-b300552d7b2f] [CONTEXT log_prefix="(PEv2-SM36049916-DefaultCallSmsData-1-f6a)" thread_id=128 ]
+12-03 09:27:37.313  3838  4894 W BugleRcsEngine: Unable to send diagnostic log [CONTEXT thread_id=128 ]
+12-03 09:27:37.313  3838  4894 W BugleRcsEngine: onQuitting [af3feaf1-2046-4a80-b1f9-b300552d7b2f] [CONTEXT log_prefix="(PEv2-SM36049916-DefaultCallSmsData-1-f6a)" thread_id=128 ]
+12-03 09:27:37.318  3838  4007 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=65 ]
+12-03 09:27:37.319  3838  4272 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=fc9c15a4-2e68-4c4f-8082-0edadba47de3, tags={ com.google.android.apps.messaging.shared.rcsprovisioning.RcsProvisioningListenableWorker,provisioning } ]
+12-03 09:27:37.320  3838  4007 I BugleRcsEngine: Scheduled provisioning task with 714 seconds delay, APPEND policy, trigger is STATE_MACHINE_REPLAY, workerId is 1fd89654-8ca4-4a6d-a1ab-98c534b29288, simId is redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="provisioning" thread_id=65 ]
+12-03 09:27:37.320  3838  3838 D WM-Processor: pst fc9c15a4-2e68-4c4f-8082-0edadba47de3 executed; reschedule = false
+12-03 09:27:37.320  3838  3838 D WM-GreedyScheduler: Stopping tracking for WorkGenerationalId(workSpecId=fc9c15a4-2e68-4c4f-8082-0edadba47de3, generation=0)
+12-03 09:27:37.320  3838  3838 D WM-SystemJobService: fc9c15a4-2e68-4c4f-8082-0edadba47de3 executed on JobScheduler
+12-03 09:27:37.335  3838  4007 D WM-SystemJobScheduler: Scheduling work ID bcad260e-fecf-4d9a-82c5-a69127b934f5Job ID 1021
+12-03 09:27:37.369  3838  4007 D WM-GreedyScheduler: Ignoring {WorkSpec: e63e385d-f467-4278-94ad-45e849e3179e}. Requires device idle.
+12-03 09:27:37.369  3838  4007 D WM-GreedyScheduler: Ignoring {WorkSpec: 5e56f896-06da-48b4-9cac-89169b48b099}. Requires device idle.
+12-03 09:27:37.370  3838  4030 D WM-GreedyScheduler: Cancelling work ID fc9c15a4-2e68-4c4f-8082-0edadba47de3
+12-03 09:27:37.377  3838  4030 D WM-GreedyScheduler: Ignoring {WorkSpec: e63e385d-f467-4278-94ad-45e849e3179e}. Requires device idle.
+12-03 09:27:37.377  3838  4030 D WM-GreedyScheduler: Ignoring {WorkSpec: 5e56f896-06da-48b4-9cac-89169b48b099}. Requires device idle.
+12-03 09:27:37.382  3838  4007 D WM-NetworkStateTracker: Unregistering network callback
+12-03 09:27:37.382  3838  3961 I ForwardSyncCache: reclaimMemory: Clearing caches
+12-03 09:27:37.383  3838  3961 W BugleSpam: trimming memory: closing msg model.
+12-03 09:27:37.383  3838  3961 W Bugle   : TextClassifierLibManagerImpl: Reclaiming memory at level: 40
+12-03 09:27:37.384  3838  4894 I BugleRcsEngine: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false] [CONTEXT thread_id=128 ]
+12-03 09:27:37.385  3838  4894 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=128 ]
+12-03 09:27:37.385  3838  4894 I BugleRcsProvisioning: RcsAvailability configuration availability and enabled status: simId: redacted-pii:sim_id[chars:20,last3:897], SipConnectionType: DUAL_REG, isConfigurationAvailableAndEnabled: false
+12-03 09:27:37.385  3838  4894 I BugleRcsProvisioning: Checking isConfigServerUrlAvailable with simId: redacted-pii:sim_id[chars:20,last3:897],
+12-03 09:27:37.385  3838  4894 I BugleRcsEngine: getConfigServerUrl with simId: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningServerUtil" thread_id=128 ]
+12-03 09:27:37.387  3838  4894 I BugleRcsEngine: Using config server URL from chgq [CONTEXT log_prefix="ProvisioningServerUtil" thread_id=128 ]
+12-03 09:27:37.397  3838  4894 I BugleRcsProvisioning: RcsAvailability: Subscription Id: 1, simId: redacted-pii:sim_id[chars:20,last3:897], sipConnectionType: DUAL_REG, isRcsAvailable: false
+12-03 09:27:37.398  3838  4894 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=128 ]
+12-03 09:27:37.399  3838  4894 I BugleRcsProvisioning: updateAvailabilityForRcsProvisioningId. SimId: redacted-pii:sim_id[chars:20,last3:897], currentAvailability: 10, newAvailability: 10, hint: NO_HINT
+12-03 09:27:37.401  3838  4272 I BugleRcsProvisioning: RcsProvisioningTrigger: onRcsAvailabilityUpdate : availability is updated to Carrier RCS is not set up, lastAvailabilityLocal is Carrier RCS is not set up, simId hash = -5747564984710784987, simId = redacted-pii:sim_id[chars:20,last3:897], isPev3Enabled = true
+12-03 09:27:37.402  2215  2769 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 223 [CONTEXT service_id=218 ]
+12-03 09:27:37.404  3838  4272 W BugleRcsEngine: Unable to send diagnostic log [CONTEXT thread_id=111 ]
+12-03 09:27:37.415  2573  2781 W Pay     : Active account was null, notification task will be cancelled. [CONTEXT service_id=198 ]
+12-03 09:27:37.417  2573  2781 I Pay     : [SeTosMigration] walletJpEligibility is not enabled [CONTEXT service_id=198 ]
+12-03 09:27:37.424  2573  2781 I Pay     : Wallet install state NOT_INSTALLED [CONTEXT service_id=198 ]
+12-03 09:27:37.424  2573  2781 I Pay     : Migration flag not enabled. [CONTEXT service_id=198 ]
+12-03 09:27:37.430  2215  4891 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.pay.gcmtask.PayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 214 uptime_millis: 214 exec_start_elapsed_seconds: 223 [CONTEXT service_id=218 ]
+12-03 09:27:37.434  2215  3802 I GCoreUlr: Unbound from all signal providers.
+12-03 09:27:37.458  2215  4874 I PTCommittedOperation: Receive new configuration for com.google.android.gms.appinvite
+12-03 09:27:37.459  2215  4882 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:37.467  2215  2215 I GCoreUlr: Unbound from all signal providers.
+12-03 09:27:37.467  2215  2215 I GCoreUlr: Stopping handler for UlrDispSvcFast
+12-03 09:27:37.476  2573  2573 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.auth.service.START xflg=0x4 pkg=com.google.android.gms }
+12-03 09:27:37.532  2573  4865 I ActiveUnlock_FeatureEna: enableSetupEnhancements: true isAllowlisted: false hash: 7984DE9EEFC53253D0A8B7E4F972A04B1ED2E77C1F8AFD2BF2B94E6EB2D160CA
+12-03 09:27:37.540  2573  4865 W ChimeraUtils: Module com.google.android.gms.activeunlock_primary missing resource null(0)
+12-03 09:27:37.540  2573  4865 I ActiveUnlock_FeatureEna: enableSetupEnhancements: true isAllowlisted: false hash: 7984DE9EEFC53253D0A8B7E4F972A04B1ED2E77C1F8AFD2BF2B94E6EB2D160CA
+12-03 09:27:37.633  2573  4888 W gle.android.gms: Long monitor contention with owner [com.google.android.gms.chimera.container.intentoperation.GmsIntentOperationChimeraService-Executor] processing com.google.android.gms.mdi.download.service.SystemEventIntentOperation for action com.google.android.gms.phenotype.com.google.android.gms.icing.mdd.COMMITTED (4862) at void vzd.run()(:com.google.android.gms@252635038@25.26.35 (260800-783060121):67) waiters=0 in void vzd.run() for 903ms
+12-03 09:27:37.635  2573  4888 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:37.636  2573  4888 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 09:27:37.637  2573  4888 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:37.637  2573  4865 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:37.638  2573  4865 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 09:27:37.639  2573  4865 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 09:27:37.641  2573  4884 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 09:27:37.642  2573  4864 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 09:27:37.642  2573  4864 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.ulr [CONTEXT service_id=340 ]
+12-03 09:27:37.646  2573  4888 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 09:27:37.646  2573  4884 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:37.647  2573  4884 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 09:27:37.650  2573  4888 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 09:27:37.650  2573  4888 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 09:27:37.651  2573  4883 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:37.652  2573  4883 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 09:27:37.653  2573  4883 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:37.653  2573  4883 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 09:27:37.654  2573  4864 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 09:27:37.655  2573  4901 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 09:27:37.656  2573  4901 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 09:27:37.656  2573  4901 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.appinvite [CONTEXT service_id=340 ]
+12-03 09:27:37.657  2573  4888 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:37.657  2573  4861 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:37.657  2573  4861 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 09:27:37.658  2573  4902 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 09:27:37.658  2573  4902 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 09:27:37.658  2573  4902 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 09:27:37.699  2573  4862 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:37.699  2573  4862 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:37.699  2573  4863 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 09:27:37.700  2573  4863 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:37.700  2573  4863 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 09:27:37.701  2573  4865 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 09:27:37.701  2215  4879 I PTCommittedOperation: Receive new configuration for com.google.android.gms.feedback
+12-03 09:27:37.702  2215  4869 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:37.703  2573  4901 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 09:27:37.704  2573  4868 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 09:27:37.704  2573  4868 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.feedback [CONTEXT service_id=340 ]
+12-03 09:27:37.704  2573  4868 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:37.708  2573  4868 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 09:27:37.708  2573  4901 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 09:27:37.708  2573  4901 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 09:27:37.709  2573  4901 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 09:27:37.792  2573  4862 I AdservicesStatusTask: scheduling task by handle intent
+12-03 09:27:37.834  2573  4863 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:37.834  2573  4863 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:37.835  2573  4863 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 09:27:37.835  2573  4863 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:37.836  2573  4862 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 09:27:37.837  2573  4639 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 09:27:37.837  2573  4639 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 09:27:37.837  2573  4639 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.analytics [CONTEXT service_id=340 ]
+12-03 09:27:37.837  2573  4639 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:37.838  2573  4639 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 09:27:37.838  2573  4639 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 09:27:37.838  2573  4639 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 09:27:37.838  2573  4639 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 09:27:37.840  2573  4865 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 09:27:37.842  2215  4306 I PTCommittedOperation: Receive new configuration for com.google.android.gms.analytics
+12-03 09:27:37.843  2215  4534 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:37.909  2215  4879 I WestworldConfigOp: Received westworld committed action [CONTEXT service_id=251 ]
+12-03 09:27:37.924   641   930 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-03 09:27:37.924   641   930 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-03 09:27:37.925   641   930 D InetDiagMessage: Destroyed live tcp sockets for uids={10185} in 2ms
+12-03 09:27:37.925   641   930 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-03 09:27:37.926   641   930 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-03 09:27:37.926   641   930 D InetDiagMessage: Destroyed live tcp sockets for uids={20185} in 1ms
+12-03 09:27:37.962  2573  4883 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:37.963  2573  4883 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:37.964  2573  4883 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 09:27:37.965  2573  4884 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 09:27:37.965  2573  4884 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 09:27:37.966  2573  4901 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 09:27:37.966  2573  4901 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.subscribedfeeds [CONTEXT service_id=340 ]
+12-03 09:27:37.967  2573  4901 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:37.967  2573  4901 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 09:27:37.968  2573  4901 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 09:27:37.968  2573  4901 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 09:27:37.968  2573  4888 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 09:27:37.968  2573  4861 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 09:27:37.971  2573  4865 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:37.973  2215  4869 I PTCommittedOperation: Receive new configuration for com.google.android.gms.subscribedfeeds
+12-03 09:27:37.973  2215  4877 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:37.996  2215  4874 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:37.996  2215  4872 I PTCommittedOperation: Receive new configuration for com.google.android.gms.auth_cryptauth
+12-03 09:27:37.998  2573  4863 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:37.998  2573  4863 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:37.999  2573  4888 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 09:27:38.003  2573  4888 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:38.003  2573  4883 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 09:27:38.004  2573  4863 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 09:27:38.004  2573  4865 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:38.005  2573  4865 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 09:27:38.005  2573  4865 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 09:27:38.005  2573  4865 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 09:27:38.005  2573  4865 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 09:27:38.005  2573  4862 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 09:27:38.006  2573  4863 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 09:27:38.006  2573  4863 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.auth_cryptauth [CONTEXT service_id=340 ]
+12-03 09:27:38.055  4772  4802 I TestRunner: finished: buildsInEveryStyleLabelModeAndSize(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)

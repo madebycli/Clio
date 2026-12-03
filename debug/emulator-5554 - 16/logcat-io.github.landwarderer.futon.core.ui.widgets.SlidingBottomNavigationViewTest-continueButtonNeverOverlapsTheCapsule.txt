@@ -1,0 +1,579 @@
+12-03 09:27:38.058  4772  4802 I TestRunner: started: continueButtonNeverOverlapsTheCapsule(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)
+12-03 09:27:38.101  2215  4534 I MagicTether: [LaunchUtils] No accounts found for enabling Instant Wifi. [CONTEXT service_id=276 ]
+12-03 09:27:38.104   641   683 I WifiService: isFeatureSupported uid=1000 returns [WIFI_FEATURE_INFRA, WIFI_FEATURE_P2P, WIFI_FEATURE_MOBILE_HOTSPOT, WIFI_FEATURE_WPA3_SAE, WIFI_FEATURE_WPA3_SUITE_B, WIFI_FEATURE_OWE, WIFI_FEATURE_DPP, WIFI_FEATURE_AP_RAND_MAC, WIFI_FEATURE_MBO, WIFI_FEATURE_FILS_SHA256, WIFI_FEATURE_FILS_SHA384, WIFI_FEATURE_SAE_PK, WIFI_FEATURE_DPP_ENROLLEE_RESPONDER, WIFI_FEATURE_PASSPOINT_TERMS_AND_CONDITIONS, WIFI_FEATURE_WFD_R2, WIFI_FEATURE_DECORATED_IDENTITY, WIFI_FEATURE_TRUST_ON_FIRST_USE, WIFI_FEATURE_SET_TLS_MINIMUM_VERSION, WIFI_FEATURE_TLS_V1_3, WIFI_FEATURE_WEP, WIFI_FEATURE_WPA_PERSONAL]
+12-03 09:27:38.111  2215  4443 I MagicTether: [LaunchUtils] No accounts found for enabling Instant Wifi. [CONTEXT service_id=276 ]
+12-03 09:27:38.122  2215  4443 W MagicTether: [HostEnablementUtils] Invalid account list. [CONTEXT service_id=276 ]
+12-03 09:27:38.127  2215  2215 I MagicTether: [LaunchUtils] No accounts found for enabling Instant Wifi. [CONTEXT service_id=276 ]
+12-03 09:27:38.131  2215  2215 I MagicTether: [LaunchUtils] No accounts found for enabling Instant Wifi. [CONTEXT service_id=276 ]
+12-03 09:27:38.135  2238  2363 I SP.AiAi : <==== Finishing job {W:b:u:l, bg}, 24473 ms. elapsed since start
+12-03 09:27:38.135  2238  2363 I SP.AiAi : Download stopped: captions_i18n_v0_en-US:input_predictions_en-US_v4, succeeded, size: 3142638
+12-03 09:27:38.141  2215  2215 I MagicTether: [AutoDisconnectIntentOperation] Canceling task. [CONTEXT service_id=276 ]
+12-03 09:27:38.146  2215  4872 I MagicTether: [AutoDisconnectIntentOperation] Canceling task. [CONTEXT service_id=276 ]
+12-03 09:27:38.147  2215  4872 I MagicTether: [LaunchUtils] No accounts found for enabling Instant Wifi. [CONTEXT service_id=276 ]
+12-03 09:27:38.223  2238  2363 I SP.AiAi : Scheduling job with delay of 0s for {W:C:I:l, bg}, 5 candidates
+12-03 09:27:38.268   641   930 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-03 09:27:38.269   641   930 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-03 09:27:38.269   641   930 D InetDiagMessage: Destroyed live tcp sockets for uids={10210} in 1ms
+12-03 09:27:38.290  2997  3079 D WM-DelayedWorkTracker: Scheduling work 9ad677e5-0f13-482b-a991-1a7fc6823077
+12-03 09:27:38.290  2997  3079 D WM-GreedyScheduler: Starting tracking for 9ad677e5-0f13-482b-a991-1a7fc6823077
+12-03 09:27:38.297  2573  4862 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:38.298  2573  4862 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 09:27:38.298  2573  4862 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:38.298  2573  4862 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 09:27:38.298  2573  4866 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 09:27:38.299  2573  4889 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 09:27:38.299  2573  4889 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.clearcut.public [CONTEXT service_id=340 ]
+12-03 09:27:38.300  2573  4889 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:38.300  2573  4889 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 09:27:38.300  2573  4889 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 09:27:38.301  2573  4887 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 09:27:38.301  2573  4887 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 09:27:38.301  2573  4889 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 09:27:38.316  2573  4863 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:38.318  2215  4877 I PTCommittedOperation: Receive new configuration for com.google.android.gms.clearcut.public
+12-03 09:27:38.319  2215  4874 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:38.325  1278  3875 D SlicesIndexer: Slices already indexed - returning.
+12-03 09:27:38.326  2997  2997 D WM-SystemJobService: onStartJob for WorkGenerationalId(workSpecId=9ad677e5-0f13-482b-a991-1a7fc6823077, generation=0)
+12-03 09:27:38.330  1278  3875 D SettingsSliceProvider: Allowlisting 10 uris to 3 pkgs.
+12-03 09:27:38.332  2997  3066 D WM-ConstraintTracker: fkd: initial state = NetworkState(isConnected=true, isValidated=true, isMetered=false, isNotRoaming=true)
+12-03 09:27:38.332  2997  3066 D WM-NetworkStateTracker: Registering network callback
+12-03 09:27:38.333   641  1717 D ConnectivityService: requestNetwork for uid/pid:10135/2997 activeRequest: null callbackRequest: 178 [NetworkRequest [ REQUEST id=179, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10135 RequestorUid: 10135 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647 isUidTracked: false declaredMethods: AVAIL|LOST|NC
+12-03 09:27:38.339  2997  3066 D WM-Processor: fgy: processing WorkGenerationalId(workSpecId=9ad677e5-0f13-482b-a991-1a7fc6823077, generation=0)
+12-03 09:27:38.340   641   930 D ConnectivityService: NetReassign [179 : null → 100] [c 0] [a 1] [i 0]
+12-03 09:27:38.341   440   475 I netd    : tetherGetStats() -> {[]} <0.45ms>
+12-03 09:27:38.341  2997  3646 D WM-NetworkStateTracker: Network capabilities changed: [ Transports: WIFI Capabilities: NOT_METERED&INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN&VALIDATED&NOT_ROAMING&FOREGROUND&NOT_CONGESTED&NOT_SUSPENDED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED LinkUpBandwidth>=12000Kbps LinkDnBandwidth>=30000Kbps TransportInfo: <SSID: <unknown ssid>, BSSID: 02:00:00:00:00:00, MAC: 02:00:00:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 1Mbps, Tx Link speed: 1Mbps, Max Supported Tx Link speed: 54Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 54Mbps, Frequency: 2437MHz, Net ID: -1, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: -1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none><none>MLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>> SignalStrength: -50 UnderlyingNetworks: Null]
+12-03 09:27:38.343   641   924 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=179, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10135 RequestorUid: 10135 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-03 09:27:38.343   641   924 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=179, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10135 RequestorUid: 10135 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-03 09:27:38.343   641   924 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=179, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10135 RequestorUid: 10135 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-03 09:27:38.343   641   924 V WifiNetworkFactory: Accepted network request NetworkRequest [ REQUEST id=179, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10135 RequestorUid: 10135 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-03 09:27:38.343   641   924 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=179, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10135 RequestorUid: 10135 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-03 09:27:38.351  1278  3875 D SlicesIndexer: Slices already indexed - returning.
+12-03 09:27:38.351  1278  3875 D SettingsSliceProvider: Allowlisting 5 uris to 3 pkgs.
+12-03 09:27:38.359  2997  2997 D WM-WorkerWrapper: Starting work for com.google.apps.tiktok.contrib.work.TikTokListenableWorker
+12-03 09:27:38.359  2997  3074 D WM-GreedyScheduler: Constraints met: Scheduling work ID WorkGenerationalId(workSpecId=9ad677e5-0f13-482b-a991-1a7fc6823077, generation=0)
+12-03 09:27:38.362  2997  3065 I DialerVvmTaskWorkerDelegate: com.android.dialer.voicemail.service.impl.scheduler.VvmTaskWorker$VvmTaskWorkerDelegate.executeVvmJob:191 Beginning execution of job ID: 2
+12-03 09:27:38.362  2997  3065 I DialerSingletonScopedExternalsLogging: com.google.android.dialershared.externals.logging.SingletonScopedExternalsLogging.recordCallMethodInvocation:66 event: VVM_TASK_WORKER_EXECUTE_VVM_JOB, function parameters: [2], return value: <empty> [CONTEXT enable_persistent_logger=true ]
+12-03 09:27:38.366  2997  3072 I DialerSingletonScopedExternalsLogging: com.google.android.dialershared.externals.logging.SingletonScopedExternalsLogging.recordCallMethodInvocation:75 event: TIKTOK_WORK_EXECUTION_MONITOR_ON_WORK_STARTED, function parameters: [9ad677e5-0f13-482b-a991-1a7fc6823077,com.android.dialer.voicemail.service.impl.VvmTaskWorker], return value: <empty>
+12-03 09:27:38.371  2997  3074 D WM-Processor: Work WorkGenerationalId(workSpecId=9ad677e5-0f13-482b-a991-1a7fc6823077, generation=0) is already enqueued for processing
+12-03 09:27:38.414  2997  3065 I DialerVvmExecutorImpl: com.android.dialer.voicemail.service.impl.scheduler.VvmExecutorImpl.execute:229 Beginning VVM action: SYNC with retryCount: 0 for ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0} [CONTEXT enable_persistent_logger=true ]
+12-03 09:27:38.448  2997  3072 E DialerRestVvmCarrierService: com.android.dialer.voicemail.service.impl.vvmclients.rest.RestVvmCarrierService.getMsisdn:420 Retrieved phone number in an unexpected format: +15551234567 [CONTEXT disable_client_error_logging=true ]
+12-03 09:27:38.448  2997  3072 E DialerRestVvmCarrierService: zxo: MEDIUM
+12-03 09:27:38.448  2997  3072 E DialerRestVvmCarrierService: 	at a.cN(PG:15)
+12-03 09:27:38.448  2997  3072 E DialerRestVvmCarrierService: 	at pxq.apply(PG:489)
+12-03 09:27:38.448  2997  3072 E DialerRestVvmCarrierService: 	at zcp.apply(PG:13)
+12-03 09:27:38.448  2997  3072 E DialerRestVvmCarrierService: 	at aaka.d(PG:3)
+12-03 09:27:38.448  2997  3072 E DialerRestVvmCarrierService: 	at aakb.run(PG:38)
+12-03 09:27:38.448  2997  3072 E DialerRestVvmCarrierService: 	at umz.run(PG:7)
+12-03 09:27:38.448  2997  3072 E DialerRestVvmCarrierService: 	at aadu.run(PG:44)
+12-03 09:27:38.448  2997  3072 E DialerRestVvmCarrierService: 	at tdt.run(PG:78)
+12-03 09:27:38.448  2997  3072 E DialerRestVvmCarrierService: 	at cp.run(PG:143)
+12-03 09:27:38.448  2997  3072 E DialerRestVvmCarrierService: 	at java.lang.Thread.run(Thread.java:1119)
+12-03 09:27:38.448  2997  3072 E DialerRestVvmCarrierService: 	at uoe.run(PG:61)
+12-03 09:27:38.453  2997  3072 I DialerLogcatLoggingBindings: com.android.dialer.logging.logcat.LogcatLoggingBindings.logImpression:54 Impression: ANDROID_API_UNEXPECTED_PHONE_NUMBER_FORMAT
+12-03 09:27:38.454  2997  3065 I DialerLogcatLoggingBindings: com.android.dialer.logging.logcat.LogcatLoggingBindings.logImpression:47 Impression: VVM_SYNC_STARTED
+12-03 09:27:38.471  2997  3065 I DialerSingletonScopedExternalsLogging: com.google.android.dialershared.externals.logging.SingletonScopedExternalsLogging.recordCallMethodInvocation:75 event: TELEPHONY_BOOTSTRAP_AUTHENTICATION_REQUEST, function parameters: [], return value: Default
+12-03 09:27:38.471  2997  3072 W DialerGbaCredentialProvider: com.android.dialer.voicemail.service.impl.vvmclients.rest.GbaCredentialProvider$1.onAuthenticationFailure:93 GBA failed with reason: 1 [CONTEXT disable_client_error_logging=true ]
+12-03 09:27:38.475  2997  3072 W DialerVvmExecutorImpl: com.android.dialer.voicemail.service.impl.scheduler.VvmExecutorImpl.executeWorkOnCarrierService:444 Could not complete vvm work with action: SYNC. Error: [GeneralFailureReason: UNSPECIFIED, RestFailureReason: GBA_AUTHENTICATION_FAILURE_FEATURE_NOT_SUPPORTED, OmtpFailureReason: OMTP_UNSPECIFIED] for ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0} [CONTEXT disable_client_error_logging=true enable_persistent_logger=true ]
+12-03 09:27:38.477  2997  3072 I DialerVvmExecutorImpl: com.android.dialer.voicemail.service.impl.scheduler.VvmExecutorImpl.executeWork:204 VvmResult is: # pug@1db0ddb for ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0}
+12-03 09:27:38.491  2997  3065 I DialerLoggingConsentCheckerImpl: com.google.android.dialershared.logging.consent.impl.LoggingConsentCheckerImpl.getConsent:72 timer stop with success, timer present: false
+12-03 09:27:38.502  2997  3065 I DialerSingletonScopedExternalsLogging: com.google.android.dialershared.externals.logging.SingletonScopedExternalsLogging.recordCallMethodInvocation:75 event: TIKTOK_WORK_EXECUTION_MONITOR_ON_WORK_FINISHED, function parameters: [9ad677e5-0f13-482b-a991-1a7fc6823077,com.android.dialer.voicemail.service.impl.VvmTaskWorker], return value: Retry
+12-03 09:27:38.503  2997  3065 I DialerLoggingConsentCheckerImpl: com.google.android.dialershared.logging.consent.impl.LoggingConsentCheckerImpl.getConsent:72 timer stop with success, timer present: false
+12-03 09:27:38.506  2997  3066 I WM-WorkerWrapper: Worker result RETRY for Work [ id=9ad677e5-0f13-482b-a991-1a7fc6823077, tags={ com.google.apps.tiktok.contrib.work.TikTokListenableWorker,1,SYNC,TikTokWorker#com.android.dialer.voicemail.service.impl.VvmTaskWorker } ]
+12-03 09:27:38.513  1278  3875 D SliceBuilder: Creating slice for: com.android.settings.notification.MediaVolumePreferenceController
+12-03 09:27:38.517  2997  3029 I .android.dialer: Waiting for a blocking GC ProfileSaver
+12-03 09:27:38.531  2997  3072 I DialerLoggingConsentCheckerImpl: com.google.android.dialershared.logging.consent.impl.LoggingConsentCheckerImpl.getConsent:72 timer stop with success, timer present: false
+12-03 09:27:38.534  1278  1386 D SlicesIndexer: Slices already indexed - returning.
+12-03 09:27:38.537  1278  1386 D VolumeSliceHelper: Registering uri for broadcast relay: content://com.android.settings.slices/action/notification_volume
+12-03 09:27:38.539  1278  3875 D MediaVolumePreCtrl: The slice doesn't support end item
+12-03 09:27:38.545  1278  1386 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/notification_volume) in: 11
+12-03 09:27:38.547  2997  3072 I DialerLoggingConsentCheckerImpl: com.google.android.dialershared.logging.consent.impl.LoggingConsentCheckerImpl.getConsent:72 timer stop with success, timer present: false
+12-03 09:27:38.555  1278  1287 D SliceBuilder: Creating slice for: com.android.settings.notification.CallVolumePreferenceController
+12-03 09:27:38.556  1278  1392 D SlicesIndexer: Slices already indexed - returning.
+12-03 09:27:38.556  1278  1392 D VolumeSliceHelper: Registering uri for broadcast relay: content://com.android.settings.slices/action/alarm_volume
+12-03 09:27:38.557  2997  2997 D WM-Processor: fgy 9ad677e5-0f13-482b-a991-1a7fc6823077 executed; reschedule = true
+12-03 09:27:38.558  2997  2997 D WM-GreedyScheduler: Stopping tracking for WorkGenerationalId(workSpecId=9ad677e5-0f13-482b-a991-1a7fc6823077, generation=0)
+12-03 09:27:38.558  1278  1392 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/alarm_volume) in: 2
+12-03 09:27:38.558  2997  2997 D WM-SystemJobService: 9ad677e5-0f13-482b-a991-1a7fc6823077 executed on JobScheduler
+12-03 09:27:38.574  2997  3072 I DialerSingletonScopedExternalsLogging: com.google.android.dialershared.externals.logging.SingletonScopedExternalsLogging.recordCallMethodInvocation:75 event: BROADCAST_RECEIVER, function parameters: [Broadcast to com.google.apps.tiktok.experiments.phenotype.ConfigurationUpdatedReceiver_Receiver com.google.android.gms.phenotype.UPDATE,2026-12-03 09:27:19.054], return value: <empty>
+12-03 09:27:38.574  2997  3029 I .android.dialer: WaitForGcToComplete blocked ProfileSaver on Background for 66.734ms
+12-03 09:27:38.581  2997  3066 D WM-GreedyScheduler: Cancelling work ID 9ad677e5-0f13-482b-a991-1a7fc6823077
+12-03 09:27:38.583  2997  3066 D WM-SystemJobScheduler: Scheduling work ID 36ab7ea7-ec35-4738-a54d-c21288c1c1fdJob ID 29
+12-03 09:27:38.584  1278  1386 D SlicesIndexer: Slices already indexed - returning.
+12-03 09:27:38.584  1278  1386 W SliceData: Highlight menu key res is empty: com.android.settings.deviceinfo.hardwareinfo.DeviceModelPreferenceController
+12-03 09:27:38.586  1278  1386 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/hardware_info_device_model) in: 3
+12-03 09:27:38.590  1278  1392 D SlicesIndexer: Slices already indexed - returning.
+12-03 09:27:38.590  1278  1392 W SliceData: Highlight menu key res is empty: com.android.settings.deviceinfo.firmwareversion.FirmwareVersionDetailPreferenceController
+12-03 09:27:38.592  1278  1392 D SettingsSliceProvider: Built slice (content://com.android.settings.slices/action/os_firmware_version) in: 2
+12-03 09:27:38.592  2997  3066 D WM-GreedyScheduler: Ignoring {WorkSpec: 379ce13d-a896-4c44-b461-07368d175bf7}. Requires device idle.
+12-03 09:27:38.592  2997  3066 D WM-GreedyScheduler: Ignoring {WorkSpec: 59d885af-46d0-4b99-8580-ca44cefef1c5}. Requires device idle.
+12-03 09:27:38.592  2997  3066 D WM-GreedyScheduler: Ignoring {WorkSpec: c45aafa9-840f-48c8-b4a5-b75cd7ead1d1}. Requires device idle.
+12-03 09:27:38.592  2997  3066 D WM-GreedyScheduler: Ignoring {WorkSpec: 948f5bae-ff13-404f-be79-71b82417e193}. Requires device idle.
+12-03 09:27:38.592  2997  3066 D WM-GreedyScheduler: Ignoring {WorkSpec: 556f55c2-79a2-4d27-be63-3c07e7aee154}. Requires device idle.
+12-03 09:27:38.592  2997  3066 D WM-NetworkStateTracker: Unregistering network callback
+12-03 09:27:38.604  1278  2963 D SliceBuilder: Creating slice for: com.android.settings.notification.SeparateRingVolumePreferenceController
+12-03 09:27:38.610  1278  2963 D SliceBuilder: Creating slice for: com.android.settings.notification.NotificationVolumePreferenceController
+12-03 09:27:38.610  1278  3875 D SliceBroadcastRelay: Registering Uri for broadcast relay: content://com.android.settings.slices/action/mobile_data
+12-03 09:27:38.612  1278  1278 D SettingsSliceProvider: Starting background worker for: content://com.android.settings.slices/action/mobile_data
+12-03 09:27:38.612  1278  1278 D SliceBackgroundWorker: create instance: class com.android.settings.network.telephony.MobileDataSlice$MobileDataWorker
+12-03 09:27:38.621  1278  2963 D SliceBuilder: Creating slice for: com.android.settings.notification.AlarmVolumePreferenceController
+12-03 09:27:38.624  1278  1386 D SlicesIndexer: Slices already indexed - returning.
+12-03 09:27:38.625  1278  3875 D SliceBroadcastRelay: Registering Uri for broadcast relay: content://android.settings.slices/action/bluetooth
+12-03 09:27:38.626  1278  1386 D SettingsSliceProvider: Could not create slicedata for uri: content://com.android.settings.slices/intent/wifi_calling
+12-03 09:27:38.626  1278  1386 D SettingsSliceProvider: java.lang.IllegalStateException: Invalid Slices key from path: wifi_calling
+12-03 09:27:38.626  1278  1386 D SettingsSliceProvider: 	at com.android.settings.slices.SlicesDatabaseAccessor.getIndexedSliceData(SlicesDatabaseAccessor.java:133)
+12-03 09:27:38.626  1278  1386 D SettingsSliceProvider: 	at com.android.settings.slices.SlicesDatabaseAccessor.getSliceDataFromUri(SlicesDatabaseAccessor.java:76)
+12-03 09:27:38.626  1278  1386 D SettingsSliceProvider: 	at com.android.settings.slices.SettingsSliceProvider.loadSlice(SettingsSliceProvider.java:426)
+12-03 09:27:38.626  1278  1386 D SettingsSliceProvider: 	at com.android.settings.slices.SettingsSliceProvider.lambda$loadSliceInBackground$5(SettingsSliceProvider.java:457)
+12-03 09:27:38.626  1278  1386 D SettingsSliceProvider: 	at com.android.settings.slices.SettingsSliceProvider.$r8$lambda$F6THPPOOlgUQrkUG5e2ThbF-zrY(SettingsSliceProvider.java:0)
+12-03 09:27:38.626  1278  1386 D SettingsSliceProvider: 	at com.android.settings.slices.SettingsSliceProvider$$ExternalSyntheticLambda4.run(R8$$SyntheticClass:0)
+12-03 09:27:38.626  1278  1386 D SettingsSliceProvider: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:524)
+12-03 09:27:38.626  1278  1386 D SettingsSliceProvider: 	at com.google.common.util.concurrent.TrustedListenableFutureTask$TrustedFutureInterruptibleTask.runInterruptibly(TrustedListenableFutureTask.java:131)
+12-03 09:27:38.626  1278  1386 D SettingsSliceProvider: 	at com.google.common.util.concurrent.InterruptibleTask.run(InterruptibleTask.java:76)
+12-03 09:27:38.626  1278  1386 D SettingsSliceProvider: 	at com.google.common.util.concurrent.TrustedListenableFutureTask.run(TrustedListenableFutureTask.java:82)
+12-03 09:27:38.626  1278  1386 D SettingsSliceProvider: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-03 09:27:38.626  1278  1386 D SettingsSliceProvider: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-03 09:27:38.626  1278  1386 D SettingsSliceProvider: 	at java.lang.Thread.run(Thread.java:1119)
+12-03 09:27:38.629  1278  2963 D SliceBuilder: Creating slice for: com.android.settings.deviceinfo.hardwareinfo.DeviceModelPreferenceController
+12-03 09:27:38.638  1278  3875 D SliceBuilder: Creating slice for: com.android.settings.deviceinfo.firmwareversion.FirmwareVersionDetailPreferenceController
+12-03 09:27:38.640  1278  1278 D SettingsSliceProvider: Starting background worker for: content://android.settings.slices/action/wifi
+12-03 09:27:38.640  1278  1278 D SliceBackgroundWorker: create instance: class com.android.settings.wifi.slice.WifiScanWorker
+12-03 09:27:38.641  1278  2963 D VolumeSliceHelper: Unregistering uri broadcast relay: content://com.android.settings.slices/action/media_volume
+12-03 09:27:38.641  1278  2963 D VolumeSliceHelper: Unregistering uri broadcast relay: content://com.android.settings.slices/action/call_volume
+12-03 09:27:38.644  1278  3875 D SubscriptionRepository: getSelectableSubscriptionInfoList: [[SubscriptionInfo: id=1 iccId=89860318640220133897 simSlotIndex=0 portIndex=0 isEmbedded=false carrierId=1 displayName=T-Mobile carrierName=T-Mobile isOpportunistic=false groupUuid=null groupOwner= isGroupDisabled=false displayNameSource=CARRIER iconTint=-15502541 number=+15551234567 dataRoaming=0 mcc=310 mnc=260 ehplmns=[] hplmns=[] cardString=89860318640220133897 cardId=0 nativeAccessRules=null carrierConfigAccessRules=[cert: 92B5F8117FBD9BD5738FF168A4FA12CBE284BE834EDE1A7BB44DD8455BA15920 pkg: com.tmobile.rsuapp access: 0, cert: 92B5F8117FBD9BD5738FF168A4FA12CBE284BE834EDE1A7BB44DD8455BA15920 pkg: com.tmobile.echolocate access: 0, cert: 92B5F8117FBD9BD5738FF168A4FA12CBE284BE834EDE1A7BB44DD8455BA15920 pkg: com.tmobile.services.nameid access: 0, cert: 92B5F8117FBD9BD5738FF168A4FA12CBE284BE834EDE1A7BB44DD8455BA15920 pkg: com.tmobile.pr.mytmobile access: 0, cert: 92B5F8117FBD9BD5738FF168A4FA12CBE284BE834EDE1A7BB44DD8455BA15920 pkg: com.tmobile.vvm.application access: 0, cert: 3D1A4BEF6EE7AF7D34D120E7B1AAC0DD245585DE6237CF100F68333AFACFF562 pkg: com.tmobile.rsuapp access: 0, cert: 3D1A4BEF6EE7AF7D34D120E7B1AAC0DD245585DE6237CF100F68333AFACFF562 pkg: com.tmobile.echolocate access: 0, cert: 3D1A4BEF6EE7AF7D34D120E7B1AAC0DD245585DE6237CF100F68333AFACFF562 pkg: com.tmobile.services.nameid access: 0, cert: 3D1A4BEF6EE7AF7D34D120E7B1AAC0DD245585DE6237CF100F68333AFACFF562 pkg: com.tmobile.pr.mytmobile access: 0, cert: 3D1A4BEF6EE7AF7D34D120E7B1AAC0DD245585DE6237CF100F68333AFACFF562 pkg: com.tmobile.vvm.application access: 0, cert: 6892793FC413019D2DF609DFED7AF622D0F2D8FCF96EFA7E3FB87EEA34E10B93 pkg: com.tmobile.rsuapp access: 0, cert: 6892793FC413019D2DF609DFED7AF622D0F2D8FCF96EFA7E3FB87EEA34E10B93 pkg: com.tmobile.echolocate access: 0, cert: 6892793FC413019D2DF609DFED7AF622D0F2D8FCF96EFA7E3FB87EEA34E10B93 pkg: com.tmobile.services.nameid access: 0, cert: 6892793FC413019D2DF609DFED7AF622D0F2D8FCF96EFA7E3FB87EEA34E10B93 pkg: com.tmobile.pr.mytmobile access: 0, cert: 6892793FC413019D2DF609DFED7AF622D0F2D8FCF96EFA7E3FB87EEA34E10B93 pkg: com.tmobile.vvm.application access: 0, cert: 7B68FD9D4E7610C9CB35FC0C6CC06EA04C6906E3DFA9F48F9A05460AF36BFFFC pkg: com.tmobile.rsuapp access: 0, cert: 7B68FD9D4E7610C9CB35FC0C6CC06EA04C6906E3DFA9F48F9A05460AF36BFFFC pkg: com.tmobile.echolocate access: 0, cert: 7B68FD9D4E7610C9CB35FC0C6CC06EA04C6906E3DFA9F48F9A05460AF36BFFFC pkg: com.tmobile.services.nameid access: 0, cert: 7B68FD9D4E7610C9CB35FC0C6CC06EA04C6906E3DFA9F48F9A05460AF36BFFFC pkg: com.tmobile.pr.mytmobile access: 0, cert: 7B68FD9D4E7610C9CB35FC0C6CC06EA04C6906E3DFA9F48F9A05460AF36BFFFC pkg: com.tmobile.vvm.application access: 0] countryIso=us profileClass=-1 mType=LOCAL_SIM areUiccApplicationsEnabled=true usageSetting=DEFAULT isOnlyNonTerrestrialNetwork=false serviceCapabilities=[1, 2, 3] transferStatus=0 isSatelliteESOSSupported=false]]
+12-03 09:27:38.649  2573  4861 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:38.650  2573  4865 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:38.651  1278  1278 D SettingsSliceProvider: Stopping background worker for: content://com.android.settings.slices/action/media_volume
+12-03 09:27:38.653   641  1717 I WifiService: getVerboseLoggingLevel uid=1000
+12-03 09:27:38.654  1278  1278 V WifiPickerTracker: onStart
+12-03 09:27:38.654  2573  4861 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 09:27:38.658  1278  1278 D WsuServiceClient: Binding to com.google.android.apps.carrier.carrierwifi
+12-03 09:27:38.658  2215  4877 I PTCommittedOperation: Receive new configuration for com.google.android.gms.auth_api_early_update
+12-03 09:27:38.658  2215  4875 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:38.659  1278  1278 D WsuServiceClient: the specified wsu service is not installed.
+12-03 09:27:38.660  2573  4903 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 09:27:38.660  2573  4639 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:38.660  2573  4861 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 09:27:38.661  2573  4884 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 09:27:38.661  2573  4884 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 09:27:38.661  2573  4884 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.auth_api_early_update [CONTEXT service_id=340 ]
+12-03 09:27:38.662  2573  4865 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:38.662  2573  4865 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 09:27:38.663  2573  4865 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 09:27:38.663  2573  4865 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 09:27:38.664  2573  4888 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 09:27:38.666   641  1820 I WifiService: addWifiStateChangedListener uid=1000
+12-03 09:27:38.667  1278  1287 I WifiManager: WifiStateChangedListenerProxy: onWifiStateChanged
+12-03 09:27:38.668   641  1717 I WifiService: getWifiEnabledState uid=1000 state=3
+12-03 09:27:38.668  1278  4910 I WifiPickerTracker: Scanning started
+12-03 09:27:38.671  1278  2963 D VolumeSliceHelper: Unregistering uri broadcast relay: content://com.android.settings.slices/action/separate_ring_volume
+12-03 09:27:38.672  1278  2963 D VolumeSliceHelper: Unregistering uri broadcast relay: content://com.android.settings.slices/action/notification_volume
+12-03 09:27:38.673  1278  2963 D VolumeSliceHelper: Unregistering uri broadcast relay: content://com.android.settings.slices/action/alarm_volume
+12-03 09:27:38.674  1278  3875 D SubscriptionRepository: getSelectableSubscriptionInfoList: [[SubscriptionInfo: id=1 iccId=89860318640220133897 simSlotIndex=0 portIndex=0 isEmbedded=false carrierId=1 displayName=T-Mobile carrierName=T-Mobile isOpportunistic=false groupUuid=null groupOwner= isGroupDisabled=false displayNameSource=CARRIER iconTint=-15502541 number=+15551234567 dataRoaming=0 mcc=310 mnc=260 ehplmns=[] hplmns=[] cardString=89860318640220133897 cardId=0 nativeAccessRules=null carrierConfigAccessRules=[cert: 92B5F8117FBD9BD5738FF168A4FA12CBE284BE834EDE1A7BB44DD8455BA15920 pkg: com.tmobile.rsuapp access: 0, cert: 92B5F8117FBD9BD5738FF168A4FA12CBE284BE834EDE1A7BB44DD8455BA15920 pkg: com.tmobile.echolocate access: 0, cert: 92B5F8117FBD9BD5738FF168A4FA12CBE284BE834EDE1A7BB44DD8455BA15920 pkg: com.tmobile.services.nameid access: 0, cert: 92B5F8117FBD9BD5738FF168A4FA12CBE284BE834EDE1A7BB44DD8455BA15920 pkg: com.tmobile.pr.mytmobile access: 0, cert: 92B5F8117FBD9BD5738FF168A4FA12CBE284BE834EDE1A7BB44DD8455BA15920 pkg: com.tmobile.vvm.application access: 0, cert: 3D1A4BEF6EE7AF7D34D120E7B1AAC0DD245585DE6237CF100F68333AFACFF562 pkg: com.tmobile.rsuapp access: 0, cert: 3D1A4BEF6EE7AF7D34D120E7B1AAC0DD245585DE6237CF100F68333AFACFF562 pkg: com.tmobile.echolocate access: 0, cert: 3D1A4BEF6EE7AF7D34D120E7B1AAC0DD245585DE6237CF100F68333AFACFF562 pkg: com.tmobile.services.nameid access: 0, cert: 3D1A4BEF6EE7AF7D34D120E7B1AAC0DD245585DE6237CF100F68333AFACFF562 pkg: com.tmobile.pr.mytmobile access: 0, cert: 3D1A4BEF6EE7AF7D34D120E7B1AAC0DD245585DE6237CF100F68333AFACFF562 pkg: com.tmobile.vvm.application access: 0, cert: 6892793FC413019D2DF609DFED7AF622D0F2D8FCF96EFA7E3FB87EEA34E10B93 pkg: com.tmobile.rsuapp access: 0, cert: 6892793FC413019D2DF609DFED7AF622D0F2D8FCF96EFA7E3FB87EEA34E10B93 pkg: com.tmobile.echolocate access: 0, cert: 6892793FC413019D2DF609DFED7AF622D0F2D8FCF96EFA7E3FB87EEA34E10B93 pkg: com.tmobile.services.nameid access: 0, cert: 6892793FC413019D2DF609DFED7AF622D0F2D8FCF96EFA7E3FB87EEA34E10B93 pkg: com.tmobile.pr.mytmobile access: 0, cert: 6892793FC413019D2DF609DFED7AF622D0F2D8FCF96EFA7E3FB87EEA34E10B93 pkg: com.tmobile.vvm.application access: 0, cert: 7B68FD9D4E7610C9CB35FC0C6CC06EA04C6906E3DFA9F48F9A05460AF36BFFFC pkg: com.tmobile.rsuapp access: 0, cert: 7B68FD9D4E7610C9CB35FC0C6CC06EA04C6906E3DFA9F48F9A05460AF36BFFFC pkg: com.tmobile.echolocate access: 0, cert: 7B68FD9D4E7610C9CB35FC0C6CC06EA04C6906E3DFA9F48F9A05460AF36BFFFC pkg: com.tmobile.services.nameid access: 0, cert: 7B68FD9D4E7610C9CB35FC0C6CC06EA04C6906E3DFA9F48F9A05460AF36BFFFC pkg: com.tmobile.pr.mytmobile access: 0, cert: 7B68FD9D4E7610C9CB35FC0C6CC06EA04C6906E3DFA9F48F9A05460AF36BFFFC pkg: com.tmobile.vvm.application access: 0] countryIso=us profileClass=-1 mType=LOCAL_SIM areUiccApplicationsEnabled=true usageSetting=DEFAULT isOnlyNonTerrestrialNetwork=false serviceCapabilities=[1, 2, 3] transferStatus=0 isSatelliteESOSSupported=false]]
+12-03 09:27:38.678  1278  4910 E WifiScanner: listener does not exist
+12-03 09:27:38.679   641  1717 I WifiService: getVerboseLoggingLevel uid=1000
+12-03 09:27:38.681  1278  4910 V WifiPickerTracker: Issuing scan request from WifiScanner
+12-03 09:27:38.681  1278  2963 D SliceBroadcastRelay: Unregistering uri broadcast relay: content://com.android.settings.slices/action/volume_slices
+12-03 09:27:38.686  1278  3875 D SubscriptionRepository: getSelectableSubscriptionInfoList: [[SubscriptionInfo: id=1 iccId=89860318640220133897 simSlotIndex=0 portIndex=0 isEmbedded=false carrierId=1 displayName=T-Mobile carrierName=T-Mobile isOpportunistic=false groupUuid=null groupOwner= isGroupDisabled=false displayNameSource=CARRIER iconTint=-15502541 number=+15551234567 dataRoaming=0 mcc=310 mnc=260 ehplmns=[] hplmns=[] cardString=89860318640220133897 cardId=0 nativeAccessRules=null carrierConfigAccessRules=[cert: 92B5F8117FBD9BD5738FF168A4FA12CBE284BE834EDE1A7BB44DD8455BA15920 pkg: com.tmobile.rsuapp access: 0, cert: 92B5F8117FBD9BD5738FF168A4FA12CBE284BE834EDE1A7BB44DD8455BA15920 pkg: com.tmobile.echolocate access: 0, cert: 92B5F8117FBD9BD5738FF168A4FA12CBE284BE834EDE1A7BB44DD8455BA15920 pkg: com.tmobile.services.nameid access: 0, cert: 92B5F8117FBD9BD5738FF168A4FA12CBE284BE834EDE1A7BB44DD8455BA15920 pkg: com.tmobile.pr.mytmobile access: 0, cert: 92B5F8117FBD9BD5738FF168A4FA12CBE284BE834EDE1A7BB44DD8455BA15920 pkg: com.tmobile.vvm.application access: 0, cert: 3D1A4BEF6EE7AF7D34D120E7B1AAC0DD245585DE6237CF100F68333AFACFF562 pkg: com.tmobile.rsuapp access: 0, cert: 3D1A4BEF6EE7AF7D34D120E7B1AAC0DD245585DE6237CF100F68333AFACFF562 pkg: com.tmobile.echolocate access: 0, cert: 3D1A4BEF6EE7AF7D34D120E7B1AAC0DD245585DE6237CF100F68333AFACFF562 pkg: com.tmobile.services.nameid access: 0, cert: 3D1A4BEF6EE7AF7D34D120E7B1AAC0DD245585DE6237CF100F68333AFACFF562 pkg: com.tmobile.pr.mytmobile access: 0, cert: 3D1A4BEF6EE7AF7D34D120E7B1AAC0DD245585DE6237CF100F68333AFACFF562 pkg: com.tmobile.vvm.application access: 0, cert: 6892793FC413019D2DF609DFED7AF622D0F2D8FCF96EFA7E3FB87EEA34E10B93 pkg: com.tmobile.rsuapp access: 0, cert: 6892793FC413019D2DF609DFED7AF622D0F2D8FCF96EFA7E3FB87EEA34E10B93 pkg: com.tmobile.echolocate access: 0, cert: 6892793FC413019D2DF609DFED7AF622D0F2D8FCF96EFA7E3FB87EEA34E10B93 pkg: com.tmobile.services.nameid access: 0, cert: 6892793FC413019D2DF609DFED7AF622D0F2D8FCF96EFA7E3FB87EEA34E10B93 pkg: com.tmobile.pr.mytmobile access: 0, cert: 6892793FC413019D2DF609DFED7AF622D0F2D8FCF96EFA7E3FB87EEA34E10B93 pkg: com.tmobile.vvm.application access: 0, cert: 7B68FD9D4E7610C9CB35FC0C6CC06EA04C6906E3DFA9F48F9A05460AF36BFFFC pkg: com.tmobile.rsuapp access: 0, cert: 7B68FD9D4E7610C9CB35FC0C6CC06EA04C6906E3DFA9F48F9A05460AF36BFFFC pkg: com.tmobile.echolocate access: 0, cert: 7B68FD9D4E7610C9CB35FC0C6CC06EA04C6906E3DFA9F48F9A05460AF36BFFFC pkg: com.tmobile.services.nameid access: 0, cert: 7B68FD9D4E7610C9CB35FC0C6CC06EA04C6906E3DFA9F48F9A05460AF36BFFFC pkg: com.tmobile.pr.mytmobile access: 0, cert: 7B68FD9D4E7610C9CB35FC0C6CC06EA04C6906E3DFA9F48F9A05460AF36BFFFC pkg: com.tmobile.vvm.application access: 0] countryIso=us profileClass=-1 mType=LOCAL_SIM areUiccApplicationsEnabled=true usageSetting=DEFAULT isOnlyNonTerrestrialNetwork=false serviceCapabilities=[1, 2, 3] transferStatus=0 isSatelliteESOSSupported=false]]
+12-03 09:27:38.686  1278  3875 D SubscriptionUtil: remove cached display name : 1
+12-03 09:27:38.687   641   928 I WifiScanningService: Registering listener= android.net.wifi.IWifiScannerListener$Stub$Proxy@de1ad4c uid=1000 packageName=com.android.settings workSource=WorkSource{1000}
+12-03 09:27:38.687   641   928 I WifiScanningService: start scan: ClientInfo[uid=1000, package=com.android.settings, attributionTag=null, android.net.wifi.IWifiScannerListener$Stub$Proxy@de1ad4c] package com.android.settings AttributionTag null
+12-03 09:27:38.689   641   928 I WifiScanningService: addSingleScanRequest: ClientInfo[uid=1000, package=com.android.settings, attributionTag=null, android.net.wifi.IWifiScannerListener$Stub$Proxy@de1ad4c], ScanSettings {  type:LOW LATENCY band:24Ghz & 5Ghz (no DFS) ignoreLocationSettings:false period:0 reportEvents:3 numBssidsPerScan:0 maxScansToCache:0 rnrSetting:1 6GhzPscOnlyEnabled:false channels:[  ]  }
+12-03 09:27:38.689   641   928 D WifiScanningService: replySucceeded onSuccess
+12-03 09:27:38.692   641   930 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-03 09:27:38.693   641   930 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-03 09:27:38.693   641   930 D InetDiagMessage: Destroyed live tcp sockets for uids={10190} in 0ms
+12-03 09:27:38.693   641   930 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-03 09:27:38.693   641   930 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-03 09:27:38.693   641   930 D InetDiagMessage: Destroyed live tcp sockets for uids={20190} in 1ms
+12-03 09:27:38.693   641   930 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-03 09:27:38.694   641   930 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-03 09:27:38.694   641   930 D InetDiagMessage: Destroyed live tcp sockets for uids={10140} in 0ms
+12-03 09:27:38.695  1252  1252 D wpa_supplicant: nl80211: Drv Event 33 (NL80211_CMD_TRIGGER_SCAN) received for wlan0
+12-03 09:27:38.695  1252  1252 D wpa_supplicant: wlan0: nl80211: Scan trigger
+12-03 09:27:38.695  1252  1252 D wpa_supplicant: wlan0: Event SCAN_STARTED (47) received
+12-03 09:27:38.695  1252  1252 D wpa_supplicant: wlan0: External program started a scan
+12-03 09:27:38.696   641  1717 I WifiService: getVerboseLoggingLevel uid=1000
+12-03 09:27:38.699   641   930 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-03 09:27:38.700   641   930 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-03 09:27:38.702   641   930 D InetDiagMessage: Destroyed live tcp sockets for uids={20140} in 8ms
+12-03 09:27:38.704  1278  3875 D SubscriptionRepository: getSelectableSubscriptionInfoList: [[SubscriptionInfo: id=1 iccId=89860318640220133897 simSlotIndex=0 portIndex=0 isEmbedded=false carrierId=1 displayName=T-Mobile carrierName=T-Mobile isOpportunistic=false groupUuid=null groupOwner= isGroupDisabled=false displayNameSource=CARRIER iconTint=-15502541 number=+15551234567 dataRoaming=0 mcc=310 mnc=260 ehplmns=[] hplmns=[] cardString=89860318640220133897 cardId=0 nativeAccessRules=null carrierConfigAccessRules=[cert: 92B5F8117FBD9BD5738FF168A4FA12CBE284BE834EDE1A7BB44DD8455BA15920 pkg: com.tmobile.rsuapp access: 0, cert: 92B5F8117FBD9BD5738FF168A4FA12CBE284BE834EDE1A7BB44DD8455BA15920 pkg: com.tmobile.echolocate access: 0, cert: 92B5F8117FBD9BD5738FF168A4FA12CBE284BE834EDE1A7BB44DD8455BA15920 pkg: com.tmobile.services.nameid access: 0, cert: 92B5F8117FBD9BD5738FF168A4FA12CBE284BE834EDE1A7BB44DD8455BA15920 pkg: com.tmobile.pr.mytmobile access: 0, cert: 92B5F8117FBD9BD5738FF168A4FA12CBE284BE834EDE1A7BB44DD8455BA15920 pkg: com.tmobile.vvm.application access: 0, cert: 3D1A4BEF6EE7AF7D34D120E7B1AAC0DD245585DE6237CF100F68333AFACFF562 pkg: com.tmobile.rsuapp access: 0, cert: 3D1A4BEF6EE7AF7D34D120E7B1AAC0DD245585DE6237CF100F68333AFACFF562 pkg: com.tmobile.echolocate access: 0, cert: 3D1A4BEF6EE7AF7D34D120E7B1AAC0DD245585DE6237CF100F68333AFACFF562 pkg: com.tmobile.services.nameid access: 0, cert: 3D1A4BEF6EE7AF7D34D120E7B1AAC0DD245585DE6237CF100F68333AFACFF562 pkg: com.tmobile.pr.mytmobile access: 0, cert: 3D1A4BEF6EE7AF7D34D120E7B1AAC0DD245585DE6237CF100F68333AFACFF562 pkg: com.tmobile.vvm.application access: 0, cert: 6892793FC413019D2DF609DFED7AF622D0F2D8FCF96EFA7E3FB87EEA34E10B93 pkg: com.tmobile.rsuapp access: 0, cert: 6892793FC413019D2DF609DFED7AF622D0F2D8FCF96EFA7E3FB87EEA34E10B93 pkg: com.tmobile.echolocate access: 0, cert: 6892793FC413019D2DF609DFED7AF622D0F2D8FCF96EFA7E3FB87EEA34E10B93 pkg: com.tmobile.services.nameid access: 0, cert: 6892793FC413019D2DF609DFED7AF622D0F2D8FCF96EFA7E3FB87EEA34E10B93 pkg: com.tmobile.pr.mytmobile access: 0, cert: 6892793FC413019D2DF609DFED7AF622D0F2D8FCF96EFA7E3FB87EEA34E10B93 pkg: com.tmobile.vvm.application access: 0, cert: 7B68FD9D4E7610C9CB35FC0C6CC06EA04C6906E3DFA9F48F9A05460AF36BFFFC pkg: com.tmobile.rsuapp access: 0, cert: 7B68FD9D4E7610C9CB35FC0C6CC06EA04C6906E3DFA9F48F9A05460AF36BFFFC pkg: com.tmobile.echolocate access: 0, cert: 7B68FD9D4E7610C9CB35FC0C6CC06EA04C6906E3DFA9F48F9A05460AF36BFFFC pkg: com.tmobile.services.nameid access: 0, cert: 7B68FD9D4E7610C9CB35FC0C6CC06EA04C6906E3DFA9F48F9A05460AF36BFFFC pkg: com.tmobile.pr.mytmobile access: 0, cert: 7B68FD9D4E7610C9CB35FC0C6CC06EA04C6906E3DFA9F48F9A05460AF36BFFFC pkg: com.tmobile.vvm.application access: 0] countryIso=us profileClass=-1 mType=LOCAL_SIM areUiccApplicationsEnabled=true usageSetting=DEFAULT isOnlyNonTerrestrialNetwork=false serviceCapabilities=[1, 2, 3] transferStatus=0 isSatelliteESOSSupported=false]]
+12-03 09:27:38.704  1278  3875 D SubscriptionUtil: remove cached display name : 1
+12-03 09:27:38.710  1278  4910 V WifiPickerTracker: onWifiEntriesChanged: reason=0
+12-03 09:27:38.711  1278  4910 V WifiPickerTracker: No entries!
+12-03 09:27:38.711  1278  4910 V WifiPickerTracker: MergedCarrierEntry: null
+12-03 09:27:38.712   641  1717 I WifiService: getVerboseLoggingLevel uid=1000
+12-03 09:27:38.720   641   930 D ConnectivityService: NetReassign [no changes] [c 0] [a 1] [i 0]
+12-03 09:27:38.723   641  1717 D ConnectivityService: requestNetwork for uid/pid:1000/1278 activeRequest: null callbackRequest: 181 [NetworkRequest [ REQUEST id=182, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 1000 RequestorUid: 1000 RequestorPkg: com.android.settings UnderlyingNetworks: Null] ]] callback flags: 1 order: 2147483647 isUidTracked: false declaredMethods: AVAIL|LOST|NC
+12-03 09:27:38.724   641   924 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=182, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 1000 RequestorUid: 1000 RequestorPkg: com.android.settings UnderlyingNetworks: Null] ]
+12-03 09:27:38.724  1278  1287 D SliceBroadcastRelay: Unregistering uri broadcast relay: content://com.android.settings.slices/action/mobile_data
+12-03 09:27:38.725  1278  1278 D SettingsSliceProvider: Stopping background worker for: content://com.android.settings.slices/action/mobile_data
+12-03 09:27:38.726   641   924 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=182, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 1000 RequestorUid: 1000 RequestorPkg: com.android.settings UnderlyingNetworks: Null] ]
+12-03 09:27:38.727   641   924 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=182, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 1000 RequestorUid: 1000 RequestorPkg: com.android.settings UnderlyingNetworks: Null] ]
+12-03 09:27:38.728   641   924 V WifiNetworkFactory: Accepted network request NetworkRequest [ REQUEST id=182, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 1000 RequestorUid: 1000 RequestorPkg: com.android.settings UnderlyingNetworks: Null] ]
+12-03 09:27:38.728   641   924 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=182, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 1000 RequestorUid: 1000 RequestorPkg: com.android.settings UnderlyingNetworks: Null] ]
+12-03 09:27:38.728   641   930 D ConnectivityService: NetReassign [182 : null → 100] [c 0] [a 0] [i 5]
+12-03 09:27:38.741   641  1717 V WifiPermissionsUtil: enforceNearbyDevicesPermission(attributionSource=AttributionSource { uid = 1000, packageName = com.android.settings, attributionTag = null, token = android.os.BinderProxy@8992613, deviceId = 0, next = null }, checkForLocation=false
+12-03 09:27:38.742   641  1717 I WifiService: getPrivilegedConfiguredNetworks uid=1000
+12-03 09:27:38.744   641  1717 I WifiService: getWifiConfigsForMatchedNetworkSuggestions uid=1000
+12-03 09:27:38.744   641  1717 W ScanResultUtil: Empty or null ScanResult list
+12-03 09:27:38.744   641  1717 W WifiService: Attempt to retrieve WifiConfiguration with invalid scanResult List
+12-03 09:27:38.756   641  1717 I WifiService: getPasspointConfigurations uid=1000
+12-03 09:27:38.756   641  1717 I WifiService: getScanResults uid=1000
+12-03 09:27:38.758  2215  4881 I Auth    : [AuthManaged, PasswordComplexityHelperImpl] Updating password complexity components state.
+12-03 09:27:38.758  2215  4881 I Auth    : [AuthManaged, PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-03 09:27:38.759  2215  4881 I Auth    : [AuthManaged, PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-03 09:27:38.761   641  1717 I WifiService: getWifiEnabledState uid=1000 state=3
+12-03 09:27:38.765   641  1717 I WifiService: getScanResults uid=1000
+12-03 09:27:38.766   641  1717 I WifiService: isFeatureSupported uid=1000 returns [WIFI_FEATURE_INFRA, WIFI_FEATURE_P2P, WIFI_FEATURE_MOBILE_HOTSPOT, WIFI_FEATURE_WPA3_SAE, WIFI_FEATURE_WPA3_SUITE_B, WIFI_FEATURE_OWE, WIFI_FEATURE_DPP, WIFI_FEATURE_AP_RAND_MAC, WIFI_FEATURE_MBO, WIFI_FEATURE_FILS_SHA256, WIFI_FEATURE_FILS_SHA384, WIFI_FEATURE_SAE_PK, WIFI_FEATURE_DPP_ENROLLEE_RESPONDER, WIFI_FEATURE_PASSPOINT_TERMS_AND_CONDITIONS, WIFI_FEATURE_WFD_R2, WIFI_FEATURE_DECORATED_IDENTITY, WIFI_FEATURE_TRUST_ON_FIRST_USE, WIFI_FEATURE_SET_TLS_MINIMUM_VERSION, WIFI_FEATURE_TLS_V1_3, WIFI_FEATURE_WEP, WIFI_FEATURE_WPA_PERSONAL]
+12-03 09:27:38.782  1278  2963 D WifiCallingSliceHelper: Wifi calling is either not provisioned or not enabled by Platform
+12-03 09:27:38.785  1278  1392 D SlicesIndexer: Slices already indexed - returning.
+12-03 09:27:38.786  1278  1392 D SettingsSliceProvider: Could not create slicedata for uri: content://android.settings.slices/action/airplane_mode
+12-03 09:27:38.786  1278  1392 D SettingsSliceProvider: java.lang.IllegalStateException: Invalid Slices key from path: airplane_mode
+12-03 09:27:38.786  1278  1392 D SettingsSliceProvider: 	at com.android.settings.slices.SlicesDatabaseAccessor.getIndexedSliceData(SlicesDatabaseAccessor.java:133)
+12-03 09:27:38.786  1278  1392 D SettingsSliceProvider: 	at com.android.settings.slices.SlicesDatabaseAccessor.getSliceDataFromUri(SlicesDatabaseAccessor.java:76)
+12-03 09:27:38.786  1278  1392 D SettingsSliceProvider: 	at com.android.settings.slices.SettingsSliceProvider.loadSlice(SettingsSliceProvider.java:426)
+12-03 09:27:38.786  1278  1392 D SettingsSliceProvider: 	at com.android.settings.slices.SettingsSliceProvider.lambda$loadSliceInBackground$5(SettingsSliceProvider.java:457)
+12-03 09:27:38.786  1278  1392 D SettingsSliceProvider: 	at com.android.settings.slices.SettingsSliceProvider.$r8$lambda$F6THPPOOlgUQrkUG5e2ThbF-zrY(SettingsSliceProvider.java:0)
+12-03 09:27:38.786  1278  1392 D SettingsSliceProvider: 	at com.android.settings.slices.SettingsSliceProvider$$ExternalSyntheticLambda4.run(R8$$SyntheticClass:0)
+12-03 09:27:38.786  1278  1392 D SettingsSliceProvider: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:524)
+12-03 09:27:38.786  1278  1392 D SettingsSliceProvider: 	at com.google.common.util.concurrent.TrustedListenableFutureTask$TrustedFutureInterruptibleTask.runInterruptibly(TrustedListenableFutureTask.java:131)
+12-03 09:27:38.786  1278  1392 D SettingsSliceProvider: 	at com.google.common.util.concurrent.InterruptibleTask.run(InterruptibleTask.java:76)
+12-03 09:27:38.786  1278  1392 D SettingsSliceProvider: 	at com.google.common.util.concurrent.TrustedListenableFutureTask.run(TrustedListenableFutureTask.java:82)
+12-03 09:27:38.786  1278  1392 D SettingsSliceProvider: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-03 09:27:38.786  1278  1392 D SettingsSliceProvider: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-03 09:27:38.786  1278  1392 D SettingsSliceProvider: 	at java.lang.Thread.run(Thread.java:1119)
+12-03 09:27:38.790  1278  2963 D SliceBuilder: Creating slice for: com.android.settings.fuelgauge.batterysaver.BatterySaverButtonPreferenceController
+12-03 09:27:38.795   641  1820 I WifiService: getWifiConfigsForMatchedNetworkSuggestions uid=1000
+12-03 09:27:38.795   641  1820 I WifiService: getMatchingPasspointConfigurations uid=1000
+12-03 09:27:38.796   641  1820 I WifiService: getMatchingOsuProviders uid=1000
+12-03 09:27:38.798   641  1820 I WifiService: getMatchingPasspointConfigsForOsuProviders uid=1000
+12-03 09:27:38.798   641  1820 I WifiService: getCurrentNetwork uid=1000
+12-03 09:27:38.800  1278  2963 W SatelliteRepository: SatelliteManager is null
+12-03 09:27:38.800   641  1820 I WifiService: getConnectionInfo uid=1000
+12-03 09:27:38.801   641  1820 V WifiService: Clearing REDACT_FOR_LOCAL_MAC_ADDRESS for com.android.settings(uid=1000)
+12-03 09:27:38.801   641  1820 V WifiService: Clearing REDACT_FOR_NETWORK_SETTINGS for com.android.settings(uid=1000)
+12-03 09:27:38.801   641  1820 V WifiService: Clearing REDACT_FOR_ACCESS_FINE_LOCATION for com.android.settings(uid=1000)
+12-03 09:27:38.806   641  1717 I WifiService: getCurrentNetwork uid=1000
+12-03 09:27:38.808  2238  2363 I SP.AiAi : Scheduling: download stopped, 0 started, 0 paused, 5 scheduled, 5 pending: manifests:spelling_correction-22110320 * {W:C:I:l, bg}, manifests:kg_collections_table-21051103 * {W:C:I:l, bg}, manifests:text-classifier-annotator-272525175 * {W:C:I:l, bg}, manifests:text-classifier-actions-1140547708 * {W:C:I:l, bg}, manifests:text-classifier-langid-1941001461 * {W:C:I:l, bg}
+12-03 09:27:38.818   641  1820 I WifiService: getConnectionInfo uid=1000
+12-03 09:27:38.818   641  1820 V WifiService: Clearing REDACT_FOR_LOCAL_MAC_ADDRESS for com.android.settings(uid=1000)
+12-03 09:27:38.818   641  1820 V WifiService: Clearing REDACT_FOR_NETWORK_SETTINGS for com.android.settings(uid=1000)
+12-03 09:27:38.819   641  1820 V WifiService: Clearing REDACT_FOR_ACCESS_FINE_LOCATION for com.android.settings(uid=1000)
+12-03 09:27:38.853   641  1717 I WifiService: getVerboseLoggingLevel uid=1000
+12-03 09:27:38.854  1278  4910 V WifiPickerTracker: onWifiEntriesChanged: reason=0
+12-03 09:27:38.854  1278  4910 V WifiPickerTracker: Entry 1/1: [StandardWifiEntry][AndroidWifi][][Level:4][Connected][Internet][Primary][Saved]
+12-03 09:27:38.854  1278  4910 V WifiPickerTracker: MergedCarrierEntry: [MergedCarrierEntry][][][Level:-1][SubId:1]
+12-03 09:27:38.855   641  1717 I WifiService: getWifiEnabledState uid=1000 state=3
+12-03 09:27:38.856   641   657 I WifiService: getVerboseLoggingLevel uid=1000
+12-03 09:27:38.859  1278  2963 D WifiSlice: calling uid name : com.google.android.settings.intelligence
+12-03 09:27:38.867   641  1717 I WifiService: getVerboseLoggingLevel uid=1000
+12-03 09:27:38.869  1278  4910 V WifiPickerTracker: onWifiEntriesChanged: reason=0
+12-03 09:27:38.870  1278  4910 V WifiPickerTracker: Entry 1/1: [StandardWifiEntry][AndroidWifi][][Level:4][Connected][Internet][Primary][Saved]
+12-03 09:27:38.870  1278  4910 V WifiPickerTracker: MergedCarrierEntry: [MergedCarrierEntry][][][Level:-1][SubId:1]
+12-03 09:27:38.870   641  1717 I WifiService: getWifiEnabledState uid=1000 state=3
+12-03 09:27:38.870   641  1717 I WifiService: getVerboseLoggingLevel uid=1000
+12-03 09:27:38.871  1278  2963 W SatelliteRepository: SatelliteManager is null
+12-03 09:27:38.876  1278  3875 D SliceBroadcastRelay: Unregistering uri broadcast relay: content://android.settings.slices/action/bluetooth
+12-03 09:27:38.882   641   924 D WifiClientModeImpl[46217:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=6 freq=2437 RxLinkSpeed=2
+12-03 09:27:38.882   641   924 D WifiDataStall: tx tput in kbps: 37000
+12-03 09:27:38.882   641   924 D WifiDataStall: rx tput in kbps: 37000
+12-03 09:27:38.882   641   924 V WifiConfigManager: Updating scan detail cache freq=2437 BSSID=02:15:b2:00:00:01 RSSI=-50 for "AndroidWifi"NONE
+12-03 09:27:38.882   641   924 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-03 09:27:38.882   641   924 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-03 09:27:38.883   641   924 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-03 09:27:38.883   641   924 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-03 09:27:38.883   641   924 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-03 09:27:38.883   641   924 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-03 09:27:38.883   641   924 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-03 09:27:38.883   641   924 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-03 09:27:38.884   641   924 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 601248278 SSID: "AndroidWifi", BSSID: 02:15:b2:00:00:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 6Mbps, Tx Link speed: 6Mbps, Max Supported Tx Link speed: 54Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 54Mbps, Frequency: 2437MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-03 09:27:38.884   641   924 D WifiScoreCard: txRate: 58 txSpeed: 6
+12-03 09:27:38.884   641   924 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 1290613127 RSSI -50 txSpeed 6
+12-03 09:27:38.884   641   924 D WifiClientModeImpl[46217:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 02:15:b2:00:00:01 rssi=-50 f=2437 sc=60 link=6 tx=57.5, 0.0, 0.0 rx=361.5 bcn=0 [on:0 tx:0 rx:0 period:3006] from screen [on:0 period:993729156] score=60
+12-03 09:27:38.886   641  1717 I WifiService: getVerboseLoggingLevel uid=1000
+12-03 09:27:38.889  1278  4910 V WifiPickerTracker: onWifiEntriesChanged: reason=0
+12-03 09:27:38.889  1278  4910 V WifiPickerTracker: Entry 1/1: [StandardWifiEntry][AndroidWifi][][Level:4][Connected][Internet][Primary][Saved]
+12-03 09:27:38.889  1278  4910 V WifiPickerTracker: MergedCarrierEntry: [MergedCarrierEntry][][][Level:-1][SubId:1]
+12-03 09:27:38.890   641  1717 I WifiService: getVerboseLoggingLevel uid=1000
+12-03 09:27:38.890  1278  2963 W SatelliteRepository: SatelliteManager is null
+12-03 09:27:38.899   641  1717 I WifiService: getVerboseLoggingLevel uid=1000
+12-03 09:27:38.899  1278  4910 V WifiPickerTracker: Received broadcast: android.net.wifi.STATE_CHANGE
+12-03 09:27:38.899   641   657 I WifiService: getConnectionInfo uid=1000
+12-03 09:27:38.900   641   657 V WifiService: Clearing REDACT_FOR_LOCAL_MAC_ADDRESS for com.android.settings(uid=1000)
+12-03 09:27:38.900   641   657 V WifiService: Clearing REDACT_FOR_NETWORK_SETTINGS for com.android.settings(uid=1000)
+12-03 09:27:38.900   641   657 V WifiService: Clearing REDACT_FOR_ACCESS_FINE_LOCATION for com.android.settings(uid=1000)
+12-03 09:27:38.935   641   657 I WifiService: getVerboseLoggingLevel uid=1000
+12-03 09:27:38.935   641  1820 I WifiService: getVerboseLoggingLevel uid=1000
+12-03 09:27:38.935  1278  4910 V WifiPickerTracker: onWifiEntriesChanged: reason=0
+12-03 09:27:38.935  1278  4910 V WifiPickerTracker: Entry 1/1: [StandardWifiEntry][AndroidWifi][][Level:4][Connected][Internet][Primary][Saved]
+12-03 09:27:38.935  1278  4910 V WifiPickerTracker: MergedCarrierEntry: [MergedCarrierEntry][][][Level:-1][SubId:1]
+12-03 09:27:38.942   641  1820 I WifiService: getVerboseLoggingLevel uid=1000
+12-03 09:27:38.942   641  1820 I WifiService: getVerboseLoggingLevel uid=1000
+12-03 09:27:38.952   641  1717 I WifiService: getVerboseLoggingLevel uid=1000
+12-03 09:27:38.952  1278  4910 V WifiPickerTracker: onWifiEntriesChanged: reason=0
+12-03 09:27:38.953  1278  4910 V WifiPickerTracker: Entry 1/1: [StandardWifiEntry][AndroidWifi][][Level:4][Connected][Internet][Primary][Saved]
+12-03 09:27:38.953  1278  4910 V WifiPickerTracker: MergedCarrierEntry: [MergedCarrierEntry][][][Level:-1][SubId:1]
+12-03 09:27:38.954   641  1717 I WifiService: getVerboseLoggingLevel uid=1000
+12-03 09:27:38.954   641  1717 I WifiService: getVerboseLoggingLevel uid=1000
+12-03 09:27:38.954   641  1717 I WifiService: getVerboseLoggingLevel uid=1000
+12-03 09:27:38.955   641  1717 I WifiService: getVerboseLoggingLevel uid=1000
+12-03 09:27:38.955   641  1717 I WifiService: getVerboseLoggingLevel uid=1000
+12-03 09:27:38.965  2215  4912 I FA-SVC  : App measurement initialized, version: 252635
+12-03 09:27:38.969  2215  4643 I PTCommittedOperation: Receive new configuration for com.google.android.gms
+12-03 09:27:38.969  2215  4643 I PTCommittedOperation: Running Fixer Framework for com.google.android.gms
+12-03 09:27:38.985  1278  1278 D SettingsSliceProvider: Stopping background worker for: content://android.settings.slices/action/wifi
+12-03 09:27:38.986   641  1717 I WifiService: getVerboseLoggingLevel uid=1000
+12-03 09:27:38.986  1278  1278 V WifiPickerTracker: onStop
+12-03 09:27:38.994  1278  4910 I WifiPickerTracker: Scanning stopped
+12-03 09:27:38.995   641  1717 I WifiService: removeWifiStateChangedListener uid=1000
+12-03 09:27:39.185  2573  4863 I GmsThreadNetwork: [ThreadNetworkModuleInitIntentOperation] phenotype flags updated [CONTEXT service_id=305 ]
+12-03 09:27:39.185  2573  4863 I GmsThreadNetwork: [ThreadNetworkModuleInitIntentOperation] Enable component com.google.android.gms.threadnetwork.credentials.ui.ShareCredentialsActivity [CONTEXT service_id=305 ]
+12-03 09:27:39.187  2573  4863 I GmsThreadNetwork: [BorderRouterSynchronizer] Scheduled periodic Border Router sync task: PeriodicBrSync [CONTEXT service_id=305 ]
+12-03 09:27:39.187  2573  4863 W GmsThreadNetwork: [ThreadNetworkModuleInitIntentOperation] Skip joining preferred or random network: flag disabled [CONTEXT service_id=305 ]
+12-03 09:27:39.252  2573  4863 I PhenotypeChangedIntOp: New flags committed. [CONTEXT service_id=247 ]
+12-03 09:27:39.259  2573  2573 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.findmydevice.spot.service.management.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+12-03 09:27:39.259  2573  2573 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.findmydevice.spot.service.management.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+12-03 09:27:39.269  2215  4881 I PTCommittedOperation: Receive new configuration for com.google.android.gms.locationsharing
+12-03 09:27:39.272  2215  4882 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:39.274  2573  4884 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:39.274  2573  4884 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:39.274  2573  4884 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:39.274  2573  4888 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 09:27:39.275  2573  2573 I MdmInitializer: Updated FMD enabled state successfully. [CONTEXT service_id=247 ]
+12-03 09:27:39.276  2573  4901 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 09:27:39.277  2573  4903 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 09:27:39.278  2573  4907 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 09:27:39.279  2573  4884 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 09:27:39.279  2573  4884 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.locationsharing [CONTEXT service_id=340 ]
+12-03 09:27:39.279  2573  4884 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:39.280  2573  4865 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 09:27:39.280  2573  4865 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 09:27:39.281  2573  4865 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 09:27:39.281  2573  4863 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 09:27:39.300  2573  4046 I ChangeFmdSettings: FMD on [CONTEXT service_id=284 ]
+12-03 09:27:39.309  2215  2215 D WearableService: Creating wearable service asynchronously.
+12-03 09:27:39.312  2215  2663 D WearableService: onGetService: waiting for onCreate to be completed.
+12-03 09:27:39.322  2215  2639 I Wear_Controller: Wearable module requires a companion app to be installed.
+12-03 09:27:39.322  2215  2639 I WearableService: onCreate: Wearable Services not starting. Wear is not available on this device.
+12-03 09:27:39.329  2215  2663 W WearableService: onGetService: Wear is not available on this device.
+12-03 09:27:39.375  2573  4863 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:39.379  2215  4534 I PTCommittedOperation: Receive new configuration for com.google.android.gms.trustlet_place
+12-03 09:27:39.379  2215  4869 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:39.383  2573  4884 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:39.384  2573  4903 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:39.384  2573  4865 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 09:27:39.385  2573  4901 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 09:27:39.385  2573  4888 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 09:27:39.390  2573  4863 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 09:27:39.390  2573  4863 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 09:27:39.390  2573  4863 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.trustlet_place [CONTEXT service_id=340 ]
+12-03 09:27:39.391  2573  4863 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:39.392  2573  4865 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 09:27:39.392  2573  4865 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 09:27:39.392  2573  4865 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 09:27:39.392  2573  4861 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 09:27:39.449  2573  4863 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:39.450  2573  4861 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:39.450  2573  4903 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:39.450  2573  4861 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 09:27:39.451  2573  4861 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 09:27:39.452  2573  4865 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 09:27:39.452  2573  4865 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 09:27:39.452  2573  4865 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.appstate [CONTEXT service_id=340 ]
+12-03 09:27:39.453  2573  4889 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 09:27:39.453  2573  4888 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:39.453  2573  4888 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 09:27:39.453  2573  4888 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 09:27:39.453  2573  4888 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 09:27:39.453  2573  4888 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 09:27:39.458  2215  4874 I PTCommittedOperation: Receive new configuration for com.google.android.gms.appstate
+12-03 09:27:39.459  2215  4877 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:39.476  2573  2948 I GmsModuleFndr: Beginning GMS chimera module scan
+12-03 09:27:39.477  2573  2948 I ModuleSetResolution: Computing pending module set with APKs: [[AdsFdrDynamite.integ:250505301100000], [Cronetdynamite:252635260800], [Dynamiteloader:252635260000], [Dynamitemodulesa:252635260000], [Dynamitemodulesc:252635260000], [Googlecertificates:252635260000], [Mapsdynamite:252635260000], [Measurementdynamite:252635260000]]
+12-03 09:27:39.498  1252  1252 D wpa_supplicant: nl80211: Drv Event 34 (NL80211_CMD_NEW_SCAN_RESULTS) received for wlan0
+12-03 09:27:39.498  1252  1252 D wpa_supplicant: wlan0: nl80211: New scan results available
+12-03 09:27:39.498  1252  1252 D wpa_supplicant: nl80211: Scan probed for SSID ''
+12-03 09:27:39.498  1252  1252 D wpa_supplicant: nl80211: Scan included frequencies: 2412 2417 2422 2427 2432 2437 2442 2447 2452 2457 2462 2467 2472 2484
+12-03 09:27:39.498  1252  1252 D wpa_supplicant: wlan0: Event SCAN_RESULTS (3) received
+12-03 09:27:39.498  1252  1252 D wpa_supplicant: nl80211: Received scan results (1 BSSes)
+12-03 09:27:39.498  1252  1252 D wpa_supplicant: nl80211: Scan results indicate BSS status with 02:15:b2:00:00:01 as associated
+12-03 09:27:39.498  1252  1252 D wpa_supplicant: wlan0: BSS: Start scan result update 7
+12-03 09:27:39.498  1252  1252 D wpa_supplicant: BSS: last_scan_res_used=1/32
+12-03 09:27:39.498  1252  1252 D wpa_supplicant: wlan0: New scan results available (own=0 ext=1)
+12-03 09:27:39.498  1252  1252 D wpa_supplicant: wlan0: Do not use results from externally requested scan operation for network selection
+12-03 09:27:39.498  1252  1252 D wpa_supplicant: p2p-dev-wlan0: Updating scan results from sibling
+12-03 09:27:39.498  1252  1252 D wpa_supplicant: nl80211: Received scan results (1 BSSes)
+12-03 09:27:39.498  1252  1252 D wpa_supplicant: p2p-dev-wlan0: BSS: Start scan result update 7
+12-03 09:27:39.498  1252  1252 D wpa_supplicant: BSS: last_scan_res_used=1/32
+12-03 09:27:39.498  1252  1252 D wpa_supplicant: p2p-dev-wlan0: New scan results available (own=0 ext=1)
+12-03 09:27:39.498  1252  1252 D wpa_supplicant: p2p-dev-wlan0: Do not use results from externally requested scan operation for network selection
+12-03 09:27:39.499   641  1264 D WifiNl80211Manager: Scan result ready event
+12-03 09:27:39.499   641  1264 D WifiNative: Scan result ready event
+12-03 09:27:39.499   641   928 D WifiNl80211Manager: get 1 scan results from wificond
+12-03 09:27:39.499   641   928 D WifiNative: get 1 scan results from wificond
+12-03 09:27:39.500  1278  2963 I WifiScanner: onFullResults
+12-03 09:27:39.500  2215  2814 I WifiScanner: onFullResults
+12-03 09:27:39.501   641   928 I WifiScanningService: singleScanResults: ClientInfo[uid=1000, package=com.android.settings, attributionTag=null, android.net.wifi.IWifiScannerListener$Stub$Proxy@de1ad4c],results=1
+12-03 09:27:39.501   641   928 I WifiScanningService: singleScanResults listener: ClientInfo[uid=1000, package=android, attributionTag=null, com.android.server.wifi.scanner.WifiScannerInternal$ScanListener@6e9a2d1],results=1
+12-03 09:27:39.502   641   928 I WifiScanningService: singleScanResults listener: ClientInfo[uid=1000, package=android, attributionTag=null, com.android.server.wifi.scanner.WifiScannerInternal$ScanListener@bbc374b],results=1
+12-03 09:27:39.502   641   928 I WifiScanningService: singleScanResults listener: ClientInfo[uid=1000, package=android, attributionTag=null, com.android.server.wifi.scanner.WifiScannerInternal$ScanListener@5cc91a6],results=1
+12-03 09:27:39.502   641   928 I WifiScanningService: singleScanResults listener: ClientInfo[uid=10147, package=com.google.android.gms, attributionTag=network_location_provider, android.net.wifi.IWifiScannerListener$Stub$Proxy@711b569],results=1
+12-03 09:27:39.502   641   928 I WifiScanningService: Unregistering listener= android.net.wifi.IWifiScannerListener$Stub$Proxy@de1ad4c uid=1000 packageName=com.android.settings workSource=WorkSource{1000}
+12-03 09:27:39.502   641   924 D WifiScanRequestProxy: Scan results received
+12-03 09:27:39.502   641   924 D WifiScanRequestProxy: Received 1 scan results
+12-03 09:27:39.503   641   924 D WifiHealthMonitor:  2G scanResult count: 1, Above2g scanResult count: 0
+12-03 09:27:39.503   641   924 V WifiConfigManager: getSavedNetworkFromScanResult Found "AndroidWifi"NONE for AndroidWifi[[ESS]]
+12-03 09:27:39.506   641   924 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-03 09:27:39.507   641   924 V WifiConnectivityManager: Clearing blocklist for REASON_FRAMEWORK_DISCONNECT_FAST_RECONNECT
+12-03 09:27:39.507   641   924 V WifiConnectivityManager: AllSingleScanListener onResults: start network selection
+12-03 09:27:39.507   641   924 V WifiConfigManager: getSavedNetworkFromScanResult Found "AndroidWifi"NONE for AndroidWifi[[ESS]]
+12-03 09:27:39.507   641   924 D WifiNetworkSelector: Current connected network: 0
+12-03 09:27:39.507   641   924 D WifiNetworkSelector: wlan0: Current connected network already sufficient. Skip network selection.
+12-03 09:27:39.507   641   924 V WifiLastResortWatchdog: updateAvailableNetworks: size = 0
+12-03 09:27:39.507   641   924 V WifiLastResortWatchdog: mWatchdogFeatureEnabled: true
+12-03 09:27:39.507   641   924 V WifiLastResortWatchdog: mWatchdogAllowedToTrigger: true
+12-03 09:27:39.507   641   924 V WifiLastResortWatchdog: mRecentAvailableNetworks: 1
+12-03 09:27:39.507   641   924 V WifiLastResortWatchdog:  02:15:b2:00:00:01: "AndroidWifi" HasEverConnected: false, Failures: {Assoc: 0, Auth: 0, Dhcp: 0}, Age: 6
+12-03 09:27:39.507   641   924 V WifiLastResortWatchdog: mSsidFailureCount:
+12-03 09:27:39.507   641   924 V WifiLastResortWatchdog: "AndroidWifi": 1, HasEverConnected: false, Failures: {Assoc: 0, Auth: 0, Dhcp: 0}
+12-03 09:27:39.507   641   924 V WifiConnectivityManager: AllSingleScanListener:  No candidates
+12-03 09:27:39.524  2573  2948 I ModuleSetResolution: Pending container module APKs: []
+12-03 09:27:39.538  2573  2948 I ModuleSetResolution: Pending non-container module APKs: []
+12-03 09:27:39.570  2573  2948 I gle.android.gms: AssetManager2(0x71e8a7636198) locale list changing from [] to [en-US]
+12-03 09:27:39.606  2573  2948 I gle.android.gms: AssetManager2(0x71e8a7636198) locale list changing from [] to [en-US]
+12-03 09:27:39.618  2573  2948 I gle.android.gms: AssetManager2(0x71e8a7636198) locale list changing from [] to [en-US]
+12-03 09:27:39.633  2573  2948 I gle.android.gms: AssetManager2(0x71e8a7636198) locale list changing from [] to [en-US]
+12-03 09:27:39.653  2573  2948 I gle.android.gms: AssetManager2(0x71e8a7636198) locale list changing from [] to [en-US]
+12-03 09:27:39.657  2573  2948 I gle.android.gms: AssetManager2(0x71e8a7636198) locale list changing from [] to [en-US]
+12-03 09:27:39.659  2573  2948 I gle.android.gms: AssetManager2(0x71e8a76335d8) locale list changing from [] to [en-US]
+12-03 09:27:39.661  2573  2948 I gle.android.gms: AssetManager2(0x71e8a76335d8) locale list changing from [] to [en-US]
+12-03 09:27:39.770  2573  4639 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:39.772  2573  4907 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 09:27:39.772  2573  4907 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:39.773  2573  4884 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 09:27:39.773  2573  4884 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 09:27:39.774  2573  4888 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:39.787  2573  4865 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 09:27:39.787  2573  4865 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 09:27:39.787  2573  4865 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.credential_manager [CONTEXT service_id=340 ]
+12-03 09:27:39.788  2573  4907 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:39.792  2573  4887 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 09:27:39.792  2573  4887 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 09:27:39.792  2573  4887 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 09:27:39.793  2215  4874 I PTCommittedOperation: Receive new configuration for com.google.android.gms.credential_manager
+12-03 09:27:39.798  2573  4903 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 09:27:39.801  2215  4534 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:39.901  2238  2433 I SP.AiAi : Sync for captions_i18n_v0_en-US succeeded in 26314 ms: {added: [asr_en-US_v3056, input_predictions_en-US_v4], removed: [asr_en-US_v3003], metadata: false
+12-03 09:27:39.915  2238  2433 I SP.AiAi : GC for 'captions_i18n_v0_en-US' (10) with ttl of 0 ms took 0 ms (0/0/0)
+12-03 09:27:39.915  2238  2433 I AiAiNowPlaying: Superpacks changed. Refreshing FA controller
+12-03 09:27:39.916  2238  3420 I AiAiCaptions: downloadSuperpack(): Sync of superpack 'captions_i18n_v0_en-US' version 20240825 was completed but currently using active version 20210623
+12-03 09:27:39.917  2238  3420 I AiAiCaptions: downloadSuperpack(): Successfully downloaded superpack 'captions_i18n_v0_en-US' version 20240825.
+12-03 09:27:39.921  2573  4865 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 09:27:39.921  2573  2948 I GmsSyncPolicyEngine: Periodic sync 4 disabled by policy, cancelled.
+12-03 09:27:39.922  2573  2948 I GmsSyncPolicyEngine: Periodic sync 7 disabled
+12-03 09:27:39.924  2573  4865 I AutofillImeRegisterTask: cancelTask(): AutofillImeRegisterTask cancelled [CONTEXT service_id=177 ]
+12-03 09:27:39.926  2238  2363 E SP.Service.AiAi: captions_i18n_v0_en-US is opened by other clients. It will stay open until all clients close it.
+12-03 09:27:40.007  2215  4534 I PTCommittedOperation: Receive new configuration for com.google.android.gms.cast
+12-03 09:27:40.008  2215  4879 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:40.011  2573  4865 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:40.014  2573  4903 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:40.014  2573  4903 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:40.014  2573  4903 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 09:27:40.015  2573  4865 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 09:27:40.016  2573  4865 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 09:27:40.016  2573  4907 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 09:27:40.016  2573  4861 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 09:27:40.017  2573  4861 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.cast [CONTEXT service_id=340 ]
+12-03 09:27:40.017  2573  4888 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:40.018  2573  4903 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 09:27:40.019  2573  4863 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 09:27:40.019  2573  4863 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 09:27:40.019  2573  4863 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 09:27:40.062  2215  4643 I Fido    : [FidoV2EnrollmentController] Attempting to enroll Autofill Keystore keys
+12-03 09:27:40.063  2215  4643 I Fido    : [FidoV2EnrollmentController] No screen lock set.
+12-03 09:27:40.116  2573  4863 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:40.118  2573  4907 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:40.118  2573  4903 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:40.118  2573  4907 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 09:27:40.119  2215  4873 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:40.121  2215  4874 I PTCommittedOperation: Receive new configuration for com.google.android.gms.gass
+12-03 09:27:40.121  2573  4903 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 09:27:40.122  2573  4639 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 09:27:40.123  2573  4699 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 09:27:40.123  2573  4699 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 09:27:40.124  2573  4699 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.gass [CONTEXT service_id=340 ]
+12-03 09:27:40.124  2573  4699 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 09:27:40.124  2573  4865 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:40.125  2573  4907 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 09:27:40.125  2573  4907 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 09:27:40.125  2573  4907 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 09:27:40.141  2573  4887 I HomeStub: HomeStub re-evaluating module downloads on phenotype flags update [CONTEXT service_id=336 ]
+12-03 09:27:40.144  2573  4887 I HomeStubModuleLoader: Stub sees download_always flag FALSE. [CONTEXT service_id=336 ]
+12-03 09:27:40.151  2573  4903 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:40.152  2573  4903 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:40.157  2573  4903 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 09:27:40.157  2573  4887 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:40.157  2573  4863 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 09:27:40.158  2573  4888 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 09:27:40.158  2573  4861 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 09:27:40.159  2573  4884 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 09:27:40.159  2573  4884 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.auth_folsom [CONTEXT service_id=340 ]
+12-03 09:27:40.159  2215  4874 I PTCommittedOperation: Receive new configuration for com.google.android.gms.auth_folsom
+12-03 09:27:40.161  2215  4874 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:40.161  2573  4907 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:40.161  2573  4907 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 09:27:40.164  2573  4907 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 09:27:40.166  2573  4907 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 09:27:40.166  2573  4865 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 09:27:40.176  2573  4865 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:40.182  2573  4865 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:40.182  2215  4873 I PTCommittedOperation: Receive new configuration for com.google.android.gms.trustagent
+12-03 09:27:40.183  2215  4873 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:40.184  2573  4865 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 09:27:40.186  2573  4865 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 09:27:40.187  2573  4865 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 09:27:40.188  2573  4639 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 09:27:40.188  2573  4639 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.trustagent [CONTEXT service_id=340 ]
+12-03 09:27:40.188  2573  4907 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:40.189  2573  4907 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 09:27:40.189  2573  4907 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 09:27:40.189  2573  4907 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 09:27:40.189  2573  4907 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 09:27:40.192  2573  4887 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 09:27:40.192  2573  4888 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:40.245  2573  4699 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:40.246  2573  4887 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:40.246  2573  4907 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 09:27:40.246  2573  4907 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:40.247  2573  4907 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 09:27:40.247  2573  4639 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 09:27:40.248  2573  4906 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:40.249  2573  4906 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 09:27:40.249  2573  4906 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 09:27:40.249  2573  4906 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 09:27:40.249  2573  4863 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 09:27:40.249  2573  4885 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 09:27:40.250  2573  4885 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.trustlet_onbody [CONTEXT service_id=340 ]
+12-03 09:27:40.250  2573  4884 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 09:27:40.252  2215  4872 I PTCommittedOperation: Receive new configuration for com.google.android.gms.trustlet_onbody
+12-03 09:27:40.252  2215  4878 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:40.265  2573  4888 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:40.266  2573  4885 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:40.267  2573  4699 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 09:27:40.267  2573  4699 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 09:27:40.268  2573  4884 I LPGcmTaskChimeraService: Scheduling sync task. [CONTEXT service_id=167 ]
+12-03 09:27:40.268  2573  4884 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 09:27:40.268  2573  4884 I GmsSyncPolicyEngine: Periodic sync 6 disabled
+12-03 09:27:40.269  2573  4865 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:40.269  2573  4907 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 09:27:40.269  2573  4865 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 09:27:40.270  2215  4306 I PTCommittedOperation: Receive new configuration for com.google.android.gms.languageprofile
+12-03 09:27:40.270  2573  4865 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 09:27:40.270  2573  4639 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:40.270  2573  4639 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 09:27:40.271  2573  4907 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 09:27:40.271  2573  4907 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.languageprofile [CONTEXT service_id=340 ]
+12-03 09:27:40.271  2215  4877 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 09:27:40.271  2573  4865 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 09:27:40.272  2573  4865 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 09:27:40.278  4772  4802 I TestRunner: finished: continueButtonNeverOverlapsTheCapsule(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)
