@@ -1,0 +1,48 @@
+12-03 11:35:38.236  4961  4977 I TestRunner: started: continueButtonNeverOverlapsTheCapsule(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)
+12-03 11:35:38.238   457   491 I netd    : tetherGetStats() -> {[]} <0.42ms>
+12-03 11:35:38.714   657   950 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-03 11:35:38.715   657   950 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-03 11:35:38.715   657   950 D InetDiagMessage: Destroyed live tcp sockets for uids={10103} in 2ms
+12-03 11:35:38.937  2453  2453 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.findmydevice.spot.service.management.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+12-03 11:35:39.778  1642  3724 I IPCThreadState: oneway function results for code 2 on binder at 0x7842b3da5ae0 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-03 11:35:39.803  2334  2334 W TimedProcessReaper: Memory state is: 400
+12-03 11:35:39.803  2334  2334 W TimedProcessReaper: onTrimMemory=40. Killing process to refresh configuration
+12-03 11:35:39.803  2334  2334 I Process : Sending signal. PID: 2334 SIG: 9
+12-03 11:35:39.807  4063  4063 W TimedProcessReaper: Memory state is: 400
+12-03 11:35:39.814  4063  4063 W TimedProcessReaper: onTrimMemory=40. Killing process to refresh configuration
+12-03 11:35:39.814  4063  4063 I Process : Sending signal. PID: 4063 SIG: 9
+12-03 11:35:39.844  4961  4966 W rer.futon.debug: Suspending all threads took: 9.262ms
+12-03 11:35:39.855   460   460 I Zygote  : Process 4063 exited due to signal 9 (Killed)
+12-03 11:35:39.861   460   460 I Zygote  : Process 2334 exited due to signal 9 (Killed)
+12-03 11:35:39.862   657  2096 W BinderNative: Uncaught exception from death notification
+12-03 11:35:39.862   657  2096 W BinderNative: java.lang.SecurityException: Specified package "com.google.android.googlequicksearchbox" under uid 1000 but it is not
+12-03 11:35:39.862   657  2096 W BinderNative: 	at com.android.server.appop.AppOpsService.verifyAndGetBypass(AppOpsService.java:5036)
+12-03 11:35:39.862   657  2096 W BinderNative: 	at com.android.server.appop.AppOpsService.verifyAndGetBypass(AppOpsService.java:4881)
+12-03 11:35:39.862   657  2096 W BinderNative: 	at com.android.server.appop.AppOpsService.verifyAndGetBypass(AppOpsService.java:4873)
+12-03 11:35:39.862   657  2096 W BinderNative: 	at com.android.server.appop.AppOpsService.stopWatchingAsyncNoted(AppOpsService.java:3815)
+12-03 11:35:39.862   657  2096 W BinderNative: 	at com.android.server.appop.AppOpsService.lambda$startWatchingAsyncNoted$8(AppOpsService.java:3791)
+12-03 11:35:39.862   657  2096 W BinderNative: 	at com.android.server.appop.AppOpsService.$r8$lambda$8-LvphSu5hQo1Pm8R22O3seI00E(AppOpsService.java:0)
+12-03 11:35:39.862   657  2096 W BinderNative: 	at com.android.server.appop.AppOpsService$$ExternalSyntheticLambda1.onInterfaceDied(R8$$SyntheticClass:0)
+12-03 11:35:39.862   657  2096 W BinderNative: 	at android.os.RemoteCallbackList$Builder$1.onCallbackDied(RemoteCallbackList.java:337)
+12-03 11:35:39.862   657  2096 W BinderNative: 	at android.os.RemoteCallbackList$Interface.binderDied(RemoteCallbackList.java:229)
+12-03 11:35:39.862   657  2096 W BinderNative: 	at android.os.IBinder$DeathRecipient.binderDied(IBinder.java:340)
+12-03 11:35:39.862   657  2096 W BinderNative: 	at android.os.BinderProxy.sendDeathNotice(BinderProxy.java:780)
+12-03 11:35:39.863   657   691 I libprocessgroup: Removed cgroup /sys/fs/cgroup/apps/uid_10146/pid_4063
+12-03 11:35:39.863   657   950 D ConnectivityService: releasing NetworkRequest [ REQUEST id=159, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10146 RequestorUid: 10146 RequestorPkg: com.google.android.googlequicksearchbox UnderlyingNetworks: Null] ] (release request)
+12-03 11:35:39.863   657   950 D ConnectivityService: releasing NetworkRequest [ REQUEST id=111, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10146 RequestorUid: 10146 RequestorPkg: com.google.android.googlequicksearchbox UnderlyingNetworks: Null] ] (release request)
+12-03 11:35:39.863   657   950 D ConnectivityService: releasing NetworkRequest [ REQUEST id=58, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10146 RequestorUid: 10146 RequestorPkg: com.google.android.googlequicksearchbox UnderlyingNetworks: Null] ] (release request)
+12-03 11:35:39.863   657   950 D ConnectivityService: releasing NetworkRequest [ REQUEST id=124, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10146 RequestorUid: 10146 RequestorPkg: com.google.android.googlequicksearchbox UnderlyingNetworks: Null] ] (release request)
+12-03 11:35:39.866  1642  1953 I xyq     : processToken binder died, :search process likely died
+12-03 11:35:39.866  1642  1953 I Opa2NgaEvent: Search process died, resetting state.
+12-03 11:35:39.866  1642  1953 W OpaStateMachine: Search process died, entering IDLE
+12-03 11:35:39.866  1642  1953 I OpaStateMachine: (REDACTED) Entered state %s
+12-03 11:35:39.868   657   950 D ConnectivityService: releasing NetworkRequest [ REQUEST id=122, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10146 RequestorUid: 10146 RequestorPkg: com.google.android.googlequicksearchbox UnderlyingNetworks: Null] ] (release request)
+12-03 11:35:39.869   657   950 D ConnectivityService: releasing NetworkRequest [ REQUEST id=161, [ Transports: CELLULAR Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10146 RequestorUid: 10146 RequestorPkg: com.google.android.googlequicksearchbox UnderlyingNetworks: Null] ] (release request)
+12-03 11:35:39.869   657   950 I ConnectivityService: Update capabilities for net 101 : -FOREGROUND
+12-03 11:35:39.869   657   691 I libprocessgroup: Removed cgroup /sys/fs/cgroup/apps/uid_10146/pid_2334
+12-03 11:35:39.881   457   492 I netd    : tetherGetStats() -> {[]} <6.46ms>
+12-03 11:35:39.885   457   491 I netd    : networkSetPermissionForNetwork(101, 1) <11.67ms>
+12-03 11:35:39.890  1098  1098 I Zygote  : Process 4199 exited cleanly (0)
+12-03 11:35:39.890   657   691 I libprocessgroup: Removed cgroup /sys/fs/cgroup/apps/uid_99000/pid_4199
+12-03 11:35:39.894   657   950 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 11:35:40.084  4961  4977 I TestRunner: finished: continueButtonNeverOverlapsTheCapsule(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)
