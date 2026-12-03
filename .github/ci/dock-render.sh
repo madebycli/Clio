@@ -223,6 +223,17 @@ for c in range(40):
 		'volume': 0, 'url': f'/sample/0/{c + 1}', 'scanlator': 'Official', 'upload_date': now - (40 - c) * 86400000,
 		'branch': None, 'source': 'MANGADEX', 'index': c,
 	})
+# And enough details to scroll above the collapsed sheet, for the compact dock.
+db.execute("UPDATE manga SET alt_title = ?, author = ?, state = ? WHERE manga_id = 700001",
+	('Aurora Borealis / Polarlicht / Les Aurores', 'A. Writer, B. Artist', 'ONGOING'))
+genres = ['Action', 'Adventure', 'Comedy', 'Drama', 'Fantasy', 'Historical', 'Horror', 'Mystery', 'Romance',
+	'Sci-Fi', 'Slice of Life', 'Sports', 'Supernatural', 'Thriller', 'Tragedy', 'Magic', 'Music', 'School Life',
+	'Martial Arts', 'Mecha', 'Military', 'Psychological', 'Space', 'Survival', 'Time Travel', 'Travel',
+	'Post-Apocalyptic', 'Cooking', 'Detective', 'Monsters', 'Mythology', 'Office Workers', 'Philosophical',
+	'Pirates', 'Samurai', 'Steampunk', 'Superhero', 'Villainess', 'Wuxia', 'Zombies']
+for t, genre in enumerate(genres):
+	insert('tags', {'tag_id': 600001 + t, 'title': genre, 'key': genre.lower(), 'source': 'MANGADEX', 'pinned': 0})
+	insert('manga_tags', {'manga_id': 700001, 'tag_id': 600001 + t})
 db.commit()
 db.execute('PRAGMA wal_checkpoint(TRUNCATE)')
 db.close()
@@ -499,9 +510,9 @@ PY
 			continue
 		fi
 		if [ "$mode" = modern ]; then
-			# Scrolling the details above the collapsed sheet shrinks the dock, scrolling back grows it again. The test
-			# manga's details fit the screen, so they are drawn with the largest font to make them scroll.
-			adb shell settings put system font_scale 2.0
+			# Scrolling the details above the collapsed sheet shrinks the dock, scrolling back grows it again. A larger
+			# font makes sure the test manga's details are longer than the screen.
+			adb shell settings put system font_scale 1.3
 			sleep 4
 			full_shot "$OUT/details/${mode}_1a_large-font.png"
 			adb shell input swipe 540 1500 540 700 400
