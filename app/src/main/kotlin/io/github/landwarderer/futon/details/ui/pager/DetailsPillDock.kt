@@ -742,8 +742,8 @@ class DetailsPillDock @JvmOverloads constructor(
 		var radius = -1f
 
 		/**
-		 * Clips the content to the pill's shape, for the compact dock narrowing the pill over its tab row (a path
-		 * outline does not clip before Android 13, and clipChildren only clips a child to its own bounds).
+		 * Clips the content to the pill's width, for the compact dock narrowing the pill over its tab row
+		 * (clipChildren only clips a child to its own bounds).
 		 */
 		var isClippingContent = false
 			set(value) {
@@ -808,9 +808,10 @@ class DetailsPillDock @JvmOverloads constructor(
 				super.dispatchDraw(canvas)
 				return
 			}
-			buildPath(width, height)
+			// Sideways only: the badge above the selected tab stands out of the pill. The other tabs move fully past the
+			// narrowed pill's ends, so no rounded clip is needed.
 			val count = canvas.save()
-			canvas.clipPath(path)
+			canvas.clipRect(0, -height, width, height * 2)
 			super.dispatchDraw(canvas)
 			canvas.restoreToCount(count)
 		}
