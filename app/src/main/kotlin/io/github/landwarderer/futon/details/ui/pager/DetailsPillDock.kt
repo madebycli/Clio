@@ -63,6 +63,7 @@ private const val READ_ICON_DP = 22f
 private const val READ_LABEL_GAP_DP = 8f
 private const val READ_PADDING_DP = 6f
 private const val READ_ALPHA = 0.96f
+private const val BADGE_ROOM_DP = 8f
 private const val DIVIDER_ALPHA = 0.22f
 private const val DIVIDER_HEIGHT_DP = 24f
 
@@ -315,6 +316,7 @@ class DetailsPillDock @JvmOverloads constructor(
 			tab.setTint(if (i == index) primary else onSurface, isAnimated)
 		}
 		if (compactProgress > 0f) {
+			fadeCompactTabs(compactProgress)
 			tabsRow.animate().translationX(compactTabsShift() * compactProgress)
 				.setDuration(DOCK_ANIMATION_MS).setInterpolator(FastOutSlowInInterpolator()).start()
 		}
@@ -560,6 +562,15 @@ class DetailsPillDock @JvmOverloads constructor(
 		return -index * (dp(TAB_BUTTON_DP) + dp(TAB_SPACING_DP)).toFloat()
 	}
 
+	/** The tabs beside the selected one fade out over the first half of the narrowing. */
+	private fun fadeCompactTabs(progress: Float) {
+		val others = (1f - progress * 2f).coerceIn(0f, 1f)
+		val selected = tabs.getOrNull(selectedTab)
+		for (tab in tabs) {
+			tab.alpha = if (tab === selected) 1f else others
+		}
+	}
+
 	private fun applyCompact(progress: Float) {
 		compactProgress = progress
 		tabsDock.isClippingContent = progress > 0f
@@ -571,6 +582,7 @@ class DetailsPillDock @JvmOverloads constructor(
 			rowLp.width = LayoutParams.WRAP_CONTENT
 			tabsRow.layoutParams = rowLp
 			tabsRow.translationX = 0f
+			fadeCompactTabs(0f)
 			if (!isTools) {
 				resetReadDockLayout()
 			}
@@ -586,6 +598,7 @@ class DetailsPillDock @JvmOverloads constructor(
 		tabsLp.width = tabsWidth
 		tabsDock.layoutParams = tabsLp
 		tabsRow.translationX = compactTabsShift() * progress
+		fadeCompactTabs(progress)
 		if (readDock.isVisible) {
 			val readFrom = compactReadFrom.takeIf { it > 0 } ?: (inner - tabsFrom - dp(DOCK_GAP_DP))
 			val readWidth = lerp(readFrom, dp(COMPACT_READ_WIDTH_DP), progress)
@@ -808,10 +821,15 @@ class DetailsPillDock @JvmOverloads constructor(
 				super.dispatchDraw(canvas)
 				return
 			}
-			// Sideways only: the badge above the selected tab stands out of the pill. The other tabs move fully past the
-			// narrowed pill's ends, so no rounded clip is needed.
+			// Sideways only, and with room for the badge, which stands out of the selected tab to the top and the end.
+			// The other tabs have faded out by then, so no rounded clip is needed.
 			val count = canvas.save()
-			canvas.clipRect(0, -height, width, height * 2)
+			val badgeRoom = (BADGE_ROOM_DP * resources.displayMetrics.density).roundToInt()
+			if (layoutDirection == LAYOUT_DIRECTION_RTL) {
+				canvas.clipRect(-badgeRoom, -height, width, height * 2)
+			} else {
+				canvas.clipRect(0, -height, width + badgeRoom, height * 2)
+			}
 			super.dispatchDraw(canvas)
 			canvas.restoreToCount(count)
 		}
