@@ -516,7 +516,7 @@ PY
 		dump_ui
 		cp "$TMP/ui.xml" "$OUT/details/${mode}_ui-full.xml"
 		read -r tx ttop tbottom <<< "$(node_bounds toolbar)"
-		adb shell input swipe 540 $(((ttop + tbottom) / 2)) 540 1300 350
+		adb shell input swipe 540 $(((ttop + tbottom) / 2)) 540 1500 900
 		wait $REC 2> /dev/null
 		adb shell settings put global animator_duration_scale 1
 		sleep 1
