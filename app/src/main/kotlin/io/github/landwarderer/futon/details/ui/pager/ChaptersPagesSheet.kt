@@ -138,7 +138,11 @@ class ChaptersPagesSheet : BaseAdaptiveSheet<SheetChaptersPagesBinding>(),
 			viewModel.onActionDone.observeEvent(viewLifecycleOwner, ReversibleActionObserver(binding.pager))
 			viewModel.onDownloadStarted.observeEvent(viewLifecycleOwner, DownloadStartedObserver(binding.pager))
 		} else {
-			PeekHeightController(arrayOf(binding.headerBar, binding.toolbar)).attach()
+			PeekHeightController(
+				views = arrayOf(binding.headerBar, binding.toolbar),
+				// Kototoro's collapsed dock keeps 26 dp above the navigation bar; 6 dp of it is the dock's own padding.
+				extraBottom = if (isPillDock) (PILL_DOCK_CLEARANCE_DP * resources.displayMetrics.density).toInt() else 0,
+			).attach()
 		}
 	}
 
@@ -214,6 +218,7 @@ class ChaptersPagesSheet : BaseAdaptiveSheet<SheetChaptersPagesBinding>(),
 	override fun onDestroyView() {
 		if (isPillDock && dialog == null) {
 			fadeDetailsContent(0f)
+			activity?.findViewById<View>(R.id.navbarDim)?.isVisible = true
 		}
 		super.onDestroyView()
 	}
@@ -230,14 +235,16 @@ class ChaptersPagesSheet : BaseAdaptiveSheet<SheetChaptersPagesBinding>(),
 		val reveal = ((eased - 0.04f) / 0.28f).coerceIn(0f, 1f)
 		pane.alpha = reveal
 		pane.translationY = PILL_PANE_RISE_DP * resources.displayMetrics.density * (1f - reveal)
-		// The drag handle goes as the pane comes ((1 - paneOpacity) / 0.32 in Kototoro), so the open sheet has none.
-		binding.headerBar.alpha = ((1f - reveal) / 0.32f).coerceIn(0f, 1f)
+		// Kototoro's dock straightens from 98 % height as the sheet opens.
+		binding.pillDock.scaleY = 0.98f + 0.02f * eased
 		fadeDetailsContent(p)
 	}
 
 	/** Kototoro fades the details screen under the sheet out as the sheet opens (alpha = 1 - expansion progress). */
 	private fun fadeDetailsContent(progress: Float) {
 		val activity = activity ?: return
+		// The classic sheet's strip in its own colour behind the navigation bar has no place under floating pills.
+		activity.findViewById<View>(R.id.navbarDim)?.isVisible = false
 		val alpha = 1f - progress
 		activity.findViewById<View>(R.id.appbar)?.alpha = alpha
 		activity.findViewById<View>(R.id.swipeRefreshLayout)?.alpha = alpha
@@ -287,6 +294,9 @@ class ChaptersPagesSheet : BaseAdaptiveSheet<SheetChaptersPagesBinding>(),
 		fun dp(value: Float) = (value * density).toInt()
 		val surface = requireContext().getThemeColor(materialR.attr.colorSurfaceContainerLow)
 		// The row of the pills takes the toolbar's whole width; the tools pill ends where the read pill ends.
+		// No drag handle: the floating pills are what one drags. The bar keeps its room, above the pills when collapsed
+		// and under the status bar when open, as Kototoro's dock keeps the handle's.
+		binding.headerBar.visibility = View.INVISIBLE
 		binding.toolbar.setContentInsetsRelative(0, 0)
 		binding.toolbar.setPaddingRelative(0, binding.toolbar.paddingTop, dp(8f), binding.toolbar.paddingBottom)
 		binding.toolbar.background = null
@@ -463,6 +473,7 @@ class ChaptersPagesSheet : BaseAdaptiveSheet<SheetChaptersPagesBinding>(),
 		private const val PILL_PANE_RISE_DP = 18f
 
 		/** ExpandedPaneUtilityDock: 52 dp high, 4 dp padding, the container's 6 dp shadow. */
+		private const val PILL_DOCK_CLEARANCE_DP = 20f
 		private const val PILL_HEIGHT_DP = 52f
 		private const val PILL_TOOLS_PADDING_DP = 4f
 		private const val PILL_TOOLS_ELEVATION_DP = 6f
