@@ -1,0 +1,126 @@
+
+ã
+Æ
+SlidingBottomNavigationViewTest,io.github.landwarderer.futon.core.ui.widgets'theLabelBesideTheIconKeepsTheBarsHeight2îõƒÿÄî‚‚:õõƒÿÄ¨œºB
+emulator-5554primary"Ö
+
+logcatandroidÔ
+Ï/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/logcat-io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest-theLabelBesideTheIconKeepsTheBarsHeight.txt"ó
+
+device-infoandroid}
+{/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/device-info.pb"ò
+
+device-info.meminfoandroidv
+t/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/meminfo"ò
+
+device-info.cpuinfoandroidv
+t/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/cpuinfoû
+∑
+SlidingBottomNavigationViewTest,io.github.landwarderer.futon.core.ui.widgets1theFloatingBarKeepsItsLengthWhenTheSelectionMoves2õõƒÿ¿“°Œ:úõƒÿÄ‘À1B
+emulator-5554primary"è
+
+logcatandroid˘
+ˆ/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/logcat-io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest-theFloatingBarKeepsItsLengthWhenTheSelectionMoves.txt"ó
+
+device-infoandroid}
+{/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/device-info.pb"ò
+
+device-info.meminfoandroidv
+t/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/meminfo"ò
+
+device-info.cpuinfoandroidv
+t/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/cpuinfoÄ
+®
+SlidingBottomNavigationViewTest,io.github.landwarderer.futon.core.ui.widgets"buildsInEveryStyleLabelModeAndSize2úõƒÿÄ›≈2:£õƒÿ¿‰û B
+emulator-5554primary"Ä
+
+logcatandroidÍ
+Á/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/logcat-io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest-buildsInEveryStyleLabelModeAndSize.txt"ó
+
+device-infoandroid}
+{/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/device-info.pb"ò
+
+device-info.meminfoandroidv
+t/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/meminfo"ò
+
+device-info.cpuinfoandroidv
+t/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/cpuinfoá
+¨
+SlidingBottomNavigationViewTest,io.github.landwarderer.futon.core.ui.widgets%continueButtonNeverOverlapsTheCapsule2£õƒÿÄÈ€ :¶õƒÿ¿µÈ“B
+emulator-5554primary"É
+
+logcatandroidÌ
+Í/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/logcat-io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest-continueButtonNeverOverlapsTheCapsule.txt"ó
+
+device-infoandroid}
+{/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/device-info.pb"ò
+
+device-info.meminfoandroidv
+t/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/meminfo"ò
+
+device-info.cpuinfoandroidv
+t/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/cpuinfoç
+Ø
+SlidingBottomNavigationViewTest,io.github.landwarderer.futon.core.ui.widgets(floatingBarAndContinueAreCentredOnScreen2¶õƒÿ¿æ„”:ßõƒÿÄ•±®B
+emulator-5554primary"Ü
+
+logcatandroid
+Ì/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/logcat-io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest-floatingBarAndContinueAreCentredOnScreen.txt"ó
+
+device-infoandroid}
+{/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/device-info.pb"ò
+
+device-info.meminfoandroidv
+t/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/meminfo"ò
+
+device-info.cpuinfoandroidv
+t/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/cpuinfo·
+ô
+RapidTabSelectionTest$io.github.landwarderer.futon.main.ui$latestSelectionOwnsTheOnlyResumedTab2ßõƒÿÄÆ´©:≤õƒÿ¿˘ÅÅB
+emulator-5554primary"
+
+logcatandroid⁄
+◊/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/logcat-io.github.landwarderer.futon.main.ui.RapidTabSelectionTest-latestSelectionOwnsTheOnlyResumedTab.txt"ó
+
+device-infoandroid}
+{/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/device-info.pb"ò
+
+device-info.meminfoandroidv
+t/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/meminfo"ò
+
+device-info.cpuinfoandroidv
+t/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/cpuinfo˘
+•
+MainScreenDockCoverTest$io.github.landwarderer.futon.main.ui.theContinueButtonShowsTheCoverOverTheFullWidth2≤õƒÿ¿Ç¸Å:∫õƒÿ¿–≈·B
+emulator-5554primary"¸
+
+logcatandroidÊ
+„/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/logcat-io.github.landwarderer.futon.main.ui.MainScreenDockCoverTest-theContinueButtonShowsTheCoverOverTheFullWidth.txt"ó
+
+device-infoandroid}
+{/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/device-info.pb"ò
+
+device-info.meminfoandroidv
+t/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/meminfo"ò
+
+device-info.cpuinfoandroidv
+t/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/cpuinfo˚
+¶
+MainScreenDockCoverTest$io.github.landwarderer.futon.main.ui/theContinueButtonShowsTheCoverOnTheFloatingDock2∫õƒÿ¿Ûë£:øõƒÿ¿–◊’B
+emulator-5554primary"˝
+
+logcatandroidÁ
+‰/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/logcat-io.github.landwarderer.futon.main.ui.MainScreenDockCoverTest-theContinueButtonShowsTheCoverOnTheFloatingDock.txt"ó
+
+device-infoandroid}
+{/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/device-info.pb"ò
+
+device-info.meminfoandroidv
+t/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/meminfo"ò
+
+device-info.cpuinfoandroidv
+t/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/cpuinfo*˛
+c
+test-results.logOcom.google.testing.platform.runtime.android.driver.AndroidInstrumentationDriverà
+Ö/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/testlog/test-results.log 2
+text/plain

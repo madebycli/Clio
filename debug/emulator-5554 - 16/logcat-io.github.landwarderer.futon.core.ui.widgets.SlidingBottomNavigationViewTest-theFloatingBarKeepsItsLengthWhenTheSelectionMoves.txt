@@ -1,0 +1,39 @@
+12-03 06:35:06.830  4830  4898 I TestRunner: started: theFloatingBarKeepsItsLengthWhenTheSelectionMoves(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)
+12-03 06:35:06.863  3401  3494 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 06:35:06.873  3401  3494 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 06:35:06.883  3401  3494 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 06:35:06.884  3401  3494 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 06:35:06.884  3401  3494 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 06:35:06.890  3401  3494 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 06:35:06.893  3401  3494 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 06:35:06.894  3401  3494 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 06:35:06.898  3401  3494 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 06:35:06.899  3401  3494 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 06:35:06.908  3401  3494 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 06:35:06.914  3401  3494 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 06:35:06.918  3401  3494 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 06:35:06.919  3401  3494 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 06:35:06.920  3401  3494 E feyh    : FileGroupManager: Trying to add expired group enpromo-state-config.
+12-03 06:35:06.923  3401  3494 W feyh    : MDDManager class fegg
+12-03 06:35:06.926  3401  3494 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 06:35:06.929  3401  3494 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 06:35:07.033  3279  4733 I AppDoctorConfigChanged: Refreshing configuration on flag commit.
+12-03 06:35:07.040  3279  4757 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.clearcut.uploader.QosUploaderService finished executing. cause:5 result: 1 elapsed_millis: 10498 uptime_millis: 10498 exec_start_elapsed_seconds: 232 [CONTEXT service_id=218 ]
+12-03 06:35:07.072  3279  3591 I AppDoctorManager: Updating appdoctor Uri Permissions. [CONTEXT service_id=256 ]
+12-03 06:35:07.085  3401  4726 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 06:35:07.086  3401  4726 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 06:35:07.090  3401  4726 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 06:35:07.090  3401  4726 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 06:35:07.094  3401  4908 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 06:35:07.094  3401  4911 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 06:35:07.097  3401  4911 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 06:35:07.098  3401  4940 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 06:35:07.098  3401  4940 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.firebase.auth [CONTEXT service_id=340 ]
+12-03 06:35:07.101  3401  4943 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 06:35:07.102  3401  4906 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 06:35:07.104  3401  4943 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 06:35:07.104  3401  4943 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 06:35:07.105  3401  4943 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 06:35:07.118  3279  4939 I PTCommittedOperation: Receive new configuration for com.google.android.gms.firebase.auth
+12-03 06:35:07.121  3279  4734 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 06:35:07.254  4830  4898 I TestRunner: finished: theFloatingBarKeepsItsLengthWhenTheSelectionMoves(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)
