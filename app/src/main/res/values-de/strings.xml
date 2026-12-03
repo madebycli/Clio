@@ -569,6 +569,10 @@
     <string name="nav_capsule_summary">Legt den ausgewählten Bereich auf eine Kapsel: um sein Symbol, bei „neben dem Symbol“ um Symbol und Text, beim Stil Schwebend über den ganzen Bereich. Aus: Der ausgewählte Bereich ist nur an seiner Farbe zu erkennen</string>
     <string name="nav_accent">Ausgewählten Bereich in der Akzentfarbe</string>
     <string name="nav_accent_summary">Symbol und Beschriftung des ausgewählten Bereichs in der Akzentfarbe zeigen</string>
+    <string name="nav_press_effect">Druck-Effekt</string>
+    <string name="nav_press_effect_summary">Leiste und Weiterlesen-Knopf leuchten auf, wo sie berührt werden. Aus: kein Aufleuchten beim Tippen</string>
+    <string name="details_pill_dock">Modernes Kapitel-Dock</string>
+    <string name="details_pill_dock_summary">Über der Kapitelliste schwebende Pillen für Kapitel, Seiten und Lesezeichen und für Lesen, statt der Tabs und des Lese-Knopfs</string>
     <string name="nav_opacity">Deckkraft der Leiste</string>
     <string name="nav_height_min">Mindesthöhe der Leiste</string>
     <string name="top_bar_floating">Schwebende obere Leiste</string>

@@ -808,6 +808,7 @@ private val BAR_LAYOUT_KEYS = arrayOf(
 	AppSettings.KEY_NAV_LABEL_MODE,
 	AppSettings.KEY_NAV_CAPSULE,
 	AppSettings.KEY_NAV_ACCENT,
+	AppSettings.KEY_NAV_PRESS_EFFECT,
 	AppSettings.KEY_MAIN_FAB_ROUND,
 	AppSettings.KEY_NAV_PINNED,
 	AppSettings.KEY_TOP_BAR_FLOATING,

@@ -287,6 +287,14 @@ class AppSettings internal constructor(
 	val isNavAccentColored: Boolean
 		get() = prefs.getBoolean(KEY_NAV_ACCENT, false)
 
+	/** Touching the dock lights up where it was touched (the ripple); off, the dock does not react visibly. */
+	val isNavPressEffectEnabled: Boolean
+		get() = prefs.getBoolean(KEY_NAV_PRESS_EFFECT, true)
+
+	/** The chapter list of the details shows Kototoro's floating pill dock instead of the tabs and the read button. */
+	val isDetailsPillDockEnabled: Boolean
+		get() = prefs.getBoolean(KEY_DETAILS_PILL_DOCK, false)
+
 	/**
 	 * The search bar (and the category tabs of Favourites) float above the lists of the main screen: the lists scroll
 	 * behind them instead of starting below a band at the top.
@@ -1320,6 +1328,8 @@ class AppSettings internal constructor(
 		const val KEY_NAV_HEIGHT = "nav_height"
 		const val KEY_NAV_OPACITY = "nav_opacity"
 		const val KEY_NAV_ACCENT = "nav_accent"
+		const val KEY_NAV_PRESS_EFFECT = "nav_press_effect"
+		const val KEY_DETAILS_PILL_DOCK = "details_pill_dock"
 		const val KEY_NAV_CORNER_RADIUS = "nav_corner_radius"
 		const val KEY_NAV_SPACING = "nav_spacing"
 		const val KEY_NAV_SIDE_SPACING = "nav_side_spacing"

@@ -10,6 +10,7 @@ import android.view.Menu
 import android.view.MenuItem
 import android.view.View
 import android.widget.Toast
+import androidx.annotation.StringRes
 import androidx.appcompat.widget.PopupMenu
 import androidx.core.text.buildSpannedString
 import androidx.core.text.inSpans
@@ -27,25 +28,41 @@ import io.github.landwarderer.futon.core.nav.ReaderIntent
 import io.github.landwarderer.futon.core.util.ext.getThemeColor
 import io.github.landwarderer.futon.core.util.ext.observe
 import io.github.landwarderer.futon.details.ui.model.HistoryInfo
+import io.github.landwarderer.futon.details.ui.pager.DetailsPillDock
 
+/**
+ * The read button of the details: Read or Continue, and the menu beside it (incognito, forget, download, branches).
+ * It drives either Material's split button or the floating pill dock of [DetailsPillDock], through a [Host].
+ */
 class ReadButtonDelegate(
-	private val splitButton: MaterialSplitButton,
+	private val host: Host,
 	private val viewModel: DetailsViewModel,
 	private val router: AppRouter,
-) : View.OnClickListener, PopupMenu.OnMenuItemClickListener, PopupMenu.OnDismissListener {
+) : PopupMenu.OnMenuItemClickListener, PopupMenu.OnDismissListener {
 
-	private val buttonRead = splitButton[0] as MaterialButton
-	private val buttonMenu = splitButton[1] as MaterialButton
+	constructor(splitButton: MaterialSplitButton, viewModel: DetailsViewModel, router: AppRouter) :
+		this(SplitButtonHost(splitButton), viewModel, router)
+
+	constructor(dock: DetailsPillDock, viewModel: DetailsViewModel, router: AppRouter) :
+		this(PillDockHost(dock), viewModel, router)
+
+	/** What shows the button: its label and state, and where the menu opens. */
+	interface Host {
+
+		/** The view snackbars and the reader start from. */
+		val view: View
+
+		fun setOnClickListeners(onRead: () -> Unit, onMenu: (anchor: View) -> Unit)
+
+		fun setLabel(@StringRes label: Int)
+
+		fun setEnabled(isEnabled: Boolean)
+
+		fun setMenuShown(isShown: Boolean)
+	}
 
 	private val context: Context
-		get() = buttonRead.context
-
-	override fun onClick(v: View) {
-		when (v.id) {
-			R.id.button_read -> openReader(isIncognitoMode = false)
-			R.id.button_read_menu -> showMenu()
-		}
-	}
+		get() = host.view.context
 
 	override fun onMenuItemClick(item: MenuItem): Boolean {
 		when (item.itemId) {
@@ -54,7 +71,7 @@ class ReadButtonDelegate(
 			R.id.action_download -> {
 				router.showDownloadDialog(
 					manga = setOf(viewModel.getMangaOrNull() ?: return false),
-					snackbarHost = splitButton,
+					snackbarHost = host.view,
 				)
 			}
 
@@ -69,30 +86,32 @@ class ReadButtonDelegate(
 	}
 
 	override fun onDismiss(menu: PopupMenu?) {
-		buttonMenu.isChecked = false
+		host.setMenuShown(false)
 	}
 
 	fun attach(lifecycleOwner: LifecycleOwner) {
-		buttonRead.setOnClickListener(this)
-		buttonMenu.setOnClickListener(this)
+		host.setOnClickListeners(
+			onRead = { openReader(isIncognitoMode = false) },
+			onMenu = ::showMenu,
+		)
 		combine(viewModel.isLoading, viewModel.historyInfo, ::Pair)
 			.observe(lifecycleOwner) { (isLoading, historyInfo) ->
 				onHistoryChanged(isLoading, historyInfo)
 			}
 	}
 
-	private fun showMenu() {
-		val menu = PopupMenu(context, buttonMenu)
+	private fun showMenu(anchor: View) {
+		val menu = PopupMenu(context, anchor)
 		menu.inflate(R.menu.popup_read)
 		prepareMenu(menu.menu)
 		menu.setOnMenuItemClickListener(this)
 		menu.setForceShowIcon(true)
 		menu.setOnDismissListener(this)
 		if (menu.menu.hasVisibleItems()) {
-			buttonMenu.isChecked = true
+			host.setMenuShown(true)
 			menu.show()
 		} else {
-			buttonMenu.isChecked = false
+			host.setMenuShown(false)
 		}
 	}
 
@@ -108,7 +127,7 @@ class ReadButtonDelegate(
 	private fun openReader(isIncognitoMode: Boolean) {
 		val manga = viewModel.getMangaOrNull() ?: return
 		if (viewModel.historyInfo.value.isChapterMissing) {
-			Snackbar.make(buttonRead, R.string.chapter_is_missing, Snackbar.LENGTH_SHORT)
+			Snackbar.make(host.view, R.string.chapter_is_missing, Snackbar.LENGTH_SHORT)
 				.show() // TODO
 		} else {
 			val intentBuilder = ReaderIntent.Builder(context)
@@ -126,7 +145,7 @@ class ReadButtonDelegate(
 
 	private fun onHistoryChanged(isLoading: Boolean, info: HistoryInfo) {
 		val isChaptersLoading = isLoading && (info.totalChapters <= 0 || info.isChapterMissing)
-		buttonRead.setText(
+		host.setLabel(
 			when {
 				isChaptersLoading -> R.string.loading_
 				info.isIncognitoMode -> R.string.incognito
@@ -134,7 +153,7 @@ class ReadButtonDelegate(
 				else -> R.string.read
 			},
 		)
-		splitButton.isEnabled = !isChaptersLoading && info.isValid
+		host.setEnabled(!isChaptersLoading && info.isValid)
 	}
 
 	private fun Menu.populateBranchList() {
@@ -177,4 +196,47 @@ class ReadButtonDelegate(
 		}
 		setGroupCheckable(R.id.group_branches, true, true)
 	}
+}
+
+/** Material's split button of the details: the leading button reads, the trailing one opens the menu. */
+private class SplitButtonHost(private val splitButton: MaterialSplitButton) : ReadButtonDelegate.Host {
+
+	private val buttonRead = splitButton[0] as MaterialButton
+	private val buttonMenu = splitButton[1] as MaterialButton
+
+	override val view: View
+		get() = splitButton
+
+	override fun setOnClickListeners(onRead: () -> Unit, onMenu: (anchor: View) -> Unit) {
+		buttonRead.setOnClickListener { onRead() }
+		buttonMenu.setOnClickListener { onMenu(buttonMenu) }
+	}
+
+	override fun setLabel(label: Int) = buttonRead.setText(label)
+
+	override fun setEnabled(isEnabled: Boolean) {
+		splitButton.isEnabled = isEnabled
+	}
+
+	override fun setMenuShown(isShown: Boolean) {
+		buttonMenu.isChecked = isShown
+	}
+}
+
+/** Kototoro's read pill: tapping it reads, its chevron opens the menu and splits the pill while the menu shows. */
+private class PillDockHost(private val dock: DetailsPillDock) : ReadButtonDelegate.Host {
+
+	override val view: View
+		get() = dock
+
+	override fun setOnClickListeners(onRead: () -> Unit, onMenu: (anchor: View) -> Unit) {
+		dock.onReadClick = onRead
+		dock.onMenuClick = onMenu
+	}
+
+	override fun setLabel(label: Int) = dock.setReadLabel(label)
+
+	override fun setEnabled(isEnabled: Boolean) = dock.setReadEnabled(isEnabled)
+
+	override fun setMenuShown(isShown: Boolean) = dock.setMenuExpanded(isShown)
 }

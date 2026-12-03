@@ -112,6 +112,12 @@
             android:summary="@string/nav_accent_summary"
             android:title="@string/nav_accent" />
 
+        <SwitchPreferenceCompat
+            android:defaultValue="true"
+            android:key="nav_press_effect"
+            android:summary="@string/nav_press_effect_summary"
+            android:title="@string/nav_press_effect" />
+
     </PreferenceCategory>
 
     <PreferenceCategory android:title="@string/_continue">

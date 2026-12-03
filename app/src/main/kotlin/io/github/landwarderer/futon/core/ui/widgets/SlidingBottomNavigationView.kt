@@ -144,6 +144,7 @@ class SlidingBottomNavigationView @JvmOverloads constructor(
 	private val defaultIconSize = itemIconSize
 	private val defaultIconTint = itemIconTintList
 	private val defaultTextColor = itemTextColor
+	private val defaultRippleColor = itemRippleColor
 	private var requestedMinimumHeight = minimumHeight
 	private val dockDrawable = DockBackgroundDrawable(
 		color = context.getThemeColor(materialR.attr.colorSurfaceContainer),
@@ -202,6 +203,7 @@ class SlidingBottomNavigationView @JvmOverloads constructor(
 		isVisible = false
 		alpha = 0f
 	}
+	private val continueRippleColor = continueButton.rippleColor
 
 	/** A much smaller dock that only shows icons. Only Futon's dock styles have this form. */
 	var isCompact = false
@@ -305,6 +307,13 @@ class SlidingBottomNavigationView @JvmOverloads constructor(
 		} else {
 			itemIconTintList = defaultIconTint
 			itemTextColor = defaultTextColor
+		}
+		// Without the press effect a touch does not light up the sections or the Continue button.
+		itemRippleColor = if (look.isPressEffectEnabled) defaultRippleColor else null
+		continueButton.rippleColor = if (look.isPressEffectEnabled) {
+			continueRippleColor
+		} else {
+			ColorStateList.valueOf(Color.TRANSPARENT)
 		}
 		val alpha = (look.opacity.coerceIn(DockAppearance.MIN_OPACITY, 1f) * 255).roundToInt()
 		dockDrawable.alpha = alpha

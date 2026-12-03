@@ -53,6 +53,9 @@ class ChaptersPagesSheet : BaseAdaptiveSheet<SheetChaptersPagesBinding>(),
 	private var chapterMenuProvider: ChapterPagesMenuProvider? = null
 	private var actionModeSheetLocked = false
 
+	/** Kototoro's floating pills take the place of the tabs and the split button. */
+	private var isPillDock = false
+
 	override fun onCreateViewBinding(inflater: LayoutInflater, container: ViewGroup?): SheetChaptersPagesBinding {
 		return SheetChaptersPagesBinding.inflate(inflater, container, false)
 	}
@@ -69,8 +72,13 @@ class ChaptersPagesSheet : BaseAdaptiveSheet<SheetChaptersPagesBinding>(),
 		if (!adapter.isPagesTabEnabled) {
 			defaultTab = (defaultTab - 1).coerceAtLeast(TAB_CHAPTERS)
 		}
+		isPillDock = settings.isDetailsPillDockEnabled
 		(viewModel as? DetailsViewModel)?.let { dvm ->
-			ReadButtonDelegate(binding.splitButtonRead, dvm, router).attach(viewLifecycleOwner)
+			if (isPillDock) {
+				ReadButtonDelegate(binding.pillDock, dvm, router)
+			} else {
+				ReadButtonDelegate(binding.splitButtonRead, dvm, router)
+			}.attach(viewLifecycleOwner)
 		}
 		binding.pager.offscreenPageLimit = adapter.itemCount
 		binding.pager.recyclerView?.isNestedScrollingEnabled = false
@@ -79,7 +87,10 @@ class ChaptersPagesSheet : BaseAdaptiveSheet<SheetChaptersPagesBinding>(),
 		TabLayoutMediator(binding.tabs, binding.pager, adapter).attach()
 		binding.tabs.addOnTabSelectedListener(this)
 		binding.pager.setCurrentItem(defaultTab, false)
-		binding.tabs.isVisible = adapter.itemCount > 1
+		binding.tabs.isVisible = adapter.itemCount > 1 && !isPillDock
+		if (isPillDock) {
+			bindPillDock(binding, adapter.isPagesTabEnabled)
+		}
 
 		val menuProvider = ChapterPagesMenuProvider(viewModel, this, binding.pager, settings) {
 			binding.toolbar.invalidateMenu()
@@ -131,8 +142,35 @@ class ChaptersPagesSheet : BaseAdaptiveSheet<SheetChaptersPagesBinding>(),
         }
 		val isActionModeStarted = actionModeDelegate?.isActionModeStarted == true
 		binding.toolbar.menuView?.isVisible = newState == STATE_EXPANDED && !isActionModeStarted
-		binding.splitButtonRead.isVisible = newState != STATE_EXPANDED && !isActionModeStarted
-			&& viewModel is DetailsViewModel
+		val isReadShown = newState != STATE_EXPANDED && !isActionModeStarted && viewModel is DetailsViewModel
+		if (isPillDock) {
+			binding.splitButtonRead.isVisible = false
+			binding.pillDock.setReadVisible(isReadShown)
+		} else {
+			binding.splitButtonRead.isVisible = isReadShown
+		}
+	}
+
+	/** The pill dock: its tabs follow the pager both ways, and a tap on the tab in use scrolls to the top. */
+	private fun bindPillDock(binding: SheetChaptersPagesBinding, hasPages: Boolean) {
+		val dock = binding.pillDock
+		dock.isVisible = true
+		binding.splitButtonRead.isVisible = false
+		dock.setReadVisible(viewModel is DetailsViewModel)
+		dock.setTabs(hasPages)
+		// Without the pages tab the pager holds chapters and bookmarks; the dock always counts all three.
+		fun tabOf(position: Int) = if (!hasPages && position >= TAB_PAGES) position + 1 else position
+		fun positionOf(tab: Int) = if (!hasPages && tab >= TAB_PAGES) tab - 1 else tab
+		dock.setSelectedTab(tabOf(binding.pager.currentItem))
+		binding.pager.doOnPageChanged { dock.setSelectedTab(tabOf(it)) }
+		dock.onTabClick = { tab ->
+			val position = positionOf(tab)
+			if (binding.pager.currentItem == position) {
+				onTabReselected(null)
+			} else {
+				binding.pager.currentItem = position
+			}
+		}
 	}
 
 	override fun onActionModeStarted(mode: ActionMode) {
@@ -180,6 +218,10 @@ class ChaptersPagesSheet : BaseAdaptiveSheet<SheetChaptersPagesBinding>(),
 	private fun adjustLockState() {
 		viewBinding?.run {
 			pager.isUserInputEnabled = !isLocked
+			if (isPillDock) {
+				pillDock.setTabsVisible(!isLocked)
+				return@run
+			}
 			tabs.visibility = when {
 				(pager.adapter?.itemCount ?: 0) <= 1 -> View.GONE
 				isLocked -> View.INVISIBLE
@@ -194,6 +236,10 @@ class ChaptersPagesSheet : BaseAdaptiveSheet<SheetChaptersPagesBinding>(),
 	}
 
 	private fun onNewChaptersChanged(counter: Int) {
+		if (isPillDock) {
+			viewBinding?.pillDock?.setNewChapters(counter)
+			return
+		}
 		val tab = viewBinding?.tabs?.getTabAt(0) ?: return
 		if (counter == 0) {
 			tab.removeBadge()

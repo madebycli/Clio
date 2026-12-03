@@ -94,6 +94,7 @@ class NavBarSettingsFragment :
 			AppSettings.KEY_DOCK_FULL_WIDTH,
 			AppSettings.KEY_NAV_CAPSULE,
 			AppSettings.KEY_NAV_ACCENT,
+			AppSettings.KEY_NAV_PRESS_EFFECT,
 				-> bindPreviews()
 
 			in AppSettings.DOCK_LOOK_STYLE_KEYS -> bindPreviews()

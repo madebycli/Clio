@@ -38,6 +38,8 @@ data class DockAppearance(
 	val isAccentColored: Boolean = false,
 	/** The Continue button shows the cover of the manga it continues, under a scrim. Round styles only. */
 	val isContinueCover: Boolean = false,
+	/** A touch on the dock or its Continue button lights up (the ripple). */
+	val isPressEffectEnabled: Boolean = true,
 ) {
 
 	/**
@@ -67,7 +69,7 @@ data class DockAppearance(
 
 		/**
 		 * The styles with Clio's own options: the label beside the icon, the cover in the Continue button beside the
-		 * bar, its side, the full width, size, shape, gaps, opacity, highlight and accent colour. Futon's styles keep
+		 * bar, its side, the full width, size, shape, gaps, opacity, highlight, accent colour and press effect. Futon's styles keep
 		 * Futon's look.
 		 */
 		val CLIO_STYLES = setOf(DockStyle.FLOATING)
@@ -109,6 +111,7 @@ data class DockAppearance(
 				isIndicatorEnabled = settings.isNavCapsuleEnabled,
 				isAccentColored = settings.isNavAccentColored,
 				isContinueCover = settings.isMainFabRound,
+				isPressEffectEnabled = settings.isNavPressEffectEnabled,
 			)
 		}
 	}
