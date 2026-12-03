@@ -1,0 +1,7 @@
+12-03 21:24:22.428  4585  4677 I TestRunner: started: theFloatingBarKeepsItsLengthWhenTheSelectionMoves(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)
+12-03 21:24:22.473   446   483 I netd    : tetherGetStats() -> {[]} <0.27ms>
+12-03 21:24:22.477  2110  2856 I HttpGrpcBindableService: Responding with header information for URL 'https://storage.googleapis.com/captions/emotion_recognition_v4.zip'
+12-03 21:24:22.486   644   689 D LatencyTracker: Latency tracker disabled.
+12-03 21:24:22.487  1602  2826 I AstreaHttpConnection: Started download from url='https://storage.googleapis.com/captions/emotion_recognition_v4.zip'
+12-03 21:24:22.493  1033  1162 D LatencyTracker: Latency tracker disabled.
+12-03 21:24:22.498  4585  4677 I TestRunner: finished: theFloatingBarKeepsItsLengthWhenTheSelectionMoves(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)
