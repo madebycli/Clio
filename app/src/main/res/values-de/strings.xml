@@ -573,6 +573,8 @@
     <string name="nav_press_effect_summary">Leiste und Weiterlesen-Knopf leuchten auf, wo sie berührt werden. Aus: kein Aufleuchten beim Tippen</string>
     <string name="details_pill_dock">Modernes Kapitel-Dock</string>
     <string name="details_pill_dock_summary">Über der Kapitelliste schwebende Pillen für Kapitel, Seiten und Lesezeichen und für Lesen, statt der Tabs und des Lese-Knopfs</string>
+    <string name="details_pill_dock_gap">Abstand des Kapitel-Docks</string>
+    <string name="details_pill_dock_gap_summary">Abstand in dp zwischen dem eingeklappten Kapitel-Dock und der Navigationsleiste</string>
     <string name="nav_opacity">Deckkraft der Leiste</string>
     <string name="nav_height_min">Mindesthöhe der Leiste</string>
     <string name="top_bar_floating">Schwebende obere Leiste</string>

@@ -295,6 +295,10 @@ class AppSettings internal constructor(
 	val isDetailsPillDockEnabled: Boolean
 		get() = prefs.getBoolean(KEY_DETAILS_PILL_DOCK, false)
 
+	/** Gap in dp between the collapsed modern chapter dock and the navigation bar. */
+	val detailsPillDockGap: Int
+		get() = prefs.getInt(KEY_DETAILS_PILL_DOCK_GAP, DETAILS_PILL_DOCK_GAP_DEFAULT)
+
 	/**
 	 * The search bar (and the category tabs of Favourites) float above the lists of the main screen: the lists scroll
 	 * behind them instead of starting below a band at the top.
@@ -1330,6 +1334,8 @@ class AppSettings internal constructor(
 		const val KEY_NAV_ACCENT = "nav_accent"
 		const val KEY_NAV_PRESS_EFFECT = "nav_press_effect"
 		const val KEY_DETAILS_PILL_DOCK = "details_pill_dock"
+		const val KEY_DETAILS_PILL_DOCK_GAP = "details_pill_dock_gap"
+		const val DETAILS_PILL_DOCK_GAP_DEFAULT = 12
 		const val KEY_NAV_CORNER_RADIUS = "nav_corner_radius"
 		const val KEY_NAV_SPACING = "nav_spacing"
 		const val KEY_NAV_SIDE_SPACING = "nav_side_spacing"

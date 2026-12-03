@@ -647,6 +647,8 @@
     <string name="nav_press_effect_summary">The bar and the Continue button light up where they are touched. Off: no glow on touch</string>
     <string name="details_pill_dock">Modern chapter dock</string>
     <string name="details_pill_dock_summary">Above the chapter list, floating pills for Chapters, Pages and Bookmarks and for Read, instead of the tabs and the read button</string>
+    <string name="details_pill_dock_gap">Chapter dock gap</string>
+    <string name="details_pill_dock_gap_summary">Distance in dp between the collapsed chapter dock and the navigation bar</string>
     <string name="nav_opacity">Opacity of the bar</string>
     <string name="nav_height_min">Minimum height of the bar</string>
     <string name="top_bar_floating">Floating top bar</string>

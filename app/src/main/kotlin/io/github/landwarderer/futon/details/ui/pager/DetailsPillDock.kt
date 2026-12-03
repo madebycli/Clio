@@ -78,6 +78,14 @@ private const val DIVIDER_FADE_MS = 150L
 /** ModernDetailsDockToolsWidth: the tools pill of the expanded sheet. */
 const val DETAILS_DOCK_TOOLS_WIDTH_DP = 92f
 
+/** ModernDetailsDockCompactPrimaryWidth: the read pill while the details are scrolled down. */
+private const val COMPACT_READ_WIDTH_DP = 112f
+
+/** The read label leaving (KototoroMotion.tweenEaseOut(320) with fadeFast) and coming back (380 ms, fadeDefault). */
+private const val LABEL_EXIT_MS = 320L
+private const val LABEL_EXIT_FADE_MS = 150L
+private const val LABEL_ENTER_FADE_MS = 220L
+
 /** ModernDetailsDockAnimationDurationMillis: tabs appearing, disappearing and the dock changing width. */
 private const val DOCK_ANIMATION_MS = 380L
 
@@ -151,6 +159,17 @@ class DetailsPillDock @JvmOverloads constructor(
 	private var toolsAnimator: ValueAnimator? = null
 	private var toolsDrawable: android.graphics.drawable.Drawable? = null
 
+	/**
+	 * Kototoro's compact dock (isModernDockCompact): 0 normal, 1 while the details are scrolled down with the sheet
+	 * collapsed. The tabs dock shrinks to the selected tab and the read pill to an icon pill at the end.
+	 */
+	private var compactProgress = 0f
+	private var isCompact = false
+	private var compactAnimator: ValueAnimator? = null
+	private var labelAnimator: ValueAnimator? = null
+	private var compactTabsFrom = 0
+	private var compactReadFrom = 0
+
 	/** 0 while the menu is closed, 1 while it is open; drives the corners and the gap. */
 	private var openProgress = 0f
 	private var dividerAlpha = DIVIDER_ALPHA
@@ -167,6 +186,7 @@ class DetailsPillDock @JvmOverloads constructor(
 		setPadding(dp(8f), shadow / 2, dp(8f), shadow)
 
 		tabsDock.addView(tabsRow, FrameLayout.LayoutParams(LayoutParams.WRAP_CONTENT, LayoutParams.WRAP_CONTENT))
+
 		addView(tabsDock, LayoutParams(LayoutParams.WRAP_CONTENT, LayoutParams.WRAP_CONTENT))
 
 		readDock.orientation = HORIZONTAL
@@ -294,6 +314,10 @@ class DetailsPillDock @JvmOverloads constructor(
 		for ((i, tab) in tabs.withIndex()) {
 			tab.setTint(if (i == index) primary else onSurface, isAnimated)
 		}
+		if (compactProgress > 0f) {
+			tabsRow.animate().translationX(compactTabsShift() * compactProgress)
+				.setDuration(DOCK_ANIMATION_MS).setInterpolator(FastOutSlowInInterpolator()).start()
+		}
 	}
 
 	/** The new chapters counter on the chapters tab, or none at 0. */
@@ -363,6 +387,13 @@ class DetailsPillDock @JvmOverloads constructor(
 		}
 		this.isTools = isTools
 		toolsAnimator?.cancel()
+		if (compactProgress > 0f || isCompact) {
+			isCompact = false
+			compactAnimator?.cancel()
+			labelAnimator?.cancel()
+			applyCompact(0f)
+			showLabel(1f)
+		}
 		val canMorph = isLaidOut && isReadShown && (!isTools || readDock.isVisible)
 		if (!canMorph) {
 			showReadLook()
@@ -493,6 +524,131 @@ class DetailsPillDock @JvmOverloads constructor(
 		requestLayout()
 	}
 
+	/**
+	 * Kototoro's compact dock, for the details scrolled down while the sheet is collapsed: the tabs dock narrows to the
+	 * selected tab (5 + 42 + 5 dp) and the read pill to 112 dp at the end, its label going; both in 380 ms
+	 * FastOutSlowIn. Scrolling back up brings them back.
+	 */
+	fun setCompact(isCompact: Boolean) {
+		if (this.isCompact == isCompact || isTools) {
+			return
+		}
+		this.isCompact = isCompact
+		compactAnimator?.cancel()
+		if (!isLaidOut) {
+			applyCompact(if (isCompact) 1f else 0f)
+			showLabel(if (isCompact) 0f else 1f)
+			return
+		}
+		if (compactProgress == 0f) {
+			compactTabsFrom = tabsDock.width
+			compactReadFrom = readDock.width
+		}
+		compactAnimator = ValueAnimator.ofFloat(compactProgress, if (isCompact) 1f else 0f).apply {
+			duration = DOCK_ANIMATION_MS
+			interpolator = FastOutSlowInInterpolator()
+			addUpdateListener { applyCompact(it.animatedValue as Float) }
+			start()
+		}
+		animateLabel(isShown = !isCompact)
+	}
+
+	/** Shift of the tab row that brings the selected tab to the start of the narrowed tabs dock. */
+	private fun compactTabsShift(): Float {
+		val visible = tabs.filter { it.isVisible }
+		val index = visible.indexOf(tabs.getOrNull(selectedTab)).coerceAtLeast(0)
+		return -index * (dp(TAB_BUTTON_DP) + dp(TAB_SPACING_DP)).toFloat()
+	}
+
+	private fun applyCompact(progress: Float) {
+		compactProgress = progress
+		tabsDock.isClippingContent = progress > 0f
+		val tabsLp = tabsDock.layoutParams as LayoutParams
+		val rowLp = tabsRow.layoutParams as FrameLayout.LayoutParams
+		if (progress <= 0f) {
+			tabsLp.width = LayoutParams.WRAP_CONTENT
+			tabsDock.layoutParams = tabsLp
+			rowLp.width = LayoutParams.WRAP_CONTENT
+			tabsRow.layoutParams = rowLp
+			tabsRow.translationX = 0f
+			if (!isTools) {
+				resetReadDockLayout()
+			}
+			return
+		}
+		val inner = width - paddingLeft - paddingRight
+		val tabsFrom = compactTabsFrom.takeIf { it > 0 } ?: tabsDock.width
+		val tabsTo = 2 * dp(TABS_PADDING_DP) + dp(TAB_BUTTON_DP)
+		val tabsWidth = lerp(tabsFrom, tabsTo, progress)
+		// The row keeps its full width inside the narrowing pill, which clips it to the selected tab.
+		rowLp.width = tabsFrom
+		tabsRow.layoutParams = rowLp
+		tabsLp.width = tabsWidth
+		tabsDock.layoutParams = tabsLp
+		tabsRow.translationX = compactTabsShift() * progress
+		if (readDock.isVisible) {
+			val readFrom = compactReadFrom.takeIf { it > 0 } ?: (inner - tabsFrom - dp(DOCK_GAP_DP))
+			val readWidth = lerp(readFrom, dp(COMPACT_READ_WIDTH_DP), progress)
+			val lp = readDock.layoutParams as LayoutParams
+			lp.weight = 0f
+			lp.width = readWidth
+			// The read pill keeps its end at the dock's end (Kototoro aligns it to CenterEnd).
+			lp.marginStart = (inner - tabsWidth - readWidth).coerceAtLeast(dp(DOCK_GAP_DP))
+			readDock.layoutParams = lp
+		}
+	}
+
+	private fun lerp(from: Int, to: Int, progress: Float) = (from + (to - from) * progress).roundToInt()
+
+	private fun animateLabel(isShown: Boolean) {
+		labelAnimator?.cancel()
+		val from = labelShown
+		labelAnimator = ValueAnimator.ofFloat(from, if (isShown) 1f else 0f).apply {
+			duration = if (isShown) DOCK_ANIMATION_MS else LABEL_EXIT_MS
+			interpolator = if (isShown) FastOutSlowInInterpolator() else android.view.animation.DecelerateInterpolator()
+			addUpdateListener { showLabel(it.animatedValue as Float) }
+			start()
+		}
+	}
+
+	private var labelShown = 1f
+	private var labelWidth = 0
+
+	/** The read label at [share] of its width and gap, fading faster than it shrinks as Kototoro's does. */
+	private fun showLabel(share: Float) {
+		labelShown = share
+		val lp = readLabel.layoutParams as LinearLayout.LayoutParams
+		if (share >= 1f) {
+			readLabel.isVisible = true
+			readLabel.alpha = 1f
+			lp.width = LayoutParams.WRAP_CONTENT
+			lp.marginStart = dp(READ_LABEL_GAP_DP)
+			readLabel.layoutParams = lp
+			labelWidth = 0
+			return
+		}
+		if (labelWidth <= 0) {
+			labelWidth = readLabel.width.takeIf { it > 0 } ?: readLabel.paint.measureText(readLabel.text.toString()).roundToInt()
+		}
+		readLabel.isVisible = share > 0f
+		lp.width = (labelWidth * share).roundToInt()
+		lp.marginStart = (dp(READ_LABEL_GAP_DP) * share).roundToInt()
+		readLabel.layoutParams = lp
+		// Leaving it is gone after 150 of 320 ms; coming back it is there after 220 of 380 ms.
+		readLabel.alpha = if (isCompact) {
+			((share - (1f - LABEL_EXIT_FADE_MS.toFloat() / LABEL_EXIT_MS)) / (LABEL_EXIT_FADE_MS.toFloat() / LABEL_EXIT_MS))
+		} else {
+			share * DOCK_ANIMATION_MS / LABEL_ENTER_FADE_MS
+		}.coerceIn(0f, 1f)
+	}
+
+	override fun onSizeChanged(w: Int, h: Int, oldw: Int, oldh: Int) {
+		super.onSizeChanged(w, h, oldw, oldh)
+		if (compactProgress > 0f && oldw != 0 && w != oldw) {
+			post { applyCompact(compactProgress) }
+		}
+	}
+
 	/** The menu of the read pill opened or closed: split into two pills, or join them again. */
 	fun setMenuExpanded(isExpanded: Boolean) {
 		val target = if (isExpanded) 1f else 0f
@@ -584,6 +740,18 @@ class DetailsPillDock @JvmOverloads constructor(
 			}
 		/** A fixed radius in px, or a negative value to use the percentages below. */
 		var radius = -1f
+
+		/**
+		 * Clips the content to the pill's shape, for the compact dock narrowing the pill over its tab row (a path
+		 * outline does not clip before Android 13, and clipChildren only clips a child to its own bounds).
+		 */
+		var isClippingContent = false
+			set(value) {
+				if (field != value) {
+					field = value
+					invalidate()
+				}
+			}
 		private var startShare = 1f
 		private var endShare = 1f
 		private val paint = Paint(Paint.ANTI_ALIAS_FLAG)
@@ -633,6 +801,18 @@ class DetailsPillDock @JvmOverloads constructor(
 			rect.set(0f, 0f, width.toFloat(), height.toFloat())
 			path.reset()
 			path.addRoundRect(rect, radii, Path.Direction.CW)
+		}
+
+		override fun dispatchDraw(canvas: Canvas) {
+			if (!isClippingContent) {
+				super.dispatchDraw(canvas)
+				return
+			}
+			buildPath(width, height)
+			val count = canvas.save()
+			canvas.clipPath(path)
+			super.dispatchDraw(canvas)
+			canvas.restoreToCount(count)
 		}
 
 		override fun onDraw(canvas: Canvas) {

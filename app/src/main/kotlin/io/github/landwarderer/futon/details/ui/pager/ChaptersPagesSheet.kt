@@ -66,6 +66,9 @@ class ChaptersPagesSheet : BaseAdaptiveSheet<SheetChaptersPagesBinding>(),
 	/** Kototoro's floating pills take the place of the tabs and the split button. */
 	private var isPillDock = false
 
+	/** The last settled or ongoing state of the sheet, for the compact dock. */
+	private var sheetState = STATE_COLLAPSED
+
 	override fun onCreateViewBinding(inflater: LayoutInflater, container: ViewGroup?): SheetChaptersPagesBinding {
 		return SheetChaptersPagesBinding.inflate(inflater, container, false)
 	}
@@ -140,8 +143,12 @@ class ChaptersPagesSheet : BaseAdaptiveSheet<SheetChaptersPagesBinding>(),
 		} else {
 			PeekHeightController(
 				views = arrayOf(binding.headerBar, binding.toolbar),
-				// Kototoro's collapsed dock keeps 26 dp above the navigation bar; 6 dp of it is the dock's own padding.
-				extraBottom = if (isPillDock) (PILL_DOCK_CLEARANCE_DP * resources.displayMetrics.density).toInt() else 0,
+				// The gap from the collapsed pills to the navigation bar, as set; 6 dp of it is the dock's own padding.
+				extraBottom = if (isPillDock) {
+					((settings.detailsPillDockGap - PILL_DOCK_PADDING_DP) * resources.displayMetrics.density).toInt()
+				} else {
+					0
+				},
 			).attach()
 		}
 	}
@@ -151,6 +158,11 @@ class ChaptersPagesSheet : BaseAdaptiveSheet<SheetChaptersPagesBinding>(),
 	override fun onStateChanged(sheet: View, newState: Int) {
         val binding = viewBinding ?: return
         binding.layoutTouchBlock.isTouchEventsAllowed = dialog != null || newState != STATE_COLLAPSED
+		sheetState = newState
+		if (isPillDock && newState != STATE_COLLAPSED) {
+			// Kototoro's compact dock belongs to the collapsed sheet only.
+			binding.pillDock.setCompact(false)
+		}
         if (newState == STATE_DRAGGING || newState == STATE_SETTLING) {
             return
         }
@@ -238,6 +250,53 @@ class ChaptersPagesSheet : BaseAdaptiveSheet<SheetChaptersPagesBinding>(),
 		// Kototoro's dock straightens from 98 % height as the sheet opens.
 		binding.pillDock.scaleY = 0.98f + 0.02f * eased
 		fadeDetailsContent(p)
+	}
+
+	/**
+	 * Kototoro's compact dock: scrolling the details down by 32 dp while the sheet is collapsed narrows the pills,
+	 * scrolling back up by 16 dp widens them; each turn of direction starts counting anew.
+	 */
+	private fun watchDetailsScroll(dock: DetailsPillDock) {
+		val scrollView = activity?.findViewById<View>(R.id.scrollView) ?: return
+		val density = resources.displayMetrics.density
+		val collapseAt = (PILL_COMPACT_COLLAPSE_DP * density).toInt()
+		val expandAt = (PILL_COMPACT_EXPAND_DP * density).toInt()
+		var lastY = scrollView.scrollY
+		var accumulated = 0
+		val listener = android.view.ViewTreeObserver.OnScrollChangedListener {
+			val y = scrollView.scrollY
+			val delta = y - lastY
+			lastY = y
+			if (delta == 0) {
+				return@OnScrollChangedListener
+			}
+			if (sheetState != STATE_COLLAPSED) {
+				accumulated = 0
+				return@OnScrollChangedListener
+			}
+			accumulated = when {
+				delta > 0 && accumulated < 0 -> delta
+				delta < 0 && accumulated > 0 -> delta
+				else -> accumulated + delta
+			}
+			when {
+				accumulated >= collapseAt -> {
+					dock.setCompact(true)
+					accumulated = 0
+				}
+
+				accumulated <= -expandAt -> {
+					dock.setCompact(false)
+					accumulated = 0
+				}
+			}
+		}
+		scrollView.viewTreeObserver.addOnScrollChangedListener(listener)
+		viewLifecycleOwner.lifecycle.addObserver(object : DefaultLifecycleObserver {
+			override fun onDestroy(owner: LifecycleOwner) {
+				scrollView.viewTreeObserver.removeOnScrollChangedListener(listener)
+			}
+		})
 	}
 
 	/** Kototoro fades the details screen under the sheet out as the sheet opens (alpha = 1 - expansion progress). */
@@ -357,6 +416,9 @@ class ChaptersPagesSheet : BaseAdaptiveSheet<SheetChaptersPagesBinding>(),
 	private fun bindPillDock(binding: SheetChaptersPagesBinding, hasPages: Boolean) {
 		val dock = binding.pillDock
 		dock.isVisible = true
+		if (dialog == null) {
+			watchDetailsScroll(dock)
+		}
 		binding.splitButtonRead.isVisible = false
 		applyPillDockChrome(binding)
 		binding.toolbar.viewTreeObserver.addOnGlobalLayoutListener { viewBinding?.let(::styleToolsPill) }
@@ -473,7 +535,9 @@ class ChaptersPagesSheet : BaseAdaptiveSheet<SheetChaptersPagesBinding>(),
 		private const val PILL_PANE_RISE_DP = 18f
 
 		/** ExpandedPaneUtilityDock: 52 dp high, 4 dp padding, the container's 6 dp shadow. */
-		private const val PILL_DOCK_CLEARANCE_DP = 20f
+		private const val PILL_DOCK_PADDING_DP = 6f
+		private const val PILL_COMPACT_COLLAPSE_DP = 32f
+		private const val PILL_COMPACT_EXPAND_DP = 16f
 		private const val PILL_HEIGHT_DP = 52f
 		private const val PILL_TOOLS_PADDING_DP = 4f
 		private const val PILL_TOOLS_ELEVATION_DP = 6f
