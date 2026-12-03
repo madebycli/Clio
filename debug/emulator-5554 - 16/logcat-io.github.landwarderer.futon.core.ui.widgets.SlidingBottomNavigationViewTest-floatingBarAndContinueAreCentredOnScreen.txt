@@ -1,0 +1,4 @@
+12-03 07:33:41.564  4769  4814 I TestRunner: started: floatingBarAndContinueAreCentredOnScreen(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)
+12-03 07:33:41.583   655   669 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-03 07:33:42.157   655   687 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 07:33:42.223  4769  4814 I TestRunner: finished: floatingBarAndContinueAreCentredOnScreen(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)

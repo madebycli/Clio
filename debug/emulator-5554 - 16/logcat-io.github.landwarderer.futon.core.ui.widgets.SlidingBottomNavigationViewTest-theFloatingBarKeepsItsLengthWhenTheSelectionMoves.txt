@@ -1,0 +1,10 @@
+12-03 07:33:37.744  4769  4814 I TestRunner: started: theFloatingBarKeepsItsLengthWhenTheSelectionMoves(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)
+12-03 07:33:37.765  2128  3616 I HttpGrpcBindableService: [pfd-write] DOWNLOAD COMPLETE: Downloaded 63360223 bytes from URL [https://storage.googleapis.com/captions/soda-en-US-v3056.zip].
+12-03 07:33:37.766  2128  3616 W System.err: val in interceptor: null
+12-03 07:33:37.767  1631  2593 I AstreaHttpConnection: DOWNLOAD COMPLETE: Downloaded unknown number of bytes from https://storage.googleapis.com/captions/soda-en-US-v3056.zip.
+12-03 07:33:37.774  1631  1920 I SP.AiAi : Download stopped: captions_i18n_v0_en-US:asr_en-US_v3056, succeeded, size: 63360223
+12-03 07:33:37.777  2128  2279 W System.err: Seeding context with ref: 256275081
+12-03 07:33:37.777  2128  2279 I HttpGrpcBindableService: Downloading requested for URL 'https://storage.googleapis.com/captions/input_predictions_en-US_v4.zip'
+12-03 07:33:37.790  2128  2279 I HttpGrpcBindableService: Responding with header information for URL 'https://storage.googleapis.com/captions/input_predictions_en-US_v4.zip'
+12-03 07:33:37.791  1631  2592 I AstreaHttpConnection: Started download from url='https://storage.googleapis.com/captions/input_predictions_en-US_v4.zip'
+12-03 07:33:37.829  4769  4814 I TestRunner: finished: theFloatingBarKeepsItsLengthWhenTheSelectionMoves(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)

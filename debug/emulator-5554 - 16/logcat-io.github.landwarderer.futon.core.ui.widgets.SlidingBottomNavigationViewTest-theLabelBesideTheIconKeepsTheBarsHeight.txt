@@ -1,0 +1,67 @@
+12-03 07:33:35.707  4769  4814 I TestRunner: started: theLabelBesideTheIconKeepsTheBarsHeight(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)
+12-03 07:33:35.721  1493  1998 I DownloadManager: DownloadManager$4.onSuccess():564 download for __KLP_delight__en-840 is finished with files # mxp@9ed2ba84
+12-03 07:33:35.721  1493  1998 I ForegroundDownloadTaskWorker: ForegroundDownloadTaskWorker$1.onSuccess():69 onSuccess
+12-03 07:33:35.722  1493  1888 I DataFileManager: DataFileManager.addDataWithoutNotify():185 adding data en-840 mdd
+12-03 07:33:35.722  1493  1888 I DelightKLPDownloader: DelightKLPDownloader$2.onSuccess():222 klp en_840 downloaded with version 2025031300
+12-03 07:33:35.735  1493  1999 I SuperDelight: SuperDelightBundledMetadataParser.addSystemLms():202 system lm dir /system/usr/share/ime/google/d3_lms does not exist or is not readable
+12-03 07:33:35.736  1493  1999 I SuperDelight: SuperDelightBundledMetadataParser.parse():192 SuperDelightBundledMetadataParser#parse(): manifest parsed with 1 packs
+12-03 07:33:35.736  1493  2147 E MDDSuperpacks: MDDSuperpacks.parseManifest():476 cannot find metadata for delight_overrides
+12-03 07:33:35.738  1493  1919 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=d6833414-79cc-4865-a8cc-e20290cdfa11, tags={ com.google.android.libraries.inputmethod.mdd.ForegroundDownloadTaskWorker,foreground_download_work } ]
+12-03 07:33:35.761  2616  4602 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 07:33:35.766  2616  4808 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 07:33:35.768  2616  4808 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 07:33:35.768  2616  4808 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 07:33:35.769  2616  4788 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 07:33:35.771  2447  4798 I PTCommittedOperation: Receive new configuration for com.google.android.gms.test_process_stable
+12-03 07:33:35.772  2447  4474 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 07:33:35.773  2616  4788 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 07:33:35.775  2616  4788 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.test_process_stable [CONTEXT service_id=340 ]
+12-03 07:33:35.777  2616  4757 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 07:33:35.777  2616  4638 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 07:33:35.777  2616  4753 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 07:33:35.778  2616  4753 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 07:33:35.778  2616  4753 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 07:33:35.779  2616  4753 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 07:33:35.779  2616  4640 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 07:33:36.404   655   698 I WifiService: isFeatureSupported uid=1000 returns [WIFI_FEATURE_INFRA, WIFI_FEATURE_P2P, WIFI_FEATURE_MOBILE_HOTSPOT, WIFI_FEATURE_WPA3_SAE, WIFI_FEATURE_WPA3_SUITE_B, WIFI_FEATURE_OWE, WIFI_FEATURE_DPP, WIFI_FEATURE_AP_RAND_MAC, WIFI_FEATURE_MBO, WIFI_FEATURE_FILS_SHA256, WIFI_FEATURE_FILS_SHA384, WIFI_FEATURE_SAE_PK, WIFI_FEATURE_DPP_ENROLLEE_RESPONDER, WIFI_FEATURE_PASSPOINT_TERMS_AND_CONDITIONS, WIFI_FEATURE_WFD_R2, WIFI_FEATURE_DECORATED_IDENTITY, WIFI_FEATURE_TRUST_ON_FIRST_USE, WIFI_FEATURE_SET_TLS_MINIMUM_VERSION, WIFI_FEATURE_TLS_V1_3, WIFI_FEATURE_WEP, WIFI_FEATURE_WPA_PERSONAL]
+12-03 07:33:36.824   451   491 I netd    : tetherGetStats() -> {[]} <5.51ms>
+12-03 07:33:36.839   451   491 I netd    : bandwidthSetGlobalAlert(2097152) <0.17ms>
+12-03 07:33:36.860   451   491 I netd    : tetherGetStats() -> {[]} <0.69ms>
+12-03 07:33:36.862   655   954 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-03 07:33:36.863   655   954 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-03 07:33:36.863   655   954 D InetDiagMessage: Destroyed live tcp sockets for uids={10103} in 1ms
+12-03 07:33:37.343   655   954 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-03 07:33:37.344   655   954 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-03 07:33:37.344   655   954 D InetDiagMessage: Destroyed live tcp sockets for uids={10105} in 1ms
+12-03 07:33:37.384   655  2050 I WifiService: getWifiEnabledState uid=10147 state=3
+12-03 07:33:37.448   655   954 D ConnectivityService: reportNetworkConnectivity(101, false) by 10147
+12-03 07:33:37.449  1116  2529 D NetworkMonitor/101: Forcing reevaluation for UID 10147. Dns signal count: 0
+12-03 07:33:37.453   451  4820 I resolv  : ResNSendHandler::run: 0 / {101 983141 101 983141 1073 1}
+12-03 07:33:37.454   451  4820 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x720d35955010
+12-03 07:33:37.455   451  4821 I resolv  : ResNSendHandler::run: 0 / {101 983141 101 983141 1073 1}
+12-03 07:33:37.455   451  4821 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x720d559520b0
+12-03 07:33:37.457   451  4822 I resolv  : ResNSendHandler::run: 0 / {101 983141 101 983141 1073 1}
+12-03 07:33:37.457   451  4823 I resolv  : ResNSendHandler::run: 0 / {101 983141 101 983141 1073 1}
+12-03 07:33:37.457   451  4823 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x720d559535b0
+12-03 07:33:37.462   451  4822 I resolv  : res_nsend: used send_dg 160 terrno: 0
+12-03 07:33:37.463  1116  4819 D NetworkMonitor/101: PROBE_DNS connectivitycheck.gstatic.com 12ms OK 142.251.150.120,2001:4860:4826:7800::
+12-03 07:33:37.464   451  4824 I resolv  : GetAddrInfoHandler::run: {101 983141 101 983141 1073 1}
+12-03 07:33:37.465   451  4825 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-03 07:33:37.465   451  4826 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-03 07:33:37.465   451  4825 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x720d559520b0
+12-03 07:33:37.465   451  4825 I resolv  : doQuery: rcode=0, ancount=1, return value=75
+12-03 07:33:37.465   451  4826 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x720d559535b0
+12-03 07:33:37.465   451  4826 I resolv  : doQuery: rcode=0, ancount=1, return value=63
+12-03 07:33:37.482  1116  4818 D NetworkMonitor/101: PROBE_DNS www.google.com 32ms OK 142.251.157.119,142.251.154.119,142.251.153.119,142.251.152.119,142.251.150.119,142.251.156.119,142.251.151.119,142.251.155.119,2001:4860:482d:7700::,2001:4860:482c:7700::,2001:4860:482a:7700::,2001:4860:4827:7700::,2001:4860:4829:7700::,2001:4860:4826:7700::,2001:4860:482b:7700::,2001:4860:4828:7700::
+12-03 07:33:37.483   451  4827 I resolv  : GetAddrInfoHandler::run: {101 983141 101 983141 1073 1}
+12-03 07:33:37.483   451  4829 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-03 07:33:37.483   451  4829 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x720ce594e7f0
+12-03 07:33:37.483   451  4829 I resolv  : doQuery: rcode=0, ancount=8, return value=160
+12-03 07:33:37.483   451  4828 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-03 07:33:37.484   451  4828 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x720d35955010
+12-03 07:33:37.484   451  4828 I resolv  : doQuery: rcode=0, ancount=8, return value=256
+12-03 07:33:37.488  1116  4819 D NetworkMonitor/101: PROBE_HTTP http://connectivitycheck.gstatic.com/generate_204 time=24ms ret=204 request={Connection=[close], User-Agent=[Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.32 Safari/537.36]} headers={null=[HTTP/1.1 204 No Content], Connection=[close], Content-Length=[0], Cross-Origin-Resource-Policy=[cross-origin], Date=[Thu, 03 Dec 2026 07:33:37 GMT], X-Android-Received-Millis=[1796283217488], X-Android-Response-Source=[NETWORK 204], X-Android-Selected-Protocol=[http/1.1], X-Android-Sent-Millis=[1796283217472]}
+12-03 07:33:37.533  1116  4818 D NetworkMonitor/101: PROBE_HTTPS https://www.google.com/generate_204 time=50ms ret=204 request={Connection=[close], User-Agent=[Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.32 Safari/537.36]} headers={null=[HTTP/1.1 204 No Content], Alt-Svc=[h3=":443"; ma=2592000,h3-29=":443"; ma=2592000], Connection=[close], Content-Length=[0], Cross-Origin-Resource-Policy=[cross-origin], Date=[Thu, 03 Dec 2026 07:33:38 GMT], X-Android-Received-Millis=[1796283217533], X-Android-Response-Source=[NETWORK 204], X-Android-Selected-Protocol=[http/1.1], X-Android-Sent-Millis=[1796283217526]}
+12-03 07:33:37.536  1116  4817 D NetworkMonitor/101: isCaptivePortal: isSuccessful()=true isPortal()=false RedirectUrl=null isPartialConnectivity()=false Time=86ms
+12-03 07:33:37.538   655   954 D ConnectivityService: [101 WIFI] validation passed
+12-03 07:33:37.743  4769  4814 I TestRunner: finished: theLabelBesideTheIconKeepsTheBarsHeight(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)

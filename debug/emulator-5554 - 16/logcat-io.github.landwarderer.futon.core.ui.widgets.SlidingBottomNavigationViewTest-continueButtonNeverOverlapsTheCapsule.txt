@@ -1,0 +1,37 @@
+12-03 07:33:39.992  4769  4814 I TestRunner: started: continueButtonNeverOverlapsTheCapsule(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)
+12-03 07:33:40.311  2447  4377 I GMS_MM_Logger: Memory Metric Logging not allowed. Stopping.
+12-03 07:33:40.339   451   491 I netd    : tetherGetStats() -> {[]} <0.25ms>
+12-03 07:33:40.822  1631  2039 I SP.AiAi : Sync for captions_i18n_v0_en-US succeeded in 37092 ms: {added: [asr_en-US_v3056, input_predictions_en-US_v4], removed: [asr_en-US_v3003], metadata: false
+12-03 07:33:40.845  1631  2039 I SP.AiAi : GC for 'captions_i18n_v0_en-US' (10) with ttl of 0 ms took 0 ms (0/0/0)
+12-03 07:33:40.846  1631  2039 I AiAiNowPlaying: Superpacks changed. Refreshing FA controller
+12-03 07:33:40.848  1631  3840 I AiAiCaptions: downloadSuperpack(): Sync of superpack 'captions_i18n_v0_en-US' version 20240825 was completed but currently using active version 20210623
+12-03 07:33:40.848  1631  1920 E SP.Service.AiAi: captions_i18n_v0_en-US is opened by other clients. It will stay open until all clients close it.
+12-03 07:33:40.848  1631  3840 I AiAiCaptions: downloadSuperpack(): Successfully downloaded superpack 'captions_i18n_v0_en-US' version 20240825.
+12-03 07:33:41.126  1662  3363 I IPCThreadState: oneway function results for code 2 on binder at 0x7fe85ba7f130 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-03 07:33:41.127  3655  4337 I IPCThreadState: oneway function results for code 2 on binder at 0x7fe85ba73dc0 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-03 07:33:41.128  3655  3655 W TimedProcessReaper: Memory state is: 400
+12-03 07:33:41.128  3655  3655 W TimedProcessReaper: onTrimMemory=40. Killing process to refresh configuration
+12-03 07:33:41.128  3655  3655 I Process : Sending signal. PID: 3655 SIG: 9
+12-03 07:33:41.149   655   954 D ConnectivityService: releasing NetworkRequest [ REQUEST id=135, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10147 RequestorUid: 10147 RequestorPkg: com.google.android.googlequicksearchbox UnderlyingNetworks: Null] ] (release request)
+12-03 07:33:41.152   655   690 I libprocessgroup: Removed cgroup /sys/fs/cgroup/apps/uid_10147/pid_3655
+12-03 07:33:41.152   454   454 I Zygote  : Process 3655 exited due to signal 9 (Killed)
+12-03 07:33:41.164  1155  1155 I Zygote  : Process 3996 exited cleanly (0)
+12-03 07:33:41.165   655   690 I libprocessgroup: Removed cgroup /sys/fs/cgroup/apps/uid_99000/pid_3996
+12-03 07:33:41.236   655   948 D WifiClientModeImpl[47805:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=48 freq=2437 RxLinkSpeed=2
+12-03 07:33:41.237   655   948 D WifiDataStall: tx tput in kbps: 37000
+12-03 07:33:41.237   655   948 D WifiDataStall: rx tput in kbps: 37000
+12-03 07:33:41.237   655   948 V WifiConfigManager: Updating scan detail cache freq=2437 BSSID=02:15:b2:00:00:01 RSSI=-50 for "AndroidWifi"NONE
+12-03 07:33:41.237   655   948 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-03 07:33:41.238   655   948 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-03 07:33:41.238   655   948 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-03 07:33:41.238   655   948 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-03 07:33:41.238   655   948 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-03 07:33:41.238   655   948 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-03 07:33:41.238   655   948 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-03 07:33:41.238   655   948 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-03 07:33:41.239   655   948 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 1955213125 SSID: "AndroidWifi", BSSID: 02:15:b2:00:00:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 48Mbps, Tx Link speed: 48Mbps, Max Supported Tx Link speed: 54Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 54Mbps, Frequency: 2437MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-03 07:33:41.239   655   948 D WifiScoreCard: txRate: 303 txSpeed: 48
+12-03 07:33:41.239   655   948 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 157573829 RSSI -50 txSpeed 48
+12-03 07:33:41.240   655   948 D WifiClientModeImpl[47805:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 2 0 "AndroidWifi" 02:15:b2:00:00:01 rssi=-50 f=2437 sc=60 link=48 tx=302.3, 0.0, 0.0 rx=1469.8 bcn=0 [on:0 tx:0 rx:0 period:3004] from screen [on:0 period:986891512] score=60
+12-03 07:33:41.499   655   789 E ReportEncoder: No watchlist hash
+12-03 07:33:41.563  4769  4814 I TestRunner: finished: continueButtonNeverOverlapsTheCapsule(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)
