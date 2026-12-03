@@ -1,0 +1,21 @@
+12-03 10:06:18.179  4962  5000 I TestRunner: started: buildsInEveryStyleLabelModeAndSize(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)
+12-03 10:06:18.209  2123  2356 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+12-03 10:06:18.267  4962  4967 W rer.futon.debug: Suspending all threads took: 7.219ms
+12-03 10:06:19.253  4031  4189 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.clearcut.uploader.QosUploaderService finished executing. cause:5 result: 1 elapsed_millis: 4281 uptime_millis: 4281 exec_start_elapsed_seconds: 234 [CONTEXT service_id=218 ]
+12-03 10:06:19.884   647   937 D WifiClientModeImpl[47071:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=9 freq=2437 RxLinkSpeed=2
+12-03 10:06:19.885   647   937 D WifiDataStall: tx tput in kbps: 37000
+12-03 10:06:19.885   647   937 D WifiDataStall: rx tput in kbps: 37000
+12-03 10:06:19.885   647   937 V WifiConfigManager: Updating scan detail cache freq=2437 BSSID=02:15:b2:00:00:01 RSSI=-50 for "AndroidWifi"NONE
+12-03 10:06:19.886   647   937 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-03 10:06:19.886   647   937 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-03 10:06:19.886   647   937 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-03 10:06:19.886   647   937 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-03 10:06:19.886   647   937 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-03 10:06:19.886   647   937 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-03 10:06:19.886   647   937 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-03 10:06:19.886   647   937 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-03 10:06:19.888   647   937 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 77387460 SSID: "AndroidWifi", BSSID: 02:15:b2:00:00:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 9Mbps, Tx Link speed: 9Mbps, Max Supported Tx Link speed: 54Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 54Mbps, Frequency: 2437MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-03 10:06:19.888   647   937 D WifiScoreCard: txRate: 44 txSpeed: 9
+12-03 10:06:19.888   647   937 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 1495298575 RSSI -50 txSpeed 9
+12-03 10:06:19.889   647   937 D WifiClientModeImpl[47071:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 02:15:b2:00:00:01 rssi=-50 f=2437 sc=60 link=9 tx=43.6, 0.0, 0.0 rx=149.2 bcn=0 [on:0 tx:0 rx:0 period:3006] from screen [on:0 period:996050160] score=60
+12-03 10:06:20.872  4962  5000 I TestRunner: finished: buildsInEveryStyleLabelModeAndSize(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)

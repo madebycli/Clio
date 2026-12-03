@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuites tests="8" failures="0" errors="0" skipped="0" time="33.977" timestamp="2026-12-03T10:06:48" hostname="localhost">
+  <testsuite name="io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest" tests="5" failures="0" errors="0" skipped="0" time="9.493" timestamp="2026-12-03T10:06:48" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554 - 16" />
+      <property name="flavor" value="" />
+      <property name="project" value=":app" />
+    </properties>
+    <testcase name="theLabelBesideTheIconKeepsTheBarsHeight" classname="io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest" time="4.253" />
+    <testcase name="theFloatingBarKeepsItsLengthWhenTheSelectionMoves" classname="io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest" time="0.107" />
+    <testcase name="buildsInEveryStyleLabelModeAndSize" classname="io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest" time="2.713" />
+    <testcase name="continueButtonNeverOverlapsTheCapsule" classname="io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest" time="1.715" />
+    <testcase name="floatingBarAndContinueAreCentredOnScreen" classname="io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest" time="0.705" />
+  </testsuite>
+  <testsuite name="io.github.landwarderer.futon.main.ui.RapidTabSelectionTest" tests="1" failures="0" errors="0" skipped="0" time="9.903" timestamp="2026-12-03T10:06:48" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554 - 16" />
+      <property name="flavor" value="" />
+      <property name="project" value=":app" />
+    </properties>
+    <testcase name="latestSelectionOwnsTheOnlyResumedTab" classname="io.github.landwarderer.futon.main.ui.RapidTabSelectionTest" time="9.903" />
+  </testsuite>
+  <testsuite name="io.github.landwarderer.futon.main.ui.MainScreenDockCoverTest" tests="2" failures="0" errors="0" skipped="0" time="12.095" timestamp="2026-12-03T10:06:48" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554 - 16" />
+      <property name="flavor" value="" />
+      <property name="project" value=":app" />
+    </properties>
+    <testcase name="theContinueButtonShowsTheCoverOverTheFullWidth" classname="io.github.landwarderer.futon.main.ui.MainScreenDockCoverTest" time="6.717" />
+    <testcase name="theContinueButtonShowsTheCoverOnTheFloatingDock" classname="io.github.landwarderer.futon.main.ui.MainScreenDockCoverTest" time="5.378" />
+  </testsuite>
+</testsuites>
