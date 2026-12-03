@@ -1,0 +1,126 @@
+12-03 22:32:45.872  4333  4376 I TestRunner: started: theFloatingBarKeepsItsLengthWhenTheSelectionMoves(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)
+12-03 22:32:45.877  3651  3815 D eatg    : Starting download: https://c.tenor.com/3t2SPYOflNkAAAAk/tenor.gif
+12-03 22:32:45.877  3651  3815 V eatg    : Is http uri, downloading (uri: https://c.tenor.com/3t2SPYOflNkAAAAk/tenor.gif)
+12-03 22:32:45.887  3651  3823 D eatg    : Starting download: https://c.tenor.com/m_-VJ2iNpsEAAAAk/tenor.gif
+12-03 22:32:45.887  3651  3823 V eatg    : Is http uri, downloading (uri: https://c.tenor.com/m_-VJ2iNpsEAAAAk/tenor.gif)
+12-03 22:32:45.899  3651  3790 D eatg    : Starting download: https://c.tenor.com/NoiUGjNEHpkAAAAk/tenor.gif
+12-03 22:32:45.899  3651  3790 V eatg    : Is http uri, downloading (uri: https://c.tenor.com/NoiUGjNEHpkAAAAk/tenor.gif)
+12-03 22:32:45.919  4387  4426 I cr_WVCFactoryProvider: version=133.0.6943.137 (694313738) minSdkVersion=29 isBundle=false multiprocess=true packageId=2
+12-03 22:32:45.930  4387  4426 I chbox:googleapp: AssetManager2(0x74fa558e0458) locale list changing from [] to [en-US]
+12-03 22:32:45.937  1789  1789 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.auth.blockstore.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+12-03 22:32:45.937  1789  1789 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.auth.blockstore.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+12-03 22:32:45.939  3651  3815 D eatg    : Starting download: https://c.tenor.com/u98K_QYTASYAAAAk/tenor.gif
+12-03 22:32:45.939  3651  3815 V eatg    : Is http uri, downloading (uri: https://c.tenor.com/u98K_QYTASYAAAAk/tenor.gif)
+12-03 22:32:45.947  3651  3823 D eatg    : Starting download: https://c.tenor.com/7pnKXGSif10AAAAk/tenor.gif
+12-03 22:32:45.947  3651  3823 V eatg    : Is http uri, downloading (uri: https://c.tenor.com/7pnKXGSif10AAAAk/tenor.gif)
+12-03 22:32:45.967  2172  2672 I PhenotypeResourceReader: unable to find any Phenotype resource metadata for com.google.android.onetimeinitializer
+12-03 22:32:45.975  4387  4426 D nativeloader: Load /data/app/~~SZg0UK97mLGahkJXkSQSdQ==/com.google.android.trichromelibrary_694313738-tFOdtnW23cZziRF71mY0mg==/TrichromeLibrary.apk!/lib/x86_64/libmonochrome_64.so using class loader ns clns-12 (caller=/data/app/~~M4tsWBJQGG4QlJW2pgb6Pw==/com.google.android.webview-VBYRAIUmkzu9NfB8lJ5h2w==/WebViewGoogle.apk): ok
+12-03 22:32:45.995  4387  4426 D nativeloader: Load /system/lib64/libwebviewchromium_plat_support.so using class loader ns clns-12 (caller=/data/app/~~M4tsWBJQGG4QlJW2pgb6Pw==/com.google.android.webview-VBYRAIUmkzu9NfB8lJ5h2w==/WebViewGoogle.apk): ok
+12-03 22:32:46.023  1789  4390 I constellation: [event_manager] Starting session. sessionId: ca646442-ded3-4f4a-ae00-a3c46896975f from trigger: 7
+12-03 22:32:46.023  4387  4431 I chromium: [1203/223246.007382:INFO:variations_seed_loader.cc(67)] Failed to open file for reading.: No such file or directory (2)
+12-03 22:32:46.024  4387  4431 I cr_VariationsUtils: Failed reading seed file "/data/user/0/com.google.android.googlequicksearchbox/app_webview_assistant/variations_seed_new"
+12-03 22:32:46.024  4387  4431 I chromium: [1203/223246.024645:INFO:variations_seed_loader.cc(67)] Failed to open file for reading.: No such file or directory (2)
+12-03 22:32:46.024  4387  4431 I cr_VariationsUtils: Failed reading seed file "/data/user/0/com.google.android.googlequicksearchbox/app_webview_assistant/variations_seed"
+12-03 22:32:46.025  4387  4429 I cr_VariationsUtils: Requesting new seed from IVariationsSeedServer
+12-03 22:32:46.038   657  1837 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10165, packageName = null, attributionTag = null, token = android.os.Binder@f9f6379, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-03 22:32:46.058  4387  4387 I cr_LibraryLoader: Successfully loaded native library
+12-03 22:32:46.063  1789  2956 E humv    : *~*~*~ Previous channel {0} was garbage collected without being shut down! ~*~*~*
+12-03 22:32:46.063  1789  2956 E humv    :     Make sure to call shutdown()/shutdownNow()
+12-03 22:32:46.063  1789  2956 E humv    : java.lang.RuntimeException: ManagedChannel allocation site
+12-03 22:32:46.063  1789  2956 E humv    : 	at humu.<init>(:com.google.android.gms@252635038@25.26.35 (260800-783060121):21)
+12-03 22:32:46.063  1789  2956 E humv    : 	at humv.<init>(:com.google.android.gms@252635038@25.26.35 (260800-783060121):10)
+12-03 22:32:46.063  1789  2956 E humv    : 	at humt.a(:com.google.android.gms@252635038@25.26.35 (260800-783060121):250)
+12-03 22:32:46.063  1789  2956 E humv    : 	at htxu.a(:com.google.android.gms@252635038@25.26.35 (260800-783060121):5)
+12-03 22:32:46.063  1789  2956 E humv    : 	at azji.a(:com.google.android.gms@252635038@25.26.35 (260800-783060121):70)
+12-03 22:32:46.063  1789  2956 E humv    : 	at aziz.u(:com.google.android.gms@252635038@25.26.35 (260800-783060121):119)
+12-03 22:32:46.063  1789  2956 E humv    : 	at aziz.e(:com.google.android.gms@252635038@25.26.35 (260800-783060121):5)
+12-03 22:32:46.063  1789  2956 E humv    : 	at enei.a(:com.google.android.gms@252635038@25.26.35 (260800-783060121):45)
+12-03 22:32:46.063  1789  2956 E humv    : 	at endn.c(:com.google.android.gms@252635038@25.26.35 (260800-783060121):20)
+12-03 22:32:46.063  1789  2956 E humv    : 	at endn.a(:com.google.android.gms@252635038@25.26.35 (260800-783060121):3)
+12-03 22:32:46.063  1789  2956 E humv    : 	at augc.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):5)
+12-03 22:32:46.063  1789  2956 E humv    : 	at azpj.c(:com.google.android.gms@252635038@25.26.35 (260800-783060121):50)
+12-03 22:32:46.063  1789  2956 E humv    : 	at azpj.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):70)
+12-03 22:32:46.063  1789  2956 E humv    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-03 22:32:46.063  1789  2956 E humv    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-03 22:32:46.063  1789  2956 E humv    : 	at azva.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):8)
+12-03 22:32:46.063  1789  2956 E humv    : 	at java.lang.Thread.run(Thread.java:1119)
+12-03 22:32:46.071   454  4432 I resolv  : GetAddrInfoHandler::run: {101 786533 101 983141 10145 0}
+12-03 22:32:46.072   454  4433 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-03 22:32:46.072   454  4434 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-03 22:32:46.072  4387  4387 I cr_CachingUmaRecorder: Flushed 8 samples from 7 histograms, 0 samples were dropped.
+12-03 22:32:46.077   454  4433 I resolv  : res_nsend: used send_dg 273 terrno: 0
+12-03 22:32:46.077   454  4433 I resolv  : doQuery: rcode=0, ancount=8, return value=273
+12-03 22:32:46.078   454  4434 I resolv  : res_nsend: used send_dg 177 terrno: 0
+12-03 22:32:46.078   454  4434 I resolv  : doQuery: rcode=0, ancount=8, return value=177
+12-03 22:32:46.094  4387  4387 I cr_CombinedPProvider: #registerProvider() provider:WV.C8@4d69f43 isPolicyCacheEnabled:false policyProvidersSize:0
+12-03 22:32:46.115  3651  3790 D eatg    : Starting download: https://c.tenor.com/fG_pEVJsTBwAAAAk/tenor.gif
+12-03 22:32:46.115  3651  3790 V eatg    : Is http uri, downloading (uri: https://c.tenor.com/fG_pEVJsTBwAAAAk/tenor.gif)
+12-03 22:32:46.129  3651  3823 D eatg    : Starting download: https://c.tenor.com/ON2O4bCmmw0AAAAk/tenor.gif
+12-03 22:32:46.129  3651  3823 V eatg    : Is http uri, downloading (uri: https://c.tenor.com/ON2O4bCmmw0AAAAk/tenor.gif)
+12-03 22:32:46.130   657  1339 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 99000, packageName = null, attributionTag = null, token = android.os.Binder@f9f6379, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-03 22:32:46.132   457   457 D Zygote  : Forked child process 4436
+12-03 22:32:46.132  4387  4387 I cr_PolicyProvider: #setManagerAndSource() 0
+12-03 22:32:46.163  1087  1087 W webview_zygote: Waiting for a thread to finish unregistering
+12-03 22:32:46.165  1087  1087 I Zygote  : Entering forkRepeatedly native zygote loop
+12-03 22:32:46.176  1087  1087 D Zygote  : Forked child process 4438
+12-03 22:32:46.183  4438  4438 I ocessService0:0: Using CollectorTypeCMC GC.
+12-03 22:32:46.184  4438  4438 W ocessService0:0: Unexpected CPU variant for x86: x86_64.
+12-03 22:32:46.184  4438  4438 W ocessService0:0: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+12-03 22:32:46.189  4438  4438 E ocessService0:0: Not starting debugger since process cannot load the jdwp agent.
+12-03 22:32:46.195  3651  3815 D eatg    : Starting download: https://c.tenor.com/KwS2Nqujq24AAAAk/tenor.gif
+12-03 22:32:46.195  3651  3815 V eatg    : Is http uri, downloading (uri: https://c.tenor.com/KwS2Nqujq24AAAAk/tenor.gif)
+12-03 22:32:46.196  3651  3790 D eatg    : Starting download: https://c.tenor.com/otARhx4xzYUAAAAk/tenor.gif
+12-03 22:32:46.196  3651  3790 V eatg    : Is http uri, downloading (uri: https://c.tenor.com/otARhx4xzYUAAAAk/tenor.gif)
+12-03 22:32:46.202  1789  4004 I cn_CronetUrlRequestContext: destroyNativeStreamLocked org.chromium.net.impl.CronetBidirectionalStream@7c6bea2
+12-03 22:32:46.211  4438  4438 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-03 22:32:46.231  4436  4436 I webview_service: Using CollectorTypeCMC GC.
+12-03 22:32:46.232  4436  4436 W webview_service: Unexpected CPU variant for x86: x86_64.
+12-03 22:32:46.232  4436  4436 W webview_service: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+12-03 22:32:46.233  3651  3823 D eatg    : Starting download: https://c.tenor.com/a9U6guWv_FgAAAAk/tenor.gif
+12-03 22:32:46.233  3651  3823 V eatg    : Is http uri, downloading (uri: https://c.tenor.com/a9U6guWv_FgAAAAk/tenor.gif)
+12-03 22:32:46.235  4436  4436 E webview_service: Not starting debugger since process cannot load the jdwp agent.
+12-03 22:32:46.238  3651  3790 D eatg    : Starting download: https://c.tenor.com/GJAajofK7K8AAAAk/tenor.gif
+12-03 22:32:46.238  3651  3790 V eatg    : Is http uri, downloading (uri: https://c.tenor.com/GJAajofK7K8AAAAk/tenor.gif)
+12-03 22:32:46.245  4436  4436 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-03 22:32:46.255  4438  4438 D CompatChangeReporter: Compat change id reported: 242716250; UID 99000; state: ENABLED
+12-03 22:32:46.262  3651  3815 D eatg    : Starting download: https://c.tenor.com/KUESPZXuhioAAAAk/tenor.gif
+12-03 22:32:46.262  3651  3815 V eatg    : Is http uri, downloading (uri: https://c.tenor.com/KUESPZXuhioAAAAk/tenor.gif)
+12-03 22:32:46.264  3651  3790 D eatg    : Starting download: https://c.tenor.com/q867zrAboHgAAAAk/tenor.gif
+12-03 22:32:46.264  3651  3790 V eatg    : Is http uri, downloading (uri: https://c.tenor.com/q867zrAboHgAAAAk/tenor.gif)
+12-03 22:32:46.267  1789  1789 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.safetynet.service.START xflg=0x4 pkg=com.google.android.gms }
+12-03 22:32:46.267  1789  1789 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.safetynet.service.START xflg=0x4 pkg=com.google.android.gms }
+12-03 22:32:46.272  1789  2143 I Backup  : [GmsBackupAccountManager] Backup account not found in gmscore.
+12-03 22:32:46.274  1789  4390 E gle.android.gms: hiddenapi: Accessing hidden method Landroid/telephony/TelephonyManager;->isImsRegistered()Z (runtime_flags=0, domain=platform, api=max-target-p) from Lcisw; (domain=app) using reflection: denied
+12-03 22:32:46.280   657   948 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-03 22:32:46.281   657   948 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-03 22:32:46.284  2172  2672 I .gms.persistent: AssetManager2(0x74fa558f3698) locale list changing from [] to [en-US]
+12-03 22:32:46.286   657   948 D InetDiagMessage: Destroyed live tcp sockets for uids={10104} in 20ms
+12-03 22:32:46.302  4438  4438 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+12-03 22:32:46.305  4438  4438 I ocessService0:0: AssetManager2(0x74fa558d5238) locale list changing from [] to [en-US]
+12-03 22:32:46.308  2172  2672 I .gms.persistent: AssetManager2(0x74fa558ec618) locale list changing from [] to [en-US]
+12-03 22:32:46.314  2172  2672 I .gms.persistent: AssetManager2(0x74fa558ee558) locale list changing from [] to [en-US]
+12-03 22:32:46.317   454   485 I netd    : setProcSysNet(4, 2, wlan0, retrans_time_ms, 750) <0.08ms>
+12-03 22:32:46.318   454   485 I netd    : setProcSysNet(4, 2, wlan0, ucast_solicit, 10) <0.04ms>
+12-03 22:32:46.318   454   485 I netd    : setProcSysNet(6, 2, wlan0, retrans_time_ms, 750) <0.05ms>
+12-03 22:32:46.318   454   485 I netd    : setProcSysNet(6, 2, wlan0, ucast_solicit, 10) <0.01ms>
+12-03 22:32:46.323  2172  3172 W ChimeraUtils: Module com.google.android.gms.backup_base missing resource null(0)
+12-03 22:32:46.328  4438  4438 I LoadedApk: No resource references to update in package com.google.android.trichromelibrary
+12-03 22:32:46.331  2172  3172 V Backup  : [BackupAccountNotifier] Handling new intent. Show notification: true
+12-03 22:32:46.333  4438  4438 I cr_WebViewApkApp: version=133.0.6943.137 (694313738) minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-03 22:32:46.336  1789  2998 I NotificationsModuleTask: Registered accounts to Chime successfully. registration reason = REGISTRATION_ID_CHANGED [CONTEXT service_id=358 ]
+12-03 22:32:46.343  2172  2672 I .gms.persistent: AssetManager2(0x74fa558f1d98) locale list changing from [] to [en-US]
+12-03 22:32:46.360  4436  4436 D CompatChangeReporter: Compat change id reported: 242716250; UID 10165; state: ENABLED
+12-03 22:32:46.366  1789  1789 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.notifications.registration.service.NotificationsRegistrationTaskBoundService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-03 22:32:46.372  4387  4387 I cr_CombinedPProvider: #linkNativeInternal() 1
+12-03 22:32:46.373  4387  4387 I cr_AppResProvider: #getApplicationRestrictionsFromUserManager() Bundle[EMPTY_PARCEL]
+12-03 22:32:46.373  4387  4387 I cr_PolicyProvider: #notifySettingsAvailable() 0
+12-03 22:32:46.373  4387  4387 I cr_CombinedPProvider: #onSettingsAvailable() 0
+12-03 22:32:46.373  4387  4387 I cr_CombinedPProvider: #flushPolicies()
+12-03 22:32:46.374  4438  4438 I cr_ChildProcessService: Creating new ChildProcessService pid=4438
+12-03 22:32:46.385  2172  3275 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.notifications.registration.service.NotificationsRegistrationTaskBoundService finished executing. cause:5 result: 1 elapsed_millis: 1773 uptime_millis: 1773 exec_start_elapsed_seconds: 160 [CONTEXT service_id=218 ]
+12-03 22:32:46.409  1199  1622 V MmsProvider: inside checkQueryParametersForSubqueries
+12-03 22:32:46.409  1199  1622 V MmsProvider: checkQueryParametersForSubqueries checking proj: date
+12-03 22:32:46.409  1199  1622 V MmsProvider: checkQueryParametersForSubqueries checking proj: address
+12-03 22:32:46.409  1199  1622 V MmsProvider: checkQueryParametersForSubqueries checking sel: sub_id = ? AND date > ?
+12-03 22:32:46.409  1199  1622 V MmsProvider: checkQueryParametersForSubqueries checking sort: date DESC
+12-03 22:32:46.418  4333  4376 I TestRunner: finished: theFloatingBarKeepsItsLengthWhenTheSelectionMoves(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)

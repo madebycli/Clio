@@ -1,0 +1,724 @@
+12-03 22:33:10.823  4333  4376 I TestRunner: started: theContinueButtonShowsTheCoverOverTheFullWidth(io.github.landwarderer.futon.main.ui.MainScreenDockCoverTest)
+12-03 22:33:10.835   657   948 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-03 22:33:10.835   657   948 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-03 22:33:10.835   657   948 D InetDiagMessage: Destroyed live tcp sockets for uids={10185} in 18ms
+12-03 22:33:10.886  1588  2569 I AstreaHttpConnection: DOWNLOAD COMPLETE: Downloaded unknown number of bytes from https://storage.googleapis.com/captions/soda-en-US-v3056.zip.
+12-03 22:33:10.894  4812  4812 D ViewRootImpl: Skipping stats log for color mode
+12-03 22:33:10.919  4812  4812 I Choreographer: Skipped 33 frames!  The application may be doing too much work on its main thread.
+12-03 22:33:11.154  1588  1830 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-03 22:33:11.154  1588  1830 I AiAiEcho: EchoTargets:
+12-03 22:33:11.154  1588  1830 I AiAiEcho: Filtered by AiAi flag check:
+12-03 22:33:11.154  1588  1830 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-03 22:33:11.154  1588  1830 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-03 22:33:11.155  1588  1830 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-03 22:33:11.157  1271  1271 D SsBaseTemplateCard: No text view can be set up
+12-03 22:33:11.157  1271  1271 D SsBaseTemplateCard: Passed-in item info is null
+12-03 22:33:11.157  1271  1271 D SsBaseTemplateCard: Passed-in item info is null
+12-03 22:33:11.157  1271  1271 D SsBaseTemplateCard: Passed-in item info is null
+12-03 22:33:11.157  1271  1271 I SsBaseTemplateCard: Secondary card pane is null
+12-03 22:33:11.177  3651  3821 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f910/lottie.json
+12-03 22:33:11.177  3651  3821 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f910/lottie.json)
+12-03 22:33:11.191  1271  1283 I HWUI    : Davey! duration=820ms; Flags=0, FrameTimelineVsyncId=10055, IntendedVsync=185974545441, Vsync=185974545441, InputEventId=0, HandleInputStart=185977202849, AnimationStart=185977203482, PerformTraversalsStart=185977308851, DrawStart=185977786916, FrameDeadline=185991212107, FrameStartTime=185977200268, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=185978057765, SyncStart=185978093413, IssueDrawCommandsStart=185978761169, SwapBuffers=186666613137, FrameCompleted=186795100993, DequeueBufferDuration=4708, QueueBufferDuration=5255578, GpuCompleted=186795100993, SwapBuffersCompleted=186778454269, DisplayPresentTime=0, CommandSubmissionCompleted=186666613137,
+12-03 22:33:11.213  4333  4333 D ViewRootImpl: Skipping stats log for color mode
+12-03 22:33:11.214   657   682 W system_server: Long monitor contention with owner binder:657_17 (1837) at void com.android.server.wm.ActivityClientController.activityDestroyed(android.os.IBinder)(ActivityClientController.java:305) waiters=0 in void com.android.server.wm.WindowAnimator.lambda$new$1(long) for 103ms
+12-03 22:33:11.226  1271  1271 D RecentsView: onTaskRemoved: 8, not handling task stack changes
+12-03 22:33:11.226  1271  1271 D RecentsView: onTaskRemoved: 8, not handling task stack changes
+12-03 22:33:11.227  3651  3817 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1fae1/lottie.json
+12-03 22:33:11.227  3651  3817 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1fae1/lottie.json)
+12-03 22:33:11.385  4333  4333 I Choreographer: Skipped 125 frames!  The application may be doing too much work on its main thread.
+12-03 22:33:11.392  3651  3823 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f914/lottie.json
+12-03 22:33:11.392  3651  3823 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f914/lottie.json)
+12-03 22:33:11.393  1588  2162 W AiAiAutofill: Failed to set whitelist for augmented autofill service.
+12-03 22:33:11.393  1588  2162 W AiAiAutofill: java.lang.SecurityException: caller is not user's Augmented Autofill Service
+12-03 22:33:11.393  1588  2162 W AiAiAutofill: 	at android.view.autofill.AutofillManager.setAugmentedAutofillWhitelist(AutofillManager.java:3039)
+12-03 22:33:11.393  1588  2162 W AiAiAutofill: 	at esa.c(PG:66)
+12-03 22:33:11.393  1588  2162 W AiAiAutofill: 	at ete.h(PG:86)
+12-03 22:33:11.393  1588  2162 W AiAiAutofill: 	at ets.a(PG:191)
+12-03 22:33:11.393  1588  2162 W AiAiAutofill: 	at sym.a(PG:5)
+12-03 22:33:11.393  1588  2162 W AiAiAutofill: 	at szc.a(PG:59)
+12-03 22:33:11.393  1588  2162 W AiAiAutofill: 	at abvn.a(PG:5)
+12-03 22:33:11.393  1588  2162 W AiAiAutofill: 	at abvm.a(PG:130)
+12-03 22:33:11.393  1588  2162 W AiAiAutofill: 	at tjq.b(PG:82)
+12-03 22:33:11.393  1588  2162 W AiAiAutofill: 	at tjq.a(PG:3)
+12-03 22:33:11.393  1588  2162 W AiAiAutofill: 	at abtp.g(PG:290)
+12-03 22:33:11.393  1588  2162 W AiAiAutofill: 	at abto.b(PG:13)
+12-03 22:33:11.393  1588  2162 W AiAiAutofill: 	at abge.g(PG:11)
+12-03 22:33:11.393  1588  2162 W AiAiAutofill: 	at kotlinx.coroutines.DispatchedTask.run(PG:112)
+12-03 22:33:11.393  1588  2162 W AiAiAutofill: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:524)
+12-03 22:33:11.393  1588  2162 W AiAiAutofill: 	at xjo.a(PG:3)
+12-03 22:33:11.393  1588  2162 W AiAiAutofill: 	at xir.run(PG:19)
+12-03 22:33:11.393  1588  2162 W AiAiAutofill: 	at xjp.run(PG:5)
+12-03 22:33:11.393  1588  2162 W AiAiAutofill: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:524)
+12-03 22:33:11.393  1588  2162 W AiAiAutofill: 	at java.util.concurrent.FutureTask.run(FutureTask.java:317)
+12-03 22:33:11.393  1588  2162 W AiAiAutofill: 	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:348)
+12-03 22:33:11.393  1588  2162 W AiAiAutofill: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-03 22:33:11.393  1588  2162 W AiAiAutofill: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-03 22:33:11.393  1588  2162 W AiAiAutofill: 	at hxw.run(PG:221)
+12-03 22:33:11.393  1588  2162 W AiAiAutofill: 	at java.lang.Thread.run(Thread.java:1119)
+12-03 22:33:11.394  1588  1874 I SP.AiAi : Download stopped: captions_i18n_v0_en-US:asr_en-US_v3056, succeeded, size: 63360223
+12-03 22:33:11.405   454   485 I netd    : bandwidthSetGlobalAlert(2097152) <0.11ms>
+12-03 22:33:11.410   657  1121 W system_server: Long monitor contention with owner NetworkStats (938) at void android.net.connectivity.com.android.server.net.NetworkStatsService.performPoll(int, android.net.connectivity.com.android.server.net.NetworkStatsEventLogger$PollEvent)(NetworkStatsService.java:2689) waiters=0 in java.lang.String[] android.net.connectivity.com.android.server.net.NetworkStatsService.getAllIfacesSinceBoot(int) for 663ms
+12-03 22:33:11.411  1271  1271 D RecentsView: onTaskRemoved: 7, not handling task stack changes
+12-03 22:33:11.411  1271  1271 D RecentsView: onTaskRemoved: 7, not handling task stack changes
+12-03 22:33:11.412   657   941 W system_server: Long monitor contention with owner NetworkStats (938) at void android.net.connectivity.com.android.server.net.NetworkStatsService.performPoll(int, android.net.connectivity.com.android.server.net.NetworkStatsEventLogger$PollEvent)(NetworkStatsService.java:2689) waiters=1 in void android.net.connectivity.com.android.server.net.NetworkStatsService.noteUidForeground(int, boolean) for 661ms
+12-03 22:33:11.414  4333  4376 I ExtraCerts: Loaded cert isrgrootx1.pem
+12-03 22:33:11.429  2089  2337 W System.err: Seeding context with ref: 253414216
+12-03 22:33:11.429  2089  2337 I HttpGrpcBindableService: Downloading requested for URL 'https://storage.googleapis.com/captions/input_predictions_en-US_v4.zip'
+12-03 22:33:11.442  4333  4339 W rer.futon.debug: Cleared Reference was only reachable from finalizer (only reported once)
+12-03 22:33:11.470   657   942 D WifiClientModeImpl[39239:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=2 freq=2437 RxLinkSpeed=2
+12-03 22:33:11.470   657   942 D WifiDataStall: tx tput in kbps: 37000
+12-03 22:33:11.470   657   942 D WifiDataStall: rx tput in kbps: 37000
+12-03 22:33:11.479   454   485 I netd    : tetherGetStats() -> {[]} <28.03ms>
+12-03 22:33:11.480  1789  4663 I PhenotypeChangedIntOp: New flags committed. [CONTEXT service_id=247 ]
+12-03 22:33:11.493   657   942 V WifiConfigManager: Updating scan detail cache freq=2437 BSSID=02:15:b2:00:00:01 RSSI=-50 for "AndroidWifi"NONE
+12-03 22:33:11.503   657   942 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-03 22:33:11.503   657   942 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-03 22:33:11.503   657   942 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-03 22:33:11.503   657   942 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-03 22:33:11.504   657   942 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-03 22:33:11.504   657   942 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-03 22:33:11.504   657   942 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-03 22:33:11.504   657   942 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-03 22:33:11.508   657   942 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 128833522 SSID: "AndroidWifi", BSSID: 02:15:b2:00:00:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 2Mbps, Tx Link speed: 2Mbps, Max Supported Tx Link speed: 54Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 54Mbps, Frequency: 2437MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-03 22:33:11.508   657   942 D WifiScoreCard: txRate: 222 txSpeed: 2
+12-03 22:33:11.508   657   942 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 1887415803 RSSI -50 txSpeed 2
+12-03 22:33:11.508   657   942 D WifiClientModeImpl[39239:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 2 0 "AndroidWifi" 02:15:b2:00:00:01 rssi=-50 f=2437 sc=60 link=2 tx=221.0, 0.0, 0.0 rx=2283.6 bcn=0 [on:0 tx:0 rx:0 period:3211] from screen [on:0 period:1040861780] score=60
+12-03 22:33:11.524  1259  4043 D SubscriptionRepository: getSelectableSubscriptionInfoList: [[SubscriptionInfo: id=1 iccId=89860318640220133897 simSlotIndex=0 portIndex=0 isEmbedded=false carrierId=1 displayName=T-Mobile carrierName=T-Mobile isOpportunistic=false groupUuid=null groupOwner= isGroupDisabled=false displayNameSource=CARRIER iconTint=-15181124 number=+15551234567 dataRoaming=0 mcc=310 mnc=260 ehplmns=[] hplmns=[] cardString=89860318640220133897 cardId=0 nativeAccessRules=null carrierConfigAccessRules=[cert: 92B5F8117FBD9BD5738FF168A4FA12CBE284BE834EDE1A7BB44DD8455BA15920 pkg: com.tmobile.rsuapp access: 0, cert: 92B5F8117FBD9BD5738FF168A4FA12CBE284BE834EDE1A7BB44DD8455BA15920 pkg: com.tmobile.echolocate access: 0, cert: 92B5F8117FBD9BD5738FF168A4FA12CBE284BE834EDE1A7BB44DD8455BA15920 pkg: com.tmobile.services.nameid access: 0, cert: 92B5F8117FBD9BD5738FF168A4FA12CBE284BE834EDE1A7BB44DD8455BA15920 pkg: com.tmobile.pr.mytmobile access: 0, cert: 92B5F8117FBD9BD5738FF168A4FA12CBE284BE834EDE1A7BB44DD8455BA15920 pkg: com.tmobile.vvm.application access: 0, cert: 3D1A4BEF6EE7AF7D34D120E7B1AAC0DD245585DE6237CF100F68333AFACFF562 pkg: com.tmobile.rsuapp access: 0, cert: 3D1A4BEF6EE7AF7D34D120E7B1AAC0DD245585DE6237CF100F68333AFACFF562 pkg: com.tmobile.echolocate access: 0, cert: 3D1A4BEF6EE7AF7D34D120E7B1AAC0DD245585DE6237CF100F68333AFACFF562 pkg: com.tmobile.services.nameid access: 0, cert: 3D1A4BEF6EE7AF7D34D120E7B1AAC0DD245585DE6237CF100F68333AFACFF562 pkg: com.tmobile.pr.mytmobile access: 0, cert: 3D1A4BEF6EE7AF7D34D120E7B1AAC0DD245585DE6237CF100F68333AFACFF562 pkg: com.tmobile.vvm.application access: 0, cert: 6892793FC413019D2DF609DFED7AF622D0F2D8FCF96EFA7E3FB87EEA34E10B93 pkg: com.tmobile.rsuapp access: 0, cert: 6892793FC413019D2DF609DFED7AF622D0F2D8FCF96EFA7E3FB87EEA34E10B93 pkg: com.tmobile.echolocate access: 0, cert: 6892793FC413019D2DF609DFED7AF622D0F2D8FCF96EFA7E3FB87EEA34E10B93 pkg: com.tmobile.services.nameid access: 0, cert: 6892793FC413019D2DF609DFED7AF622D0F2D8FCF96EFA7E3FB87EEA34E10B93 pkg: com.tmobile.pr.mytmobile access: 0, cert: 6892793FC413019D2DF609DFED7AF622D0F2D8FCF96EFA7E3FB87EEA34E10B93 pkg: com.tmobile.vvm.application access: 0, cert: 7B68FD9D4E7610C9CB35FC0C6CC06EA04C6906E3DFA9F48F9A05460AF36BFFFC pkg: com.tmobile.rsuapp access: 0, cert: 7B68FD9D4E7610C9CB35FC0C6CC06EA04C6906E3DFA9F48F9A05460AF36BFFFC pkg: com.tmobile.echolocate access: 0, cert: 7B68FD9D4E7610C9CB35FC0C6CC06EA04C6906E3DFA9F48F9A05460AF36BFFFC pkg: com.tmobile.services.nameid access: 0, cert: 7B68FD9D4E7610C9CB35FC0C6CC06EA04C6906E3DFA9F48F9A05460AF36BFFFC pkg: com.tmobile.pr.mytmobile access: 0, cert: 7B68FD9D4E7610C9CB35FC0C6CC06EA04C6906E3DFA9F48F9A05460AF36BFFFC pkg: com.tmobile.vvm.application access: 0] countryIso=us profileClass=-1 mType=LOCAL_SIM areUiccApplicationsEnabled=true usageSetting=DEFAULT isOnlyNonTerrestrialNetwork=false serviceCapabilities=[1, 2, 3] transferStatus=0 isSatelliteESOSSupported=false]]
+12-03 22:33:11.537  1789  1789 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.findmydevice.spot.service.management.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+12-03 22:33:11.537  1789  1789 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.findmydevice.spot.service.management.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+12-03 22:33:11.564  1789  1789 I MdmInitializer: Updated FMD enabled state successfully. [CONTEXT service_id=247 ]
+12-03 22:33:11.565  1259  4043 D SubscriptionRepository: getSelectableSubscriptionInfoList: [[SubscriptionInfo: id=1 iccId=89860318640220133897 simSlotIndex=0 portIndex=0 isEmbedded=false carrierId=1 displayName=T-Mobile carrierName=T-Mobile isOpportunistic=false groupUuid=null groupOwner= isGroupDisabled=false displayNameSource=CARRIER iconTint=-15181124 number=+15551234567 dataRoaming=0 mcc=310 mnc=260 ehplmns=[] hplmns=[] cardString=89860318640220133897 cardId=0 nativeAccessRules=null carrierConfigAccessRules=[cert: 92B5F8117FBD9BD5738FF168A4FA12CBE284BE834EDE1A7BB44DD8455BA15920 pkg: com.tmobile.rsuapp access: 0, cert: 92B5F8117FBD9BD5738FF168A4FA12CBE284BE834EDE1A7BB44DD8455BA15920 pkg: com.tmobile.echolocate access: 0, cert: 92B5F8117FBD9BD5738FF168A4FA12CBE284BE834EDE1A7BB44DD8455BA15920 pkg: com.tmobile.services.nameid access: 0, cert: 92B5F8117FBD9BD5738FF168A4FA12CBE284BE834EDE1A7BB44DD8455BA15920 pkg: com.tmobile.pr.mytmobile access: 0, cert: 92B5F8117FBD9BD5738FF168A4FA12CBE284BE834EDE1A7BB44DD8455BA15920 pkg: com.tmobile.vvm.application access: 0, cert: 3D1A4BEF6EE7AF7D34D120E7B1AAC0DD245585DE6237CF100F68333AFACFF562 pkg: com.tmobile.rsuapp access: 0, cert: 3D1A4BEF6EE7AF7D34D120E7B1AAC0DD245585DE6237CF100F68333AFACFF562 pkg: com.tmobile.echolocate access: 0, cert: 3D1A4BEF6EE7AF7D34D120E7B1AAC0DD245585DE6237CF100F68333AFACFF562 pkg: com.tmobile.services.nameid access: 0, cert: 3D1A4BEF6EE7AF7D34D120E7B1AAC0DD245585DE6237CF100F68333AFACFF562 pkg: com.tmobile.pr.mytmobile access: 0, cert: 3D1A4BEF6EE7AF7D34D120E7B1AAC0DD245585DE6237CF100F68333AFACFF562 pkg: com.tmobile.vvm.application access: 0, cert: 6892793FC413019D2DF609DFED7AF622D0F2D8FCF96EFA7E3FB87EEA34E10B93 pkg: com.tmobile.rsuapp access: 0, cert: 6892793FC413019D2DF609DFED7AF622D0F2D8FCF96EFA7E3FB87EEA34E10B93 pkg: com.tmobile.echolocate access: 0, cert: 6892793FC413019D2DF609DFED7AF622D0F2D8FCF96EFA7E3FB87EEA34E10B93 pkg: com.tmobile.services.nameid access: 0, cert: 6892793FC413019D2DF609DFED7AF622D0F2D8FCF96EFA7E3FB87EEA34E10B93 pkg: com.tmobile.pr.mytmobile access: 0, cert: 6892793FC413019D2DF609DFED7AF622D0F2D8FCF96EFA7E3FB87EEA34E10B93 pkg: com.tmobile.vvm.application access: 0, cert: 7B68FD9D4E7610C9CB35FC0C6CC06EA04C6906E3DFA9F48F9A05460AF36BFFFC pkg: com.tmobile.rsuapp access: 0, cert: 7B68FD9D4E7610C9CB35FC0C6CC06EA04C6906E3DFA9F48F9A05460AF36BFFFC pkg: com.tmobile.echolocate access: 0, cert: 7B68FD9D4E7610C9CB35FC0C6CC06EA04C6906E3DFA9F48F9A05460AF36BFFFC pkg: com.tmobile.services.nameid access: 0, cert: 7B68FD9D4E7610C9CB35FC0C6CC06EA04C6906E3DFA9F48F9A05460AF36BFFFC pkg: com.tmobile.pr.mytmobile access: 0, cert: 7B68FD9D4E7610C9CB35FC0C6CC06EA04C6906E3DFA9F48F9A05460AF36BFFFC pkg: com.tmobile.vvm.application access: 0] countryIso=us profileClass=-1 mType=LOCAL_SIM areUiccApplicationsEnabled=true usageSetting=DEFAULT isOnlyNonTerrestrialNetwork=false serviceCapabilities=[1, 2, 3] transferStatus=0 isSatelliteESOSSupported=false]]
+12-03 22:33:11.568  4333  4376 W rer.futon.debug: Verification of java.lang.Object io.github.landwarderer.futon.main.ui.MainScreenDockCoverTest$setUp$2.invokeSuspend(java.lang.Object) took 112.456ms (2294.21 bytecodes/s) (0B arena alloc)
+12-03 22:33:11.573  1259  4043 D SubscriptionRepository: getSelectableSubscriptionInfoList: [[SubscriptionInfo: id=1 iccId=89860318640220133897 simSlotIndex=0 portIndex=0 isEmbedded=false carrierId=1 displayName=T-Mobile carrierName=T-Mobile isOpportunistic=false groupUuid=null groupOwner= isGroupDisabled=false displayNameSource=CARRIER iconTint=-15181124 number=+15551234567 dataRoaming=0 mcc=310 mnc=260 ehplmns=[] hplmns=[] cardString=89860318640220133897 cardId=0 nativeAccessRules=null carrierConfigAccessRules=[cert: 92B5F8117FBD9BD5738FF168A4FA12CBE284BE834EDE1A7BB44DD8455BA15920 pkg: com.tmobile.rsuapp access: 0, cert: 92B5F8117FBD9BD5738FF168A4FA12CBE284BE834EDE1A7BB44DD8455BA15920 pkg: com.tmobile.echolocate access: 0, cert: 92B5F8117FBD9BD5738FF168A4FA12CBE284BE834EDE1A7BB44DD8455BA15920 pkg: com.tmobile.services.nameid access: 0, cert: 92B5F8117FBD9BD5738FF168A4FA12CBE284BE834EDE1A7BB44DD8455BA15920 pkg: com.tmobile.pr.mytmobile access: 0, cert: 92B5F8117FBD9BD5738FF168A4FA12CBE284BE834EDE1A7BB44DD8455BA15920 pkg: com.tmobile.vvm.application access: 0, cert: 3D1A4BEF6EE7AF7D34D120E7B1AAC0DD245585DE6237CF100F68333AFACFF562 pkg: com.tmobile.rsuapp access: 0, cert: 3D1A4BEF6EE7AF7D34D120E7B1AAC0DD245585DE6237CF100F68333AFACFF562 pkg: com.tmobile.echolocate access: 0, cert: 3D1A4BEF6EE7AF7D34D120E7B1AAC0DD245585DE6237CF100F68333AFACFF562 pkg: com.tmobile.services.nameid access: 0, cert: 3D1A4BEF6EE7AF7D34D120E7B1AAC0DD245585DE6237CF100F68333AFACFF562 pkg: com.tmobile.pr.mytmobile access: 0, cert: 3D1A4BEF6EE7AF7D34D120E7B1AAC0DD245585DE6237CF100F68333AFACFF562 pkg: com.tmobile.vvm.application access: 0, cert: 6892793FC413019D2DF609DFED7AF622D0F2D8FCF96EFA7E3FB87EEA34E10B93 pkg: com.tmobile.rsuapp access: 0, cert: 6892793FC413019D2DF609DFED7AF622D0F2D8FCF96EFA7E3FB87EEA34E10B93 pkg: com.tmobile.echolocate access: 0, cert: 6892793FC413019D2DF609DFED7AF622D0F2D8FCF96EFA7E3FB87EEA34E10B93 pkg: com.tmobile.services.nameid access: 0, cert: 6892793FC413019D2DF609DFED7AF622D0F2D8FCF96EFA7E3FB87EEA34E10B93 pkg: com.tmobile.pr.mytmobile access: 0, cert: 6892793FC413019D2DF609DFED7AF622D0F2D8FCF96EFA7E3FB87EEA34E10B93 pkg: com.tmobile.vvm.application access: 0, cert: 7B68FD9D4E7610C9CB35FC0C6CC06EA04C6906E3DFA9F48F9A05460AF36BFFFC pkg: com.tmobile.rsuapp access: 0, cert: 7B68FD9D4E7610C9CB35FC0C6CC06EA04C6906E3DFA9F48F9A05460AF36BFFFC pkg: com.tmobile.echolocate access: 0, cert: 7B68FD9D4E7610C9CB35FC0C6CC06EA04C6906E3DFA9F48F9A05460AF36BFFFC pkg: com.tmobile.services.nameid access: 0, cert: 7B68FD9D4E7610C9CB35FC0C6CC06EA04C6906E3DFA9F48F9A05460AF36BFFFC pkg: com.tmobile.pr.mytmobile access: 0, cert: 7B68FD9D4E7610C9CB35FC0C6CC06EA04C6906E3DFA9F48F9A05460AF36BFFFC pkg: com.tmobile.vvm.application access: 0] countryIso=us profileClass=-1 mType=LOCAL_SIM areUiccApplicationsEnabled=true usageSetting=DEFAULT isOnlyNonTerrestrialNetwork=false serviceCapabilities=[1, 2, 3] transferStatus=0 isSatelliteESOSSupported=false]]
+12-03 22:33:11.574  1259  4043 D SubscriptionUtil: remove cached display name : 1
+12-03 22:33:11.611  1259  4043 D SubscriptionRepository: getSelectableSubscriptionInfoList: [[SubscriptionInfo: id=1 iccId=89860318640220133897 simSlotIndex=0 portIndex=0 isEmbedded=false carrierId=1 displayName=T-Mobile carrierName=T-Mobile isOpportunistic=false groupUuid=null groupOwner= isGroupDisabled=false displayNameSource=CARRIER iconTint=-15181124 number=+15551234567 dataRoaming=0 mcc=310 mnc=260 ehplmns=[] hplmns=[] cardString=89860318640220133897 cardId=0 nativeAccessRules=null carrierConfigAccessRules=[cert: 92B5F8117FBD9BD5738FF168A4FA12CBE284BE834EDE1A7BB44DD8455BA15920 pkg: com.tmobile.rsuapp access: 0, cert: 92B5F8117FBD9BD5738FF168A4FA12CBE284BE834EDE1A7BB44DD8455BA15920 pkg: com.tmobile.echolocate access: 0, cert: 92B5F8117FBD9BD5738FF168A4FA12CBE284BE834EDE1A7BB44DD8455BA15920 pkg: com.tmobile.services.nameid access: 0, cert: 92B5F8117FBD9BD5738FF168A4FA12CBE284BE834EDE1A7BB44DD8455BA15920 pkg: com.tmobile.pr.mytmobile access: 0, cert: 92B5F8117FBD9BD5738FF168A4FA12CBE284BE834EDE1A7BB44DD8455BA15920 pkg: com.tmobile.vvm.application access: 0, cert: 3D1A4BEF6EE7AF7D34D120E7B1AAC0DD245585DE6237CF100F68333AFACFF562 pkg: com.tmobile.rsuapp access: 0, cert: 3D1A4BEF6EE7AF7D34D120E7B1AAC0DD245585DE6237CF100F68333AFACFF562 pkg: com.tmobile.echolocate access: 0, cert: 3D1A4BEF6EE7AF7D34D120E7B1AAC0DD245585DE6237CF100F68333AFACFF562 pkg: com.tmobile.services.nameid access: 0, cert: 3D1A4BEF6EE7AF7D34D120E7B1AAC0DD245585DE6237CF100F68333AFACFF562 pkg: com.tmobile.pr.mytmobile access: 0, cert: 3D1A4BEF6EE7AF7D34D120E7B1AAC0DD245585DE6237CF100F68333AFACFF562 pkg: com.tmobile.vvm.application access: 0, cert: 6892793FC413019D2DF609DFED7AF622D0F2D8FCF96EFA7E3FB87EEA34E10B93 pkg: com.tmobile.rsuapp access: 0, cert: 6892793FC413019D2DF609DFED7AF622D0F2D8FCF96EFA7E3FB87EEA34E10B93 pkg: com.tmobile.echolocate access: 0, cert: 6892793FC413019D2DF609DFED7AF622D0F2D8FCF96EFA7E3FB87EEA34E10B93 pkg: com.tmobile.services.nameid access: 0, cert: 6892793FC413019D2DF609DFED7AF622D0F2D8FCF96EFA7E3FB87EEA34E10B93 pkg: com.tmobile.pr.mytmobile access: 0, cert: 6892793FC413019D2DF609DFED7AF622D0F2D8FCF96EFA7E3FB87EEA34E10B93 pkg: com.tmobile.vvm.application access: 0, cert: 7B68FD9D4E7610C9CB35FC0C6CC06EA04C6906E3DFA9F48F9A05460AF36BFFFC pkg: com.tmobile.rsuapp access: 0, cert: 7B68FD9D4E7610C9CB35FC0C6CC06EA04C6906E3DFA9F48F9A05460AF36BFFFC pkg: com.tmobile.echolocate access: 0, cert: 7B68FD9D4E7610C9CB35FC0C6CC06EA04C6906E3DFA9F48F9A05460AF36BFFFC pkg: com.tmobile.services.nameid access: 0, cert: 7B68FD9D4E7610C9CB35FC0C6CC06EA04C6906E3DFA9F48F9A05460AF36BFFFC pkg: com.tmobile.pr.mytmobile access: 0, cert: 7B68FD9D4E7610C9CB35FC0C6CC06EA04C6906E3DFA9F48F9A05460AF36BFFFC pkg: com.tmobile.vvm.application access: 0] countryIso=us profileClass=-1 mType=LOCAL_SIM areUiccApplicationsEnabled=true usageSetting=DEFAULT isOnlyNonTerrestrialNetwork=false serviceCapabilities=[1, 2, 3] transferStatus=0 isSatelliteESOSSupported=false]]
+12-03 22:33:11.611  1259  4043 D SubscriptionUtil: remove cached display name : 1
+12-03 22:33:11.639  1789  2487 I ChangeFmdSettings: FMD on [CONTEXT service_id=284 ]
+12-03 22:33:11.651  2172  2172 D WearableService: Creating wearable service asynchronously.
+12-03 22:33:11.698  2089  2337 I HttpGrpcBindableService: Responding with header information for URL 'https://storage.googleapis.com/captions/input_predictions_en-US_v4.zip'
+12-03 22:33:11.706  1588  2567 I AstreaHttpConnection: Started download from url='https://storage.googleapis.com/captions/input_predictions_en-US_v4.zip'
+12-03 22:33:11.743  2172  2246 I Wear_Controller: Wearable module requires a companion app to be installed.
+12-03 22:33:11.743  2172  2246 I WearableService: onCreate: Wearable Services not starting. Wear is not available on this device.
+12-03 22:33:11.748  2172  2377 D WearableService: onGetService: waiting for onCreate to be completed.
+12-03 22:33:11.779  3651  3817 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f92b/lottie.json
+12-03 22:33:11.779  3651  3817 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f92b/lottie.json)
+12-03 22:33:11.785  3651  3823 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1fae2/lottie.json
+12-03 22:33:11.785  3651  3823 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1fae2/lottie.json)
+12-03 22:33:11.848  3651  3821 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f92d/lottie.json
+12-03 22:33:11.848  3651  3821 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f92d/lottie.json)
+12-03 22:33:11.875  2172  2377 W WearableService: onGetService: Wear is not available on this device.
+12-03 22:33:11.881  1588  1874 I SP.AiAi : Scheduling: download stopped, 0 started, 0 paused, 0 scheduled, 6 pending: manifests:kg_collections_table-21051103 {W:C:I:l, bg}, manifests:spelling_correction-22110320 {W:C:I:l, bg}, manifests:text-classifier-annotator-272525175 {W:C:I:l, bg}, manifests:text-classifier-actions-1140547708 {W:C:I:l, bg}, manifests:text-classifier-langid-1941001461 {W:C:I:l, bg}, captions_i18n_v0_en-US:input_predictions_en-US_v4 @ {W:b:u:l, bg}
+12-03 22:33:11.883  1259  1267 D SliceBroadcastRelay: Unregistering uri broadcast relay: content://com.android.settings.slices/action/mobile_data
+12-03 22:33:11.885  3651  3823 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f971/lottie.json
+12-03 22:33:11.886  3651  3823 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f971/lottie.json)
+12-03 22:33:11.895  1259  1259 D SettingsSliceProvider: Stopping background worker for: content://com.android.settings.slices/action/mobile_data
+12-03 22:33:11.911  3651  3823 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1fae3/lottie.json
+12-03 22:33:11.911  3651  3823 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1fae3/lottie.json)
+12-03 22:33:11.918  3651  3817 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f917/lottie.json
+12-03 22:33:11.918  3651  3817 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f917/lottie.json)
+12-03 22:33:11.947  1259  4043 D WifiCallingSliceHelper: Wifi calling is either not provisioned or not enabled by Platform
+12-03 22:33:11.947  3651  3821 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f631/lottie.json
+12-03 22:33:11.947  3651  3821 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f631/lottie.json)
+12-03 22:33:11.960  1789  1789 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.chimera.container.moduleinstall.ModuleInstallService.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+12-03 22:33:11.962  1259  4043 D SliceBuilder: Creating slice for: com.android.settings.fuelgauge.batterysaver.BatterySaverButtonPreferenceController
+12-03 22:33:11.963  1259  1405 D SlicesIndexer: Slices already indexed - returning.
+12-03 22:33:11.964  1259  1405 D SettingsSliceProvider: Could not create slicedata for uri: content://android.settings.slices/action/airplane_mode
+12-03 22:33:11.964  1259  1405 D SettingsSliceProvider: java.lang.IllegalStateException: Invalid Slices key from path: airplane_mode
+12-03 22:33:11.964  1259  1405 D SettingsSliceProvider: 	at com.android.settings.slices.SlicesDatabaseAccessor.getIndexedSliceData(SlicesDatabaseAccessor.java:133)
+12-03 22:33:11.964  1259  1405 D SettingsSliceProvider: 	at com.android.settings.slices.SlicesDatabaseAccessor.getSliceDataFromUri(SlicesDatabaseAccessor.java:76)
+12-03 22:33:11.964  1259  1405 D SettingsSliceProvider: 	at com.android.settings.slices.SettingsSliceProvider.loadSlice(SettingsSliceProvider.java:426)
+12-03 22:33:11.964  1259  1405 D SettingsSliceProvider: 	at com.android.settings.slices.SettingsSliceProvider.lambda$loadSliceInBackground$5(SettingsSliceProvider.java:457)
+12-03 22:33:11.964  1259  1405 D SettingsSliceProvider: 	at com.android.settings.slices.SettingsSliceProvider.$r8$lambda$F6THPPOOlgUQrkUG5e2ThbF-zrY(SettingsSliceProvider.java:0)
+12-03 22:33:11.964  1259  1405 D SettingsSliceProvider: 	at com.android.settings.slices.SettingsSliceProvider$$ExternalSyntheticLambda4.run(R8$$SyntheticClass:0)
+12-03 22:33:11.964  1259  1405 D SettingsSliceProvider: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:524)
+12-03 22:33:11.964  1259  1405 D SettingsSliceProvider: 	at com.google.common.util.concurrent.TrustedListenableFutureTask$TrustedFutureInterruptibleTask.runInterruptibly(TrustedListenableFutureTask.java:131)
+12-03 22:33:11.964  1259  1405 D SettingsSliceProvider: 	at com.google.common.util.concurrent.InterruptibleTask.run(InterruptibleTask.java:76)
+12-03 22:33:11.964  1259  1405 D SettingsSliceProvider: 	at com.google.common.util.concurrent.TrustedListenableFutureTask.run(TrustedListenableFutureTask.java:82)
+12-03 22:33:11.964  1259  1405 D SettingsSliceProvider: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-03 22:33:11.964  1259  1405 D SettingsSliceProvider: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-03 22:33:11.964  1259  1405 D SettingsSliceProvider: 	at java.lang.Thread.run(Thread.java:1119)
+12-03 22:33:11.975  1259  1267 W SatelliteRepository: SatelliteManager is null
+12-03 22:33:11.977  4812  4816 I uton.debug.test: Compiler allocated 5042KB to compile void android.view.ViewRootImpl.performTraversals()
+12-03 22:33:11.978   657  1736 I WifiService: getWifiEnabledState uid=1000 state=3
+12-03 22:33:11.981  1259  1267 D WifiSlice: calling uid name : com.google.android.settings.intelligence
+12-03 22:33:11.982  1259  1267 W SatelliteRepository: SatelliteManager is null
+12-03 22:33:11.983  1259  1267 W SatelliteRepository: SatelliteManager is null
+12-03 22:33:11.987  3651  3823 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f928/lottie.json
+12-03 22:33:11.987  3651  3823 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f928/lottie.json)
+12-03 22:33:11.991  1259  4043 D SliceBroadcastRelay: Unregistering uri broadcast relay: content://android.settings.slices/action/bluetooth
+12-03 22:33:11.996  1789  1789 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.ocr.service.internal.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalApiService }
+12-03 22:33:12.008  3651  3817 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f9d0/lottie.json
+12-03 22:33:12.008  3651  3817 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f9d0/lottie.json)
+12-03 22:33:12.046  3651  3821 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f612/lottie.json
+12-03 22:33:12.046  3651  3821 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f612/lottie.json)
+12-03 22:33:12.050  3651  3823 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f644/lottie.json
+12-03 22:33:12.050  3651  3823 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f644/lottie.json)
+12-03 22:33:12.060   657   668 I system_server: NativeAlloc concurrent mark compact GC freed 23MB AllocSpace bytes, 62(1236KB) LOS objects, 44% free, 30MB/54MB, paused 1.933ms,21.600ms total 3.381s
+12-03 22:33:12.079  3651  3817 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f62e_200d_1f4a8/lottie.json
+12-03 22:33:12.079  3651  3817 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f62e_200d_1f4a8/lottie.json)
+12-03 22:33:12.090  2172  4775 I PTCommittedOperation: Receive new configuration for com.google.android.gms.locationsharing
+12-03 22:33:12.092  2172  4688 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:12.106  1789  4663 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:12.123  3651  3821 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f624/lottie.json
+12-03 22:33:12.123  3651  3821 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f624/lottie.json)
+12-03 22:33:12.123  1789  4846 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:12.123  1789  4846 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:12.124  1789  4846 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 22:33:12.124  1789  4684 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 22:33:12.124  1789  4684 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 22:33:12.125  1789  4850 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 22:33:12.126  1789  4850 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 22:33:12.126  1789  4850 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.locationsharing [CONTEXT service_id=340 ]
+12-03 22:33:12.126  1259  1259 D SettingsSliceProvider: Stopping background worker for: content://android.settings.slices/action/wifi
+12-03 22:33:12.128  1789  4663 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:12.129  3651  3823 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f620/lottie.json
+12-03 22:33:12.129  3651  3823 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f620/lottie.json)
+12-03 22:33:12.129  1789  4684 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 22:33:12.130   657  1837 I WifiService: getVerboseLoggingLevel uid=1000
+12-03 22:33:12.131  1789  4663 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 22:33:12.131  1259  1259 V WifiPickerTracker: onStop
+12-03 22:33:12.131  1789  4663 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 22:33:12.131  1789  4663 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 22:33:12.136  1259  3982 I WifiPickerTracker: Scanning stopped
+12-03 22:33:12.146   657  1783 I WifiService: removeWifiStateChangedListener uid=1000
+12-03 22:33:12.156  3651  3817 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f621/lottie.json
+12-03 22:33:12.156  3651  3817 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f621/lottie.json)
+12-03 22:33:12.188  3651  3823 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f92c/lottie.json
+12-03 22:33:12.188  3651  3823 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f92c/lottie.json)
+12-03 22:33:12.207  3651  3821 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f61e/lottie.json
+12-03 22:33:12.207  3651  3821 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f61e/lottie.json)
+12-03 22:33:12.223  2172  4650 I PTCommittedOperation: Receive new configuration for com.google.android.gms.trustlet_place
+12-03 22:33:12.234  1789  4852 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:12.235  1789  4852 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 22:33:12.236  2172  4775 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:12.237  1789  4855 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:12.237  1789  4853 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:12.237  1789  4853 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 22:33:12.240  1789  4846 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 22:33:12.241  1789  4850 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 22:33:12.242  1789  4850 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 22:33:12.242  1789  4850 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.trustlet_place [CONTEXT service_id=340 ]
+12-03 22:33:12.242  1789  4850 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:12.242  1789  4850 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 22:33:12.242  1789  4850 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 22:33:12.242  1789  4850 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 22:33:12.255  1789  4849 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 22:33:12.256  2172  4838 I PTCommittedOperation: Receive new configuration for com.google.android.gms.appstate
+12-03 22:33:12.256  2172  4838 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:12.260  2172  4524 E ctxmgr  : [WorkManager] Ongoing task not found: HandleSystemStateOnReceive [CONTEXT service_id=47 ]
+12-03 22:33:12.267  1789  4850 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:12.267  1789  4856 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:12.267  1789  4856 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 22:33:12.271  1789  4851 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:12.275  1789  4663 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 22:33:12.276  1789  4851 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 22:33:12.277  1789  4851 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 22:33:12.277  1789  4851 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 22:33:12.277  1789  4851 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.appstate [CONTEXT service_id=340 ]
+12-03 22:33:12.278  1789  4684 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:12.278  1789  4684 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 22:33:12.278  1789  4684 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 22:33:12.279  1789  4684 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 22:33:12.279  1789  4684 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 22:33:12.307  2172  3612 I .gms.persistent: IncrementDisableThreadFlip blocked for 10.439ms
+12-03 22:33:12.402  3651  3817 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f613/lottie.json
+12-03 22:33:12.402  3651  3817 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f613/lottie.json)
+12-03 22:33:12.410  2089  3171 I HttpGrpcBindableService: [pfd-write] DOWNLOAD COMPLETE: Downloaded 3142638 bytes from URL [https://storage.googleapis.com/captions/input_predictions_en-US_v4.zip].
+12-03 22:33:12.410  2089  3171 W System.err: val in interceptor: null
+12-03 22:33:12.411  1588  2569 I AstreaHttpConnection: DOWNLOAD COMPLETE: Downloaded unknown number of bytes from https://storage.googleapis.com/captions/input_predictions_en-US_v4.zip.
+12-03 22:33:12.419  3651  3821 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f61f/lottie.json
+12-03 22:33:12.419  3651  3821 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f61f/lottie.json)
+12-03 22:33:12.424  3651  3823 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f625/lottie.json
+12-03 22:33:12.424  3651  3823 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f625/lottie.json)
+12-03 22:33:12.430  3651  3651 W JobService: onNetworkChanged() not implemented in androidx.work.impl.background.systemjob.SystemJobService. Must override in a subclass.
+12-03 22:33:12.434  1199  1472 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+12-03 22:33:12.435  1588  1588 W JobService: onNetworkChanged() not implemented in com.google.android.apps.miphone.aiai.common.superpacks.impl.AiAiPersistentDownloadJobService. Must override in a subclass.
+12-03 22:33:12.611  2172  4858 I PTCommittedOperation: Receive new configuration for com.google.android.gms.credential_manager
+12-03 22:33:12.612  2172  4844 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:12.614  1789  4846 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:12.614  1789  4846 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 22:33:12.615  1789  4846 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:12.615  1789  4848 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:12.615  1789  4848 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 22:33:12.616  1789  4855 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 22:33:12.616  1789  4855 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 22:33:12.616  1789  4855 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.credential_manager [CONTEXT service_id=340 ]
+12-03 22:33:12.616  1789  4686 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 22:33:12.616  1789  4686 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:12.616  1789  4686 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 22:33:12.616  1789  4850 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 22:33:12.617  1789  4850 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 22:33:12.617  1789  4850 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 22:33:12.649  3651  3817 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f622/lottie.json
+12-03 22:33:12.649  3651  3817 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f622/lottie.json)
+12-03 22:33:12.650  3651  3821 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/2639_fe0f/lottie.json
+12-03 22:33:12.650  3651  3821 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/2639_fe0f/lottie.json)
+12-03 22:33:12.651  1789  4686 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 22:33:12.678  1789  4023 I GmsSyncPolicyEngine: Periodic sync 4 disabled by policy, cancelled.
+12-03 22:33:12.679  1789  4023 I GmsSyncPolicyEngine: Periodic sync 7 disabled
+12-03 22:33:12.680  1789  4686 I AutofillImeRegisterTask: cancelTask(): AutofillImeRegisterTask cancelled [CONTEXT service_id=177 ]
+12-03 22:33:12.713  2172  4689 I PTCommittedOperation: Receive new configuration for com.google.android.gms.cast
+12-03 22:33:12.713  2172  4858 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:12.716  1789  4686 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:12.716  1789  4851 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:12.716  1789  4851 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:12.716  1789  4684 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 22:33:12.717  1789  4684 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 22:33:12.717  1789  4663 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 22:33:12.717  1789  4663 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 22:33:12.717  1789  4663 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.cast [CONTEXT service_id=340 ]
+12-03 22:33:12.718  1789  4860 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:12.718  1789  4860 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 22:33:12.718  1789  4860 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 22:33:12.718  1789  4860 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 22:33:12.718  1789  4846 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 22:33:12.718  1789  4855 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 22:33:12.758  2172  4650 I Fido    : [FidoV2EnrollmentController] Attempting to enroll Autofill Keystore keys
+12-03 22:33:12.758  2172  4650 I Fido    : [FidoV2EnrollmentController] No screen lock set.
+12-03 22:33:12.758   657  1736 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 22:33:12.776  4333  4786 D MihonInjektBridge: Creating MihonNetworkHelper with offscreenCloudflareSolver=true, webViewExecutorPresent=true
+12-03 22:33:12.776  4333  4786 D MihonInjektBridge: Injekt initialized with app dependencies
+12-03 22:33:12.790  4333  4786 D MihonExtensionLoader: No Mihon extensions found
+12-03 22:33:12.790  4333  4786 D MihonExtensionManager: load_start ecosystem=mihon
+12-03 22:33:12.790  4333  4786 D MihonExtensionManager: load_complete ecosystem=mihon success=0 failed=0 untrusted=0 sources=0
+12-03 22:33:12.790  4333  4786 I ExtensionRuntime: external results=0 load_ms=14 total_ms=15
+12-03 22:33:12.798  2172  4858 I PTCommittedOperation: Receive new configuration for com.google.android.gms.gass
+12-03 22:33:12.800  1789  4686 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:12.800  2172  4844 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:12.804  1789  4860 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:12.804  1789  4860 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:12.804  1789  4663 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 22:33:12.805  1789  4852 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 22:33:12.805  1789  4852 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 22:33:12.808  4333  4376 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-03 22:33:12.809  1789  4859 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 22:33:12.810  1789  4851 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 22:33:12.810  1789  4851 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.gass [CONTEXT service_id=340 ]
+12-03 22:33:12.811  1789  4684 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:12.813  1789  4859 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 22:33:12.814  1789  4859 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 22:33:12.815  1789  4859 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 22:33:12.819   657  1736 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10216, packageName = null, attributionTag = null, token = android.os.Binder@f9f6379, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-03 22:33:12.822   530   550 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-03 22:33:12.835  1271  1271 W SplitSelectStateCtor: Missing session instanceIds
+12-03 22:33:12.835  1271  1271 D StatsLog: LAUNCHER_SPLIT_SELECTION_EXIT_INTERRUPTED
+12-03 22:33:12.840  1789  4860 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 22:33:12.843  1032  1192 D SplashScreenView: Build android.window.SplashScreenView{6b3181f V.E...... ......ID 0,0-0,0}
+12-03 22:33:12.843  1032  1192 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-03 22:33:12.843  1032  1192 D SplashScreenView: Branding: view: android.view.View{294e76c G.ED..... ......I. 0,0-0,0 #1020541 android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-03 22:33:12.844  4333  4333 I rer.futon.debug: AssetManager2(0x74fa558f8198) locale list changing from [] to [en-US]
+12-03 22:33:12.846  4333  4333 I rer.futon.debug: AssetManager2(0x74fa559001b8) locale list changing from [] to [en-US]
+12-03 22:33:12.869  1789  4684 I HomeStub: HomeStub re-evaluating module downloads on phenotype flags update [CONTEXT service_id=336 ]
+12-03 22:33:12.880   657   681 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 22:33:12.880   657   681 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 22:33:12.880   657   681 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 22:33:12.943  4333  4333 D LifecycleMonitor: Lifecycle status change: io.github.landwarderer.futon.main.ui.MainActivity@78cdba in: PRE_ON_CREATE
+12-03 22:33:12.943  4333  4333 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-03 22:33:12.947  4333  4333 I rer.futon.debug: AssetManager2(0x74fa558ea098) locale list changing from [] to [en-US]
+12-03 22:33:12.996  1789  4684 I HomeStubModuleLoader: Stub sees download_always flag FALSE. [CONTEXT service_id=336 ]
+12-03 22:33:12.998  4333  4333 D AutofillManager: Fill dialog is enabled:false, hints=[]
+12-03 22:33:13.008   530   530 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-03 22:33:13.022  3651  3823 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f641/lottie.json
+12-03 22:33:13.022  3651  3823 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f641/lottie.json)
+12-03 22:33:13.030   454   485 I netd    : tetherGetStats() -> {[]} <0.33ms>
+12-03 22:33:13.049  3651  3821 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1fae4/lottie.json
+12-03 22:33:13.049  3651  3821 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1fae4/lottie.json)
+12-03 22:33:13.079   454   485 I netd    : tetherGetStats() -> {[]} <0.34ms>
+12-03 22:33:13.099  1271  1271 D VRI[NexusLauncherActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-03 22:33:13.116  1271  1271 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=7}
+12-03 22:33:13.229   657  1198 W HWUI    : Image decoding logging dropped!
+12-03 22:33:13.260  4333  4333 D LifecycleMonitor: Lifecycle status change: io.github.landwarderer.futon.main.ui.MainActivity@78cdba in: CREATED
+12-03 22:33:13.260  4333  4333 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=io.github.landwarderer.futon.main.ui.MainActivity@78cdba
+12-03 22:33:13.263  4333  4333 D LifecycleMonitor: Lifecycle status change: io.github.landwarderer.futon.main.ui.MainActivity@78cdba in: STARTED
+12-03 22:33:13.264   657   948 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-03 22:33:13.264  4333  4333 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=io.github.landwarderer.futon.main.ui.MainActivity@78cdba
+12-03 22:33:13.265  4333  4333 D LifecycleMonitor: Lifecycle status change: io.github.landwarderer.futon.main.ui.MainActivity@78cdba in: RESUMED
+12-03 22:33:13.265  4333  4333 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=io.github.landwarderer.futon.main.ui.MainActivity@78cdba
+12-03 22:33:13.266   657   948 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-03 22:33:13.275   657   948 D InetDiagMessage: Destroyed live tcp sockets for uids={10165} in 12ms
+12-03 22:33:13.290   657   948 D ConnectivityService: NetReassign [no changes] [c 0] [a 1] [i 1]
+12-03 22:33:13.307  4333  4700 D SharedPreferencesImpl: Time required to fsync /data/user/0/io.github.landwarderer.futon.debug/shared_prefs/io.github.landwarderer.futon.debug_preferences.xml: [<1: 0, <2: 0, <4: 0, <8: 0, <16: 1, <32: 1, <64: 1, <128: 0, <256: 1, <512: 1, <1024: 0, <2048: 0, <4096: 0, <8192: 0, <16384: 0, >=16384: 0]
+12-03 22:33:13.307  3651  4089 D SharedPreferencesImpl: Time required to fsync /data/user/0/com.google.android.apps.messaging/shared_prefs/gms_icing_mdd_shared_files.xml: [<1: 322, <2: 753, <4: 558, <8: 557, <16: 303, <32: 102, <64: 22, <128: 6, <256: 8, <512: 6, <1024: 0, <2048: 0, <4096: 0, <8192: 0, <16384: 0, >=16384: 0]
+12-03 22:33:13.318   454   485 I netd    : bandwidthSetGlobalAlert(2097152) <0.10ms>
+12-03 22:33:13.374   657   940 W system_server: Long monitor contention with owner NetworkStats (938) at void android.net.connectivity.com.android.server.net.NetworkStatsService.performPoll(int, android.net.connectivity.com.android.server.net.NetworkStatsEventLogger$PollEvent)(NetworkStatsService.java:2689) waiters=0 in android.net.NetworkStatsHistory android.net.connectivity.com.android.server.net.NetworkStatsService.internalGetHistoryForNetwork(android.net.NetworkTemplate, int, int, int, int, long, long) for 230ms
+12-03 22:33:13.379  3651  3817 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f615/lottie.json
+12-03 22:33:13.379  3651  3817 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f615/lottie.json)
+12-03 22:33:13.427  3651  3821 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f630/lottie.json
+12-03 22:33:13.427  3651  3821 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f630/lottie.json)
+12-03 22:33:13.433   454   485 I netd    : bandwidthRemoveInterfaceQuota(eth0) <51.54ms>
+12-03 22:33:13.436  4333  4696 D WM-SystemJobScheduler: Scheduling work ID d221c6b2-c800-4add-8489-5cd313d71ca6Job ID 1
+12-03 22:33:13.484  4333  4696 D WM-GreedyScheduler: Starting work for d221c6b2-c800-4add-8489-5cd313d71ca6
+12-03 22:33:13.486   657  4864 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-03 22:33:13.490  4333  4696 D WM-Processor: Processor: processing WorkGenerationalId(workSpecId=d221c6b2-c800-4add-8489-5cd313d71ca6, generation=0)
+12-03 22:33:13.498   454   485 I netd    : bandwidthSetInterfaceQuota(eth0, 9223372036854775807) <44.72ms>
+12-03 22:33:13.530  4333  4696 E WM-WorkerFactory: Could not instantiate io.github.landwarderer.futon.local.ui.LocalStorageCleanupWorker
+12-03 22:33:13.530  4333  4696 E WM-WorkerFactory: java.lang.NoSuchMethodException: io.github.landwarderer.futon.local.ui.LocalStorageCleanupWorker.<init> [class android.content.Context, class androidx.work.WorkerParameters]
+12-03 22:33:13.530  4333  4696 E WM-WorkerFactory: 	at java.lang.Class.getConstructor0(Class.java:3385)
+12-03 22:33:13.530  4333  4696 E WM-WorkerFactory: 	at java.lang.Class.getDeclaredConstructor(Class.java:3067)
+12-03 22:33:13.530  4333  4696 E WM-WorkerFactory: 	at androidx.work.WorkerFactory.createWorkerWithDefaultFallback$fallbackToReflection(WorkerFactory.kt:87)
+12-03 22:33:13.530  4333  4696 E WM-WorkerFactory: 	at androidx.work.WorkerFactory.createWorkerWithDefaultFallback(WorkerFactory.kt:96)
+12-03 22:33:13.530  4333  4696 E WM-WorkerFactory: 	at androidx.work.impl.WorkerWrapper.runWorker(WorkerWrapper.kt:234)
+12-03 22:33:13.530  4333  4696 E WM-WorkerFactory: 	at androidx.work.impl.WorkerWrapper.access$runWorker(WorkerWrapper.kt:67)
+12-03 22:33:13.530  4333  4696 E WM-WorkerFactory: 	at androidx.work.impl.WorkerWrapper$launch$1$resolution$1.invokeSuspend(WorkerWrapper.kt:98)
+12-03 22:33:13.530  4333  4696 E WM-WorkerFactory: 	at androidx.work.impl.WorkerWrapper$launch$1$resolution$1.invoke(Unknown Source:8)
+12-03 22:33:13.530  4333  4696 E WM-WorkerFactory: 	at androidx.work.impl.WorkerWrapper$launch$1$resolution$1.invoke(Unknown Source:4)
+12-03 22:33:13.530  4333  4696 E WM-WorkerFactory: 	at kotlinx.coroutines.intrinsics.UndispatchedKt.startUndispatched(Undispatched.kt:66)
+12-03 22:33:13.530  4333  4696 E WM-WorkerFactory: 	at kotlinx.coroutines.intrinsics.UndispatchedKt.startUndispatchedOrReturn(Undispatched.kt:43)
+12-03 22:33:13.530  4333  4696 E WM-WorkerFactory: 	at kotlinx.coroutines.BuildersKt__Builders_commonKt.withContext(Builders.common.kt:497)
+12-03 22:33:13.530  4333  4696 E WM-WorkerFactory: 	at kotlinx.coroutines.BuildersKt.withContext(Unknown Source:1)
+12-03 22:33:13.530  4333  4696 E WM-WorkerFactory: 	at androidx.work.impl.WorkerWrapper$launch$1.invokeSuspend(WorkerWrapper.kt:98)
+12-03 22:33:13.530  4333  4696 E WM-WorkerFactory: 	at androidx.work.impl.WorkerWrapper$launch$1.invoke(Unknown Source:8)
+12-03 22:33:13.530  4333  4696 E WM-WorkerFactory: 	at androidx.work.impl.WorkerWrapper$launch$1.invoke(Unknown Source:4)
+12-03 22:33:13.530  4333  4696 E WM-WorkerFactory: 	at androidx.work.ListenableFutureKt$launchFuture$1$2.invokeSuspend(ListenableFuture.kt:42)
+12-03 22:33:13.530  4333  4696 E WM-WorkerFactory: 	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+12-03 22:33:13.530  4333  4696 E WM-WorkerFactory: 	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)
+12-03 22:33:13.530  4333  4696 E WM-WorkerFactory: 	at androidx.work.impl.utils.SerialExecutorImpl$Task.run(SerialExecutorImpl.java:96)
+12-03 22:33:13.530  4333  4696 E WM-WorkerFactory: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-03 22:33:13.530  4333  4696 E WM-WorkerFactory: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-03 22:33:13.530  4333  4696 E WM-WorkerFactory: 	at java.lang.Thread.run(Thread.java:1119)
+12-03 22:33:13.530  4333  4696 E WM-WorkerWrapper: Could not create Worker io.github.landwarderer.futon.local.ui.LocalStorageCleanupWorker
+12-03 22:33:13.560  1588  2162 W AiAiAutofill: Failed to set whitelist for augmented autofill service.
+12-03 22:33:13.560  1588  2162 W AiAiAutofill: java.lang.SecurityException: caller is not user's Augmented Autofill Service
+12-03 22:33:13.560  1588  2162 W AiAiAutofill: 	at android.view.autofill.AutofillManager.setAugmentedAutofillWhitelist(AutofillManager.java:3039)
+12-03 22:33:13.560  1588  2162 W AiAiAutofill: 	at esa.c(PG:66)
+12-03 22:33:13.560  1588  2162 W AiAiAutofill: 	at ete.h(PG:86)
+12-03 22:33:13.560  1588  2162 W AiAiAutofill: 	at ets.a(PG:191)
+12-03 22:33:13.560  1588  2162 W AiAiAutofill: 	at sym.a(PG:5)
+12-03 22:33:13.560  1588  2162 W AiAiAutofill: 	at szc.a(PG:59)
+12-03 22:33:13.560  1588  2162 W AiAiAutofill: 	at abvn.a(PG:5)
+12-03 22:33:13.560  1588  2162 W AiAiAutofill: 	at abvm.a(PG:130)
+12-03 22:33:13.560  1588  2162 W AiAiAutofill: 	at tjq.b(PG:82)
+12-03 22:33:13.560  1588  2162 W AiAiAutofill: 	at tjq.a(PG:3)
+12-03 22:33:13.560  1588  2162 W AiAiAutofill: 	at abtp.g(PG:290)
+12-03 22:33:13.560  1588  2162 W AiAiAutofill: 	at abto.b(PG:13)
+12-03 22:33:13.560  1588  2162 W AiAiAutofill: 	at abge.g(PG:11)
+12-03 22:33:13.560  1588  2162 W AiAiAutofill: 	at kotlinx.coroutines.DispatchedTask.run(PG:112)
+12-03 22:33:13.560  1588  2162 W AiAiAutofill: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:524)
+12-03 22:33:13.560  1588  2162 W AiAiAutofill: 	at xjo.a(PG:3)
+12-03 22:33:13.560  1588  2162 W AiAiAutofill: 	at xir.run(PG:19)
+12-03 22:33:13.560  1588  2162 W AiAiAutofill: 	at xjp.run(PG:5)
+12-03 22:33:13.560  1588  2162 W AiAiAutofill: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:524)
+12-03 22:33:13.560  1588  2162 W AiAiAutofill: 	at java.util.concurrent.FutureTask.run(FutureTask.java:317)
+12-03 22:33:13.560  1588  2162 W AiAiAutofill: 	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:348)
+12-03 22:33:13.560  1588  2162 W AiAiAutofill: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-03 22:33:13.560  1588  2162 W AiAiAutofill: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-03 22:33:13.560  1588  2162 W AiAiAutofill: 	at hxw.run(PG:221)
+12-03 22:33:13.560  1588  2162 W AiAiAutofill: 	at java.lang.Thread.run(Thread.java:1119)
+12-03 22:33:13.563  2172  4689 I PTCommittedOperation: Receive new configuration for com.google.android.gms.auth_folsom
+12-03 22:33:13.569  3651  3823 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f628/lottie.json
+12-03 22:33:13.569  3651  3823 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f628/lottie.json)
+12-03 22:33:13.572  1789  4852 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:13.572  2172  4689 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:13.573  1789  4852 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:13.573  1789  4851 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 22:33:13.576  1789  4860 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:13.577  3651  3817 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f627/lottie.json
+12-03 22:33:13.577  3651  3817 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f627/lottie.json)
+12-03 22:33:13.577  1789  4851 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 22:33:13.581  1789  4686 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 22:33:13.581  1789  4686 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.auth_folsom [CONTEXT service_id=340 ]
+12-03 22:33:13.582  1789  4686 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:13.582  1789  4686 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 22:33:13.582  1789  4686 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 22:33:13.582  1789  4686 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 22:33:13.583  1789  4663 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 22:33:13.583  1789  4852 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 22:33:13.586  1789  4849 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 22:33:13.593   657   948 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-03 22:33:13.593   657   948 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-03 22:33:13.593   657   948 D InetDiagMessage: Destroyed live tcp sockets for uids={10135} in 1ms
+12-03 22:33:13.594   657   948 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-03 22:33:13.594   657   948 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-03 22:33:13.594   657   948 D InetDiagMessage: Destroyed live tcp sockets for uids={20135} in 1ms
+12-03 22:33:13.629  3651  3821 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f626/lottie.json
+12-03 22:33:13.629  3651  3821 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f626/lottie.json)
+12-03 22:33:13.630  3651  3817 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f62e/lottie.json
+12-03 22:33:13.630  3651  3817 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f62e/lottie.json)
+12-03 22:33:13.676   657   678 I ActivityTaskManager: Displayed io.github.landwarderer.futon.debug/io.github.landwarderer.futon.main.ui.MainActivity for user 0: +828ms
+12-03 22:33:13.684  3651  3823 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f62f/lottie.json
+12-03 22:33:13.684  3651  3823 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f62f/lottie.json)
+12-03 22:33:13.736  3651  3817 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f632/lottie.json
+12-03 22:33:13.736  3651  3817 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f632/lottie.json)
+12-03 22:33:13.739  2172  4775 I PTCommittedOperation: Receive new configuration for com.google.android.gms.trustagent
+12-03 22:33:13.740  2172  4775 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:13.747  1789  4855 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:13.747  1789  4860 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:13.747  1789  4855 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 22:33:13.748  1789  4851 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:13.749  1789  4684 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 22:33:13.750  1789  4848 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 22:33:13.750  1789  4848 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 22:33:13.750  1789  4848 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.trustagent [CONTEXT service_id=340 ]
+12-03 22:33:13.750  1789  4851 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 22:33:13.751  1789  4850 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:13.751  1789  4850 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 22:33:13.751  1789  4850 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 22:33:13.751  1789  4850 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 22:33:13.755  1789  4663 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 22:33:13.842  1271  1271 D BaseDepthController: setSurface:
+12-03 22:33:13.842  1271  1271 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-03 22:33:13.842  1271  1271 D BaseDepthController: 	mBaseSurface: null
+12-03 22:33:13.842  1271  1271 D BaseDepthController: mSurface is null and mCurrentBlur is: 0
+12-03 22:33:13.843  1271  1271 D StateManager: goToState - fromState: Normal, toState: Normal, partial trace:
+12-03 22:33:13.843  1271  1271 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 43e00d9cd0eb17b3d9dd30fc1741b1c71445c4c0f7c8c9b81300265c86c5b873:4)
+12-03 22:33:13.843  1271  1271 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 43e00d9cd0eb17b3d9dd30fc1741b1c71445c4c0f7c8c9b81300265c86c5b873:1)
+12-03 22:33:13.843  1271  1271 D StateManager: 	at com.android.launcher3.statemanager.StatefulActivity.onStop(go/retraceme 43e00d9cd0eb17b3d9dd30fc1741b1c71445c4c0f7c8c9b81300265c86c5b873:34)
+12-03 22:33:13.843  1271  1271 D StatsLog: LAUNCHER_ONSTOP
+12-03 22:33:13.848  1271  1271 D StatsLog: LAUNCHER_GOOGLE_SEARCH_RESTORE_LIST_SIZE_AFTER_ACTIVITY_RESTART
+12-03 22:33:13.867  4333  4333 D WM-Processor: Processor d221c6b2-c800-4add-8489-5cd313d71ca6 executed; reschedule = false
+12-03 22:33:13.867  4333  4333 D WM-SystemJobService: d221c6b2-c800-4add-8489-5cd313d71ca6 executed on JobScheduler
+12-03 22:33:13.909   657   681 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 22:33:13.957  4333  4705 D WM-GreedyScheduler: Cancelling work ID d221c6b2-c800-4add-8489-5cd313d71ca6
+12-03 22:33:13.958  4333  4784 I System.out: LocalMangaIndex: Starting update
+12-03 22:33:13.978  4333  4333 D WM-SystemJobService: onStartJob for WorkGenerationalId(workSpecId=d221c6b2-c800-4add-8489-5cd313d71ca6, generation=0)
+12-03 22:33:13.996  4333  4333 D LeakCanary: Watching instance of io.github.landwarderer.futon.backups.ui.periodical.PeriodicalBackupService (PeriodicalBackupService service received Service#onDestroy() callback) with key caa5da5c-567b-4040-957e-59a50d84e356
+12-03 22:33:13.996  4333  4333 D LeakCanary: Watching instance of io.github.landwarderer.futon.backups.ui.periodical.PeriodicalBackupService (io.github.landwarderer.futon.backups.ui.periodical.PeriodicalBackupService received Service#onDestroy() callback) with key 8c17db68-4696-4b74-9b8a-4b6d0557beaa
+12-03 22:33:14.015  4333  4333 D WM-SystemJobService: onStopJob for WorkGenerationalId(workSpecId=d221c6b2-c800-4add-8489-5cd313d71ca6, generation=0)
+12-03 22:33:14.029  4333  4333 D LeakCanary: Watching instance of androidx.work.impl.background.systemjob.SystemJobService (androidx.work.impl.background.systemjob.SystemJobService received Service#onDestroy() callback) with key 20dce3d0-0e01-4852-a61a-e15d050d2ce3
+12-03 22:33:14.035  3651  3821 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f633/lottie.json
+12-03 22:33:14.035  3651  3821 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f633/lottie.json)
+12-03 22:33:14.051  3651  3817 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f92f/lottie.json
+12-03 22:33:14.051  3651  3817 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f92f/lottie.json)
+12-03 22:33:14.053   454   485 I netd    : tetherGetStats() -> {[]} <3.18ms>
+12-03 22:33:14.104  3651  3823 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f616/lottie.json
+12-03 22:33:14.104  3651  3823 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f616/lottie.json)
+12-03 22:33:14.110  4333  4696 D WM-Processor: Processor: processing WorkGenerationalId(workSpecId=d221c6b2-c800-4add-8489-5cd313d71ca6, generation=0)
+12-03 22:33:14.110  4333  4696 D WM-Processor: WorkerWrapper interrupted for d221c6b2-c800-4add-8489-5cd313d71ca6
+12-03 22:33:14.110  4333  4696 D WM-StopWorkRunnable: StopWorkRunnable for d221c6b2-c800-4add-8489-5cd313d71ca6; Processor.stopWork = true
+12-03 22:33:14.127  3651  3821 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f623/lottie.json
+12-03 22:33:14.127  3651  3821 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f623/lottie.json)
+12-03 22:33:14.158  1588  1874 I SP.AiAi : <==== Finishing job {W:b:u:l, bg}, 21313 ms. elapsed since start
+12-03 22:33:14.158  1588  1874 I SP.AiAi : Download stopped: captions_i18n_v0_en-US:input_predictions_en-US_v4, succeeded, size: 3142638
+12-03 22:33:14.160  4333  4374 D LeakCanary: LeakCanary is currently disabled: test class org.junit.Test was found in classpath, see https://square.github.io/leakcanary/recipes/#leakcanary-test-environment-detection.
+12-03 22:33:14.161  3651  3817 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f629/lottie.json
+12-03 22:33:14.161  3651  3817 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f629/lottie.json)
+12-03 22:33:14.162  4333  4705 D WM-WorkerWrapper: Status for d221c6b2-c800-4add-8489-5cd313d71ca6 is FAILED ; not doing any work
+12-03 22:33:14.173  4333  4333 D WM-Processor: Processor d221c6b2-c800-4add-8489-5cd313d71ca6 executed; reschedule = false
+12-03 22:33:14.176  4333  4705 D WM-GreedyScheduler: Cancelling work ID d221c6b2-c800-4add-8489-5cd313d71ca6
+12-03 22:33:14.204  4333  4718 I System.out: LocalMangaIndex: Update completed
+12-03 22:33:14.287  4333  4784 W HWUI    : Image decoding logging dropped!
+12-03 22:33:14.317  1789  4855 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:14.317  1789  4855 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:14.321  1789  4855 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 22:33:14.322  1789  4850 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 22:33:14.323  1789  4850 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 22:33:14.324  1789  4851 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 22:33:14.324  1789  4851 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 22:33:14.324  1789  4851 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.trustlet_onbody [CONTEXT service_id=340 ]
+12-03 22:33:14.324  1789  4851 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:14.327  4333  4718 W HWUI    : Image decoding logging dropped!
+12-03 22:33:14.328  1789  4854 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 22:33:14.328  1789  4854 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 22:33:14.328  1789  4854 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 22:33:14.333  1789  4663 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:14.346  1789  4854 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 22:33:14.358  3651  3823 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f62b/lottie.json
+12-03 22:33:14.358  3651  3823 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f62b/lottie.json)
+12-03 22:33:14.362  3651  3817 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f635/lottie.json
+12-03 22:33:14.362  3651  3817 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f635/lottie.json)
+12-03 22:33:14.369  2172  4650 I PTCommittedOperation: Receive new configuration for com.google.android.gms.trustlet_onbody
+12-03 22:33:14.379  2172  4840 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:14.394  1789  4663 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:14.395  1789  4663 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:14.396  1789  4871 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 22:33:14.396  1789  4871 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 22:33:14.397  1789  4871 I LPGcmTaskChimeraService: Scheduling sync task. [CONTEXT service_id=167 ]
+12-03 22:33:14.398  1789  4871 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 22:33:14.399  1789  4871 I GmsSyncPolicyEngine: Periodic sync 6 disabled
+12-03 22:33:14.403  1789  4849 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 22:33:14.403  1789  4849 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 22:33:14.403  1789  4849 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.languageprofile [CONTEXT service_id=340 ]
+12-03 22:33:14.403  1789  4849 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:14.403  1789  4686 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 22:33:14.404  1789  4686 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 22:33:14.404  1789  4686 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 22:33:14.404  1789  4686 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 22:33:14.404  1789  4851 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:14.404  1789  4870 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 22:33:14.409  2172  4840 I PTCommittedOperation: Receive new configuration for com.google.android.gms.languageprofile
+12-03 22:33:14.409  2172  4837 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:14.451  1588  1874 I SP.AiAi : Scheduling job with delay of 0s for {W:C:I:l, bg}, 5 candidates
+12-03 22:33:14.509   657   942 D WifiClientModeImpl[39239:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=54 freq=2437 RxLinkSpeed=2
+12-03 22:33:14.509   657   942 D WifiDataStall: tx tput in kbps: 37000
+12-03 22:33:14.509   657   942 D WifiDataStall: rx tput in kbps: 37000
+12-03 22:33:14.509   657   942 V WifiConfigManager: Updating scan detail cache freq=2437 BSSID=02:15:b2:00:00:01 RSSI=-50 for "AndroidWifi"NONE
+12-03 22:33:14.509   657   942 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-03 22:33:14.509   657   942 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-03 22:33:14.509   657   942 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-03 22:33:14.509   657   942 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-03 22:33:14.510   657   942 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-03 22:33:14.510   657   942 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-03 22:33:14.510   657   942 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-03 22:33:14.510   657   942 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-03 22:33:14.515   657   942 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 128833522 SSID: "AndroidWifi", BSSID: 02:15:b2:00:00:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 54Mbps, Tx Link speed: 54Mbps, Max Supported Tx Link speed: 54Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 54Mbps, Frequency: 2437MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-03 22:33:14.515   657   942 D WifiScoreCard: txRate: 149 txSpeed: 54
+12-03 22:33:14.515   657   942 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 1887415803 RSSI -50 txSpeed 54
+12-03 22:33:14.515   657   942 D WifiClientModeImpl[39239:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 2 0 "AndroidWifi" 02:15:b2:00:00:01 rssi=-50 f=2437 sc=60 link=54 tx=148.2, 0.0, 0.0 rx=1348.5 bcn=0 [on:0 tx:0 rx:0 period:3000] from screen [on:0 period:1040864787] score=60
+12-03 22:33:14.538  4333  4333 D LeakCanary: Watching instance of io.github.landwarderer.futon.local.ui.LocalIndexUpdateService (LocalIndexUpdateService service received Service#onDestroy() callback) with key 54c26dce-9226-4074-b284-14dd0d1ae6ad
+12-03 22:33:14.539  4333  4333 D LeakCanary: Watching instance of io.github.landwarderer.futon.local.ui.LocalIndexUpdateService (io.github.landwarderer.futon.local.ui.LocalIndexUpdateService received Service#onDestroy() callback) with key e315fb3f-db94-4a42-ae5b-ff1280345755
+12-03 22:33:14.575  2172  2534 W EasyUnlock: [HostValidator] Invalid account list. [CONTEXT service_id=234 ]
+12-03 22:33:14.604  3651  3823 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1fae8/lottie.json
+12-03 22:33:14.604  3651  3823 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1fae8/lottie.json)
+12-03 22:33:14.610  3651  3821 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f635_200d_1f4ab/lottie.json
+12-03 22:33:14.610  3651  3821 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f635_200d_1f4ab/lottie.json)
+12-03 22:33:14.702  4333  4333 I RealImageLoader: 💾 Successful (DISK) - file:///data/user/0/io.github.landwarderer.futon.debug/files/dock-cover-test.png
+12-03 22:33:14.703  4333  4333 I RealImageLoader: 💾 Successful (DISK) - file:///data/user/0/io.github.landwarderer.futon.debug/files/dock-cover-test.png
+12-03 22:33:14.743  1789  4854 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:14.743  1789  4870 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:14.747  1789  4852 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 22:33:14.747  1789  4852 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:14.748  1789  4852 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 22:33:14.748  1789  4852 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 22:33:14.749  1789  4860 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 22:33:14.750  1789  4860 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 22:33:14.750  1789  4860 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.findmydevice [CONTEXT service_id=340 ]
+12-03 22:33:14.750  1789  4869 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:14.751  1789  4869 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 22:33:14.751  1789  4869 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 22:33:14.751  1789  4869 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 22:33:14.751  1789  4869 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 22:33:14.767   657  1732 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10217, packageName = null, attributionTag = null, token = android.os.Binder@f9f6379, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-03 22:33:14.776   530  1311 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-03 22:33:14.790  1032  1192 D SplashScreenView: Build android.window.SplashScreenView{91ccf1b V.E...... ......ID 0,0-0,0}
+12-03 22:33:14.790  1032  1192 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-03 22:33:14.790  1032  1192 D SplashScreenView: Branding: view: android.view.View{24098b8 G.ED..... ......I. 0,0-0,0 #1020541 android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-03 22:33:14.812  2172  4650 I PTCommittedOperation: Receive new configuration for com.google.android.gms.findmydevice
+12-03 22:33:14.813  2172  4650 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:14.844  1588  1874 I SP.AiAi : Scheduling: download stopped, 0 started, 0 paused, 5 scheduled, 5 pending: manifests:kg_collections_table-21051103 * {W:C:I:l, bg}, manifests:spelling_correction-22110320 * {W:C:I:l, bg}, manifests:text-classifier-annotator-272525175 * {W:C:I:l, bg}, manifests:text-classifier-actions-1140547708 * {W:C:I:l, bg}, manifests:text-classifier-langid-1941001461 * {W:C:I:l, bg}
+12-03 22:33:14.873  4333  4333 D LifecycleMonitor: Lifecycle status change: io.github.landwarderer.futon.main.ui.MainActivity@78cdba in: PAUSED
+12-03 22:33:14.874  4333  4333 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=io.github.landwarderer.futon.main.ui.MainActivity@78cdba
+12-03 22:33:14.918   530   530 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-03 22:33:14.924  4812  4826 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+12-03 22:33:14.926  4812  4826 I EGL_emulation: Opening libGLESv2_emulation.so
+12-03 22:33:14.929  3651  3817 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f976/lottie.json
+12-03 22:33:14.929  3651  3817 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f976/lottie.json)
+12-03 22:33:14.940   454   485 I netd    : tetherGetStats() -> {[]} <0.30ms>
+12-03 22:33:14.942  3651  3823 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f975/lottie.json
+12-03 22:33:14.942  3651  3823 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f975/lottie.json)
+12-03 22:33:14.953  4812  4826 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-03 22:33:14.962   657   681 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 22:33:15.028  4812  4812 D AutofillManager: Fill dialog is enabled:false, hints=[]
+12-03 22:33:15.067  3651  3821 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f922/lottie.json
+12-03 22:33:15.067  3651  3821 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f922/lottie.json)
+12-03 22:33:15.115  3651  3817 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f92e/lottie.json
+12-03 22:33:15.115  3651  3817 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f92e/lottie.json)
+12-03 22:33:15.144  1789  4663 I EnterpriseLoader: [ConditionsChecker] ZT config not present. [CONTEXT service_id=225 ]
+12-03 22:33:15.346  4333  4333 D VRI[MainActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-03 22:33:15.491  3651  3823 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f634/lottie.json
+12-03 22:33:15.491  3651  3823 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f634/lottie.json)
+12-03 22:33:15.640  3651  3821 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f62a/lottie.json
+12-03 22:33:15.640  3651  3821 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f62a/lottie.json)
+12-03 22:33:15.642  3651  3817 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f927/lottie.json
+12-03 22:33:15.642  3651  3817 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f927/lottie.json)
+12-03 22:33:15.704   657   678 I ActivityTaskManager: Displayed io.github.landwarderer.futon.debug.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity for user 0: +929ms
+12-03 22:33:15.704   530   550 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-03 22:33:15.730   530   530 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-03 22:33:15.739  1271  1271 D ViewRootImpl: Skipping stats log for color mode
+12-03 22:33:15.740  1271  1271 D StatsLog: LAUNCHER_ONRESUME
+12-03 22:33:15.752  1271  1271 D VRI[NexusLauncherActivity]: visibilityChanged oldVisibility=false newVisibility=true
+12-03 22:33:15.758  1271  1296 D QuickstepModelDelegate: notifyAppTargetEvent action=1 launchLocation=workspace/0/[-1,-1]/[1,1]
+12-03 22:33:15.764  1271  1271 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=6}
+12-03 22:33:15.767  1588  1830 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-03 22:33:15.767  1588  1830 I AiAiEcho: EchoTargets:
+12-03 22:33:15.767  1588  1830 I AiAiEcho: Filtered by AiAi flag check:
+12-03 22:33:15.767  1588  1830 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-03 22:33:15.771  1271  1271 D BaseDepthController: setSurface:
+12-03 22:33:15.771  1271  1271 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-03 22:33:15.771  1271  1271 D BaseDepthController: 	mBaseSurface: Surface(name=com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity)/@0xc95c83d
+12-03 22:33:15.862   657   688 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 22:33:15.863   657   688 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 22:33:15.863   657   688 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 22:33:15.891  4333  4333 D LifecycleMonitor: Lifecycle status change: io.github.landwarderer.futon.main.ui.MainActivity@78cdba in: STOPPED
+12-03 22:33:15.891  4333  4333 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=io.github.landwarderer.futon.main.ui.MainActivity@78cdba
+12-03 22:33:15.895  1588  1830 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-03 22:33:15.896  1588  1830 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-03 22:33:15.901  1271  1271 D SsBaseTemplateCard: No text view can be set up
+12-03 22:33:15.901  1271  1271 D SsBaseTemplateCard: Passed-in item info is null
+12-03 22:33:15.901  1271  1271 D SsBaseTemplateCard: Passed-in item info is null
+12-03 22:33:15.901  1271  1271 D SsBaseTemplateCard: Passed-in item info is null
+12-03 22:33:15.901  1271  1271 I SsBaseTemplateCard: Secondary card pane is null
+12-03 22:33:15.906  3651  3823 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f912/lottie.json
+12-03 22:33:15.906  3651  3823 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f912/lottie.json)
+12-03 22:33:15.908  1789  4860 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 22:33:15.911  1789  4851 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:15.912  1789  4851 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:15.913  3651  3821 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f915/lottie.json
+12-03 22:33:15.913  3651  3821 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f915/lottie.json)
+12-03 22:33:15.938  1271  1277 I s.nexuslauncher: NativeAlloc concurrent mark compact GC freed 715KB AllocSpace bytes, 4(208KB) LOS objects, 49% free, 6581KB/12MB, paused 34.022ms,4.892ms total 573.533ms
+12-03 22:33:15.939  1271  1279 W System  : A resource failed to call release.
+12-03 22:33:15.939  1271  1279 W System  : A resource failed to call release.
+12-03 22:33:15.939  1271  1279 W System  : A resource failed to call release.
+12-03 22:33:15.947  1789  4851 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 22:33:15.947  1789  4663 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 22:33:15.948  1789  4856 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 22:33:15.948  1789  4856 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 22:33:15.948  1789  4856 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.checkin [CONTEXT service_id=340 ]
+12-03 22:33:15.948  1789  4855 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:15.949  1789  4855 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 22:33:15.949  1789  4855 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 22:33:15.949  1789  4855 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 22:33:15.949  1789  4855 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 22:33:15.950  1789  4686 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:15.980  1271  1271 D StateManager: createAtomicAnimation - fromState: Background, toState: Normal, partial trace:
+12-03 22:33:15.980  1271  1271 D StateManager: 	at com.android.quickstep.util.WorkspaceRevealAnim.prepareToAnimate(go/retraceme 43e00d9cd0eb17b3d9dd30fc1741b1c71445c4c0f7c8c9b81300265c86c5b873:22)
+12-03 22:33:15.980  1271  1271 D StateManager: 	at com.android.quickstep.util.WorkspaceRevealAnim.<init>(go/retraceme 43e00d9cd0eb17b3d9dd30fc1741b1c71445c4c0f7c8c9b81300265c86c5b873:11)
+12-03 22:33:15.980  1271  1271 D StateManager: 	at com.android.launcher3.QuickstepTransitionManager.createWallpaperOpenAnimations(go/retraceme 43e00d9cd0eb17b3d9dd30fc1741b1c71445c4c0f7c8c9b81300265c86c5b873:339)
+12-03 22:33:15.980  1271  1271 D b/311077782: LauncherAnimationRunner.setAnimation
+12-03 22:33:15.991  1271  1271 D WorkspaceRevealAnim: onAnimationEnd: workspace alpha = 1.0
+12-03 22:33:16.002  4333  4333 D LeakCanary: Watching instance of androidx.fragment.app.FragmentManagerViewModel (androidx.fragment.app.FragmentManagerViewModel received ViewModel#onCleared() callback) with key b6cf9d86-3ab9-41d1-b230-0d558c298537
+12-03 22:33:16.002  4333  4333 D LeakCanary: Watching instance of dagger.hilt.android.internal.managers.ActivityRetainedComponentManager$ActivityRetainedComponentViewModel (dagger.hilt.android.internal.managers.ActivityRetainedComponentManager$ActivityRetainedComponentViewModel received ViewModel#onCleared() callback) with key 4141eb88-adcc-41f2-8016-924ccc00ac9a
+12-03 22:33:16.002  4333  4333 D LeakCanary: Watching instance of leakcanary.internal.ViewModelClearedWatcher (leakcanary.internal.ViewModelClearedWatcher received ViewModel#onCleared() callback) with key 4f258f48-c1c7-4834-9dd6-9481dac68937
+12-03 22:33:16.002  4333  4333 D LeakCanary: Watching instance of androidx.lifecycle.SavedStateHandlesVM (androidx.lifecycle.SavedStateHandlesVM received ViewModel#onCleared() callback) with key 4e0be938-1961-4eb1-be7d-2e6ea1d886b2
+12-03 22:33:16.002  4333  4333 D LeakCanary: Watching instance of io.github.landwarderer.futon.main.ui.MainViewModel (io.github.landwarderer.futon.main.ui.MainViewModel received ViewModel#onCleared() callback) with key c5d04115-dcd7-40ee-9b23-b7104429de31
+12-03 22:33:16.002  4333  4333 D LeakCanary: Watching instance of io.github.landwarderer.futon.search.ui.suggestion.SearchSuggestionViewModel (io.github.landwarderer.futon.search.ui.suggestion.SearchSuggestionViewModel received ViewModel#onCleared() callback) with key 8c7d84a9-103d-4983-a7fa-83c6c8e78459
+12-03 22:33:16.148  3651  3817 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f637/lottie.json
+12-03 22:33:16.148  3651  3817 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f637/lottie.json)
+12-03 22:33:16.150  2172  4842 I PTCommittedOperation: Receive new configuration for com.google.android.gms.checkin
+12-03 22:33:16.167  2172  4837 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 22:33:16.200   657  1339 W system_server: Long monitor contention with owner android.anim (682) at void com.android.server.wm.AbsAppSnapshotController.lambda$recordSnapshotInner$0(com.android.server.wm.WindowContainer, java.util.function.Consumer, android.window.TaskSnapshot)(AbsAppSnapshotController.java:208) waiters=2 in void com.android.server.wm.ActivityTaskManagerService.setRunningRemoteTransitionDelegate(android.app.IApplicationThread) for 286ms
+12-03 22:33:16.201   657  1731 W system_server: Long monitor contention with owner android.anim (682) at void com.android.server.wm.AbsAppSnapshotController.lambda$recordSnapshotInner$0(com.android.server.wm.WindowContainer, java.util.function.Consumer, android.window.TaskSnapshot)(AbsAppSnapshotController.java:208) waiters=3 in void com.android.server.wm.BLASTSyncEngine$SyncGroup$1CommitCallback.onCommitted(android.view.SurfaceControl$Transaction) for 251ms
+12-03 22:33:16.239  3651  3823 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f925/lottie.json
+12-03 22:33:16.239  3651  3823 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f925/lottie.json)
+12-03 22:33:16.256  1032  1047 I ndroid.systemui: NativeAlloc concurrent mark compact GC freed 4536KB AllocSpace bytes, 14(536KB) LOS objects, 50% free, 21MB/42MB, paused 230us,952us total 933.051ms
+12-03 22:33:16.261  3651  3821 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f607/lottie.json
+12-03 22:33:16.261  3651  3821 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f607/lottie.json)
+12-03 22:33:16.380  4812  4812 D VRI[InstrumentationActivityInvoker$EmptyActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-03 22:33:16.452  4333  4333 D LeakCanary: Watching instance of androidx.lifecycle.ReportFragment (androidx.lifecycle.ReportFragment received Fragment#onDestroy() callback) with key d1d3f800-7351-476b-96db-496110f92f3c
+12-03 22:33:16.452  4333  4333 D LeakCanary: Watching instance of io.github.landwarderer.futon.main.ui.MainActivity (io.github.landwarderer.futon.main.ui.MainActivity received Activity#onDestroy() callback) with key 60cac57e-7040-4641-b6b4-f9baeab560f4
+12-03 22:33:16.452  4333  4333 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.app.Activity$$ExternalSyntheticLambda0@65051cc
+12-03 22:33:16.588  4333  4333 D LeakCanary: Watching instance of android.widget.FrameLayout (io.github.landwarderer.futon.history.ui.HistoryListFragment received Fragment#onDestroyView() callback (references to its views should be cleared to prevent leaks)) with key aa1fc4c8-d672-47a0-a713-e14e90ab08e6
+12-03 22:33:16.588  4333  4333 D LeakCanary: Watching instance of androidx.lifecycle.SavedStateHandlesVM (androidx.lifecycle.SavedStateHandlesVM received ViewModel#onCleared() callback) with key 9ecbacc0-fa36-40f6-8c0f-49f410ed917d
+12-03 22:33:16.588  4333  4333 D LeakCanary: Watching instance of leakcanary.internal.ViewModelClearedWatcher (leakcanary.internal.ViewModelClearedWatcher received ViewModel#onCleared() callback) with key 7082e382-5775-4c2b-b2d7-c6bfd940b0a0
+12-03 22:33:16.588  4333  4333 D LeakCanary: Watching instance of io.github.landwarderer.futon.history.ui.HistoryListViewModel (io.github.landwarderer.futon.history.ui.HistoryListViewModel received ViewModel#onCleared() callback) with key 6f0a2b84-71d2-4e3e-bd69-329a74f4d447
+12-03 22:33:16.589  4333  4333 D LeakCanary: Watching instance of io.github.landwarderer.futon.history.ui.views.HistoryViewsViewModel (io.github.landwarderer.futon.history.ui.views.HistoryViewsViewModel received ViewModel#onCleared() callback) with key 206f359d-55de-42b8-a559-7668a23896ec
+12-03 22:33:16.589  4333  4333 D LeakCanary: Watching instance of androidx.loader.app.LoaderManagerImpl$LoaderViewModel (androidx.loader.app.LoaderManagerImpl$LoaderViewModel received ViewModel#onCleared() callback) with key da7c92b4-3454-467d-b5dc-5d87611869d4
+12-03 22:33:16.845  4333  4333 D LeakCanary: Watching instance of io.github.landwarderer.futon.history.ui.HistoryListFragment (io.github.landwarderer.futon.history.ui.HistoryListFragment received Fragment#onDestroy() callback) with key 4f98e28d-8cd0-4909-b9c0-3bd68917fe1e
+12-03 22:33:16.873   657   681 W system_server: Long monitor contention with owner binder:657_9 (1175) at void com.android.server.am.ActivityManagerService.appendDropBoxProcessHeaders(com.android.server.am.ProcessRecord, java.lang.String, com.android.server.am.ActivityManagerService$VolatileDropboxEntryStates, java.lang.StringBuilder)(ActivityManagerService.java:9755) waiters=0 in boolean com.android.server.am.OomAdjuster.updateOomAdjLocked(com.android.server.am.ProcessRecord, int) for 425ms
+12-03 22:33:16.881  4812  4812 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.app.Activity$$ExternalSyntheticLambda0@17c1883
+12-03 22:33:16.888   657   771 W system_server: Long monitor contention with owner android.display (681) at void com.android.server.am.ProcessRecord.setRunningRemoteAnimation(boolean)(ProcessRecord.java:1697) waiters=2 in void com.android.server.am.CachedAppOptimizer$FreezeHandler.handleMessage(android.os.Message) for 255ms
+12-03 22:33:16.897  3651  4089 D SharedPreferencesImpl: Time required to fsync /data/user/0/com.google.android.apps.messaging/shared_prefs/gms_icing_mdd_shared_files.xml: [<1: 322, <2: 754, <4: 563, <8: 564, <16: 306, <32: 105, <64: 28, <128: 6, <256: 11, <512: 6, <1024: 1, <2048: 0, <4096: 0, <8192: 0, <16384: 0, >=16384: 0]
+12-03 22:33:16.902   657   948 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-03 22:33:16.902   657   948 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-03 22:33:16.902   657   948 D InetDiagMessage: Destroyed live tcp sockets for uids={10140} in 1ms
+12-03 22:33:16.911   657  1736 W system_server: Long monitor contention with owner binder:657_9 (1175) at void com.android.server.am.ActivityManagerService.appendDropBoxProcessHeaders(com.android.server.am.ProcessRecord, java.lang.String, com.android.server.am.ActivityManagerService$VolatileDropboxEntryStates, java.lang.StringBuilder)(ActivityManagerService.java:9755) waiters=1 in int com.android.server.am.ActivityManagerService.getUidState(int) for 251ms
+12-03 22:33:16.925  4812  4812 D ViewRootImpl: Skipping stats log for color mode
+12-03 22:33:16.947   454   485 I netd    : tetherGetStats() -> {[]} <0.29ms>
+12-03 22:33:17.079  3651  3817 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f920/lottie.json
+12-03 22:33:17.079  3651  3817 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f920/lottie.json)
+12-03 22:33:17.111  1271  1271 D RecentsView: onTaskRemoved: 10, not handling task stack changes
+12-03 22:33:17.111  1271  1271 D RecentsView: onTaskRemoved: 10, not handling task stack changes
+12-03 22:33:17.113  4333  4339 W rer.futon.debug: Suspending all threads took: 257.470ms
+12-03 22:33:17.116  4333  4333 D LifecycleMonitor: Lifecycle status change: io.github.landwarderer.futon.main.ui.MainActivity@78cdba in: DESTROYED
+12-03 22:33:17.116  4333  4333 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-03 22:33:17.144  1789  4860 I SettingsChangedIntentOp: telephonyspam phenotype flag changed [CONTEXT service_id=150 ]
+12-03 22:33:17.144  1789  4860 I SpamListSync: schedulePeriodicTask [CONTEXT service_id=150 ]
+12-03 22:33:17.184  4333  4333 D ViewRootImpl: Skipping stats log for color mode
+12-03 22:33:17.192  4333  4333 I Choreographer: Skipped 77 frames!  The application may be doing too much work on its main thread.
+12-03 22:33:17.196  1271  1271 D RecentsView: onTaskRemoved: 9, not handling task stack changes
+12-03 22:33:17.196  1271  1271 D RecentsView: onTaskRemoved: 9, not handling task stack changes
+12-03 22:33:17.430  3651  4089 D SharedPreferencesImpl: Time required to fsync /data/user/0/com.google.android.apps.messaging/shared_prefs/gms_icing_mdd_shared_files.xml: [<1: 322, <2: 754, <4: 563, <8: 564, <16: 306, <32: 106, <64: 28, <128: 6, <256: 11, <512: 7, <1024: 1, <2048: 0, <4096: 0, <8192: 0, <16384: 0, >=16384: 0]
+12-03 22:33:17.449  3651  3821 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f911/lottie.json
+12-03 22:33:17.449  3651  3821 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f911/lottie.json)
+12-03 22:33:17.458  3651  3823 D eatg    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f913/lottie.json
+12-03 22:33:17.458  3651  3823 V eatg    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f913/lottie.json)
+12-03 22:33:17.471  4333  4376 I TestRunner: finished: theContinueButtonShowsTheCoverOverTheFullWidth(io.github.landwarderer.futon.main.ui.MainScreenDockCoverTest)

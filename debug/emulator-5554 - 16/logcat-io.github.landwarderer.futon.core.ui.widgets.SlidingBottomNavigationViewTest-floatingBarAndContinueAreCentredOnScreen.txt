@@ -1,0 +1,78 @@
+12-03 22:32:56.351  4333  4376 I TestRunner: started: floatingBarAndContinueAreCentredOnScreen(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)
+12-03 22:32:56.431  1789  3101 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 22:32:56.436  1789  3101 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 22:32:56.436  1789  3101 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 22:32:56.436  1789  3101 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 22:32:56.436  1789  3101 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 22:32:56.436  1789  3101 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 22:32:56.436  1789  3101 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 22:32:56.436  1789  3101 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 22:32:56.436  1789  3101 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 22:32:56.436  1789  3101 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 22:32:56.436  1789  3101 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 22:32:56.451  1789  3101 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 22:32:56.451  1789  3101 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 22:32:56.451  1789  3101 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 22:32:56.451  1789  3101 E feyh    : FileGroupManager: Trying to add expired group enpromo-state-config.
+12-03 22:32:56.451  1789  3101 W feyh    : MDDManager class fegg
+12-03 22:32:56.451  1789  3101 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 22:32:56.451  1789  3101 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 22:32:56.622  2172  4690 I AppDoctorConfigChanged: Refreshing configuration on flag commit.
+12-03 22:32:56.656  1789  4685 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 22:32:56.671  2172  4651 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 22:32:56.674  2172  4677 I PTCommittedOperation: Receive new configuration for com.google.android.gms.firebase.auth
+12-03 22:32:56.678  1789  4685 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 22:32:56.678  1789  4659 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 22:32:56.679  1789  4663 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 22:32:56.679  1789  4686 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 22:32:56.680  1789  4679 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 22:32:56.683  1789  4643 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 22:32:56.683  1789  4643 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 22:32:56.683  1789  4643 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.firebase.auth [CONTEXT service_id=340 ]
+12-03 22:32:56.683  1789  4660 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 22:32:56.683  1789  4660 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 22:32:56.683  1789  4660 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 22:32:56.683  1789  4660 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 22:32:56.684  1789  4660 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 22:32:56.707  2172  3380 I AppDoctorManager: Updating appdoctor Uri Permissions. [CONTEXT service_id=256 ]
+12-03 22:32:56.819  1166  1435 I AdapterProperties: getBondedDevices: length=0
+12-03 22:32:56.821  1789  4685 I DckStubModuleInit: Loading stub module components [CONTEXT service_id=289 ]
+12-03 22:32:56.822  1789  4685 W Dck     : Disable DCK module - Android debug build without fullaccess [CONTEXT service_id=289 ]
+12-03 22:32:56.823  1789  4685 W Dck     : Dck module not eligible for asynchronous downloading [CONTEXT service_id=289 ]
+12-03 22:32:56.894   596   596 I AttributionAndPermissionUtils: checkPermission (forDataDelivery 0 startDataDelivery 0): Permission hard denied for client attribution [uid 10145, pid 1789, packageName "<unknown>"]
+12-03 22:32:56.900  1789  4660 W PrereqChecker: No rear-facing camera detected.
+12-03 22:32:56.901  1789  4660 I OcrModelUpStIntentOp: Downloading text recognizer
+12-03 22:32:56.907   454   485 I netd    : tetherGetStats() -> {[]} <2.02ms>
+12-03 22:32:56.916   454   485 I netd    : bandwidthSetGlobalAlert(2097152) <0.08ms>
+12-03 22:32:56.924  1789  1789 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.chimera.container.moduleinstall.ModuleInstallService.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+12-03 22:32:56.924  1789  4685 I Vision  : Supported ABIS: [x86_64, arm64-v8a]
+12-03 22:32:56.926  1789  1789 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.chimera.container.moduleinstall.ModuleInstallService.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+12-03 22:32:56.936  1789  1789 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.ocr.service.internal.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalApiService }
+12-03 22:32:56.936  1789  1789 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.ocr.service.internal.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalApiService }
+12-03 22:32:56.939  1789  4660 I GmsDebugLogger: [53] +vision.ocr:-1
+12-03 22:32:56.945  1789  4679 I Pay     : A Phenotype flag has been updated. [CONTEXT service_id=198 ]
+12-03 22:32:56.945  1789  4679 I Pay     : Requested check of feature migrations. [CONTEXT service_id=198 ]
+12-03 22:32:56.952  1789  4679 I Pay     : Scheduling sync auth setting task. [CONTEXT service_id=198 ]
+12-03 22:32:56.962  1789  4663 I ChimeraConfigurator: Starting update, reason: 4 urgentFeatures: vision.ocr:-1
+12-03 22:32:56.976  1789  4660 I GmsDebugLogger: [101] +mlkit.ocr.common:1
+12-03 22:32:57.019  1789  4663 I ChimeraConfigurator: Detected pending changes for urgent request: [vision.ocr]. Pending module sets: container:2526359260800+mlkit.ocr.common+vision.ocr,tflite_dynamite:2640104055100800+tflite_dynamite
+12-03 22:32:57.035  1789  4663 I GmsDebugLogger: [73] 1801
+12-03 22:32:57.038  1789  4663 W ZappDownloader: No successful Zapp module downloads for requested modules [MlkitOcrCommon.optional:252635100800:permitMetered, VisionOcr.optional:252635100000:permitMetered, TfliteDynamiteDynamite.integ:264010405100800:permitMetered].
+12-03 22:32:57.038  1789  4663 I GmsDebugLogger: [30] [MlkitOcrCommon.optional:252635100800],[VisionOcr.optional:252635100000],[TfliteDynamiteDynamite.integ:264010405100800]
+12-03 22:32:57.046  1789  4663 W ChimeraConfigService: Retry attempt was throttled. [CONTEXT service_id=264 ]
+12-03 22:32:57.046  1789  4663 I ChimeraConfigurator: Update complete: success
+12-03 22:32:57.055  1789  4663 I GmsModuleFndr: Beginning GMS chimera module scan
+12-03 22:32:57.065  1789  4663 I ModuleSetResolution: Computing pending module set with APKs: [[AdsFdrDynamite.integ:250505301100000], [Cronetdynamite:252635260800], [Dynamiteloader:252635260000], [Dynamitemodulesa:252635260000], [Dynamitemodulesc:252635260000], [Googlecertificates:252635260000], [Mapsdynamite:252635260000], [Measurementdynamite:252635260000]]
+12-03 22:32:57.076  1789  4663 I ModuleSetResolution: Pending container module APKs: []
+12-03 22:32:57.087  1789  4663 I ModuleSetResolution: Pending non-container module APKs: []
+12-03 22:32:57.097  1789  4663 I gle.android.gms: AssetManager2(0x74fa558f6bb8) locale list changing from [] to [en-US]
+12-03 22:32:57.106  1789  4663 I gle.android.gms: AssetManager2(0x74fa558f6bb8) locale list changing from [] to [en-US]
+12-03 22:32:57.106  1789  4663 I gle.android.gms: AssetManager2(0x74fa558f6bb8) locale list changing from [] to [en-US]
+12-03 22:32:57.113  1789  4663 I gle.android.gms: AssetManager2(0x74fa558f6bb8) locale list changing from [] to [en-US]
+12-03 22:32:57.119  1789  4663 I gle.android.gms: AssetManager2(0x74fa558f6bb8) locale list changing from [] to [en-US]
+12-03 22:32:57.120  1789  4663 I gle.android.gms: AssetManager2(0x74fa558f6bb8) locale list changing from [] to [en-US]
+12-03 22:32:57.128  1789  4663 I gle.android.gms: AssetManager2(0x74fa5590f898) locale list changing from [] to [en-US]
+12-03 22:32:57.136  1789  4663 I gle.android.gms: AssetManager2(0x74fa5590f898) locale list changing from [] to [en-US]
+12-03 22:32:57.145  1789  4663 I ChimeraConfigurator: Checking 1 listeners. All downloaded: false
+12-03 22:32:57.147  1789  4663 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-03 22:32:57.157  4333  4376 I TestRunner: finished: floatingBarAndContinueAreCentredOnScreen(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)

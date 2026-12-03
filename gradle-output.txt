@@ -1,0 +1,583 @@
+Downloading https://services.gradle.org/distributions/gradle-9.3.1-bin.zip
+.............10%.............20%.............30%.............40%.............50%.............60%.............70%.............80%.............90%.............100%
+
+Welcome to Gradle 9.3.1!
+
+Here are the highlights of this release:
+ - Test reporting improvements
+ - Error and warning improvements
+ - Build authoring improvements
+
+For more details see https://docs.gradle.org/9.3.1/release-notes.html
+
+Starting a Gradle Daemon (subsequent builds will be faster)
+
+> Configure project :app
+WARNING: The option setting 'android.usesSdkInManifest.disallowed=false' is deprecated.
+The current default is 'true'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+WARNING: The option setting 'android.sdk.defaultTargetSdkToCompileSdkIfUnset=false' is deprecated.
+The current default is 'true'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+WARNING: The option setting 'android.enableAppCompileTimeRClass=false' is deprecated.
+The current default is 'true'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+WARNING: The option setting 'android.builtInKotlin=false' is deprecated.
+The current default is 'true'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+WARNING: The option setting 'android.newDsl=false' is deprecated.
+The current default is 'true'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+WARNING: The option setting 'android.r8.optimizedResourceShrinking=false' is deprecated.
+The current default is 'true'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+WARNING: The option setting 'android.defaults.buildfeatures.resvalues=true' is deprecated.
+The current default is 'false'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+WARNING: The option setting 'android.nonFinalResIds=false' is deprecated.
+The current default is 'true'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+WARNING: The property android.dependency.excludeLibraryComponentsFromConstraints improves project import performance for very large projects. It should be enabled to improve performance.
+To suppress this warning, add android.generateSyncIssueWhenLibraryConstraintsAreEnabled=false to gradle.properties
+WARNING: The property android.dependency.excludeLibraryComponentsFromConstraints improves project import performance for very large projects. It should be enabled to improve performance.
+To suppress this warning, add android.generateSyncIssueWhenLibraryConstraintsAreEnabled=false to gradle.properties
+WARNING: The property android.dependency.excludeLibraryComponentsFromConstraints improves project import performance for very large projects. It should be enabled to improve performance.
+To suppress this warning, add android.generateSyncIssueWhenLibraryConstraintsAreEnabled=false to gradle.properties
+WARNING: The property android.dependency.excludeLibraryComponentsFromConstraints improves project import performance for very large projects. It should be enabled to improve performance.
+To suppress this warning, add android.generateSyncIssueWhenLibraryConstraintsAreEnabled=false to gradle.properties
+WARNING: The property android.dependency.excludeLibraryComponentsFromConstraints improves project import performance for very large projects. It should be enabled to improve performance.
+To suppress this warning, add android.generateSyncIssueWhenLibraryConstraintsAreEnabled=false to gradle.properties
+
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:dataBindingMergeDependencyArtifactsDebug
+> Task :app:generateDebugResValues
+> Task :app:generateDebugResources
+
+> Task :app:mergeDebugResources
+/home/runner/work/_temp/main-screen/app/src/main/res/values-pt/strings.xml:587:4: Multiple substitutions specified in non-positional format of string resource string/memory_usage_pattern. Did you mean to add the formatted="false" attribute?
+/home/runner/work/_temp/main-screen/app/src/main/res/values-ru/strings.xml:592:4: Multiple substitutions specified in non-positional format of string resource string/memory_usage_pattern. Did you mean to add the formatted="false" attribute?
+/home/runner/work/_temp/main-screen/app/src/main/res/values-kk/strings.xml:428:4: Multiple substitutions specified in non-positional format of string resource string/memory_usage_pattern. Did you mean to add the formatted="false" attribute?
+/home/runner/.gradle/caches/9.3.1/transforms/092ccdab3a3d4be5aa1267a38fa5c183/transformed/material-1.14.0-alpha05/res/values-ko/values-ko.xml:48:4: Multiple substitutions specified in non-positional format of string resource string/memory_usage_pattern. Did you mean to add the formatted="false" attribute?
+/home/runner/work/_temp/main-screen/app/src/main/res/values-cs/strings.xml:570:4: Multiple substitutions specified in non-positional format of string resource string/memory_usage_pattern. Did you mean to add the formatted="false" attribute?
+/home/runner/work/_temp/main-screen/app/src/main/res/values-el/strings.xml:410:4: Multiple substitutions specified in non-positional format of string resource string/memory_usage_pattern. Did you mean to add the formatted="false" attribute?
+/home/runner/work/_temp/main-screen/app/src/main/res/values-et/strings.xml:485:4: Multiple substitutions specified in non-positional format of string resource string/memory_usage_pattern. Did you mean to add the formatted="false" attribute?
+/home/runner/work/_temp/main-screen/app/src/main/res/values-vi/strings.xml:491:4: Multiple substitutions specified in non-positional format of string resource string/memory_usage_pattern. Did you mean to add the formatted="false" attribute?
+/home/runner/work/_temp/main-screen/app/src/main/res/values-nn/strings.xml:378:4: Multiple substitutions specified in non-positional format of string resource string/memory_usage_pattern. Did you mean to add the formatted="false" attribute?
+
+> Task :app:packageDebugResources
+> Task :app:processDebugNavigationResources
+
+> Task :app:mergeDebugResources
+/home/runner/work/_temp/main-screen/app/src/main/res/values-hu/strings.xml:587:4: Multiple substitutions specified in non-positional format of string resource string/memory_usage_pattern. Did you mean to add the formatted="false" attribute?
+/home/runner/work/_temp/main-screen/app/src/main/res/values-in/strings.xml:612:4: Multiple substitutions specified in non-positional format of string resource string/memory_usage_pattern. Did you mean to add the formatted="false" attribute?
+/home/runner/work/_temp/main-screen/app/src/main/res/values-ar/strings.xml:528:4: Multiple substitutions specified in non-positional format of string resource string/memory_usage_pattern. Did you mean to add the formatted="false" attribute?
+/home/runner/work/_temp/main-screen/app/src/main/res/values-ja/strings.xml:582:4: Multiple substitutions specified in non-positional format of string resource string/memory_usage_pattern. Did you mean to add the formatted="false" attribute?
+/home/runner/work/_temp/main-screen/app/src/main/res/values-be/strings.xml:593:4: Multiple substitutions specified in non-positional format of string resource string/memory_usage_pattern. Did you mean to add the formatted="false" attribute?
+/home/runner/work/_temp/main-screen/app/src/main/res/values-th/strings.xml:438:4: Multiple substitutions specified in non-positional format of string resource string/memory_usage_pattern. Did you mean to add the formatted="false" attribute?
+/home/runner/work/_temp/main-screen/app/src/main/res/values-de/strings.xml:687:4: Multiple substitutions specified in non-positional format of string resource string/memory_usage_pattern. Did you mean to add the formatted="false" attribute?
+/home/runner/work/_temp/main-screen/app/src/main/res/values-uk/strings.xml:590:4: Multiple substitutions specified in non-positional format of string resource string/memory_usage_pattern. Did you mean to add the formatted="false" attribute?
+/home/runner/work/_temp/main-screen/app/src/main/res/values-ms/strings.xml:599:4: Multiple substitutions specified in non-positional format of string resource string/memory_usage_pattern. Did you mean to add the formatted="false" attribute?
+/home/runner/work/_temp/main-screen/app/src/main/res/values-zh-rTW/strings.xml:594:4: Multiple substitutions specified in non-positional format of string resource string/memory_usage_pattern. Did you mean to add the formatted="false" attribute?
+/home/runner/work/_temp/main-screen/app/src/main/res/values-fr/strings.xml:590:4: Multiple substitutions specified in non-positional format of string resource string/memory_usage_pattern. Did you mean to add the formatted="false" attribute?
+
+> Task :app:generateDebugBuildConfig
+> Task :app:parseDebugLocalResources
+> Task :app:checkDebugAarMetadata
+> Task :app:dataBindingGenBaseClassesDebug
+> Task :app:mapDebugSourceSetPaths
+> Task :app:compileDebugNavigationResources
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:extractDeepLinksDebug
+
+> Task :app:processDebugMainManifest
+package="io.github.landwarderer.futon" found in source AndroidManifest.xml: /home/runner/work/_temp/main-screen/app/src/main/AndroidManifest.xml.
+Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+Recommendation: remove package="io.github.landwarderer.futon" from the source AndroidManifest.xml: /home/runner/work/_temp/main-screen/app/src/main/AndroidManifest.xml.
+/home/runner/work/_temp/main-screen/app/src/main/AndroidManifest.xml:497:4-500:27 Warning:
+	meta-data#androidx.work.WorkManagerInitializer was tagged at AndroidManifest.xml:497 to remove other declarations but no other declaration present
+
+> Task :app:processDebugManifest
+> Task :app:processDebugManifestForPackage
+> Task :app:javaPreCompileDebug
+> Task :app:preDebugAndroidTestBuild SKIPPED
+> Task :app:processDebugResources
+> Task :app:dataBindingMergeDependencyArtifactsDebugAndroidTest
+> Task :app:generateDebugAndroidTestResValues FROM-CACHE
+> Task :app:generateDebugAndroidTestResources
+> Task :app:mergeDebugAndroidTestResources
+> Task :app:dataBindingGenBaseClassesDebugAndroidTest
+> Task :app:processDebugAndroidTestManifest
+> Task :app:generateDebugAndroidTestBuildConfig
+> Task :app:checkDebugAndroidTestAarMetadata
+> Task :app:mapDebugAndroidTestSourceSetPaths
+> Task :app:processDebugAndroidTestNavigationResources
+> Task :app:compileDebugAndroidTestNavigationResources FROM-CACHE
+> Task :app:processDebugAndroidTestResources
+> Task :app:javaPreCompileDebugAndroidTest
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :app:mergeDebugAssets
+> Task :app:injectSentryDebugMetaPropertiesIntoAssetsDebug
+> Task :app:compressDebugAssets
+> Task :app:l8DexDesugarLibDebug
+> Task :app:desugarDebugFileDependencies
+> Task :app:checkDebugDuplicateClasses
+> Task :app:kspDebugKotlin
+w: [ksp] /home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/suggestions/data/SuggestionDao.kt:75: The return value includes a data class with a @Relation. It is usually desired to annotate this function with @Transaction to avoid possibility of inconsistent results between the data class and its relations. See https://developer.android.com/reference/androidx/room/Transaction.html for details.
+
+> Task :app:mergeExtDexDebug
+> Task :app:mergeLibDexDebug
+> Task :app:mergeDebugJniLibFolders
+> Task :app:mergeDebugNativeLibs
+
+> Task :app:stripDebugDebugSymbols
+Unable to strip the following libraries, packaging them as they are: libandroidx.graphics.path.so, libavif_android.so, libbrotlicommon.so, libbrotlidec.so, libbrotlienc.so, libcashqjs.so, libconscrypt_jni.so, libjxl.so, libjxl_cms.so, libjxl_threads.so, libjxlcoder.so, libquickjs.so, libsentry-android.so, libsentry.so, libzstd-kmp.so. Run with --info option to learn more.
+
+> Task :app:validateSigningDebug
+> Task :app:writeDebugAppMetadata
+> Task :app:writeDebugSigningConfigVersions
+> Task :app:copyRoomSchemasToAndroidTestAssetsDebugAndroidTest NO-SOURCE
+> Task :app:generateDebugAndroidTestAssets UP-TO-DATE
+> Task :app:mergeDebugAndroidTestAssets
+> Task :app:compressDebugAndroidTestAssets
+> Task :app:desugarDebugAndroidTestFileDependencies FROM-CACHE
+> Task :app:checkDebugAndroidTestDuplicateClasses
+> Task :app:mergeExtDexDebugAndroidTest
+> Task :app:mergeLibDexDebugAndroidTest FROM-CACHE
+> Task :app:mergeDebugAndroidTestJniLibFolders
+> Task :app:mergeDebugAndroidTestNativeLibs NO-SOURCE
+> Task :app:stripDebugAndroidTestDebugSymbols NO-SOURCE
+> Task :app:validateSigningDebugAndroidTest
+> Task :app:writeDebugAndroidTestSigningConfigVersions
+> Task :app:compileDebugKotlin
+w: file:///home/runner/work/_temp/main-screen/app/src/debug/kotlin/io/github/landwarderer/futon/StrictModeNotifier.kt:17:8 'class ShareHelper : Any' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/debug/kotlin/io/github/landwarderer/futon/StrictModeNotifier.kt:59:5 'constructor(context: Context): ShareHelper' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/eu/kanade/tachiyomi/network/OkHttpExtensions.kt:73:30 'fun resume(value: Response, onCancellation: ((@ParameterName(...) Throwable) -> Unit)?): Unit' is deprecated. Use the overload that also accepts the `value` and the coroutine context in lambda.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/eu/kanade/tachiyomi/source/model/Page.kt:34:5 Property does not have backing field which makes it non-serializable and therefore @Transient is redundant
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/eu/kanade/tachiyomi/source/model/Page.kt:47:5 Property does not have backing field which makes it non-serializable and therefore @Transient is redundant
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/eu/kanade/tachiyomi/source/online/HttpSource.kt:50:25 'val cloudflareClient: OkHttpClient' is deprecated. The regular client handles Cloudflare by default.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/alternatives/ui/AlternativesActivity.kt:108:27 'val WindowInsetsCompat.systemBarsInsets: Insets' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/alternatives/ui/AlternativesActivity.kt:119:17 'fun WindowInsetsCompat.consumeAllSystemBarsInsets(): WindowInsetsCompat' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/alternatives/ui/SourceReplacementActivity.kt:251:27 'val WindowInsetsCompat.systemBarsInsets: Insets' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/alternatives/ui/SourceReplacementActivity.kt:267:17 'fun WindowInsetsCompat.consumeAllSystemBarsInsets(): WindowInsetsCompat' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/bookmarks/ui/AllBookmarksFragment.kt:117:27 'val WindowInsetsCompat.systemBarsInsets: Insets' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/bookmarks/ui/AllBookmarksFragment.kt:125:17 'fun WindowInsetsCompat.consumeAllSystemBarsInsets(): WindowInsetsCompat' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/browser/BrowserClient.kt:68:9 'fun shouldInterceptRequest(p0: WebView!, p1: String!): WebResourceResponse?' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/core/cache/MemoryContentCache.kt:61:15 This declaration overrides a deprecated member but is not marked as deprecated itself. Add the '@Deprecated' annotation or suppress the diagnostic.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/core/cache/MemoryContentCache.kt:71:24 'static field TRIM_MEMORY_RUNNING_CRITICAL: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/core/cache/MemoryContentCache.kt:72:24 'static field TRIM_MEMORY_COMPLETE: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/core/cache/MemoryContentCache.kt:73:24 'static field TRIM_MEMORY_MODERATE: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/core/cache/MemoryContentCache.kt:76:24 'static field TRIM_MEMORY_RUNNING_LOW: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/core/db/DatabasePrePopulateCallback.kt:14:4 Type argument for reified type parameter 'T' was inferred to the intersection of ['Comparable<*>' & 'Serializable']. Reification of an intersection type results in the common supertype being used. This may lead to subtle issues and an explicit type argument is encouraged. This will become an error in a future release.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/core/db/MangaDatabase.kt:184:63 This is a delicate API and its use requires care. Make sure you fully read and understand documentation of the declaration that is marked as a delicate API.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/core/db/entity/EntityMapping.kt:77:11 'val isNsfw: Boolean' is deprecated. Use contentRating instead.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/core/db/migrations/Migration16To17.kt:32:5 Type argument for reified type parameter 'T' was inferred to the intersection of ['Comparable<*>' & 'Serializable']. Reification of an intersection type results in the common supertype being used. This may lead to subtle issues and an explicit type argument is encouraged. This will become an error in a future release.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/core/image/BitmapDecoderCompat.kt:69:29 'fun InputStream.toByteBuffer(): ByteBuffer' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/core/image/BitmapDecoderCompat.kt:87:27 'fun InputStream.toByteBuffer(): ByteBuffer' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/core/model/GenericSortOrder.kt:28:29 'enum class GenericSortOrder : Enum<GenericSortOrder>' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/core/network/proxy/ProxyProvider.kt:66:21 'companion object Key : AbstractCoroutineContextKey<ContinuationInterceptor, CoroutineDispatcher>' is deprecated. Use ContinuationInterceptor.Key and attempt casting the context element to CoroutineDispatcher instead.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/core/network/proxy/ProxyProvider.kt:93:21 'companion object Key : AbstractCoroutineContextKey<ContinuationInterceptor, CoroutineDispatcher>' is deprecated. Use ContinuationInterceptor.Key and attempt casting the context element to CoroutineDispatcher instead.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/core/network/webview/RequestInterceptorWebViewClient.kt:72:33 The corresponding parameter in the supertype 'BrowserClient' is named 'webView'. This may cause problems when calling this function with named arguments.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/core/network/webview/adblock/AdBlock.kt:98:14 'fun Response.requireBody(): ResponseBody' is deprecated. Useless since OkHttp 5.0.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/core/parser/CachingMangaRepository.kt:79:66 'companion object Key : AbstractCoroutineContextKey<ContinuationInterceptor, CoroutineDispatcher>' is deprecated. Use ContinuationInterceptor.Key and attempt casting the context element to CoroutineDispatcher instead.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/core/parser/MangaLinkResolver.kt:76:10 'val altTitle: String?' is deprecated. Please use altTitles.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/core/parser/MangaLinkResolver.kt:78:10 'val author: String?' is deprecated. Please use authors.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/core/parser/MangaLinkResolver.kt:91:79 'constructor(id: Long, title: String, altTitle: String?, url: String, publicUrl: String, rating: Float, isNsfw: Boolean, coverUrl: String?, tags: Set<MangaTag>, state: MangaState?, author: String?, largeCoverUrl: String? = ..., description: String? = ..., chapters: List<MangaChapter>? = ..., source: MangaSource): Manga' is deprecated. Use other constructor.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/core/parser/external/ExternalPluginContentSource.kt:172:17 'constructor(p0: String!): Locale' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/core/ui/BaseFullscreenActivity.kt:21:4 'var statusBarColor: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/core/ui/BaseFullscreenActivity.kt:22:4 'var navigationBarColor: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/core/ui/BasePreferenceFragment.kt:66:27 'val WindowInsetsCompat.systemBarsInsets: Insets' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/core/ui/BasePreferenceFragment.kt:75:17 'fun WindowInsetsCompat.consumeAllSystemBarsInsets(): WindowInsetsCompat' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/core/ui/FragmentContainerActivity.kt:50:17 'fun WindowInsetsCompat.consumeSystemBarsInsets(left: Boolean = ..., top: Boolean = ..., right: Boolean = ..., bottom: Boolean = ...): WindowInsetsCompat' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/core/ui/util/ActionModeDelegate.kt:42:35 'var statusBarColor: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/core/ui/util/ActionModeDelegate.kt:43:11 'var statusBarColor: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/core/ui/util/ActionModeDelegate.kt:60:11 'var statusBarColor: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/core/ui/util/ReversibleHandle.kt:17:99 This is a delicate API and its use requires care. Make sure you fully read and understand documentation of the declaration that is marked as a delicate API.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/core/ui/widgets/TipView.kt:73:11 'fun TypedArray.getDrawableCompat(context: Context, index: Int): Drawable?' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/core/ui/widgets/TwoLinesItemView.kt:92:17 'fun TypedArray.getDrawableCompat(context: Context, index: Int): Drawable?' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/core/util/ext/Android.kt:217:2 'var databaseEnabled: Boolean' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/core/util/ext/Insets.kt:27:19 'val WindowInsetsCompat.systemBarsInsets: Insets' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/details/ui/pager/bookmarks/BookmarksFragment.kt:120:27 'val WindowInsetsCompat.systemBarsInsets: Insets' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/details/ui/pager/bookmarks/BookmarksFragment.kt:127:17 'fun WindowInsetsCompat.consumeAllSystemBarsInsets(): WindowInsetsCompat' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/details/ui/pager/pages/MangaPageFetcher.kt:95:40 'fun Response.requireBody(): ResponseBody' is deprecated. Useless since OkHttp 5.0.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/details/ui/pager/pages/PagesSavedObserver.kt:8:8 'class ShareHelper : Any' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/details/ui/pager/pages/PagesSavedObserver.kt:23:5 'constructor(context: Context): ShareHelper' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/download/ui/list/DownloadsViewModel.kt:361:17 'val name: String' is deprecated. Use title instead.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/download/ui/worker/DownloadWorker.kt:440:15 'fun Response.requireBody(): ResponseBody' is deprecated. Useless since OkHttp 5.0.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/explore/ui/ExploreFragment.kt:112:27 'val WindowInsetsCompat.systemBarsInsets: Insets' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/explore/ui/ExploreFragment.kt:120:17 'fun WindowInsetsCompat.consumeAllSystemBarsInsets(): WindowInsetsCompat' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/explore/ui/preset/SourcePresetEditActivity.kt:51:27 'val WindowInsetsCompat.systemBarsInsets: Insets' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/explore/ui/preset/SourcePresetEditActivity.kt:58:17 'fun WindowInsetsCompat.consumeAllSystemBarsInsets(): WindowInsetsCompat' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/explore/ui/preset/SourcePresetListActivity.kt:62:27 'val WindowInsetsCompat.systemBarsInsets: Insets' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/explore/ui/preset/SourcePresetListActivity.kt:77:17 'fun WindowInsetsCompat.consumeAllSystemBarsInsets(): WindowInsetsCompat' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/favourites/ui/categories/FavouriteCategoriesActivity.kt:78:27 'val WindowInsetsCompat.systemBarsInsets: Insets' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/favourites/ui/categories/FavouriteCategoriesActivity.kt:93:17 'fun WindowInsetsCompat.consumeAllSystemBarsInsets(): WindowInsetsCompat' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/favourites/ui/categories/edit/FavouritesCategoryEditActivity.kt:62:27 'val WindowInsetsCompat.systemBarsInsets: Insets' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/favourites/ui/categories/edit/FavouritesCategoryEditActivity.kt:69:17 'fun WindowInsetsCompat.consumeAllSystemBarsInsets(): WindowInsetsCompat' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/favourites/ui/container/FavouritesContainerFragment.kt:204:10 'fun setSelectedTabIndicatorHeight(p0: Int): Unit' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/favourites/ui/container/FavouritesContainerFragment.kt:229:10 'fun setSelectedTabIndicatorHeight(p0: Int): Unit' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/filter/ui/tags/TagTitleComparator.kt:9:56 'constructor(p0: String!): Locale' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/history/domain/HistoryUpdateUseCase.kt:51:70 This is a delicate API and its use requires care. Make sure you fully read and understand documentation of the declaration that is marked as a delicate API.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/image/ui/ImageActivity.kt:32:8 'class ShareHelper : Any' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/image/ui/ImageActivity.kt:139:5 'constructor(context: Context): ShareHelper' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/list/ui/MangaListFragment.kt:38:8 'class ShareHelper : Any' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/list/ui/MangaListFragment.kt:309:5 'constructor(context: Context): ShareHelper' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/list/ui/adapter/ListHeaderAD.kt:36:23 'fun View.clearBadge(badge: BadgeDrawable?): Unit' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/list/ui/adapter/ListHeaderAD.kt:40:21 'fun View.bindBadge(badge: BadgeDrawable?, text: String?): BadgeDrawable?' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/list/ui/model/ListHeader.kt:9:23 Non-public primary constructor is exposed via the generated 'copy()' method of the 'data' class.
+
+The generated 'copy()' will change its visibility in future releases.
+
+To suppress the warning do one of the following:
+- Annotate the data class with the '@ConsistentCopyVisibility' annotation.
+- Use the '-Xconsistent-data-class-copy-visibility' compiler flag.
+- Annotate the data class with the '@ExposedCopyVisibility' annotation 
+  (Discouraged, but can be used to keep binary compatibility).
+
+To learn more, see the documentation of the '@ConsistentCopyVisibility' and '@ExposedCopyVisibility' annotations.
+
+This will become an error in language version 2.3.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/local/data/MangaIndex.kt:42:33 'val altTitle: String?' is deprecated. Please use altTitles.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/local/data/MangaIndex.kt:46:30 'val author: String?' is deprecated. Please use authors.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/local/data/MangaIndex.kt:52:28 'val isNsfw: Boolean' is deprecated. Use contentRating instead.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/local/ui/LocalListFragment.kt:22:8 'class ShareHelper : Any' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/local/ui/LocalListFragment.kt:113:5 'constructor(context: Context): ShareHelper' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/local/ui/info/LocalInfoDialog.kt:89:24 'fun segmentColor(context: Context, resId: Int): Int' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/main/ui/protect/ProtectActivity.kt:86:27 'val WindowInsetsCompat.systemBarsInsets: Insets' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/main/ui/protect/ProtectActivity.kt:94:17 'fun WindowInsetsCompat.consumeAllSystemBarsInsets(): WindowInsetsCompat' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/ChildFirstPathClassLoader.kt:28:13 'object ChildFirstClassLoaderPolicy : Any' is deprecated. Use TachiyomiApkClassLoaderPolicy from extensions/runtime/tachiyomi instead.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/MihonFilterMapper.kt:43:25 Check for instance is always 'true'.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/MihonFilterMapper.kt:256:13 'when' is exhaustive so 'else' is redundant here.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/extensions/runtime/ExternalExtensionMetadataSupport.kt:69:45 'fun get(p0: String!): Any?' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/ContentParser.kt:13:8 'data class ContentSearchQuery : Any' is deprecated. Too complex. Use ContentListFilter instead.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/ContentParser.kt:14:8 'data class ContentSearchQueryCapabilities : Any' is deprecated. Too complex. Use ContentListFilterCapabilities instead.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/ContentParser.kt:35:31 'data class ContentSearchQueryCapabilities : Any' is deprecated. Too complex. Use ContentListFilterCapabilities instead.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/ContentParser.kt:54:29 'data class ContentSearchQuery : Any' is deprecated. Too complex. Use ContentListFilter instead.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/core/AbstractContentParser.kt:16:8 'data class ContentSearchQuery : Any' is deprecated. Too complex. Use ContentListFilter instead.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/core/AbstractContentParser.kt:17:8 'data class ContentSearchQueryCapabilities : Any' is deprecated. Too complex. Use ContentListFilterCapabilities instead.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/core/AbstractContentParser.kt:39:53 'data class ContentSearchQueryCapabilities : Any' is deprecated. Too complex. Use ContentListFilterCapabilities instead.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/core/AbstractContentParser.kt:45:57 'constructor(p0: String!): Locale' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/core/AbstractContentParser.kt:86:45 'data class ContentSearchQuery : Any' is deprecated. Too complex. Use ContentListFilter instead.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/core/ContentParserWrapper.kt:14:8 'data class ContentSearchQuery : Any' is deprecated. Too complex. Use ContentListFilter instead.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/core/ContentParserWrapper.kt:33:38 'data class ContentSearchQuery : Any' is deprecated. Too complex. Use ContentListFilter instead.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/core/ContentParserWrapper.kt:35:4 'val searchQueryCapabilities: ContentSearchQueryCapabilities' is deprecated. Too complex. Use filterCapabilities instead.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/core/ContentParserWrapper.kt:37:12 'suspend fun getList(query: ContentSearchQuery): List<Content>' is deprecated. Too complex. Use getList with filter instead.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/core/FlexiblePagedContentParser.kt:8:8 'data class ContentSearchQuery : Any' is deprecated. Too complex. Use ContentListFilter instead.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/core/FlexiblePagedContentParser.kt:9:8 'enum class SearchableField : Enum<SearchableField>' is deprecated. Too complex.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/core/FlexiblePagedContentParser.kt:27:44 'data class ContentSearchQuery : Any' is deprecated. Too complex. Use ContentListFilter instead.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/core/FlexiblePagedContentParser.kt:30:20 'enum class SearchableField : Enum<SearchableField>' is deprecated. Too complex.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/core/FlexiblePagedContentParser.kt:45:49 'data class ContentSearchQuery : Any' is deprecated. Too complex. Use ContentListFilter instead.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/core/FlexiblePagedContentParser.kt:54:10 'data class ContentSearchQuery : Any' is deprecated. Too complex. Use ContentListFilter instead.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/model/search/ContentSearchQuery.kt:19:37 'interface QueryCriteria<T> : Any' is deprecated. Too complex.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/model/search/ContentSearchQuery.kt:29:35 'interface QueryCriteria<T> : Any' is deprecated. Too complex.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/model/search/ContentSearchQuery.kt:36:29 'data class ContentSearchQuery : Any' is deprecated. Too complex. Use ContentListFilter instead.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/model/search/ContentSearchQuery.kt:42:35 'interface QueryCriteria<T> : Any' is deprecated. Too complex.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/model/search/ContentSearchQuery.kt:51:23 'data class ContentSearchQuery : Any' is deprecated. Too complex. Use ContentListFilter instead.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/model/search/ContentSearchQuery.kt:52:11 'constructor(criteria: Set<QueryCriteria<*>>, order: SortOrder?, offset: Int, skipValidation: Boolean): ContentSearchQuery' is deprecated. Too complex. Use ContentListFilter instead.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/model/search/ContentSearchQuery.kt:55:49 'interface QueryCriteria<T> : Any' is deprecated. Too complex.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/model/search/ContentSearchQuery.kt:55:73 'interface QueryCriteria<T> : Any' is deprecated. Too complex.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/model/search/ContentSearchQuery.kt:57:19 'enum class SearchableField : Enum<SearchableField>' is deprecated. Too complex.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/model/search/ContentSearchQuery.kt:57:46 'interface QueryCriteria<T> : Any' is deprecated. Too complex.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/model/search/ContentSearchQuery.kt:57:66 'interface QueryCriteria<T> : Any' is deprecated. Too complex.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/model/search/ContentSearchQuery.kt:68:8 'interface QueryCriteria<T> : Any' is deprecated. Too complex.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/model/search/ContentSearchQuery.kt:73:8 'interface QueryCriteria<T> : Any' is deprecated. Too complex.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/model/search/ContentSearchQuery.kt:88:21 'data class ContentSearchQuery : Any' is deprecated. Too complex. Use ContentListFilter instead.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/model/search/ContentSearchQuery.kt:88:42 'constructor(criteria: Set<QueryCriteria<*>>, order: SortOrder?, offset: Int, skipValidation: Boolean): ContentSearchQuery' is deprecated. Too complex. Use ContentListFilter instead.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/model/search/ContentSearchQueryCapabilities.kt:4:8 'interface QueryCriteria<T> : Any' is deprecated. Too complex.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/model/search/ContentSearchQueryCapabilities.kt:5:8 'interface QueryCriteria<T> : Any' is deprecated. Too complex.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/model/search/ContentSearchQueryCapabilities.kt:6:8 'interface QueryCriteria<T> : Any' is deprecated. Too complex.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/model/search/ContentSearchQueryCapabilities.kt:7:8 'interface QueryCriteria<T> : Any' is deprecated. Too complex.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/model/search/ContentSearchQueryCapabilities.kt:13:31 'data class SearchCapability : Any' is deprecated. Too complex.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/model/search/ContentSearchQueryCapabilities.kt:18:31 'data class ContentSearchQuery : Any' is deprecated. Too complex. Use ContentListFilter instead.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/model/search/QueryCriteria.kt:13:20 'enum class SearchableField : Enum<SearchableField>' is deprecated. Too complex.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/model/search/QueryCriteria.kt:31:30 'enum class SearchableField : Enum<SearchableField>' is deprecated. Too complex.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/model/search/QueryCriteria.kt:33:6 'interface QueryCriteria<T> : Any' is deprecated. Too complex.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/model/search/QueryCriteria.kt:52:30 'enum class SearchableField : Enum<SearchableField>' is deprecated. Too complex.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/model/search/QueryCriteria.kt:54:6 'interface QueryCriteria<T> : Any' is deprecated. Too complex.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/model/search/QueryCriteria.kt:74:30 'enum class SearchableField : Enum<SearchableField>' is deprecated. Too complex.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/model/search/QueryCriteria.kt:77:6 'interface QueryCriteria<T> : Any' is deprecated. Too complex.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/model/search/QueryCriteria.kt:98:30 'enum class SearchableField : Enum<SearchableField>' is deprecated. Too complex.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/model/search/QueryCriteria.kt:100:6 'interface QueryCriteria<T> : Any' is deprecated. Too complex.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/model/search/SearchCapability.kt:27:30 'enum class SearchableField : Enum<SearchableField>' is deprecated. Too complex.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/model/search/SearchCapability.kt:29:53 'interface QueryCriteria<T> : Any' is deprecated. Too complex.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/util/SearchQueryConverter.kt:8:8 'data class ContentSearchQuery : Any' is deprecated. Too complex. Use ContentListFilter instead.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/util/SearchQueryConverter.kt:9:8 'data class ContentSearchQueryCapabilities : Any' is deprecated. Too complex. Use ContentListFilterCapabilities instead.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/util/SearchQueryConverter.kt:10:8 'interface QueryCriteria<T> : Any' is deprecated. Too complex.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/util/SearchQueryConverter.kt:11:8 'interface QueryCriteria<T> : Any' is deprecated. Too complex.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/util/SearchQueryConverter.kt:12:8 'data class SearchCapability : Any' is deprecated. Too complex.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/util/SearchQueryConverter.kt:13:8 'enum class SearchableField : Enum<SearchableField>' is deprecated. Too complex.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/util/SearchQueryConverter.kt:24:105 'data class ContentSearchQuery : Any' is deprecated. Too complex. Use ContentListFilter instead.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/util/SearchQueryConverter.kt:25:9 'data class ContentSearchQuery : Any' is deprecated. Too complex. Use ContentListFilter instead.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/util/SearchQueryConverter.kt:35:14 'interface QueryCriteria<T> : Any' is deprecated. Too complex.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/util/SearchQueryConverter.kt:77:54 'data class ContentSearchQuery : Any' is deprecated. Too complex. Use ContentListFilter instead.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/util/SearchQueryConverter.kt:91:14 'data class ContentSearchQueryCapabilities : Any' is deprecated. Too complex. Use ContentListFilterCapabilities instead.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/util/SearchQueryConverter.kt:102:80 'data class ContentSearchQueryCapabilities : Any' is deprecated. Too complex. Use ContentListFilterCapabilities instead.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/util/SearchQueryConverter.kt:103:2 'constructor(capabilities: Set<SearchCapability>): ContentSearchQueryCapabilities' is deprecated. Too complex. Use ContentListFilterCapabilities instead.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/util/SearchQueryConverter.kt:106:5 'constructor(field: SearchableField, criteriaTypes: Set<KClass<out QueryCriteria<*>>>, isMultiple: Boolean, isExclusive: Boolean = ...): SearchCapability' is deprecated. Too complex.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/util/SearchQueryConverter.kt:113:5 'constructor(field: SearchableField, criteriaTypes: Set<KClass<out QueryCriteria<*>>>, isMultiple: Boolean, isExclusive: Boolean = ...): SearchCapability' is deprecated. Too complex.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/util/SearchQueryConverter.kt:120:5 'constructor(field: SearchableField, criteriaTypes: Set<KClass<out QueryCriteria<*>>>, isMultiple: Boolean, isExclusive: Boolean = ...): SearchCapability' is deprecated. Too complex.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/util/SearchQueryConverter.kt:128:5 'constructor(field: SearchableField, criteriaTypes: Set<KClass<out QueryCriteria<*>>>, isMultiple: Boolean, isExclusive: Boolean = ...): SearchCapability' is deprecated. Too complex.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/util/SearchQueryConverter.kt:135:5 'constructor(field: SearchableField, criteriaTypes: Set<KClass<out QueryCriteria<*>>>, isMultiple: Boolean, isExclusive: Boolean = ...): SearchCapability' is deprecated. Too complex.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/util/SearchQueryConverter.kt:142:5 'constructor(field: SearchableField, criteriaTypes: Set<KClass<out QueryCriteria<*>>>, isMultiple: Boolean, isExclusive: Boolean = ...): SearchCapability' is deprecated. Too complex.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/util/SearchQueryConverter.kt:149:5 'constructor(field: SearchableField, criteriaTypes: Set<KClass<out QueryCriteria<*>>>, isMultiple: Boolean, isExclusive: Boolean = ...): SearchCapability' is deprecated. Too complex.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/util/SearchQueryConverter.kt:155:4 'constructor(field: SearchableField, criteriaTypes: Set<KClass<out QueryCriteria<*>>>, isMultiple: Boolean, isExclusive: Boolean = ...): SearchCapability' is deprecated. Too complex.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/util/SearchQueryConverter.kt:160:4 'constructor(field: SearchableField, criteriaTypes: Set<KClass<out QueryCriteria<*>>>, isMultiple: Boolean, isExclusive: Boolean = ...): SearchCapability' is deprecated. Too complex.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/util/SearchQueryConverter.kt:163:4 'constructor(field: SearchableField, criteriaTypes: Set<KClass<out QueryCriteria<*>>>, isMultiple: Boolean, isExclusive: Boolean = ...): SearchCapability' is deprecated. Too complex.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/util/SearchQueryConverter.kt:168:4 'constructor(field: SearchableField, criteriaTypes: Set<KClass<out QueryCriteria<*>>>, isMultiple: Boolean, isExclusive: Boolean = ...): SearchCapability' is deprecated. Too complex.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/util/SearchQueryConverter.kt:173:4 'constructor(field: SearchableField, criteriaTypes: Set<KClass<out QueryCriteria<*>>>, isMultiple: Boolean, isExclusive: Boolean = ...): SearchCapability' is deprecated. Too complex.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/util/json/JSONArrayTypedIterator.kt:32:31 Java type mismatch: inferred type is 'T? (of class JSONArrayTypedIterator<T : Any>)', but 'T (of class JSONArrayTypedIterator<T : Any>)' was expected.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/util/json/JSONArrayTypedListWrapper.kt:14:36 Java type mismatch: inferred type is 'T? (of class JSONArrayTypedListWrapper<T : Any>)', but 'T (of class JSONArrayTypedListWrapper<T : Any>)' was expected.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/mihon/parsers/util/json/JSONObjectTypedIterableWrapper.kt:18:47 Java type mismatch: inferred type is 'JSONObjectTypedIterableWrapper.JSONEntry<T? (of class JSONObjectTypedIterableWrapper<T : Any>)>', but 'Map.Entry<String, T (of class JSONObjectTypedIterableWrapper<T : Any>)>' was expected.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/novel/data/NovelStorageManager.kt:133:5 'constructor(id: Long, title: String, altTitle: String?, url: String, publicUrl: String, rating: Float, isNsfw: Boolean, coverUrl: String?, tags: Set<MangaTag>, state: MangaState?, author: String?, largeCoverUrl: String? = ..., description: String? = ..., chapters: List<MangaChapter>? = ..., source: MangaSource): Manga' is deprecated. Use other constructor.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/novel/data/NovelStorageManager.kt:168:5 'constructor(id: Long, title: String, altTitle: String?, url: String, publicUrl: String, rating: Float, isNsfw: Boolean, coverUrl: String?, tags: Set<MangaTag>, state: MangaState?, author: String?, largeCoverUrl: String? = ..., description: String? = ..., chapters: List<MangaChapter>? = ..., source: MangaSource): Manga' is deprecated. Use other constructor.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/novel/data/source/LnoriRepository.kt:156:16 'constructor(id: Long, title: String, altTitle: String?, url: String, publicUrl: String, rating: Float, isNsfw: Boolean, coverUrl: String?, tags: Set<MangaTag>, state: MangaState?, author: String?, largeCoverUrl: String? = ..., description: String? = ..., chapters: List<MangaChapter>? = ..., source: MangaSource): Manga' is deprecated. Use other constructor.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/novel/data/source/LnoriRepository.kt:297:93 'val author: String?' is deprecated. Please use authors.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/novel/data/source/RoyalRoadRepository.kt:52:4 'constructor(id: Long, title: String, altTitle: String?, url: String, publicUrl: String, rating: Float, isNsfw: Boolean, coverUrl: String?, tags: Set<MangaTag>, state: MangaState?, author: String?, largeCoverUrl: String? = ..., description: String? = ..., chapters: List<MangaChapter>? = ..., source: MangaSource): Manga' is deprecated. Use other constructor.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/novel/data/source/RoyalRoadRepository.kt:76:84 'val author: String?' is deprecated. Please use authors.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/novel/data/source/WuxiaworldRepository.kt:249:5 'constructor(id: Long, title: String, altTitle: String?, url: String, publicUrl: String, rating: Float, isNsfw: Boolean, coverUrl: String?, tags: Set<MangaTag>, state: MangaState?, author: String?, largeCoverUrl: String? = ..., description: String? = ..., chapters: List<MangaChapter>? = ..., source: MangaSource): Manga' is deprecated. Use other constructor.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/novel/data/source/WuxiaworldRepository.kt:389:10 'constructor(id: Long, title: String, altTitle: String?, url: String, publicUrl: String, rating: Float, isNsfw: Boolean, coverUrl: String?, tags: Set<MangaTag>, state: MangaState?, author: String?, largeCoverUrl: String? = ..., description: String? = ..., chapters: List<MangaChapter>? = ..., source: MangaSource): Manga' is deprecated. Use other constructor.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/novel/data/source/WuxiaworldRepository.kt:660:15 'constructor(id: Long, title: String, altTitle: String?, url: String, publicUrl: String, rating: Float, isNsfw: Boolean, coverUrl: String?, tags: Set<MangaTag>, state: MangaState?, author: String?, largeCoverUrl: String? = ..., description: String? = ..., chapters: List<MangaChapter>? = ..., source: MangaSource): Manga' is deprecated. Use other constructor.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/novel/ui/reader/pdf/PdfReaderViewModel.kt:127:16 'constructor(id: Long, title: String, altTitle: String?, url: String, publicUrl: String, rating: Float, isNsfw: Boolean, coverUrl: String?, tags: Set<MangaTag>, state: MangaState?, author: String?, largeCoverUrl: String? = ..., description: String? = ..., chapters: List<MangaChapter>? = ..., source: MangaSource): Manga' is deprecated. Use other constructor.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/reader/domain/PageLoader.kt:330:25 'fun Response.requireBody(): ResponseBody' is deprecated. Useless since OkHttp 5.0.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/reader/ui/colorfilter/ColorFilterConfigActivity.kt:74:27 'val WindowInsetsCompat.systemBarsInsets: Insets' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/reader/ui/colorfilter/ColorFilterConfigActivity.kt:81:17 'fun WindowInsetsCompat.consumeAllSystemBarsInsets(): WindowInsetsCompat' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/reader/ui/pager/BasePageHolder.kt:151:50 'static field TRIM_MEMORY_COMPLETE: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/scrobbling/common/ui/config/ScrobblerConfigActivity.kt:67:27 'val WindowInsetsCompat.systemBarsInsets: Insets' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/scrobbling/common/ui/config/ScrobblerConfigActivity.kt:80:17 'fun WindowInsetsCompat.consumeAllSystemBarsInsets(): WindowInsetsCompat' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/search/domain/SearchV2Helper.kt:99:49 'val altTitle: String?' is deprecated. Please use altTitles.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/search/domain/SearchV2Helper.kt:129:66 'val altTitle: String?' is deprecated. Please use altTitles.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/search/ui/MangaListActivity.kt:125:17 'fun WindowInsetsCompat.consumeSystemBarsInsets(view: View, start: Boolean = ..., top: Boolean = ..., end: Boolean = ..., bottom: Boolean = ...): WindowInsetsCompat' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/search/ui/MangaListActivity.kt:136:3 'fun bundleOf(vararg pairs: Pair<String, Any?>): Bundle' is deprecated. This method does not provide type safety at compile time. Use the platform `Bundle` class directly instead.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/search/ui/multi/SearchActivity.kt:21:8 'class ShareHelper : Any' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/search/ui/multi/SearchActivity.kt:104:27 'val WindowInsetsCompat.systemBarsInsets: Insets' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/search/ui/multi/SearchActivity.kt:116:17 'fun WindowInsetsCompat.consumeAllSystemBarsInsets(): WindowInsetsCompat' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/search/ui/multi/SearchActivity.kt:183:5 'constructor(context: Context): ShareHelper' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/search/ui/multi/SearchMenuProvider.kt:61:14 'fun overridePendingTransition(p0: Int, p1: Int, p2: Int): Unit' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/search/ui/multi/SearchMenuProvider.kt:63:14 'fun overridePendingTransition(p0: Int, p1: Int): Unit' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/settings/nav/NavConfigFragment.kt:70:27 'val WindowInsetsCompat.systemBarsInsets: Insets' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/settings/nav/NavConfigFragment.kt:79:17 'fun WindowInsetsCompat.consumeAllSystemBarsInsets(): WindowInsetsCompat' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/settings/protect/ProtectSetupActivity.kt:63:27 'val WindowInsetsCompat.systemBarsInsets: Insets' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/settings/protect/ProtectSetupActivity.kt:71:17 'fun WindowInsetsCompat.consumeAllSystemBarsInsets(): WindowInsetsCompat' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/settings/reader/ReaderTapGridConfigActivity.kt:63:27 'val WindowInsetsCompat.systemBarsInsets: Insets' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/settings/reader/ReaderTapGridConfigActivity.kt:70:17 'fun WindowInsetsCompat.consumeAllSystemBarsInsets(): WindowInsetsCompat' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/settings/sources/catalog/SourcesCatalogViewModel.kt:88:6 'fun RoomDatabase.invalidationTrackerFlow(vararg tables: String, emitInitialState: Boolean = ...): Flow<Set<String>>' is deprecated. Replaced by equivalent API in InvalidationTracker.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/settings/sources/manage/SourcesManageFragment.kt:106:27 'val WindowInsetsCompat.systemBarsInsets: Insets' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/settings/sources/manage/SourcesManageFragment.kt:115:17 'fun WindowInsetsCompat.consumeAllSystemBarsInsets(): WindowInsetsCompat' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/settings/storage/directories/MangaDirectoriesActivity.kt:109:17 'fun WindowInsetsCompat.consumeAllSystemBarsInsets(): WindowInsetsCompat' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/settings/utils/SliderPreference.kt:70:10 'var isTickVisible: Boolean' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/sync/ui/SyncAuthActivity.kt:84:27 'val WindowInsetsCompat.systemBarsInsets: Insets' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/sync/ui/SyncAuthActivity.kt:96:17 'fun WindowInsetsCompat.consumeAllSystemBarsInsets(): WindowInsetsCompat' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/sync/ui/SyncHostDialogFragment.kt:74:58 'fun bundleOf(vararg pairs: Pair<String, Any?>): Bundle' is deprecated. This method does not provide type safety at compile time. Use the platform `Bundle` class directly instead.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/tracker/domain/TrackingRepository.kt:217:65 'val name: String' is deprecated. Use title instead.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/tracker/ui/debug/TrackerDebugActivity.kt:40:27 'val WindowInsetsCompat.systemBarsInsets: Insets' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/tracker/ui/debug/TrackerDebugActivity.kt:51:17 'fun WindowInsetsCompat.consumeAllSystemBarsInsets(): WindowInsetsCompat' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/tracker/ui/feed/FeedViewModel.kt:140:44 This is a delicate API and its use requires care. Make sure you fully read and understand documentation of the declaration that is marked as a delicate API.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/widget/recent/RecentWidgetConfigActivity.kt:41:27 'val WindowInsetsCompat.systemBarsInsets: Insets' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/widget/recent/RecentWidgetConfigActivity.kt:48:17 'fun WindowInsetsCompat.consumeAllSystemBarsInsets(): WindowInsetsCompat' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/widget/recent/RecentWidgetProvider.kt:25:20 'fun notifyAppWidgetViewDataChanged(p0: IntArray!, p1: Int): Unit' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/widget/recent/RecentWidgetProvider.kt:38:9 'fun setRemoteAdapter(p0: Int, p1: Intent!): Unit' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/widget/shelf/ShelfWidgetConfigActivity.kt:63:27 'val WindowInsetsCompat.systemBarsInsets: Insets' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/widget/shelf/ShelfWidgetConfigActivity.kt:74:17 'fun WindowInsetsCompat.consumeAllSystemBarsInsets(): WindowInsetsCompat' is deprecated.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/widget/shelf/ShelfWidgetProvider.kt:25:20 'fun notifyAppWidgetViewDataChanged(p0: IntArray!, p1: Int): Unit' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/widget/shelf/ShelfWidgetProvider.kt:38:9 'fun setRemoteAdapter(p0: Int, p1: Intent!): Unit' is deprecated. Deprecated in Java.
+
+> Task :app:compileDebugJavaWithJavac
+Note: /home/runner/work/_temp/main-screen/app/src/main/java/app/cash/quickjs/QuickJs.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :app:hiltAggregateDepsDebug
+> Task :app:hiltJavaCompileDebug
+> Task :app:bundleDebugClassesToCompileJar
+> Task :app:transformDebugClassesWithAsm
+> Task :app:kspDebugAndroidTestKotlin
+> Task :app:dexBuilderDebug
+> Task :app:mergeDebugGlobalSynthetics
+> Task :app:processDebugJavaRes
+> Task :app:mergeDebugJavaResource
+> Task :app:compileDebugAndroidTestKotlin
+> Task :app:mergeProjectDexDebug
+> Task :app:compileDebugAndroidTestJavaWithJavac
+> Task :app:copyRoomSchemas
+> Task :app:hiltAggregateDepsDebugAndroidTest
+> Task :app:hiltJavaCompileDebugAndroidTest
+> Task :app:packageDebug
+> Task :app:createDebugApkListingFileRedirect
+> Task :app:assembleDebug
+> Task :app:transformDebugAndroidTestClassesWithAsm
+> Task :app:processDebugAndroidTestJavaRes
+> Task :app:dexBuilderDebugAndroidTest
+> Task :app:mergeDebugAndroidTestGlobalSynthetics
+> Task :app:mergeDebugAndroidTestJavaResource
+> Task :app:mergeProjectDexDebugAndroidTest
+> Task :app:packageDebugAndroidTest
+> Task :app:createDebugAndroidTestApkListingFileRedirect
+> Task :app:assembleDebugAndroidTest
+
+[Incubating] Problems report is available at: file:///home/runner/work/_temp/main-screen/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.3.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 5m 26s
+83 actionable tasks: 79 executed, 4 from cache
+
+> Configure project :app
+WARNING: The option setting 'android.usesSdkInManifest.disallowed=false' is deprecated.
+The current default is 'true'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+WARNING: The option setting 'android.sdk.defaultTargetSdkToCompileSdkIfUnset=false' is deprecated.
+The current default is 'true'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+WARNING: The option setting 'android.enableAppCompileTimeRClass=false' is deprecated.
+The current default is 'true'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+WARNING: The option setting 'android.builtInKotlin=false' is deprecated.
+The current default is 'true'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+WARNING: The option setting 'android.newDsl=false' is deprecated.
+The current default is 'true'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+WARNING: The option setting 'android.r8.optimizedResourceShrinking=false' is deprecated.
+The current default is 'true'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+WARNING: The option setting 'android.defaults.buildfeatures.resvalues=true' is deprecated.
+The current default is 'false'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+WARNING: The option setting 'android.nonFinalResIds=false' is deprecated.
+The current default is 'true'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+WARNING: The property android.dependency.excludeLibraryComponentsFromConstraints improves project import performance for very large projects. It should be enabled to improve performance.
+To suppress this warning, add android.generateSyncIssueWhenLibraryConstraintsAreEnabled=false to gradle.properties
+WARNING: The property android.dependency.excludeLibraryComponentsFromConstraints improves project import performance for very large projects. It should be enabled to improve performance.
+To suppress this warning, add android.generateSyncIssueWhenLibraryConstraintsAreEnabled=false to gradle.properties
+WARNING: The property android.dependency.excludeLibraryComponentsFromConstraints improves project import performance for very large projects. It should be enabled to improve performance.
+To suppress this warning, add android.generateSyncIssueWhenLibraryConstraintsAreEnabled=false to gradle.properties
+WARNING: The property android.dependency.excludeLibraryComponentsFromConstraints improves project import performance for very large projects. It should be enabled to improve performance.
+To suppress this warning, add android.generateSyncIssueWhenLibraryConstraintsAreEnabled=false to gradle.properties
+WARNING: The property android.dependency.excludeLibraryComponentsFromConstraints improves project import performance for very large projects. It should be enabled to improve performance.
+To suppress this warning, add android.generateSyncIssueWhenLibraryConstraintsAreEnabled=false to gradle.properties
+
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:dataBindingMergeDependencyArtifactsDebug UP-TO-DATE
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:processDebugNavigationResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:dataBindingGenBaseClassesDebug UP-TO-DATE
+> Task :app:generateDebugBuildConfig UP-TO-DATE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:compileDebugNavigationResources UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :app:processDebugMainManifest UP-TO-DATE
+> Task :app:processDebugManifest UP-TO-DATE
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+> Task :app:processDebugResources UP-TO-DATE
+> Task :app:javaPreCompileDebug UP-TO-DATE
+> Task :app:preDebugAndroidTestBuild SKIPPED
+> Task :app:dataBindingMergeDependencyArtifactsDebugAndroidTest UP-TO-DATE
+> Task :app:generateDebugAndroidTestResValues UP-TO-DATE
+> Task :app:generateDebugAndroidTestResources UP-TO-DATE
+> Task :app:mergeDebugAndroidTestResources UP-TO-DATE
+> Task :app:dataBindingGenBaseClassesDebugAndroidTest UP-TO-DATE
+> Task :app:processDebugAndroidTestManifest UP-TO-DATE
+> Task :app:generateDebugAndroidTestBuildConfig UP-TO-DATE
+> Task :app:checkDebugAndroidTestAarMetadata UP-TO-DATE
+> Task :app:mapDebugAndroidTestSourceSetPaths UP-TO-DATE
+> Task :app:processDebugAndroidTestNavigationResources UP-TO-DATE
+> Task :app:compileDebugAndroidTestNavigationResources UP-TO-DATE
+> Task :app:processDebugAndroidTestResources UP-TO-DATE
+> Task :app:javaPreCompileDebugAndroidTest UP-TO-DATE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :app:mergeDebugAssets UP-TO-DATE
+> Task :app:injectSentryDebugMetaPropertiesIntoAssetsDebug UP-TO-DATE
+> Task :app:compressDebugAssets UP-TO-DATE
+> Task :app:l8DexDesugarLibDebug UP-TO-DATE
+> Task :app:desugarDebugFileDependencies UP-TO-DATE
+> Task :app:checkDebugDuplicateClasses UP-TO-DATE
+> Task :app:mergeExtDexDebug UP-TO-DATE
+> Task :app:mergeLibDexDebug UP-TO-DATE
+> Task :app:mergeDebugJniLibFolders UP-TO-DATE
+> Task :app:mergeDebugNativeLibs UP-TO-DATE
+> Task :app:stripDebugDebugSymbols UP-TO-DATE
+> Task :app:validateSigningDebug UP-TO-DATE
+> Task :app:writeDebugAppMetadata UP-TO-DATE
+> Task :app:writeDebugSigningConfigVersions UP-TO-DATE
+> Task :app:copyRoomSchemasToAndroidTestAssetsDebugAndroidTest
+> Task :app:generateDebugAndroidTestAssets UP-TO-DATE
+> Task :app:mergeDebugAndroidTestAssets
+> Task :app:compressDebugAndroidTestAssets
+> Task :app:desugarDebugAndroidTestFileDependencies UP-TO-DATE
+> Task :app:checkDebugAndroidTestDuplicateClasses UP-TO-DATE
+> Task :app:mergeExtDexDebugAndroidTest UP-TO-DATE
+> Task :app:mergeLibDexDebugAndroidTest UP-TO-DATE
+> Task :app:mergeDebugAndroidTestJniLibFolders UP-TO-DATE
+> Task :app:mergeDebugAndroidTestNativeLibs NO-SOURCE
+> Task :app:stripDebugAndroidTestDebugSymbols NO-SOURCE
+> Task :app:validateSigningDebugAndroidTest UP-TO-DATE
+> Task :app:writeDebugAndroidTestSigningConfigVersions UP-TO-DATE
+
+> Task :app:kspDebugKotlin
+w: [ksp] /home/runner/work/_temp/main-screen/app/src/main/kotlin/io/github/landwarderer/futon/suggestions/data/SuggestionDao.kt:75: The return value includes a data class with a @Relation. It is usually desired to annotate this function with @Transaction to avoid possibility of inconsistent results between the data class and its relations. See https://developer.android.com/reference/androidx/room/Transaction.html for details.
+
+> Task :app:compileDebugKotlin UP-TO-DATE
+
+> Task :app:compileDebugJavaWithJavac
+Note: /home/runner/work/_temp/main-screen/app/src/main/java/app/cash/quickjs/QuickJs.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :app:hiltAggregateDepsDebug UP-TO-DATE
+> Task :app:hiltJavaCompileDebug UP-TO-DATE
+> Task :app:bundleDebugClassesToCompileJar UP-TO-DATE
+> Task :app:transformDebugClassesWithAsm UP-TO-DATE
+> Task :app:dexBuilderDebug UP-TO-DATE
+> Task :app:mergeDebugGlobalSynthetics UP-TO-DATE
+> Task :app:processDebugJavaRes UP-TO-DATE
+> Task :app:mergeDebugJavaResource UP-TO-DATE
+> Task :app:mergeProjectDexDebug UP-TO-DATE
+> Task :app:packageDebug UP-TO-DATE
+> Task :app:createDebugApkListingFileRedirect UP-TO-DATE
+> Task :app:kspDebugAndroidTestKotlin
+> Task :app:compileDebugAndroidTestKotlin UP-TO-DATE
+> Task :app:compileDebugAndroidTestJavaWithJavac
+> Task :app:copyRoomSchemas NO-SOURCE
+> Task :app:hiltAggregateDepsDebugAndroidTest UP-TO-DATE
+> Task :app:hiltJavaCompileDebugAndroidTest UP-TO-DATE
+> Task :app:transformDebugAndroidTestClassesWithAsm UP-TO-DATE
+> Task :app:dexBuilderDebugAndroidTest UP-TO-DATE
+> Task :app:mergeDebugAndroidTestGlobalSynthetics UP-TO-DATE
+> Task :app:processDebugAndroidTestJavaRes UP-TO-DATE
+> Task :app:mergeDebugAndroidTestJavaResource UP-TO-DATE
+> Task :app:mergeProjectDexDebugAndroidTest UP-TO-DATE
+> Task :app:packageDebugAndroidTest
+> Task :app:createDebugAndroidTestApkListingFileRedirect UP-TO-DATE
+[EmulatorConsole]: Failed to start Emulator console for 5554
+Starting 8 tests on emulator-5554 - 16
+> Task :app:connectedDebugAndroidTest
+
+emulator-5554 - 16 Tests 2/8 completed. (0 skipped) (0 failed)
+emulator-5554 - 16 Tests 5/8 completed. (0 skipped) (0 failed)
+emulator-5554 - 16 Tests 6/8 completed. (0 skipped) (0 failed)
+emulator-5554 - 16 Tests 8/8 completed. (0 skipped) (0 failed)
+Finished 8 tests on emulator-5554 - 16
+
+[Incubating] Problems report is available at: file:///home/runner/work/_temp/main-screen/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.3.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 2m 31s
+84 actionable tasks: 9 executed, 75 up-to-date
