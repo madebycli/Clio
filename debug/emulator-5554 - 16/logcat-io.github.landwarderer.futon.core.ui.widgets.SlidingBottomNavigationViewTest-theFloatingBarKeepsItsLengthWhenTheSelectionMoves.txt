@@ -1,0 +1,204 @@
+12-03 14:16:04.968  4733  4755 I TestRunner: started: theFloatingBarKeepsItsLengthWhenTheSelectionMoves(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)
+12-03 14:16:04.969  2573  4759 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-03 14:16:04.970  2573  4763 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 14:16:04.970  2502  4287 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.game_overlay) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:04.970  2573  4660 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 14:16:04.971  2573  4762 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-03 14:16:04.971  2573  4762 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-03 14:16:04.972  3847  3847 I PhenotypeBackgroundRecv: Skipping com.google.android.ims.library which doesn't use ProcessStable flags.
+12-03 14:16:04.974  2573  4758 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 14:16:04.974  2573  4758 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 14:16:04.974  2573  4758 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.people [CONTEXT service_id=340 ]
+12-03 14:16:04.978  2573  4215 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 14:16:04.979  3847  3966 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of com.google.android.apps.messaging.shared.experiments.receiver.BuglePhenotypeBroadcastReceiver@3ec2a14
+12-03 14:16:04.980  3847  3847 I PhenotypeBackgroundRecv: Skipping com.google.lighter.android#com.google.android.apps.messaging which doesn't use ProcessStable flags.
+12-03 14:16:04.981  2573  4762 W PeoplePU: getComponentEnabledSetting failed.
+12-03 14:16:04.981  2573  4762 W PeoplePU: java.lang.IllegalArgumentException: Unknown component: ComponentInfo{com.google.android.syncadapters.contacts/com.google.android.syncadapters.contacts.ContactsSyncAdapterService}
+12-03 14:16:04.981  2573  4762 W PeoplePU: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3344)
+12-03 14:16:04.981  2573  4762 W PeoplePU: 	at android.os.Parcel.createException(Parcel.java:3324)
+12-03 14:16:04.981  2573  4762 W PeoplePU: 	at android.os.Parcel.readException(Parcel.java:3307)
+12-03 14:16:04.981  2573  4762 W PeoplePU: 	at android.os.Parcel.readException(Parcel.java:3249)
+12-03 14:16:04.981  2573  4762 W PeoplePU: 	at android.content.pm.IPackageManager$Stub$Proxy.getComponentEnabledSetting(IPackageManager.java:6503)
+12-03 14:16:04.981  2573  4762 W PeoplePU: 	at android.app.ApplicationPackageManager.getComponentEnabledSetting(ApplicationPackageManager.java:3268)
+12-03 14:16:04.981  2573  4762 W PeoplePU: 	at ecwn.a(:com.google.android.gms@252635038@25.26.35 (260800-783060121):4)
+12-03 14:16:04.981  2573  4762 W PeoplePU: 	at ecok.a(:com.google.android.gms@252635038@25.26.35 (260800-783060121):34)
+12-03 14:16:04.981  2573  4762 W PeoplePU: 	at com.google.android.gms.people.service.SettingsChangedBroadcastIntentOperation.onHandleIntent(:com.google.android.gms@252635038@25.26.35 (260800-783060121):321)
+12-03 14:16:04.981  2573  4762 W PeoplePU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@252635038@25.26.35 (260800-783060121):2)
+12-03 14:16:04.981  2573  4762 W PeoplePU: 	at aumo.onHandleIntent(:com.google.android.gms@252635038@25.26.35 (260800-783060121):8)
+12-03 14:16:04.981  2573  4762 W PeoplePU: 	at vzd.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):64)
+12-03 14:16:04.981  2573  4762 W PeoplePU: 	at vzc.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):132)
+12-03 14:16:04.981  2573  4762 W PeoplePU: 	at fyac.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):21)
+12-03 14:16:04.981  2573  4762 W PeoplePU: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-03 14:16:04.981  2573  4762 W PeoplePU: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-03 14:16:04.981  2573  4762 W PeoplePU: 	at java.lang.Thread.run(Thread.java:1119)
+12-03 14:16:04.981  2573  4762 W PeoplePU: Caused by: android.os.RemoteException: Remote stack trace:
+12-03 14:16:04.981  2573  4762 W PeoplePU: 	at com.android.server.pm.ComputerEngine.getComponentEnabledSettingInternal(ComputerEngine.java:5308)
+12-03 14:16:04.981  2573  4762 W PeoplePU: 	at com.android.server.pm.ComputerEngine.getComponentEnabledSetting(ComputerEngine.java:5290)
+12-03 14:16:04.981  2573  4762 W PeoplePU: 	at com.android.server.pm.IPackageManagerBase.getComponentEnabledSetting(IPackageManagerBase.java:385)
+12-03 14:16:04.981  2573  4762 W PeoplePU: 	at android.content.pm.IPackageManager$Stub.onTransact(IPackageManager.java:3231)
+12-03 14:16:04.981  2573  4762 W PeoplePU: 	at com.android.server.pm.PackageManagerService$IPackageManagerImpl.onTransact(PackageManagerService.java:6668)
+12-03 14:16:04.981  2573  4762 W PeoplePU:
+12-03 14:16:04.981  2573  4762 I FsaEntryPointSwitcher: setting component enabled=1 for com.google.android.gms.people.sync.focus.ContactsSyncAdapterService
+12-03 14:16:04.981  2573  4215 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 14:16:04.981  2573  4215 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 14:16:04.982  2573  4215 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 14:16:04.982  2573  4764 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 14:16:04.985  2573  4762 I FsaEntryPointSwitcher: Setting component enabled succeeds.
+12-03 14:16:04.986  2573  4762 W PeoplePU: getComponentEnabledSetting failed.
+12-03 14:16:04.986  2573  4762 W PeoplePU: java.lang.IllegalArgumentException: Unknown component: ComponentInfo{com.google.android.syncadapters.contacts/com.google.android.syncadapters.contacts.ContactsSyncAdapterService}
+12-03 14:16:04.986  2573  4762 W PeoplePU: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3344)
+12-03 14:16:04.986  2573  4762 W PeoplePU: 	at android.os.Parcel.createException(Parcel.java:3324)
+12-03 14:16:04.986  2573  4762 W PeoplePU: 	at android.os.Parcel.readException(Parcel.java:3307)
+12-03 14:16:04.986  2573  4762 W PeoplePU: 	at android.os.Parcel.readException(Parcel.java:3249)
+12-03 14:16:04.986  2573  4762 W PeoplePU: 	at android.content.pm.IPackageManager$Stub$Proxy.getComponentEnabledSetting(IPackageManager.java:6503)
+12-03 14:16:04.986  2573  4762 W PeoplePU: 	at android.app.ApplicationPackageManager.getComponentEnabledSetting(ApplicationPackageManager.java:3268)
+12-03 14:16:04.986  2573  4762 W PeoplePU: 	at ecwn.a(:com.google.android.gms@252635038@25.26.35 (260800-783060121):4)
+12-03 14:16:04.986  2573  4762 W PeoplePU: 	at ecok.a(:com.google.android.gms@252635038@25.26.35 (260800-783060121):172)
+12-03 14:16:04.986  2573  4762 W PeoplePU: 	at com.google.android.gms.people.service.SettingsChangedBroadcastIntentOperation.onHandleIntent(:com.google.android.gms@252635038@25.26.35 (260800-783060121):321)
+12-03 14:16:04.986  2573  4762 W PeoplePU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@252635038@25.26.35 (260800-783060121):2)
+12-03 14:16:04.986  2573  4762 W PeoplePU: 	at aumo.onHandleIntent(:com.google.android.gms@252635038@25.26.35 (260800-783060121):8)
+12-03 14:16:04.986  2573  4762 W PeoplePU: 	at vzd.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):64)
+12-03 14:16:04.986  2573  4762 W PeoplePU: 	at vzc.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):132)
+12-03 14:16:04.986  2573  4762 W PeoplePU: 	at fyac.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):21)
+12-03 14:16:04.986  2573  4762 W PeoplePU: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-03 14:16:04.986  2573  4762 W PeoplePU: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-03 14:16:04.986  2573  4762 W PeoplePU: 	at java.lang.Thread.run(Thread.java:1119)
+12-03 14:16:04.988  2573  4762 I DeletedNullContactsCleanup: Scheduling the service.
+12-03 14:16:04.988  2573  4762 I BackupAndSyncValidation: Scheduling the service.
+12-03 14:16:04.989  3847  3955 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of com.google.android.apps.messaging.shared.experiments.receiver.BuglePhenotypeBroadcastReceiver@c57fc75
+12-03 14:16:04.993  3847  3847 I PhenotypeBackgroundRecv: Skipping com.google.android.gms.droidguardclient#com.google.android.apps.messaging which doesn't use ProcessStable flags.
+12-03 14:16:04.994  2573  4762 W PeoplePU: getComponentEnabledSetting failed.
+12-03 14:16:04.994  2573  4762 W PeoplePU: java.lang.IllegalArgumentException: Unknown component: ComponentInfo{com.google.android.syncadapters.contacts/com.google.android.syncadapters.contacts.ProxyGalProvider}
+12-03 14:16:04.994  2573  4762 W PeoplePU: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3344)
+12-03 14:16:04.994  2573  4762 W PeoplePU: 	at android.os.Parcel.createException(Parcel.java:3324)
+12-03 14:16:04.994  2573  4762 W PeoplePU: 	at android.os.Parcel.readException(Parcel.java:3307)
+12-03 14:16:04.994  2573  4762 W PeoplePU: 	at android.os.Parcel.readException(Parcel.java:3249)
+12-03 14:16:04.994  2573  4762 W PeoplePU: 	at android.content.pm.IPackageManager$Stub$Proxy.getComponentEnabledSetting(IPackageManager.java:6503)
+12-03 14:16:04.994  2573  4762 W PeoplePU: 	at android.app.ApplicationPackageManager.getComponentEnabledSetting(ApplicationPackageManager.java:3268)
+12-03 14:16:04.994  2573  4762 W PeoplePU: 	at ecwn.a(:com.google.android.gms@252635038@25.26.35 (260800-783060121):4)
+12-03 14:16:04.994  2573  4762 W PeoplePU: 	at ebxz.a(:com.google.android.gms@252635038@25.26.35 (260800-783060121):11)
+12-03 14:16:04.994  2573  4762 W PeoplePU: 	at com.google.android.gms.people.service.SettingsChangedBroadcastIntentOperation.onHandleIntent(:com.google.android.gms@252635038@25.26.35 (260800-783060121):374)
+12-03 14:16:04.994  2573  4762 W PeoplePU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@252635038@25.26.35 (260800-783060121):2)
+12-03 14:16:04.994  2573  4762 W PeoplePU: 	at aumo.onHandleIntent(:com.google.android.gms@252635038@25.26.35 (260800-783060121):8)
+12-03 14:16:04.994  2573  4762 W PeoplePU: 	at vzd.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):64)
+12-03 14:16:04.994  2573  4762 W PeoplePU: 	at vzc.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):132)
+12-03 14:16:04.994  2573  4762 W PeoplePU: 	at fyac.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):21)
+12-03 14:16:04.994  2573  4762 W PeoplePU: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-03 14:16:04.994  2573  4762 W PeoplePU: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-03 14:16:04.994  2573  4762 W PeoplePU: 	at java.lang.Thread.run(Thread.java:1119)
+12-03 14:16:04.999  3847  3953 I ForwardSyncCache: reclaimMemory: Clearing caches
+12-03 14:16:05.000  3847  3953 W BugleSpam: trimming memory: closing msg model.
+12-03 14:16:05.000  3847  3953 W Bugle   : TextClassifierLibManagerImpl: Reclaiming memory at level: 40
+12-03 14:16:05.005  2502  3572 I .gms.persistent: AssetManager2(0x7f71a40354b8) locale list changing from [] to [en-US]
+12-03 14:16:05.008   450   483 I netd    : tetherGetStats() -> {[]} <0.45ms>
+12-03 14:16:05.028  2853  2853 I PhenotypeBackgroundRecv: Skipping com.google.android.googlequicksearchbox which doesn't use ProcessStable flags.
+12-03 14:16:05.033  2502  3572 I .gms.persistent: AssetManager2(0x7f71a403d1b8) locale list changing from [] to [en-US]
+12-03 14:16:05.036  2853  2943 I eoet    : (REDACTED) %s TNG App is logging Clearcut event named %s with the %s account state and %s source
+12-03 14:16:05.037  2573  4762 I PeopleGalProvider: Gal directories started.
+12-03 14:16:05.039  2573  4762 I PeopleGalProvider: Method 1 completed.
+12-03 14:16:05.039  2853  2853 W JobInfo : Job 'com.google.android.googlequicksearchbox/com.google.android.apps.gsa.tasks.BackgroundTasksJobService#-43' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-03 14:16:05.039  2573  4762 I PeopleGalProvider: Method 1 finished successfully.
+12-03 14:16:05.040   653  2570 W JobInfo : Job 'com.google.android.googlequicksearchbox/com.google.android.apps.gsa.tasks.BackgroundTasksJobService#-43' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-03 14:16:05.043  2502  2785 W BpBinder: Large outgoing transaction of 401300 bytes, interface descriptor , code 4 was sent
+12-03 14:16:05.044  2502  2785 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.thread_network) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:05.053  2853  2853 I avrd    : (REDACTED) Starting %s background task %s.
+12-03 14:16:05.063  2573  4762 I PeopleGalProvider: Gal directories started.
+12-03 14:16:05.064  2573  4762 I PeopleGalProvider: Method 1 completed.
+12-03 14:16:05.064  2573  4762 I PeopleGalProvider: Method 1 finished successfully.
+12-03 14:16:05.073  2502  4287 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.captive_portal_login) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:05.075  2502  4287 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.bluetooth_native) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:05.079  2502  2785 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.tv_hdr_output_control) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:05.081  2502  2785 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.cellular_security) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:05.082  2502  2785 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.bluetooth) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:05.083  2502  4287 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.system_scheduler) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:05.085  2502  4287 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.latency_tracker) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:05.085  2502  4287 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.battery_saver) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:05.086  2502  2785 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.constrain_display_apis) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:05.088  2502  4287 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.vpn) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:05.089  2502  4287 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.backup_and_restore) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:05.090  2502  4287 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.vendor_system_native) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:05.092  2502  2785 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.nnapi_native) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:05.095  2502  2785 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.tethering) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:05.096  2573  4762 W ChimeraUtils: Module com.google.android.gms.people missing resource null(0)
+12-03 14:16:05.105  2853  2896 W agpw    : (REDACTED) Can't format flag %s to integer.
+12-03 14:16:05.106  2853  2896 W agpw    : (REDACTED) Can't format flag %s to integer.
+12-03 14:16:05.106  2853  2896 W agpw    : (REDACTED) Can't format flag %s to integer.
+12-03 14:16:05.106  2853  2896 W agpw    : (REDACTED) Can't format flag %s to integer.
+12-03 14:16:05.106  2853  2896 W agpw    : (REDACTED) Can't format flag %s to integer.
+12-03 14:16:05.106  2853  2896 W agpw    : (REDACTED) Can't format flag %s to integer.
+12-03 14:16:05.107  2853  2896 W agpw    : (REDACTED) Can't format flag %s to integer.
+12-03 14:16:05.107  2853  2896 W agpw    : (REDACTED) Can't format flag %s to integer.
+12-03 14:16:05.107  2853  2896 W agpw    : (REDACTED) Can't format flag %s to integer.
+12-03 14:16:05.107  2853  2896 W agpw    : (REDACTED) Can't format flag %s to integer.
+12-03 14:16:05.107  2853  2896 W agpw    : (REDACTED) Can't format flag %s to integer.
+12-03 14:16:05.107  2853  2896 W agpw    : (REDACTED) Can't format flag %s to integer.
+12-03 14:16:05.107  2853  2896 W agpw    : (REDACTED) Can't format flag %s to integer.
+12-03 14:16:05.107  2853  2896 W agpw    : (REDACTED) Can't format flag %s to integer.
+12-03 14:16:05.107  2853  2896 W agpw    : (REDACTED) Can't format flag %s to integer.
+12-03 14:16:05.108  2853  2896 W agpw    : (REDACTED) Can't format flag %s to integer.
+12-03 14:16:05.109  2853  2896 W agpw    : (REDACTED) Can't format flag %s to integer.
+12-03 14:16:05.109  2502  4287 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.device_policy_manager) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:05.111  2502  4287 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.location) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:05.112  2853  2896 W agpw    : (REDACTED) Can't format flag %s to integer.
+12-03 14:16:05.112  2853  2896 W agpw    : (REDACTED) Can't format flag %s to integer.
+12-03 14:16:05.112  2853  2896 W agpw    : (REDACTED) Can't format flag %s to integer.
+12-03 14:16:05.112  2853  2896 W agpw    : (REDACTED) Can't format flag %s to integer.
+12-03 14:16:05.112  2853  2896 W agpw    : (REDACTED) Can't format flag %s to integer.
+12-03 14:16:05.114  2502  4287 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.logcat_manager) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:05.119  2502  4287 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.growth) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:05.120  3847  3966 I BugleRcsProvisioning: BugleSystemBindingManager: onBuglePhenotypeFlagChanged
+12-03 14:16:05.124  3847  3968 W BugleRcsEngine: Unable to send diagnostic log [CONTEXT thread_id=63 ]
+12-03 14:16:05.124  3847  4039 I BugleTransport: Retrieved RCS available simIds: []
+12-03 14:16:05.126  3847  3953 I BugleRcsEngine: SystemBinding enabled: true [CONTEXT log_prefix="SystemBindingManager" thread_id=55 ]
+12-03 14:16:05.127  3847  3953 I BugleRcsEngine: System Binding updated [CONTEXT thread_id=55 ]
+12-03 14:16:05.127  3847  3956 I BugleTransport: Deregister all SIMs except for SIMs with subIds: [] from chat transport: DUAL_REGISTRATION.
+12-03 14:16:05.129  2853  2913 I bglu    : #handleFlagUpdate()
+12-03 14:16:05.129  3847  3968 I BugleTransport: Deregister all SIMs except for SIMs with subIds: [] from chat transport: SINGLE_REGISTRATION.
+12-03 14:16:05.131  3847  3967 I RcsClientLib: Connecting RcsEngineLifecycleServiceV2
+12-03 14:16:05.133  3847  3967 W RcsClientLib: No CS.apk RCS service found. Is RCS running in Bugle?
+12-03 14:16:05.139  1594  1824 I bglf    : (REDACTED) #handleFlagsUpdate: changed %s
+12-03 14:16:05.142  3847  4039 W BugleRcsEngine: Unable to send diagnostic log [CONTEXT thread_id=92 ]
+12-03 14:16:05.143  2853  2897 I alhi    : NGA enabled in interactor.
+12-03 14:16:05.144  1594  1824 I bglf    : #handleFlagsUpdate: listeners notified
+12-03 14:16:05.147  2853  2887 I anyq    : send OpaEligibilityChange broadcast to CommonBroadcastReceiver
+12-03 14:16:05.148  3847  3952 I RcsClientLib: Connecting RcsEngineLifecycleServiceV2
+12-03 14:16:05.148  3847  4063 I BugleTransport: Deregister all SIMs except for SIMs with subIds: [] from chat transport: TACHYGRAM.
+12-03 14:16:05.149  3847  3952 W RcsClientLib: No CS.apk RCS service found. Is RCS running in Bugle?
+12-03 14:16:05.163  2853  3063 W achh    : Abort, client detached.
+12-03 14:16:05.163  2853  3063 W achh    : Abort, client detached.
+12-03 14:16:05.163  2853  3063 W achh    : Abort, client detached.
+12-03 14:16:05.166  3847  3952 I RcsClientLib: shouldUseCarrierServicesJibeService: false, CarrierServices rcs service found: false
+12-03 14:16:05.176  3847  3934 I BuglePhenotype: Notify about updates in current package [CONTEXT current_package_name="com.google.android.ims.library" ]
+12-03 14:16:05.182  2853  3063 W achh    : Abort, client detached.
+12-03 14:16:05.182  2853  3063 W achh    : Abort, client detached.
+12-03 14:16:05.182  2853  3063 W achh    : Abort, client detached.
+12-03 14:16:05.185  3847  3934 I Bugle   : RcsAvailabilityUtilForProvisioningEngineV2: onCsLibPhenotypeUpdated
+12-03 14:16:05.185  2853  3131 W dvjc$a  : (REDACTED) %s
+12-03 14:16:05.201  3847  4039 W BugleRcsEngine: Unable to send diagnostic log [CONTEXT thread_id=92 ]
+12-03 14:16:05.202  3847  3949 I BugleRcsEngine: SystemBinding enabled: true [CONTEXT log_prefix="SystemBindingManager" thread_id=50 ]
+12-03 14:16:05.205  3847  3956 W JobInfo : Requested important-while-foreground flag for job1018 is ignored and takes no effect
+12-03 14:16:05.207  3847  3949 I BugleRcsEngine: System Binding updated [CONTEXT thread_id=50 ]
+12-03 14:16:05.209  3847  3955 I BugleDataModel: 2 not running because already up to date, upgradeCommand: EXECUTE_UPGRADE, version: 2
+12-03 14:16:05.210  3847  3956 D WM-SystemJobScheduler: Scheduling work ID 22a3ccf7-7da7-42d7-a134-e455cf2b4993Job ID 1018
+12-03 14:16:05.210  3847  4063 W BugleRcsEngine: Unable to send diagnostic log [CONTEXT thread_id=100 ]
+12-03 14:16:05.211  2502  2785 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.wallpaper_content) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:05.215  3847  3969 I BugleDataModel: 3 not running because already up to date, upgradeCommand: EXECUTE_UPGRADE, version: 2
+12-03 14:16:05.217  3847  3847 D WM-SystemJobService: onStartJob for WorkGenerationalId(workSpecId=22a3ccf7-7da7-42d7-a134-e455cf2b4993, generation=0)
+12-03 14:16:05.218  3847  3956 D WM-GreedyScheduler: Ignoring {WorkSpec: 2587e7ef-30c6-4189-a178-543a0476a4b0}. Requires device idle.
+12-03 14:16:05.218  3847  3956 D WM-GreedyScheduler: Ignoring {WorkSpec: d071b766-879d-4dc5-a590-57ce91a436e6}. Requires device idle.
+12-03 14:16:05.218  3847  3956 D WM-GreedyScheduler: Starting work for 22a3ccf7-7da7-42d7-a134-e455cf2b4993
+12-03 14:16:05.219  3847  3956 D WM-Processor: pst: processing WorkGenerationalId(workSpecId=22a3ccf7-7da7-42d7-a134-e455cf2b4993, generation=0)
+12-03 14:16:05.220  3847  4063 D WM-Processor: Work WorkGenerationalId(workSpecId=22a3ccf7-7da7-42d7-a134-e455cf2b4993, generation=0) is already enqueued for processing
+12-03 14:16:05.221  3847  4040 D MddListenableWorkerFactory: createWorker for class: com.google.android.apps.messaging.shared.datamodel.workqueue.WorkQueueWorkerShim
+12-03 14:16:05.222  3847  3847 D WM-WorkerWrapper: Starting work for com.google.android.apps.messaging.shared.datamodel.workqueue.WorkQueueWorkerShim
+12-03 14:16:05.225  3847  4063 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=22a3ccf7-7da7-42d7-a134-e455cf2b4993, tags={ com.google.android.apps.messaging.shared.datamodel.workqueue.WorkQueueWorkerShim,data_upgrade- } ]
+12-03 14:16:05.225  3847  3847 D WM-Processor: pst 22a3ccf7-7da7-42d7-a134-e455cf2b4993 executed; reschedule = false
+12-03 14:16:05.226  3847  3847 D WM-SystemJobService: 22a3ccf7-7da7-42d7-a134-e455cf2b4993 executed on JobScheduler
+12-03 14:16:05.227  3847  4063 D WM-GreedyScheduler: Cancelling work ID 22a3ccf7-7da7-42d7-a134-e455cf2b4993
+12-03 14:16:05.231  3847  4063 D WM-GreedyScheduler: Ignoring {WorkSpec: 2587e7ef-30c6-4189-a178-543a0476a4b0}. Requires device idle.
+12-03 14:16:05.231  3847  4063 D WM-GreedyScheduler: Ignoring {WorkSpec: d071b766-879d-4dc5-a590-57ce91a436e6}. Requires device idle.
+12-03 14:16:05.232  2502  2785 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.rotation_resolver) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:05.232  3847  3949 I ForwardSyncCache: reclaimMemory: Clearing caches
+12-03 14:16:05.232  3847  3949 W BugleSpam: trimming memory: closing msg model.
+12-03 14:16:05.233  3847  3949 W Bugle   : TextClassifierLibManagerImpl: Reclaiming memory at level: 40
+12-03 14:16:05.239  4733  4755 I TestRunner: finished: theFloatingBarKeepsItsLengthWhenTheSelectionMoves(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)

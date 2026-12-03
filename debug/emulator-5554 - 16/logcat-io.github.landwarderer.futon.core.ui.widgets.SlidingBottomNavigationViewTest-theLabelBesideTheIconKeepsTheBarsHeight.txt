@@ -1,0 +1,148 @@
+12-03 14:16:03.211  4733  4755 I TestRunner: started: theLabelBesideTheIconKeepsTheBarsHeight(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)
+12-03 14:16:03.918  2502  2507 W .gms.persistent: Suspending all threads took: 12.211ms
+12-03 14:16:04.036   450   483 I netd    : tetherGetStats() -> {[]} <0.42ms>
+12-03 14:16:04.040   450   483 I netd    : bandwidthSetGlobalAlert(2097152) <0.11ms>
+12-03 14:16:04.043   450   483 I netd    : bandwidthRemoveInterfaceQuota(eth0) <1.42ms>
+12-03 14:16:04.044   450   483 I netd    : bandwidthSetInterfaceQuota(eth0, 9223372036854775807) <0.47ms>
+12-03 14:16:04.048   653   938 D NetworkStatsObservers: Registering observer for RequestInfo from pid/uid:653/1000(android) for DataUsageRequest [ requestId=10, networkTemplate=NetworkTemplate: matchRule=MOBILE, matchSubscriberIds=[310260...], matchWifiNetworkKeys=[], metered=YES, defaultNetwork=NO, thresholdInBytes=3442476 ] accessLevel:3
+12-03 14:16:04.049   653  1031 D NetworkStatsObservers: Unregistering RequestInfo from pid/uid:653/1000(android) for DataUsageRequest [ requestId=9, networkTemplate=NetworkTemplate: matchRule=MOBILE, matchSubscriberIds=[310260...], matchWifiNetworkKeys=[], metered=YES, defaultNetwork=NO, thresholdInBytes=3445198 ] accessLevel:3
+12-03 14:16:04.071   450   483 I netd    : tetherGetStats() -> {[]} <0.18ms>
+12-03 14:16:04.297  2120  2302 D SatelliteController: evaluateESOSProfilesPrioritization: allSubInfos.size()=1
+12-03 14:16:04.298  2120  2302 D SatelliteController: evaluateESOSProfilesPrioritization: newSubsInfoListPerPriority.size()=0
+12-03 14:16:04.298  2120  2302 D SatelliteController: evaluateESOSProfilesPrioritization: no satellite subscription available
+12-03 14:16:04.377   653   685 W IPCThreadState: Sending oneway calls to frozen process.
+12-03 14:16:04.389  2853  3063 W achh    : Abort, client detached.
+12-03 14:16:04.406  2853  3131 E ajwr    : Couldn't get logged in Google account.
+12-03 14:16:04.413  1594  1768 I eoet    : (REDACTED) %s TNG App is logging Clearcut event named %s with the %s account state and %s source
+12-03 14:16:04.416  1594  1813 I baaj    : (REDACTED) isGrpcDeviceIntent: %s
+12-03 14:16:04.622  2502  4287 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.camera_native) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:04.640  2502  3572 I HeterodyneSyncer: Sync completed. fetchReason: NEW_APPLICATION, fetchPackageName: com.google.android.dialer, syncErrorType: UNSET, individual sync errors: . [CONTEXT service_id=51 ]
+12-03 14:16:04.649  2502  4287 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.leaked_animator) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:04.651  2502  4287 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.hdmi_control) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:04.652  2502  2785 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.pdf_viewer) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:04.655  2502  4287 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.runtime) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:04.661  2502  3572 I .gms.persistent: AssetManager2(0x7f71a402f0b8) locale list changing from [] to [en-US]
+12-03 14:16:04.675  2502  4287 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.remote_auth) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:04.678  2502  4287 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.mediaprovider) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:04.686  2502  2506 W .gms.persistent: Missing inline cache for java.lang.Object axms.next()
+12-03 14:16:04.687  2502  2506 W .gms.persistent: Missing inline cache for java.lang.Object axms.next()
+12-03 14:16:04.688  2502  2506 W .gms.persistent: Missing inline cache for java.lang.Object axms.next()
+12-03 14:16:04.688  2502  2506 W .gms.persistent: Missing inline cache for java.lang.Object axms.next()
+12-03 14:16:04.688  2502  2506 W .gms.persistent: Missing inline cache for java.lang.Object axms.next()
+12-03 14:16:04.688  2502  2506 W .gms.persistent: Missing inline cache for java.lang.Object axms.next()
+12-03 14:16:04.688  2502  2506 W .gms.persistent: Missing inline cache for java.lang.Object axms.next()
+12-03 14:16:04.688  2502  2506 W .gms.persistent: Missing inline cache for java.lang.Object axms.next()
+12-03 14:16:04.695  2502  4287 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.credential_manager) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:04.696  2573  4215 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-03 14:16:04.697  2502  2785 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.com_android_tethering) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:04.697  2573  4172 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-03 14:16:04.698  2573  4172 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-03 14:16:04.700  2588  2787 W UsageLimitServiceImpl: <DWB> Migrating limits: delete 0 obsolete limits, add 0 new limits
+12-03 14:16:04.701  2853  3131 W dvjc$a  : (REDACTED) %s
+12-03 14:16:04.702  2573  4215 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-03 14:16:04.703  2502  4287 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.dropbox) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:04.706  2502  4287 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.remote_key_provisioning_native) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:04.707  2573  4172 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-03 14:16:04.709  2573  3723 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-03 14:16:04.712  2502  4287 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.telephony) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:04.713  2573  3723 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-03 14:16:04.714  2502  4287 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.aicore) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:04.715  2573  3723 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-03 14:16:04.718  2573  3723 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-03 14:16:04.719  2573  4592 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-03 14:16:04.720  2573  4592 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-03 14:16:04.721  2502  4287 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.media_better_together) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:04.724  2573  4592 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-03 14:16:04.725  2573  4592 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-03 14:16:04.726  2573  4592 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-03 14:16:04.726  2573  4592 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-03 14:16:04.728  2502  2506 W .gms.persistent: Missing inline cache for void com.google.android.gms.phenotype.sync.PackageUpdateTaskChimeraService.d(android.content.Context, java.util.Set, java.util.Map, giba)
+12-03 14:16:04.729  2502  2506 W .gms.persistent: Missing inline cache for void com.google.android.gms.phenotype.sync.PackageUpdateTaskChimeraService.d(android.content.Context, java.util.Set, java.util.Map, giba)
+12-03 14:16:04.733  2502  2785 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.health_fitness) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:04.734  2573  3723 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-03 14:16:04.735  2573  4657 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-03 14:16:04.735  2573  4657 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-03 14:16:04.739  2588  2588 I PhenotypeBackgroundRecv: Skipping com.google.android.gms.kids#com.google.android.apps.wellbeing which doesn't use ProcessStable flags.
+12-03 14:16:04.742  2502  2785 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.app_standby) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:04.747  2573  3723 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-03 14:16:04.748  2573  4172 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-03 14:16:04.749  2573  4172 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-03 14:16:04.750  2502  2785 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.flipendo) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:04.751  2573  4172 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-03 14:16:04.752  2573  4660 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-03 14:16:04.752  2573  4660 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-03 14:16:04.754  2502  2785 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.launcher) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:04.760  2573  3723 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-03 14:16:04.761  2573  3723 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-03 14:16:04.761  2573  3723 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-03 14:16:04.762  2502  2785 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.com_android_mediaprovider) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:04.766  2573  3723 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-03 14:16:04.767  2573  4592 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-03 14:16:04.767  2573  4592 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-03 14:16:04.770  2502  4287 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.configuration) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:04.772  2573  3723 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-03 14:16:04.772  2502  4287 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.companion) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:04.772  2573  4172 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-03 14:16:04.773  2573  4172 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-03 14:16:04.774  2502  4287 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.package_manager_service) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:04.777  2502  4287 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.privacy) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:04.780  2502  2785 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.intelligence_bubbles) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:04.781  2502  2785 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.systemui) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:04.782  2573  4172 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-03 14:16:04.782  2573  4592 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-03 14:16:04.782  2573  4592 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onDestroy [CONTEXT service_id=359 ]
+12-03 14:16:04.783  2502  2785 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.media) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:04.786  2502  2785 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.gms.settings.platform) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:04.788  2502  2785 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.alarm_manager) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:04.789  2502  4287 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.notification_assistant) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:04.790  2502  2785 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.haptics) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:04.793  2573  3723 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] onCreate [CONTEXT service_id=359 ]
+12-03 14:16:04.793  2502  2785 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.security) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:04.796  2502  2785 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.app_hibernation) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:04.907  2502  3572 I .gms.persistent: AssetManager2(0x7f71a4038398) locale list changing from [] to [en-US]
+12-03 14:16:04.915  2502  2785 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.car) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:04.918  2502  2785 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.on_device_abuse) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:04.919  2573  4172 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-03 14:16:04.920  2573  4172 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-03 14:16:04.921  2573  4215 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-03 14:16:04.922  2573  4660 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-03 14:16:04.923  2573  3723 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-03 14:16:04.924  2573  4592 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-03 14:16:04.924  2502  2785 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.wear_connectivity) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:04.924  2573  4592 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-03 14:16:04.928  2573  4657 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-03 14:16:04.930  2502  2785 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.window_manager) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:04.932  2573  4758 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-03 14:16:04.934  2573  4657 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-03 14:16:04.935  2573  2818 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 14:16:04.936  2573  4215 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-03 14:16:04.937  2502  4277 I PTCommittedOperation: Receive new configuration for com.google.android.gms.people
+12-03 14:16:04.938  2502  4760 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 14:16:04.938  2573  4592 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-03 14:16:04.939  2573  3723 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 14:16:04.940  2573  4592 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-03 14:16:04.941  2502  4287 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.jobscheduler) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:04.942  2573  4592 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-03 14:16:04.943  2573  4592 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-03 14:16:04.943  2502  2785 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.pixel_pearl) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:04.945  3847  3953 I ForwardSyncCache: reclaimMemory: Clearing caches
+12-03 14:16:04.945  3847  3953 W BugleSpam: trimming memory: closing msg model.
+12-03 14:16:04.945  2573  4215 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 14:16:04.945  2573  2818 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 14:16:04.948  3847  3953 W Bugle   : TextClassifierLibManagerImpl: Reclaiming memory at level: 40
+12-03 14:16:04.949  3847  3953 I ForwardSyncCache: reclaimMemory: Clearing caches
+12-03 14:16:04.949  3847  3953 W BugleSpam: trimming memory: closing msg model.
+12-03 14:16:04.949  2502  4287 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.attention_manager_service) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:04.950  3847  3955 I BuglePhenotype: onReceive for bugle package [CONTEXT package_name="com.google.android.apps.messaging#com.google.android.apps.messaging" ]
+12-03 14:16:04.951  2573  4758 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-03 14:16:04.952  3847  3953 W Bugle   : TextClassifierLibManagerImpl: Reclaiming memory at level: 40
+12-03 14:16:04.952  3847  3955 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of com.google.android.apps.messaging.shared.experiments.receiver.BuglePhenotypeBroadcastReceiver@c903576
+12-03 14:16:04.953  2573  4660 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-03 14:16:04.956  2573  4763 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-03 14:16:04.956  3847  3847 I PhenotypeBackgroundRecv: Skipping com.google.android.apps.messaging#com.google.android.apps.messaging which doesn't use ProcessStable flags.
+12-03 14:16:04.959  2502  2785 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(16, com.google.android.platform.health_connect) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-03 14:16:04.959  2573  2818 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-03 14:16:04.961  2573  4763 I 43-ServiceEntitlementIn: [Ts.43-ServiceEntitlementIntentOperation] Unavailable Open Gateway Interfaces (OGI) for 3P [CONTEXT service_id=359 ]
+12-03 14:16:04.963  3847  3969 I BuglePhenotype: onReceive for cslib package [CONTEXT package_name="com.google.android.ims.library" ]
+12-03 14:16:04.964  3847  3969 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of com.google.android.apps.messaging.shared.experiments.receiver.BuglePhenotypeBroadcastReceiver@50b4e6f
+12-03 14:16:04.965  4733  4755 I TestRunner: finished: theLabelBesideTheIconKeepsTheBarsHeight(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)
