@@ -1,0 +1,99 @@
+12-03 22:00:07.884  4522  4598 I TestRunner: started: theFloatingBarKeepsItsLengthWhenTheSelectionMoves(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)
+12-03 22:00:07.888  3405  3496 E DialerRestVvmCarrierService: com.android.dialer.voicemail.service.impl.vvmclients.rest.RestVvmCarrierService.getMsisdn:420 Retrieved phone number in an unexpected format: +15551234567 [CONTEXT disable_client_error_logging=true ]
+12-03 22:00:07.888  3405  3496 E DialerRestVvmCarrierService: zxo: MEDIUM
+12-03 22:00:07.888  3405  3496 E DialerRestVvmCarrierService: 	at a.cN(PG:15)
+12-03 22:00:07.888  3405  3496 E DialerRestVvmCarrierService: 	at pxq.apply(PG:489)
+12-03 22:00:07.888  3405  3496 E DialerRestVvmCarrierService: 	at zcp.apply(PG:13)
+12-03 22:00:07.888  3405  3496 E DialerRestVvmCarrierService: 	at aaka.d(PG:3)
+12-03 22:00:07.888  3405  3496 E DialerRestVvmCarrierService: 	at aakb.run(PG:38)
+12-03 22:00:07.888  3405  3496 E DialerRestVvmCarrierService: 	at umz.run(PG:7)
+12-03 22:00:07.888  3405  3496 E DialerRestVvmCarrierService: 	at aadu.run(PG:44)
+12-03 22:00:07.888  3405  3496 E DialerRestVvmCarrierService: 	at tdt.run(PG:78)
+12-03 22:00:07.888  3405  3496 E DialerRestVvmCarrierService: 	at cp.run(PG:143)
+12-03 22:00:07.888  3405  3496 E DialerRestVvmCarrierService: 	at java.lang.Thread.run(Thread.java:1119)
+12-03 22:00:07.888  3405  3496 E DialerRestVvmCarrierService: 	at uoe.run(PG:61)
+12-03 22:00:07.894  3405  3496 I DialerLogcatLoggingBindings: com.android.dialer.logging.logcat.LogcatLoggingBindings.logImpression:54 Impression: ANDROID_API_UNEXPECTED_PHONE_NUMBER_FORMAT
+12-03 22:00:07.894  3405  3496 I DialerVvmActivation: com.android.dialer.voicemail.service.impl.vvmclients.rest.VvmActivation.activate:73 activate
+12-03 22:00:07.913  3405  3496 I DialerSingletonScopedExternalsLogging: com.google.android.dialershared.externals.logging.SingletonScopedExternalsLogging.recordCallMethodInvocation:75 event: TELEPHONY_BOOTSTRAP_AUTHENTICATION_REQUEST, function parameters: [], return value: Default
+12-03 22:00:07.913  3405  3513 W DialerGbaCredentialProvider: com.android.dialer.voicemail.service.impl.vvmclients.rest.GbaCredentialProvider$1.onAuthenticationFailure:93 GBA failed with reason: 1 [CONTEXT disable_client_error_logging=true ]
+12-03 22:00:07.916  3405  3496 W DialerVvmExecutorImpl: com.android.dialer.voicemail.service.impl.scheduler.VvmExecutorImpl.executeWorkOnCarrierService:444 Could not complete vvm work with action: ACTIVATE. Error: [GeneralFailureReason: UNSPECIFIED, RestFailureReason: GBA_AUTHENTICATION_FAILURE_FEATURE_NOT_SUPPORTED, OmtpFailureReason: OMTP_UNSPECIFIED] for ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0} [CONTEXT disable_client_error_logging=true enable_persistent_logger=true ]
+12-03 22:00:07.924  3405  3496 I DialerVvmExecutorImpl: com.android.dialer.voicemail.service.impl.scheduler.VvmExecutorImpl.executeWork:204 VvmResult is: # pug@1db0ddb for ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0}
+12-03 22:00:07.938  2498  4595 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 22:00:07.939  2498  4595 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 22:00:07.939  2498  4473 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 22:00:07.939  2498  4595 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 22:00:07.940  2498  4216 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 22:00:07.943  2347  4633 I PTCommittedOperation: Receive new configuration for com.google.android.libraries.consentverifier#com.google.android.gms
+12-03 22:00:07.945  2498  4595 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 22:00:07.945  2498  4595 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 22:00:07.945  2498  4595 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.libraries.consentverifier#com.google.android.gms [CONTEXT service_id=340 ]
+12-03 22:00:07.945  2498  4604 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 22:00:07.947  2498  4606 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 22:00:07.951  2498  4593 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 22:00:07.951  2498  4593 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 22:00:07.951  2498  4593 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 22:00:07.951  2498  4593 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 22:00:07.958  3405  3496 I DialerSingletonScopedExternalsLogging: com.google.android.dialershared.externals.logging.SingletonScopedExternalsLogging.recordCallMethodInvocation:75 event: TIKTOK_WORK_EXECUTION_MONITOR_ON_WORK_FINISHED, function parameters: [fd38d384-9f9f-4b8e-9f11-e0d5225abf42,com.android.dialer.voicemail.service.impl.VvmTaskWorker], return value: Retry
+12-03 22:00:07.960  3405  3467 I WM-WorkerWrapper: Worker result RETRY for Work [ id=fd38d384-9f9f-4b8e-9f11-e0d5225abf42, tags={ com.google.apps.tiktok.contrib.work.TikTokListenableWorker,1,ACTIVATE,TikTokWorker#com.android.dialer.voicemail.service.impl.VvmTaskWorker } ]
+12-03 22:00:07.962  2347  4635 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 22:00:07.973  3405  3496 I DialerVvmExecutorImpl: com.android.dialer.voicemail.service.impl.scheduler.VvmExecutorImpl.execute:229 Beginning VVM action: UPDATE_STATUS with retryCount: 1 for ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0} [CONTEXT enable_persistent_logger=true ]
+12-03 22:00:07.977  3405  3405 D WM-Processor: fgy fd38d384-9f9f-4b8e-9f11-e0d5225abf42 executed; reschedule = true
+12-03 22:00:07.977  3405  3405 D WM-GreedyScheduler: Stopping tracking for WorkGenerationalId(workSpecId=fd38d384-9f9f-4b8e-9f11-e0d5225abf42, generation=0)
+12-03 22:00:07.977  3405  3405 D WM-SystemJobService: fd38d384-9f9f-4b8e-9f11-e0d5225abf42 executed on JobScheduler
+12-03 22:00:07.997  3405  3513 E DialerRestVvmCarrierService: com.android.dialer.voicemail.service.impl.vvmclients.rest.RestVvmCarrierService.getMsisdn:420 Retrieved phone number in an unexpected format: +15551234567 [CONTEXT disable_client_error_logging=true ]
+12-03 22:00:07.997  3405  3513 E DialerRestVvmCarrierService: zxo: MEDIUM
+12-03 22:00:07.997  3405  3513 E DialerRestVvmCarrierService: 	at a.cN(PG:15)
+12-03 22:00:07.997  3405  3513 E DialerRestVvmCarrierService: 	at pxq.apply(PG:489)
+12-03 22:00:07.997  3405  3513 E DialerRestVvmCarrierService: 	at zcp.apply(PG:13)
+12-03 22:00:07.997  3405  3513 E DialerRestVvmCarrierService: 	at aaka.d(PG:3)
+12-03 22:00:07.997  3405  3513 E DialerRestVvmCarrierService: 	at aakb.run(PG:38)
+12-03 22:00:07.997  3405  3513 E DialerRestVvmCarrierService: 	at umz.run(PG:7)
+12-03 22:00:07.997  3405  3513 E DialerRestVvmCarrierService: 	at aadu.run(PG:44)
+12-03 22:00:07.997  3405  3513 E DialerRestVvmCarrierService: 	at tdt.run(PG:78)
+12-03 22:00:07.997  3405  3513 E DialerRestVvmCarrierService: 	at cp.run(PG:143)
+12-03 22:00:07.997  3405  3513 E DialerRestVvmCarrierService: 	at java.lang.Thread.run(Thread.java:1119)
+12-03 22:00:07.997  3405  3513 E DialerRestVvmCarrierService: 	at uoe.run(PG:61)
+12-03 22:00:07.998  3405  3513 I DialerLogcatLoggingBindings: com.android.dialer.logging.logcat.LogcatLoggingBindings.logImpression:54 Impression: ANDROID_API_UNEXPECTED_PHONE_NUMBER_FORMAT
+12-03 22:00:08.000  3405  3513 I DialerStatusCheck: com.android.dialer.voicemail.service.impl.vvmclients.rest.StatusCheck.updateStatus:55 updateStatus
+12-03 22:00:08.003  3405  3496 W DialerGbaCredentialProvider: com.android.dialer.voicemail.service.impl.vvmclients.rest.GbaCredentialProvider$1.onAuthenticationFailure:93 GBA failed with reason: 1 [CONTEXT disable_client_error_logging=true ]
+12-03 22:00:08.005  2498  3119 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=32
+12-03 22:00:08.006  3405  3513 I DialerSingletonScopedExternalsLogging: com.google.android.dialershared.externals.logging.SingletonScopedExternalsLogging.recordCallMethodInvocation:75 event: TELEPHONY_BOOTSTRAP_AUTHENTICATION_REQUEST, function parameters: [], return value: Default
+12-03 22:00:08.008  3405  3510 D WM-GreedyScheduler: Cancelling work ID fd38d384-9f9f-4b8e-9f11-e0d5225abf42
+12-03 22:00:08.008  3405  3513 I DialerVoicemailLogger: com.android.dialer.voicemail.service.impl.logger.VoicemailLogger.commitMetrics:169 VVM failure reason: 0
+12-03 22:00:08.009  3405  3513 W DialerVvmExecutorImpl: com.android.dialer.voicemail.service.impl.scheduler.VvmExecutorImpl.executeWorkOnCarrierService:444 Could not complete vvm work with action: UPDATE_STATUS. Error: [GeneralFailureReason: UNSPECIFIED, RestFailureReason: GBA_AUTHENTICATION_FAILURE_FEATURE_NOT_SUPPORTED, OmtpFailureReason: OMTP_UNSPECIFIED] for ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0} [CONTEXT disable_client_error_logging=true enable_persistent_logger=true ]
+12-03 22:00:08.011  3405  3513 I DialerVvmExecutorImpl: com.android.dialer.voicemail.service.impl.scheduler.VvmExecutorImpl.executeWork:204 VvmResult is: # pug@1db0ddb for ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0}
+12-03 22:00:08.012  2498  3128 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=33
+12-03 22:00:08.022  3405  3405 D WM-SystemJobService: onStartJob for WorkGenerationalId(workSpecId=6bb8a60a-dc96-4873-a0c2-bd109a8002b9, generation=0)
+12-03 22:00:08.041  3405  3496 I DialerLoggingConsentCheckerImpl: com.google.android.dialershared.logging.consent.impl.LoggingConsentCheckerImpl.getConsent:72 timer stop with success, timer present: false
+12-03 22:00:08.042  3405  3496 I DialerSingletonScopedExternalsLogging: com.google.android.dialershared.externals.logging.SingletonScopedExternalsLogging.recordCallMethodInvocation:75 event: TIKTOK_WORK_EXECUTION_MONITOR_ON_WORK_FINISHED, function parameters: [6bb8a60a-dc96-4873-a0c2-bd109a8002b9,com.android.dialer.voicemail.service.impl.VvmTaskWorker], return value: Retry
+12-03 22:00:08.043  3405  3513 I DialerLoggingConsentCheckerImpl: com.google.android.dialershared.logging.consent.impl.LoggingConsentCheckerImpl.getConsent:72 timer stop with success, timer present: false
+12-03 22:00:08.045  3405  3496 I DialerLoggingConsentCheckerImpl: com.google.android.dialershared.logging.consent.impl.LoggingConsentCheckerImpl.getConsent:72 timer stop with success, timer present: false
+12-03 22:00:08.047  3405  3510 D WM-SystemJobScheduler: Scheduling work ID b39a2fad-c026-4984-88d2-033297e8f414Job ID 23
+12-03 22:00:08.055  3405  3510 D WM-GreedyScheduler: Ignoring {WorkSpec: fffbcbbe-17df-460c-96da-acc1e97a4cda}. Requires device idle.
+12-03 22:00:08.055  3405  3510 D WM-GreedyScheduler: Ignoring {WorkSpec: 0a3130e0-4028-4ebd-bd96-897321ad1ba9}. Requires device idle.
+12-03 22:00:08.055  3405  3510 D WM-GreedyScheduler: Ignoring {WorkSpec: f41f446d-856f-4353-be26-c1bd37a47ed6}. Requires device idle.
+12-03 22:00:08.055  3405  3510 D WM-GreedyScheduler: Ignoring {WorkSpec: fe73bed0-4601-479f-bd88-1d59f6bcc7de}. Requires device idle.
+12-03 22:00:08.055  3405  3510 D WM-GreedyScheduler: Ignoring {WorkSpec: 72a8ccfe-d29d-4a5f-bdde-582657022558}. Requires device idle.
+12-03 22:00:08.061  3405  3513 I DialerLoggingConsentCheckerImpl: com.google.android.dialershared.logging.consent.impl.LoggingConsentCheckerImpl.getConsent:72 timer stop with success, timer present: false
+12-03 22:00:08.062  3405  3497 D WM-Processor: Work WorkGenerationalId(workSpecId=6bb8a60a-dc96-4873-a0c2-bd109a8002b9, generation=0) is already enqueued for processing
+12-03 22:00:08.066  3405  3513 I DialerLoggingConsentCheckerImpl: com.google.android.dialershared.logging.consent.impl.LoggingConsentCheckerImpl.getConsent:72 timer stop with success, timer present: false
+12-03 22:00:08.066  3405  3513 I DialerLoggingConsentCheckerImpl: com.google.android.dialershared.logging.consent.impl.LoggingConsentCheckerImpl.getConsent:72 timer stop with success, timer present: false
+12-03 22:00:08.068  3405  3497 I WM-WorkerWrapper: Worker result RETRY for Work [ id=6bb8a60a-dc96-4873-a0c2-bd109a8002b9, tags={ com.google.apps.tiktok.contrib.work.TikTokListenableWorker,1,UPDATE_STATUS,TikTokWorker#com.android.dialer.voicemail.service.impl.VvmTaskWorker } ]
+12-03 22:00:08.074  3405  3405 D WM-Processor: fgy 6bb8a60a-dc96-4873-a0c2-bd109a8002b9 executed; reschedule = true
+12-03 22:00:08.077  3405  3405 D WM-GreedyScheduler: Stopping tracking for WorkGenerationalId(workSpecId=6bb8a60a-dc96-4873-a0c2-bd109a8002b9, generation=0)
+12-03 22:00:08.077  3405  3405 D WM-SystemJobService: 6bb8a60a-dc96-4873-a0c2-bd109a8002b9 executed on JobScheduler
+12-03 22:00:08.080  3405  3467 D WM-GreedyScheduler: Cancelling work ID 6bb8a60a-dc96-4873-a0c2-bd109a8002b9
+12-03 22:00:08.081  3405  3405 D WM-SystemJobService: onStopJob for WorkGenerationalId(workSpecId=6bb8a60a-dc96-4873-a0c2-bd109a8002b9, generation=0)
+12-03 22:00:08.087  3405  3467 D WM-SystemJobScheduler: Scheduling work ID fd38d384-9f9f-4b8e-9f11-e0d5225abf42Job ID 24
+12-03 22:00:08.088  3405  3467 D WM-GreedyScheduler: Ignoring {WorkSpec: fffbcbbe-17df-460c-96da-acc1e97a4cda}. Requires device idle.
+12-03 22:00:08.088  3405  3467 D WM-GreedyScheduler: Ignoring {WorkSpec: 0a3130e0-4028-4ebd-bd96-897321ad1ba9}. Requires device idle.
+12-03 22:00:08.088  3405  3467 D WM-GreedyScheduler: Ignoring {WorkSpec: f41f446d-856f-4353-be26-c1bd37a47ed6}. Requires device idle.
+12-03 22:00:08.088  3405  3467 D WM-GreedyScheduler: Ignoring {WorkSpec: fe73bed0-4601-479f-bd88-1d59f6bcc7de}. Requires device idle.
+12-03 22:00:08.088  3405  3467 D WM-GreedyScheduler: Ignoring {WorkSpec: 72a8ccfe-d29d-4a5f-bdde-582657022558}. Requires device idle.
+12-03 22:00:08.088  3405  3467 D WM-NetworkStateTracker: Unregistering network callback
+12-03 22:00:08.112  2498  4216 W SystemServiceRegistry: No service published for: persistent_data_block
+12-03 22:00:08.119  2498  4216 I FRP     : [FrpUpdateIntentOperation] Intent received: Intent { act=com.google.android.gms.auth.FRP_CONFIG_CHANGED cat=[targeted_intent_op_prefix:.auth.frp.FrpUpdateIntentOperation] xflg=0x4 cmp=com.google.android.gms/.chimera.GmsIntentOperationService } [CONTEXT service_id=341 ]
+12-03 22:00:08.122  2498  4216 W FRP     : [FrpUpdateIntentOperation] FRP is not supported for this device / user [CONTEXT service_id=341 ]
+12-03 22:00:08.123  2498  2732 I Icing   : Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0
+12-03 22:00:08.128  2498  3119 I Icing   : IndexChimeraService.getServiceInterface callingPackage=com.google.android.gms componentName=null serviceId=30
+12-03 22:00:08.151  4522  4598 I TestRunner: finished: theFloatingBarKeepsItsLengthWhenTheSelectionMoves(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)
