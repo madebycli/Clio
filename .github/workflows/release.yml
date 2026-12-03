@@ -44,6 +44,15 @@ jobs:
           elif [[ "$GITHUB_REF" == refs/heads/release/v* ]]; then
             VERSION="${GITHUB_REF#refs/heads/release/v}"
             RELEASE_TAG="v$VERSION"
+          elif [[ "$GITHUB_REF" =~ ^refs/heads/preview/v([0-9.]+)-([0-9]+)$ ]]; then
+            # A further preview of the same version (preview/v11.0-2): its own tag (v11.0-preview2) and notes
+            # (docs/releases/11.0-preview2.md), a pre-release and not the latest release.
+            VERSION="${BASH_REMATCH[1]}"
+            PREVIEW_NO="${BASH_REMATCH[2]}"
+            RELEASE_TAG="v$VERSION-preview$PREVIEW_NO"
+            RELEASE_NAME="Clio $VERSION preview $PREVIEW_NO"
+            NOTES="docs/releases/$VERSION-preview$PREVIEW_NO.md"
+            PRERELEASE=true
           elif [[ "$GITHUB_REF" == refs/heads/preview/v* ]]; then
             # A preview: its own tag, published as a pre-release and not as the latest release.
             VERSION="${GITHUB_REF#refs/heads/preview/v}"
@@ -74,8 +83,10 @@ jobs:
             echo "::error::gradle.properties versionCode ($SOURCE_CODE) does not match expected code ($EXPECTED_CODE)"
             exit 1
           fi
-          if [ ! -f "docs/releases/$VERSION.md" ]; then
-            echo "::error::Missing release notes: docs/releases/$VERSION.md"
+          NOTES="${NOTES:-docs/releases/$VERSION.md}"
+          RELEASE_NAME="${RELEASE_NAME:-Clio $VERSION}"
+          if [ ! -f "$NOTES" ]; then
+            echo "::error::Missing release notes: $NOTES"
             exit 1
           fi
 
@@ -83,6 +94,8 @@ jobs:
           echo "version_code=$EXPECTED_CODE" >> "$GITHUB_OUTPUT"
           echo "release_tag=$RELEASE_TAG" >> "$GITHUB_OUTPUT"
           echo "prerelease=${PRERELEASE:-false}" >> "$GITHUB_OUTPUT"
+          echo "notes=$NOTES" >> "$GITHUB_OUTPUT"
+          echo "release_name=$RELEASE_NAME" >> "$GITHUB_OUTPUT"
           echo "Release identity: $RELEASE_TAG, $VERSION ($EXPECTED_CODE)"
 
       - name: Verify release signing secrets
@@ -206,8 +219,8 @@ jobs:
         with:
           tag_name: ${{ steps.version.outputs.release_tag }}
           target_commitish: ${{ github.sha }}
-          name: Clio ${{ steps.version.outputs.version }}
-          body_path: docs/releases/${{ steps.version.outputs.version }}.md
+          name: ${{ steps.version.outputs.release_name }}
+          body_path: ${{ steps.version.outputs.notes }}
           draft: false
           prerelease: ${{ steps.version.outputs.prerelease == 'true' }}
           make_latest: ${{ steps.version.outputs.prerelease != 'true' }}
