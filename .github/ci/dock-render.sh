@@ -499,13 +499,21 @@ PY
 			continue
 		fi
 		if [ "$mode" = modern ]; then
-			# Scrolling the details above the collapsed sheet shrinks the dock, scrolling back grows it again.
-			adb shell input swipe 540 $((htop - 150)) 540 $((htop - 750)) 300
+			# Scrolling the details above the collapsed sheet shrinks the dock, scrolling back grows it again. The test
+			# manga's details fit the screen, so they are drawn with the largest font to make them scroll.
+			adb shell settings put system font_scale 2.0
+			sleep 4
+			full_shot "$OUT/details/${mode}_1a_large-font.png"
+			adb shell input swipe 540 1500 540 700 400
 			sleep 1.5
 			full_shot "$OUT/details/${mode}_1b_compact.png"
-			adb shell input swipe 540 700 540 1100 300
+			adb shell input swipe 540 900 540 1200 400
 			sleep 1.5
 			full_shot "$OUT/details/${mode}_1c_compact-back.png"
+			adb shell settings put system font_scale 1.0
+			sleep 4
+			dump_ui
+			read -r hx htop hbottom <<< "$(node_bounds container_bottom_sheet)"
 		fi
 		# Half open, if the sheet started collapsed.
 		adb shell input swipe 540 $((htop + 10)) 540 1300 400
