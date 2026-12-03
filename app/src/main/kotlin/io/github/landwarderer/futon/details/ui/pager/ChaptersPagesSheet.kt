@@ -5,14 +5,20 @@ import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import androidx.appcompat.view.ActionMode
+import android.content.res.ColorStateList
 import androidx.core.view.WindowInsetsCompat
+import androidx.core.view.doOnLayout
 import androidx.core.view.isVisible
 import androidx.lifecycle.DefaultLifecycleObserver
 import androidx.lifecycle.LifecycleOwner
 import kotlinx.coroutines.flow.FlowCollector
+import com.google.android.material.shape.MaterialShapeDrawable
+import com.google.android.material.shape.RelativeCornerSize
+import com.google.android.material.shape.ShapeAppearanceModel
 import com.google.android.material.tabs.TabLayout
 import com.google.android.material.tabs.TabLayoutMediator
 import dagger.hilt.android.AndroidEntryPoint
+import io.github.landwarderer.futon.R
 import io.github.landwarderer.futon.core.exceptions.resolve.SnackbarErrorObserver
 import io.github.landwarderer.futon.core.model.isNovel
 import io.github.landwarderer.futon.core.nav.AppRouter
@@ -29,6 +35,7 @@ import io.github.landwarderer.futon.core.ui.util.RecyclerViewOwner
 import io.github.landwarderer.futon.core.ui.util.ReversibleActionObserver
 import io.github.landwarderer.futon.core.util.ext.doOnPageChanged
 import io.github.landwarderer.futon.core.util.ext.findCurrentPagerFragment
+import io.github.landwarderer.futon.core.util.ext.getThemeColor
 import io.github.landwarderer.futon.core.util.ext.menuView
 import io.github.landwarderer.futon.core.util.ext.observe
 import io.github.landwarderer.futon.core.util.ext.observeEvent
@@ -39,6 +46,7 @@ import io.github.landwarderer.futon.details.ui.DetailsViewModel
 import io.github.landwarderer.futon.details.ui.ReadButtonDelegate
 import io.github.landwarderer.futon.download.ui.worker.DownloadStartedObserver
 import javax.inject.Inject
+import com.google.android.material.R as materialR
 
 @AndroidEntryPoint
 class ChaptersPagesSheet : BaseAdaptiveSheet<SheetChaptersPagesBinding>(),
@@ -145,9 +153,151 @@ class ChaptersPagesSheet : BaseAdaptiveSheet<SheetChaptersPagesBinding>(),
 		val isReadShown = newState != STATE_EXPANDED && !isActionModeStarted && viewModel is DetailsViewModel
 		if (isPillDock) {
 			binding.splitButtonRead.isVisible = false
-			binding.pillDock.setReadVisible(isReadShown)
+			if (dialog == null) {
+				revealPillPane(if (newState == STATE_COLLAPSED) 0f else 1f)
+			}
+			applyPillDockState(newState)
 		} else {
 			binding.splitButtonRead.isVisible = isReadShown
+		}
+	}
+
+	/**
+	 * Kototoro's dock follows the sheet: half open it shows the read pill; fully open the read pill shrinks into the
+	 * tools pill (here the toolbar's search and menu, drawn as a pill); in action mode neither shows.
+	 */
+	private fun applyPillDockState(state: Int) {
+		val binding = viewBinding ?: return
+		val dock = binding.pillDock
+		val menuView = binding.toolbar.menuView
+		val isActionModeStarted = actionModeDelegate?.isActionModeStarted == true
+		val hasRead = viewModel is DetailsViewModel
+		when {
+			isActionModeStarted -> {
+				menuView?.isVisible = false
+				dock.setReadVisible(false)
+			}
+
+			state == STATE_EXPANDED -> {
+				dock.setReadVisible(hasRead)
+				if (!hasRead) {
+					menuView?.isVisible = true
+					return
+				}
+				menuView?.isVisible = false
+				dock.setToolsMode(isTools = true, toolsWidth = toolsPillWidth()) {
+					val shown = viewBinding?.toolbar?.menuView ?: return@setToolsMode
+					shown.alpha = 0f
+					shown.isVisible = true
+					shown.animate().alpha(1f).setDuration(PILL_TOOLS_FADE_MS).start()
+				}
+			}
+
+			else -> {
+				menuView?.animate()?.cancel()
+				menuView?.isVisible = false
+				dock.setReadVisible(hasRead)
+				dock.setToolsMode(isTools = false, toolsWidth = toolsPillWidth())
+			}
+		}
+	}
+
+	override fun onSlide(sheet: View, slideOffset: Float) {
+		if (isPillDock && dialog == null) {
+			revealPillPane(slideOffset)
+		}
+	}
+
+	/**
+	 * Kototoro's pane under the modern dock fades in and rises 18 dp as the sheet opens:
+	 * reveal = (eased(progress) - 0.04) / 0.28, with the smoothstep easing of easedOpacityProgress.
+	 */
+	private fun revealPillPane(progress: Float) {
+		val pane = viewBinding?.layoutTouchBlock ?: return
+		val p = progress.coerceIn(0f, 1f)
+		val eased = p * p * (3f - 2f * p)
+		val reveal = ((eased - 0.04f) / 0.28f).coerceIn(0f, 1f)
+		pane.alpha = reveal
+		pane.translationY = PILL_PANE_RISE_DP * resources.displayMetrics.density * (1f - reveal)
+	}
+
+	/** The width of the toolbar's search and menu as a pill, which the read pill shrinks to. */
+	private fun toolsPillWidth(): Int {
+		val menuView = viewBinding?.toolbar?.menuView
+		val height = (PILL_HEIGHT_DP * resources.displayMetrics.density).toInt()
+		val measured = menuView?.let {
+			it.measure(
+				View.MeasureSpec.makeMeasureSpec(0, View.MeasureSpec.UNSPECIFIED),
+				View.MeasureSpec.makeMeasureSpec(height, View.MeasureSpec.EXACTLY),
+			)
+			it.measuredWidth
+		} ?: 0
+		return measured.takeIf { it > 0 }
+			?: (DETAILS_DOCK_TOOLS_WIDTH_DP * resources.displayMetrics.density).toInt()
+	}
+
+	/**
+	 * The look of Kototoro's modern details: the pills float over the details screen without the sheet's surface
+	 * behind them, the chapter list below is a card of its own, and the toolbar's actions sit on a pill.
+	 */
+	private fun applyPillDockChrome(binding: SheetChaptersPagesBinding) {
+		val density = resources.displayMetrics.density
+		fun dp(value: Float) = (value * density).toInt()
+		val surface = requireContext().getThemeColor(materialR.attr.colorSurfaceContainerLow)
+		// The row of the pills takes the toolbar's whole width; the tools pill ends where the read pill ends.
+		binding.toolbar.setContentInsetsRelative(0, 0)
+		binding.toolbar.setPaddingRelative(0, binding.toolbar.paddingTop, dp(8f), binding.toolbar.paddingBottom)
+		binding.toolbar.background = null
+		binding.toolbar.clipChildren = false
+		binding.toolbar.clipToPadding = false
+		(binding.pillDock.parent as? ViewGroup)?.let { row ->
+			row.clipChildren = false
+			(row.layoutParams as? ViewGroup.MarginLayoutParams)?.marginEnd = 0
+		}
+		binding.pillDock.setPaddingRelative(
+			binding.pillDock.paddingStart,
+			binding.pillDock.paddingTop,
+			0,
+			binding.pillDock.paddingBottom,
+		)
+		// The chapter list: a card with round corners 12 dp below the dock (ModernDetailsDockExpandedPanelGap).
+		binding.layoutTouchBlock.background = MaterialShapeDrawable(
+			ShapeAppearanceModel.builder().setAllCornerSizes(PILL_PANE_CORNER_DP * density).build(),
+		).apply {
+			fillColor = ColorStateList.valueOf(surface)
+		}
+		binding.layoutTouchBlock.clipToOutline = true
+		binding.layoutTouchBlock.elevation = PILL_PANE_ELEVATION_DP * density
+		(binding.layoutTouchBlock.layoutParams as? ViewGroup.MarginLayoutParams)?.topMargin =
+			dp(PILL_PANE_GAP_DP) - binding.pillDock.paddingBottom
+		// The sheet itself has no surface any more. BottomSheetBehavior sets its background on the first layout only.
+		val sheet = view?.parent as? View
+		if (dialog == null && sheet != null) {
+			sheet.doOnLayout {
+				it.background = null
+				it.elevation = 0f
+			}
+		}
+	}
+
+	/** Kototoro's tools pill: the toolbar's search and menu on a round surface with the dock's shadow. */
+	private fun styleToolsPill(binding: SheetChaptersPagesBinding) {
+		val menuView = binding.toolbar.menuView ?: return
+		if (menuView.getTag(R.id.pill_dock) != null) {
+			return
+		}
+		menuView.setTag(R.id.pill_dock, true)
+		val density = resources.displayMetrics.density
+		menuView.background = MaterialShapeDrawable(
+			ShapeAppearanceModel.builder().setAllCornerSizes(RelativeCornerSize(0.5f)).build(),
+		).apply {
+			fillColor = ColorStateList.valueOf(requireContext().getThemeColor(materialR.attr.colorSurfaceContainerHigh))
+		}
+		menuView.elevation = PILL_TOOLS_ELEVATION_DP * density
+		val padding = (PILL_TOOLS_PADDING_DP * density).toInt()
+		menuView.setPaddingRelative(padding, 0, padding, 0)
+		menuView.layoutParams = menuView.layoutParams.apply {
+			height = (PILL_HEIGHT_DP * density).toInt()
 		}
 	}
 
@@ -156,6 +306,8 @@ class ChaptersPagesSheet : BaseAdaptiveSheet<SheetChaptersPagesBinding>(),
 		val dock = binding.pillDock
 		dock.isVisible = true
 		binding.splitButtonRead.isVisible = false
+		applyPillDockChrome(binding)
+		binding.toolbar.viewTreeObserver.addOnGlobalLayoutListener { viewBinding?.let(::styleToolsPill) }
 		dock.setReadVisible(viewModel is DetailsViewModel)
 		dock.setTabs(hasPages)
 		// Without the pages tab the pager holds chapters and bookmarks; the dock always counts all three.
@@ -175,6 +327,9 @@ class ChaptersPagesSheet : BaseAdaptiveSheet<SheetChaptersPagesBinding>(),
 
 	override fun onActionModeStarted(mode: ActionMode) {
 		viewBinding?.toolbar?.menuView?.isVisible = false
+		if (isPillDock) {
+			applyPillDockState(behavior?.state ?: STATE_EXPANDED)
+		}
 		view?.post(::lockForActionModeIfActive)
 	}
 
@@ -191,6 +346,10 @@ class ChaptersPagesSheet : BaseAdaptiveSheet<SheetChaptersPagesBinding>(),
 			unlock()
 		}
 		val state = behavior?.state ?: STATE_EXPANDED
+		if (isPillDock) {
+			applyPillDockState(state)
+			return
+		}
 		viewBinding?.toolbar?.menuView?.isVisible = state != STATE_COLLAPSED
 	}
 
@@ -254,5 +413,17 @@ class ChaptersPagesSheet : BaseAdaptiveSheet<SheetChaptersPagesBinding>(),
 		const val TAB_CHAPTERS = 0
 		const val TAB_PAGES = 1
 		const val TAB_BOOKMARKS = 2
+
+		/** Kototoro's pane: 28 dp corners, 12 dp below the dock (ModernDetailsDockExpandedPanelGap). */
+		private const val PILL_PANE_CORNER_DP = 28f
+		private const val PILL_PANE_GAP_DP = 12f
+		private const val PILL_PANE_ELEVATION_DP = 6f
+		private const val PILL_PANE_RISE_DP = 18f
+
+		/** ExpandedPaneUtilityDock: 52 dp high, 4 dp padding, the container's 6 dp shadow. */
+		private const val PILL_HEIGHT_DP = 52f
+		private const val PILL_TOOLS_PADDING_DP = 4f
+		private const val PILL_TOOLS_ELEVATION_DP = 6f
+		private const val PILL_TOOLS_FADE_MS = 150L
 	}
 }

@@ -216,6 +216,13 @@ for i, title in enumerate(titles):
 		'id': 900001 + i, 'manga_id': mid, 'chapters': f'Chapter {40 + i}', 'created_at': now - i * 3600000,
 		'unread': 1,
 	})
+# The first manga has chapters, so its details show a chapter list without the network.
+for c in range(40):
+	insert('chapters', {
+		'chapter_id': 800001 + c, 'manga_id': 700001, 'name': f'Chapter {c + 1}', 'number': float(c + 1),
+		'volume': 0, 'url': f'/sample/0/{c + 1}', 'scanlator': 'Official', 'upload_date': now - (40 - c) * 86400000,
+		'branch': None, 'source': 'MANGADEX', 'index': c,
+	})
 db.commit()
 db.execute('PRAGMA wal_checkpoint(TRUNCATE)')
 db.close()
@@ -443,6 +450,90 @@ PY
 	adb shell am start -W -n "$ACTIVITY" > /dev/null
 	sleep 4
 	full_shot "$OUT/full/after-settings.png"
+fi
+# The details of a manga with Kototoro's modern chapter dock: half open, fully open (the read pill shrinks into the
+# tools pill) and back, as screenshots and as a screen recording of the motion. Also the details with the dock off.
+if [ "$IS_LEGACY" = 0 ]; then
+	mkdir -p "$OUT/details"
+	DETAILS=$PKG/io.github.landwarderer.futon.details.ui.DetailsActivity
+	open_details() {
+		adb shell am force-stop $PKG
+		adb shell am start -W -n "$DETAILS" --el id 700001 > /dev/null
+		sleep 6
+		dismiss_dialogs
+	}
+	# Top and bottom of the node with resource id $1 in the last dump, as "x top bottom".
+	node_bounds() {
+		python3 - "$TMP/ui.xml" "$1" <<'PY'
+import re, sys, xml.etree.ElementTree as ET
+root = ET.parse(sys.argv[1]).getroot()
+for n in root.iter('node'):
+	if (n.get('resource-id') or '').endswith(':id/' + sys.argv[2]):
+		x1, y1, x2, y2 = map(int, re.findall(r'\d+', n.get('bounds')))
+		print((x1 + x2) // 2, y1, y2)
+		break
+PY
+	}
+	for mode in modern classic; do
+		if [ "$mode" = modern ]; then
+			set_prefs details_pill_dock=boolean:true history_view_mode=remove:
+		else
+			set_prefs details_pill_dock=remove:
+		fi
+		open_details
+		full_shot "$OUT/details/${mode}_1_start.png"
+		dump_ui
+		cp "$TMP/ui.xml" "$OUT/details/${mode}_ui-start.xml"
+		read -r hx htop hbottom <<< "$(node_bounds headerBar)"
+		if [ -z "$htop" ]; then
+			log "details $mode: no sheet header"
+			continue
+		fi
+		# Half open, if the sheet started collapsed.
+		adb shell input swipe 540 $((htop + 10)) 540 1300 400
+		sleep 2
+		full_shot "$OUT/details/${mode}_2_half.png"
+		dump_ui
+		read -r hx htop hbottom <<< "$(node_bounds headerBar)"
+		# Fully open, recorded: the read pill shrinks into the tools pill.
+		adb shell screenrecord --time-limit 5 --bit-rate 8000000 /sdcard/details-$mode.mp4 &
+		REC=$!
+		sleep 1
+		adb shell input swipe 540 $((htop + 10)) 540 150 350
+		sleep 2
+		full_shot "$OUT/details/${mode}_3_full.png"
+		# Back to half open: the pill grows back.
+		dump_ui
+		read -r hx htop hbottom <<< "$(node_bounds headerBar)"
+		adb shell input swipe 540 $((htop + 10)) 540 1300 350
+		wait $REC 2> /dev/null
+		sleep 1
+		full_shot "$OUT/details/${mode}_4_back.png"
+		adb pull /sdcard/details-$mode.mp4 "$OUT/details/${mode}.mp4" > /dev/null 2>&1
+		if [ "$mode" = modern ]; then
+			# The read menu open: the read pill split in two.
+			dump_ui
+			cp "$TMP/ui.xml" "$OUT/details/${mode}_ui-half.xml"
+			xy=$(node_xy "$(grep -o 'content-desc="[^"]*"' "$TMP/ui.xml" | grep -m1 -i 'menu' | sed 's/content-desc="//;s/"$//')")
+			if [ -n "$xy" ]; then
+				adb shell input tap $xy
+				sleep 1.5
+				full_shot "$OUT/details/${mode}_5_menu.png"
+				adb shell input keyevent KEYCODE_BACK
+				sleep 1
+			fi
+		fi
+		log "details $mode"
+	done
+	# Frames of the recordings, for looking at the motion without a video player.
+	if command -v ffmpeg > /dev/null; then
+		for f in "$OUT"/details/*.mp4; do
+			[ -f "$f" ] || continue
+			n=$(basename "$f" .mp4)
+			mkdir -p "$OUT/details/frames-$n"
+			ffmpeg -v error -i "$f" -vf "fps=20,scale=360:-1" "$OUT/details/frames-$n/%03d.png" || true
+		done
+	fi
 fi
 adb logcat -d > "$OUT/logcat-end.txt" 2>&1
 adb shell am force-stop $PKG
