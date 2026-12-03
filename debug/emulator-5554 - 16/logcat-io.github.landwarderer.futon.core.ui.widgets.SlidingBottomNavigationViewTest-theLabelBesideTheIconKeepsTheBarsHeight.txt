@@ -1,0 +1,153 @@
+12-03 20:50:11.145  4585  4632 I TestRunner: started: theLabelBesideTheIconKeepsTheBarsHeight(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)
+12-03 20:50:11.248  2445  4421 I NearbyFastPair: TaskSchedulerUtils cancelTask TAG_FOOTPRINTS_PERIODIC_SCHEDULE success. [CONTEXT service_id=265 ]
+12-03 20:50:11.259  2124  3064 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.com.google.android.gms.nearby.COMMITTED
+12-03 20:50:11.260   645  2824 I WifiService: getWifiEnabledState uid=10146 state=3
+12-03 20:50:11.260   645  1695 I WifiService: is5GHzBandSupported uid=10146
+12-03 20:50:11.261  2124  3395 I Nearby  : Beginning attempt #1 out of 3 for RestoreDeviceName... [CONTEXT service_id=49 ]
+12-03 20:50:11.262  2124  3395 I NearbyMediums: BluetoothAdapter's name was not set by Nearby Connections, ignoring call to restore default scan mode.
+12-03 20:50:11.262  2124  3395 I NearbyMediums: BluetoothAdapter's name was not set by Nearby Connections, ignoring call to restore device name
+12-03 20:50:11.262   645  1695 I WifiService: getWifiEnabledState uid=10146 state=3
+12-03 20:50:11.262   645  1695 I WifiService: is6GHzBandSupported uid=10146
+12-03 20:50:11.263  2124  4626 I NearbyConnections: Runtime state initialization complete. Nearby connections setting is disabled
+12-03 20:50:11.263  2445  4433 I NearbySharing: onBindSlice failed since shareTargets is empty
+12-03 20:50:11.264  2445  4433 I NearbySharing: Granted slice and uri permissions to android
+12-03 20:50:11.264  2445  4433 I NearbySharing: Granted slice and uri permissions to com.google.android.apps.nbu.files
+12-03 20:50:11.265  2445  4433 I NearbySharing: com.google.android.gms.nearby.sharing.receive.SamsungQrCodeActivity enable=false
+12-03 20:50:11.266  2124  2124 I NearbySharing: ReceiveSurfaceService started
+12-03 20:50:11.267  2445  4433 I NearbySharing: Runtime state initialization complete. Sharing is enabled.
+12-03 20:50:11.267  2124  2124 I NearbySharing: SendSurfaceService started
+12-03 20:50:11.273  2089  3521 I HttpGrpcBindableService: [pfd-write] DOWNLOAD COMPLETE: Downloaded 63360223 bytes from URL [https://storage.googleapis.com/captions/soda-en-US-v3056.zip].
+12-03 20:50:11.273  2089  3521 W System.err: val in interceptor: null
+12-03 20:50:11.275  1586  2318 I AstreaHttpConnection: DOWNLOAD COMPLETE: Downloaded unknown number of bytes from https://storage.googleapis.com/captions/soda-en-US-v3056.zip.
+12-03 20:50:11.279  2124  2134 I NearbySharing: A new client has bound to the NearbySharingService ClientBridge for calling package com.google.android.gms and PID 2445
+12-03 20:50:11.279  2089  2308 W System.err: Seeding context with ref: 156128348
+12-03 20:50:11.280  2089  2308 I HttpGrpcBindableService: Downloading requested for URL 'https://storage.googleapis.com/captions/input_predictions_en-US_v4.zip'
+12-03 20:50:11.282  1586  1925 I SP.AiAi : Download stopped: captions_i18n_v0_en-US:asr_en-US_v3056, succeeded, size: 63360223
+12-03 20:50:11.284  2124  2415 I NearbySharing: There is no account metadata, return default instance.
+12-03 20:50:11.290  2445  4421 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 20:50:11.292  2445  4421 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 20:50:11.292  2445  4615 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 20:50:11.293  2445  4421 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 20:50:11.294  2445  4420 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 20:50:11.294  2445  4420 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 20:50:11.296  2124  4626 I PTCommittedOperation: Receive new configuration for com.google.android.gms.tapandpay
+12-03 20:50:11.298  2124  4622 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 20:50:11.299  2124  4621 I TapAndPay: OffHostSessionManager not initializing - flag is off [CONTEXT service_id=79 ]
+12-03 20:50:11.302  2445  4420 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 20:50:11.303  2445  4421 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 20:50:11.303  2445  4421 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.tapandpay [CONTEXT service_id=340 ]
+12-03 20:50:11.304  2445  4401 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 20:50:11.304  2445  4619 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 20:50:11.305  2445  4619 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 20:50:11.305  2445  4619 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 20:50:11.305  2445  4421 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 20:50:11.328  2124  4388 I PTCommittedOperation: Receive new configuration for com.google.android.gms.places
+12-03 20:50:11.328  2124  4388 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 20:50:11.329  2445  4421 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 20:50:11.330  2445  4421 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 20:50:11.330  2445  4421 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 20:50:11.330  2445  4619 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 20:50:11.330  2445  4619 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 20:50:11.331  2445  4619 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 20:50:11.331  2445  4417 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 20:50:11.331  2445  4417 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.places [CONTEXT service_id=340 ]
+12-03 20:50:11.332  2445  4616 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 20:50:11.332  2445  4616 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 20:50:11.332  2445  4616 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 20:50:11.332  2445  4616 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 20:50:11.332  2445  4420 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 20:50:11.332  2445  4620 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 20:50:11.341  2089  2308 I HttpGrpcBindableService: Responding with header information for URL 'https://storage.googleapis.com/captions/input_predictions_en-US_v4.zip'
+12-03 20:50:11.346  1586  2269 I AstreaHttpConnection: Started download from url='https://storage.googleapis.com/captions/input_predictions_en-US_v4.zip'
+12-03 20:50:11.395  2124  4407 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 156 [CONTEXT service_id=218 ]
+12-03 20:50:11.419  2124  2643 I TapAndPay: Sending QUICK_ACCESS_WALLET_STATE_CHANGED broadcast to wallet app. [CONTEXT service_id=79 ]
+12-03 20:50:11.429  2124  4406 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 73 uptime_millis: 73 exec_start_elapsed_seconds: 156 [CONTEXT service_id=218 ]
+12-03 20:50:11.646  1586  1925 I SP.AiAi : Scheduling: download stopped, 0 started, 0 paused, 0 scheduled, 6 pending: manifests:kg_collections_table-21051103 {W:C:I:l, bg}, manifests:spelling_correction-22110320 {W:C:I:l, bg}, manifests:text-classifier-annotator-272525175 {W:C:I:l, bg}, manifests:text-classifier-actions-1140547708 {W:C:I:l, bg}, manifests:text-classifier-langid-1941001461 {W:C:I:l, bg}, captions_i18n_v0_en-US:input_predictions_en-US_v4 @ {W:b:u:l, bg}
+12-03 20:50:11.651  2124  4622 I ProximityAuth: [FeatureLoader] auth_easyunlock module load status: 2
+12-03 20:50:11.654  2124  2124 I ProximityAuth: [PhoneHubService] Handling intent for PhoneHubChimeraService.
+12-03 20:50:11.675  2124  2522 I ProximityAuth: [PhoneHubService] No enabled account, stopping service
+12-03 20:50:11.677  2124  2124 I ProximityAuth: [PhoneHubService] Destroying PhoneHubChimeraService.
+12-03 20:50:11.680  2124  2124 W ProximityAuth: [PhoneHubNotificationProcessor] shutdown(): context is null.
+12-03 20:50:11.680  2124  2124 I ProximityAuth: [PhoneHubService] All devices have disconnected. Performing cleanup...
+12-03 20:50:11.681  2124  2124 W ChimeraUtils: Module com.google.android.gms.auth_proximity missing resource null(0)
+12-03 20:50:11.734  2089  3521 I HttpGrpcBindableService: [pfd-write] DOWNLOAD COMPLETE: Downloaded 3142638 bytes from URL [https://storage.googleapis.com/captions/input_predictions_en-US_v4.zip].
+12-03 20:50:11.734  2089  3521 W System.err: val in interceptor: null
+12-03 20:50:11.735  1586  2318 I AstreaHttpConnection: DOWNLOAD COMPLETE: Downloaded unknown number of bytes from https://storage.googleapis.com/captions/input_predictions_en-US_v4.zip.
+12-03 20:50:11.752  2124  2124 I NearbyFastPair: DynamicSupportModule: doReceive update intent [CONTEXT service_id=265 ]
+12-03 20:50:11.765  2124  3395 I NearbyFastPair: DynamicSupportModule: onSupportStateUpdate start [CONTEXT service_id=265 ]
+12-03 20:50:11.774  2124  4622 W ProximityAuth: [GetSyncedDevices] Attestation: No devices out of 0 passed verification.
+12-03 20:50:11.780  2124  3395 I NearbyFastPair: DynamicSupportModule: onSupportStateUpdate end [CONTEXT service_id=265 ]
+12-03 20:50:11.790  2445  4417 I SystemUpdate: [Installation,ReceiverIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.com.google.android.gms.update.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-03 20:50:11.800  2445  4619 I SystemUpdate: [Execution,InstallationEventIntentOperation] Handling event of type 2.
+12-03 20:50:11.804  2445  4619 I SystemUpdate: [Execution,InstallationIntentOperation] Received intent: Intent { act=com.google.android.gms.update.INSTALL_UPDATE cat=[targeted_intent_op_prefix:.update.execution.InstallationIntentOperation] xflg=0x4 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-03 20:50:11.806  2445  4619 I SystemUpdate: [Execution,ExecutionManager] Start action execution: finished-execution
+12-03 20:50:11.806  2445  4619 I SystemUpdate: [Execution,ExecutionManager] Action finished-execution executed for 0.00 seconds.
+12-03 20:50:11.815  2445  4619 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 20:50:11.817  2445  4421 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 20:50:11.817  2445  4421 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 20:50:11.817  2445  4421 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 20:50:11.818  2445  4404 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 20:50:11.818  2445  4401 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 20:50:11.818  2445  4401 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 20:50:11.819  2445  4401 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.auth_authzen [CONTEXT service_id=340 ]
+12-03 20:50:11.819  2445  4420 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 20:50:11.819  2445  4420 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 20:50:11.819  2445  4420 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 20:50:11.819  2445  4620 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 20:50:11.819  2445  4620 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 20:50:11.820  2445  4620 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 20:50:11.824  2124  4622 I PTCommittedOperation: Receive new configuration for com.google.android.gms.auth_authzen
+12-03 20:50:11.826  2124  4625 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 20:50:11.907  2445  4619 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 20:50:11.909  2445  4616 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 20:50:11.909  2445  4428 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 20:50:11.910  2445  4428 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 20:50:11.910  2445  4401 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 20:50:11.910  2445  4421 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 20:50:11.911  2124  4623 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 20:50:11.911  2124  4627 I PTCommittedOperation: Receive new configuration for com.google.android.gms.tron.metrics
+12-03 20:50:11.912  2445  4616 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 20:50:11.914  2445  4620 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 20:50:11.914  2445  4620 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.tron.metrics [CONTEXT service_id=340 ]
+12-03 20:50:11.914  2445  4420 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 20:50:11.914  2445  4620 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 20:50:11.914  2445  4620 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 20:50:11.914  2445  4620 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 20:50:11.915  2445  4404 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 20:50:11.923  2445  4420 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 20:50:11.925  2445  4620 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 20:50:11.926  2124  4398 I PTCommittedOperation: Receive new configuration for com.google.android.gms.wearable
+12-03 20:50:11.926  2124  4625 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 20:50:11.927  2445  4620 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 20:50:11.927  2445  4619 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 20:50:11.928  2445  4420 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 20:50:11.929  2445  4420 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 20:50:11.929  2445  4428 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 20:50:11.929  2445  4428 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 20:50:11.930  2445  4428 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.wearable [CONTEXT service_id=340 ]
+12-03 20:50:11.930  2445  4434 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 20:50:11.930  2445  4434 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 20:50:11.931  2445  4434 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 20:50:11.932  2445  4428 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 20:50:11.932  2445  4434 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 20:50:11.935  2445  4434 I PhoneskyRecoveryLogs: Experiments updated. Start recovery checks. [CONTEXT service_id=242 ]
+12-03 20:50:11.940  2445  4434 W ChimeraUtils: Module com.google.android.gms.phonesky_recovery missing resource null(0)
+12-03 20:50:12.006  2445  3220 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 20:50:12.010  2445  3220 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 20:50:12.011  2445  3220 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 20:50:12.011  2445  3220 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 20:50:12.011  2445  3220 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 20:50:12.011  2445  3220 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 20:50:12.011  2445  3220 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 20:50:12.011  2445  3220 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 20:50:12.011  2445  3220 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 20:50:12.011  2445  3220 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 20:50:12.011  2445  3220 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 20:50:12.012  2445  3220 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 20:50:12.012  2445  3220 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 20:50:12.012  2445  3220 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 20:50:12.012  2445  3220 E feyh    : FileGroupManager: Trying to add expired group enpromo-state-config.
+12-03 20:50:12.012  2445  3220 W feyh    : MDDManager class fegg
+12-03 20:50:12.012  2445  3220 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 20:50:12.012  2445  3220 E feyh    : DataFileGroupValidator Group name missing in added group
+12-03 20:50:12.084  4585  4632 I TestRunner: finished: theLabelBesideTheIconKeepsTheBarsHeight(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)
