@@ -7,7 +7,23 @@ The format is based on "Keep a Changelog" and follows semantic versioning where 
 ## 11.0
 Date: 2026-12-02
 
-Supersedes the 10.7 preview, which crashed on every start.
+Supersedes the 10.7 preview, which crashed on every start. The preview was rebuilt with the dock rework (PR #43).
+
+### Dock rework (second 11.0 preview build)
+- Four styles: Floating (Clio's former floating bar), Cushion, Merged, Classic. Futon's Beside is the Floating style
+  over the full width; whoever used it keeps its look.
+- Clio's options only show with and only reach the Floating style, and each style stores its own size, shape, gaps and
+  opacity (the 11.0 values move to the style in use).
+- The label beside the icon is drawn by the dock: a capsule that grows out of the icon and moves with the selection;
+  the bar keeps its height and length. Material's horizontal items had cut the label and grown the bar.
+- The Floating bar measures its sections like the former bar and is centred with Continue; it no longer runs into the
+  screen's edge. Its highlight spans the section and slides; a drag along the bar selects again.
+- The cover under Continue loads: it waited forever for a size its layout params never gave.
+- Sliders in the Navigation bar settings no longer move each other.
+- The settings preview is the lower part of a phone at the real screen width.
+- The Feed tab is the list of 10.6 again; the updates map there is not released.
+- CI: the dock is rendered on an emulator in every style and option; emulator tests for centring, height, length and
+  the cover; test APKs are built with retries.
 
 ### Fixed since the 10.7 preview
 - The main screen no longer crashes on start: the dock's constructor read its appearance before it was set.
