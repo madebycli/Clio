@@ -1,0 +1,3 @@
+12-03 01:14:34.029  4646  4661 I TestRunner: started: theLabelBesideTheIconKeepsTheBarsHeight(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)
+12-03 01:14:34.039   442   473 I netd    : tetherGetStats() -> {[]} <0.37ms>
+12-03 01:14:34.291  4646  4661 I TestRunner: finished: theLabelBesideTheIconKeepsTheBarsHeight(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)
