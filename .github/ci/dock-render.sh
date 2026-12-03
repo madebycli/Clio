@@ -498,6 +498,15 @@ PY
 			log "details $mode: no sheet header"
 			continue
 		fi
+		if [ "$mode" = modern ]; then
+			# Scrolling the details above the collapsed sheet shrinks the dock, scrolling back grows it again.
+			adb shell input swipe 540 $((htop - 150)) 540 $((htop - 750)) 300
+			sleep 1.5
+			full_shot "$OUT/details/${mode}_1b_compact.png"
+			adb shell input swipe 540 700 540 1100 300
+			sleep 1.5
+			full_shot "$OUT/details/${mode}_1c_compact-back.png"
+		fi
 		# Half open, if the sheet started collapsed.
 		adb shell input swipe 540 $((htop + 10)) 540 1300 400
 		sleep 2
