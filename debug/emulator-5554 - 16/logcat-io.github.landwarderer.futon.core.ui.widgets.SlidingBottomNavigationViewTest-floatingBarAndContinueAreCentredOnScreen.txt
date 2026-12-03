@@ -1,0 +1,27 @@
+12-03 01:00:43.522  4578  4674 I TestRunner: started: floatingBarAndContinueAreCentredOnScreen(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)
+12-03 01:00:43.752   648   930 D WifiClientModeImpl[37076:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=1 freq=2437 RxLinkSpeed=2
+12-03 01:00:43.753   648   930 D WifiDataStall: tx tput in kbps: 37000
+12-03 01:00:43.754   648   930 D WifiDataStall: rx tput in kbps: 37000
+12-03 01:00:43.754   648   930 V WifiConfigManager: Updating scan detail cache freq=2437 BSSID=02:15:b2:00:00:01 RSSI=-50 for "AndroidWifi"NONE
+12-03 01:00:43.754   648   930 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-03 01:00:43.754   648   930 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-03 01:00:43.754   648   930 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-03 01:00:43.754   648   930 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-03 01:00:43.754   648   930 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-03 01:00:43.754   648   930 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-03 01:00:43.754   648   930 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-03 01:00:43.754   648   930 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-03 01:00:43.755   648   930 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 1198842675 SSID: "AndroidWifi", BSSID: 02:15:b2:00:00:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 1Mbps, Tx Link speed: 1Mbps, Max Supported Tx Link speed: 54Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 54Mbps, Frequency: 2437MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-03 01:00:43.755   648   930 D WifiScoreCard: txRate: 561 txSpeed: 1
+12-03 01:00:43.755   648   930 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 1849547685 RSSI -50 txSpeed 1
+12-03 01:00:43.755   648   930 D WifiClientModeImpl[37076:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 02:15:b2:00:00:01 rssi=-50 f=2437 sc=60 link=1 tx=560.1, 0.0, 0.0 rx=3885.3 bcn=0 [on:0 tx:0 rx:0 period:3005] from screen [on:0 period:963314027] score=60
+12-03 01:00:43.798  1810  1810 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.safetynet.service.START xflg=0x4 pkg=com.google.android.gms }
+12-03 01:00:44.109   648   936 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-03 01:00:44.110   648   936 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-03 01:00:44.113   648   936 D InetDiagMessage: Destroyed live tcp sockets for uids={10149} in 5ms
+12-03 01:00:44.114   648   936 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-03 01:00:44.115   648   936 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-03 01:00:44.115   648   936 D InetDiagMessage: Destroyed live tcp sockets for uids={20149} in 1ms
+12-03 01:00:44.443   447   476 I netd    : tetherGetStats() -> {[]} <0.25ms>
+12-03 01:00:44.448   447   476 I netd    : bandwidthSetGlobalAlert(2097152) <0.07ms>
+12-03 01:00:44.580  4578  4674 I TestRunner: finished: floatingBarAndContinueAreCentredOnScreen(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)

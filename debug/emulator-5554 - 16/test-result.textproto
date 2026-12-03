@@ -1,0 +1,479 @@
+# proto-message: google.testing.platform.proto.api.core.TestSuiteResult
+# 2026-12-03T01:01:49.977072862Z:
+test_suite_meta_data {
+  scheduled_test_case_count: 8
+  device {
+    id: "emulator-5554"
+    friendly_name: "primary"
+  }
+}
+test_status: FAILED
+test_result {
+  test_case {
+    test_class: "SlidingBottomNavigationViewTest"
+    test_package: "io.github.landwarderer.futon.core.ui.widgets"
+    test_method: "theLabelBesideTheIconKeepsTheBarsHeight"
+    start_time {
+      seconds: 1796259636
+      nanos: 91000000
+    }
+    end_time {
+      seconds: 1796259639
+      nanos: 263000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/logcat-io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest-theLabelBesideTheIconKeepsTheBarsHeight.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "SlidingBottomNavigationViewTest"
+    test_package: "io.github.landwarderer.futon.core.ui.widgets"
+    test_method: "theFloatingBarKeepsItsLengthWhenTheSelectionMoves"
+    start_time {
+      seconds: 1796259639
+      nanos: 284000000
+    }
+    end_time {
+      seconds: 1796259639
+      nanos: 487000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/logcat-io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest-theFloatingBarKeepsItsLengthWhenTheSelectionMoves.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "SlidingBottomNavigationViewTest"
+    test_package: "io.github.landwarderer.futon.core.ui.widgets"
+    test_method: "buildsInEveryStyleLabelModeAndSize"
+    start_time {
+      seconds: 1796259639
+      nanos: 489000000
+    }
+    end_time {
+      seconds: 1796259642
+      nanos: 267000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/logcat-io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest-buildsInEveryStyleLabelModeAndSize.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "SlidingBottomNavigationViewTest"
+    test_package: "io.github.landwarderer.futon.core.ui.widgets"
+    test_method: "continueButtonNeverOverlapsTheCapsule"
+    start_time {
+      seconds: 1796259642
+      nanos: 268000000
+    }
+    end_time {
+      seconds: 1796259644
+      nanos: 330000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/logcat-io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest-continueButtonNeverOverlapsTheCapsule.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "SlidingBottomNavigationViewTest"
+    test_package: "io.github.landwarderer.futon.core.ui.widgets"
+    test_method: "floatingBarAndContinueAreCentredOnScreen"
+    start_time {
+      seconds: 1796259644
+      nanos: 331000000
+    }
+    end_time {
+      seconds: 1796259645
+      nanos: 390000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/logcat-io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest-floatingBarAndContinueAreCentredOnScreen.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "RapidTabSelectionTest"
+    test_package: "io.github.landwarderer.futon.main.ui"
+    test_method: "latestSelectionOwnsTheOnlyResumedTab"
+    start_time {
+      seconds: 1796259645
+      nanos: 393000000
+    }
+    end_time {
+      seconds: 1796259660
+      nanos: 284000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/logcat-io.github.landwarderer.futon.main.ui.RapidTabSelectionTest-latestSelectionOwnsTheOnlyResumedTab.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "MainScreenDockCoverTest"
+    test_package: "io.github.landwarderer.futon.main.ui"
+    test_method: "theContinueButtonShowsTheCoverOverTheFullWidth"
+    start_time {
+      seconds: 1796259660
+      nanos: 286000000
+    }
+    end_time {
+      seconds: 1796259686
+      nanos: 756000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: FAILED
+  error {
+    error_message: "java.lang.AssertionError: The dock shows no cover under Continue: dock manga=https://rm.one-way.work/uploads/pics/01/12/559.webp, appearance=DockAppearance(style=FLOATING, isCompact=false, isBesideOnRight=true, labelMode=NONE, heightDp=null, cornerRadiusDp=null, bottomGapDp=16, sideGapDp=null, isFullWidth=true, opacity=1.0, isIndicatorEnabled=true, isAccentColored=false, isContinueCover=true), button visible=true alpha=1.0 196x196, cover=visible=true alpha=1.0 196x196 at 1188,14 drawable=android.graphics.drawable.ColorDrawable@25a6e32 result=ErrorResult(image=DrawableImage(drawable=android.graphics.drawable.ColorDrawable@25a6e32, shareable=false), request=ImageRequest(context=androidx.appcompat.view.ContextThemeWrapper@422bc59, data=https://rm.one-way.work/uploads/pics/01/12/559.webp, target=ImageViewTarget(view=io.github.landwarderer.futon.image.ui.CoverImageView{9793332 V.ED..... ........ 1188,14-1384,210}), listener=io.github.landwarderer.futon.image.ui.CoverImageView{9793332 V.ED..... ........ 1188,14-1384,210}, memoryCacheKey=null, memoryCacheKeyExtras={coil#transformations=0:io.github.landwarderer.futon.core.ui.image.TrimTransformation-20}, diskCacheKey=null, fileSystem=NioSystemFileSystem, fetcherFactory=null, decoderFactory=null, interceptorCoroutineContext=Dispatchers.IO, fetcherCoroutineContext=Dispatchers.IO, decoderCoroutineContext=Dispatchers.IO, memoryCachePolicy=ENABLED, diskCachePolicy=ENABLED, networkCachePolicy=ENABLED, placeholderMemoryCacheKey=null, placeholderFactory=coil3.request.ImageRequest$Builder$$ExternalSyntheticLambda2@ac05783, errorFactory=coil3.request.ImageRequest$Builder$$ExternalSyntheticLambda1@e15d00, fallbackFactory=coil3.request.ImageRequest$Builder$$ExternalSyntheticLambda0@84ac939, sizeResolver=io.github.landwarderer.futon.image.ui.CoverImageView$CoverSizeResolver@c3d3b7e, scale=FILL, precision=INEXACT, extras=Extras(data={coil3.Extras$Key@fff258a=androidx.lifecycle.LifecycleRegistry@fa6e8df, coil3.Extras$Key@fcf37fb=coil3.transition.NoneTransition$Factory@7f492c, coil3.Extras$Key@9a917b3=true, coil3.Extras$Key@3b20192=[TrimTransformation(cacheKey=io.github.landwarderer.futon.core.ui.image.TrimTransformation-20)], coil3.Extras$Key@fd21894=Manga(id=-2096681732556647985, title=\320\241\321\202\321\200\320\260\320\275\321\201\321\202\320\262\320\270\321\217 \320\255\320\274\320\260\320\275\320\276\320\275, altTitles=[Emanon: Emanon Wanderer], url=/stranstviia_emanon, publicUrl=https://a.zazaza.me/stranstviia_emanon, rating=1.8799999, contentRating=null, coverUrl=https://rm.one-way.work/uploads/pics/01/12/559.webp, tags={MangaTag(title=\320\237\320\276\320\262\321\201\320\265\320\264\320\275\320\265\320\262\320\275\320\276\321\201\321\202\321\214, key=slice_of_life, source=READMANGA_RU), MangaTag(title=\320\237\321\200\320\270\320\272\320\273\321\216\321\207\320\265\320\275\320\270\321\217, key=adventure, source=READMANGA_RU)}, state=null, authors=[], largeCoverUrl=null, description=null, chapters=null, source=READMANGA_RU), coil3.Extras$Key@a96e7f4=READMANGA_RU, coil3.Extras$Key@e03883=NetworkHeaders(data={x-manga-source=[READMANGA_RU]})}), defined=Defined(fileSystem=null, interceptorCoroutineContext=null, fetcherCoroutineContext=null, decoderCoroutineContext=null, memoryCachePolicy=null, diskCachePolicy=null, networkCachePolicy=null, placeholderFactory=coil3.request.ImageRequest$Builder$$ExternalSyntheticLambda2@ac05783, errorFactory=coil3.request.ImageRequest$Builder$$ExternalSyntheticLambda1@e15d00, fallbackFactory=coil3.request.ImageRequest$Builder$$ExternalSyntheticLambda0@84ac939, sizeResolver=io.github.landwarderer.futon.image.ui.CoverImageView$CoverSizeResolver@c3d3b7e, scale=FILL, precision=INEXACT), defaults=Defaults(fileSystem=NioSystemFileSystem, interceptorCoroutineContext=Dispatchers.IO, fetcherCoroutineContext=Dispatchers.IO, decoderCoroutineContext=Dispatchers.IO, memoryCachePolicy=ENABLED, diskCachePolicy=ENABLED, networkCachePolicy=ENABLED, placeholderFactory=coil3.util.UtilsKt$EMPTY_IMAGE_FACTORY$1@285bff5, errorFactory=coil3.util.UtilsKt$EMPTY_IMAGE_FACTORY$1@285bff5, fallbackFactory=coil3.util.UtilsKt$EMPTY_IMAGE_FACTORY$1@285bff5, sizeResolver=RealSizeResolver(size=Size(width=Undefined, height=Undefined)), scale=FIT, precision=EXACT, extras=Extras(data={coil3.Extras$Key@9a917b3=false}))), throwable=java.io.IOException: Error in interceptor: Unable to load PublicSuffixDatabase.list resource.)\nat org.junit.Assert.fail(Assert.java:89)\nat org.junit.Assert.assertTrue(Assert.java:42)\nat io.github.landwarderer.futon.main.ui.MainScreenDockCoverTest.assertCover(MainScreenDockCoverTest.kt:137)\nat io.github.landwarderer.futon.main.ui.MainScreenDockCoverTest.theContinueButtonShowsTheCoverOverTheFullWidth(MainScreenDockCoverTest.kt:102)\n"
+    error_type: "java.lang.AssertionError"
+    stack_trace: "java.lang.AssertionError: The dock shows no cover under Continue: dock manga=https://rm.one-way.work/uploads/pics/01/12/559.webp, appearance=DockAppearance(style=FLOATING, isCompact=false, isBesideOnRight=true, labelMode=NONE, heightDp=null, cornerRadiusDp=null, bottomGapDp=16, sideGapDp=null, isFullWidth=true, opacity=1.0, isIndicatorEnabled=true, isAccentColored=false, isContinueCover=true), button visible=true alpha=1.0 196x196, cover=visible=true alpha=1.0 196x196 at 1188,14 drawable=android.graphics.drawable.ColorDrawable@25a6e32 result=ErrorResult(image=DrawableImage(drawable=android.graphics.drawable.ColorDrawable@25a6e32, shareable=false), request=ImageRequest(context=androidx.appcompat.view.ContextThemeWrapper@422bc59, data=https://rm.one-way.work/uploads/pics/01/12/559.webp, target=ImageViewTarget(view=io.github.landwarderer.futon.image.ui.CoverImageView{9793332 V.ED..... ........ 1188,14-1384,210}), listener=io.github.landwarderer.futon.image.ui.CoverImageView{9793332 V.ED..... ........ 1188,14-1384,210}, memoryCacheKey=null, memoryCacheKeyExtras={coil#transformations=0:io.github.landwarderer.futon.core.ui.image.TrimTransformation-20}, diskCacheKey=null, fileSystem=NioSystemFileSystem, fetcherFactory=null, decoderFactory=null, interceptorCoroutineContext=Dispatchers.IO, fetcherCoroutineContext=Dispatchers.IO, decoderCoroutineContext=Dispatchers.IO, memoryCachePolicy=ENABLED, diskCachePolicy=ENABLED, networkCachePolicy=ENABLED, placeholderMemoryCacheKey=null, placeholderFactory=coil3.request.ImageRequest$Builder$$ExternalSyntheticLambda2@ac05783, errorFactory=coil3.request.ImageRequest$Builder$$ExternalSyntheticLambda1@e15d00, fallbackFactory=coil3.request.ImageRequest$Builder$$ExternalSyntheticLambda0@84ac939, sizeResolver=io.github.landwarderer.futon.image.ui.CoverImageView$CoverSizeResolver@c3d3b7e, scale=FILL, precision=INEXACT, extras=Extras(data={coil3.Extras$Key@fff258a=androidx.lifecycle.LifecycleRegistry@fa6e8df, coil3.Extras$Key@fcf37fb=coil3.transition.NoneTransition$Factory@7f492c, coil3.Extras$Key@9a917b3=true, coil3.Extras$Key@3b20192=[TrimTransformation(cacheKey=io.github.landwarderer.futon.core.ui.image.TrimTransformation-20)], coil3.Extras$Key@fd21894=Manga(id=-2096681732556647985, title=\320\241\321\202\321\200\320\260\320\275\321\201\321\202\320\262\320\270\321\217 \320\255\320\274\320\260\320\275\320\276\320\275, altTitles=[Emanon: Emanon Wanderer], url=/stranstviia_emanon, publicUrl=https://a.zazaza.me/stranstviia_emanon, rating=1.8799999, contentRating=null, coverUrl=https://rm.one-way.work/uploads/pics/01/12/559.webp, tags={MangaTag(title=\320\237\320\276\320\262\321\201\320\265\320\264\320\275\320\265\320\262\320\275\320\276\321\201\321\202\321\214, key=slice_of_life, source=READMANGA_RU), MangaTag(title=\320\237\321\200\320\270\320\272\320\273\321\216\321\207\320\265\320\275\320\270\321\217, key=adventure, source=READMANGA_RU)}, state=null, authors=[], largeCoverUrl=null, description=null, chapters=null, source=READMANGA_RU), coil3.Extras$Key@a96e7f4=READMANGA_RU, coil3.Extras$Key@e03883=NetworkHeaders(data={x-manga-source=[READMANGA_RU]})}), defined=Defined(fileSystem=null, interceptorCoroutineContext=null, fetcherCoroutineContext=null, decoderCoroutineContext=null, memoryCachePolicy=null, diskCachePolicy=null, networkCachePolicy=null, placeholderFactory=coil3.request.ImageRequest$Builder$$ExternalSyntheticLambda2@ac05783, errorFactory=coil3.request.ImageRequest$Builder$$ExternalSyntheticLambda1@e15d00, fallbackFactory=coil3.request.ImageRequest$Builder$$ExternalSyntheticLambda0@84ac939, sizeResolver=io.github.landwarderer.futon.image.ui.CoverImageView$CoverSizeResolver@c3d3b7e, scale=FILL, precision=INEXACT), defaults=Defaults(fileSystem=NioSystemFileSystem, interceptorCoroutineContext=Dispatchers.IO, fetcherCoroutineContext=Dispatchers.IO, decoderCoroutineContext=Dispatchers.IO, memoryCachePolicy=ENABLED, diskCachePolicy=ENABLED, networkCachePolicy=ENABLED, placeholderFactory=coil3.util.UtilsKt$EMPTY_IMAGE_FACTORY$1@285bff5, errorFactory=coil3.util.UtilsKt$EMPTY_IMAGE_FACTORY$1@285bff5, fallbackFactory=coil3.util.UtilsKt$EMPTY_IMAGE_FACTORY$1@285bff5, sizeResolver=RealSizeResolver(size=Size(width=Undefined, height=Undefined)), scale=FIT, precision=EXACT, extras=Extras(data={coil3.Extras$Key@9a917b3=false}))), throwable=java.io.IOException: Error in interceptor: Unable to load PublicSuffixDatabase.list resource.)\nat org.junit.Assert.fail(Assert.java:89)\nat org.junit.Assert.assertTrue(Assert.java:42)\nat io.github.landwarderer.futon.main.ui.MainScreenDockCoverTest.assertCover(MainScreenDockCoverTest.kt:137)\nat io.github.landwarderer.futon.main.ui.MainScreenDockCoverTest.theContinueButtonShowsTheCoverOverTheFullWidth(MainScreenDockCoverTest.kt:102)\n"
+  }
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/logcat-io.github.landwarderer.futon.main.ui.MainScreenDockCoverTest-theContinueButtonShowsTheCoverOverTheFullWidth.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "MainScreenDockCoverTest"
+    test_package: "io.github.landwarderer.futon.main.ui"
+    test_method: "theContinueButtonShowsTheCoverOnTheFloatingDock"
+    start_time {
+      seconds: 1796259686
+      nanos: 851000000
+    }
+    end_time {
+      seconds: 1796259707
+      nanos: 879000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: FAILED
+  error {
+    error_message: "java.lang.AssertionError: The dock shows no cover under Continue: dock manga=https://rm.one-way.work/uploads/pics/01/12/559.webp, appearance=DockAppearance(style=FLOATING, isCompact=false, isBesideOnRight=true, labelMode=NONE, heightDp=null, cornerRadiusDp=null, bottomGapDp=16, sideGapDp=null, isFullWidth=false, opacity=1.0, isIndicatorEnabled=true, isAccentColored=false, isContinueCover=true), button visible=true alpha=1.0 196x196, cover=visible=true alpha=1.0 196x196 at 1025,14 drawable=android.graphics.drawable.ColorDrawable@1034608 result=ErrorResult(image=DrawableImage(drawable=android.graphics.drawable.ColorDrawable@1034608, shareable=false), request=ImageRequest(context=androidx.appcompat.view.ContextThemeWrapper@43f0507, data=https://rm.one-way.work/uploads/pics/01/12/559.webp, target=ImageViewTarget(view=io.github.landwarderer.futon.image.ui.CoverImageView{91def9a V.ED..... ........ 1025,14-1221,210}), listener=io.github.landwarderer.futon.image.ui.CoverImageView{91def9a V.ED..... ........ 1025,14-1221,210}, memoryCacheKey=null, memoryCacheKeyExtras={coil#transformations=0:io.github.landwarderer.futon.core.ui.image.TrimTransformation-20}, diskCacheKey=null, fileSystem=NioSystemFileSystem, fetcherFactory=null, decoderFactory=null, interceptorCoroutineContext=Dispatchers.IO, fetcherCoroutineContext=Dispatchers.IO, decoderCoroutineContext=Dispatchers.IO, memoryCachePolicy=ENABLED, diskCachePolicy=ENABLED, networkCachePolicy=ENABLED, placeholderMemoryCacheKey=null, placeholderFactory=coil3.request.ImageRequest$Builder$$ExternalSyntheticLambda2@feb71a1, errorFactory=coil3.request.ImageRequest$Builder$$ExternalSyntheticLambda1@7649fc6, fallbackFactory=coil3.request.ImageRequest$Builder$$ExternalSyntheticLambda0@7aa8b87, sizeResolver=io.github.landwarderer.futon.image.ui.CoverImageView$CoverSizeResolver@b8abab4, scale=FILL, precision=INEXACT, extras=Extras(data={coil3.Extras$Key@fff258a=androidx.lifecycle.LifecycleRegistry@a2c86dd, coil3.Extras$Key@fcf37fb=coil3.transition.NoneTransition$Factory@7f492c, coil3.Extras$Key@9a917b3=true, coil3.Extras$Key@3b20192=[TrimTransformation(cacheKey=io.github.landwarderer.futon.core.ui.image.TrimTransformation-20)], coil3.Extras$Key@fd21894=Manga(id=-2096681732556647985, title=\320\241\321\202\321\200\320\260\320\275\321\201\321\202\320\262\320\270\321\217 \320\255\320\274\320\260\320\275\320\276\320\275, altTitles=[Emanon: Emanon Wanderer], url=/stranstviia_emanon, publicUrl=https://a.zazaza.me/stranstviia_emanon, rating=1.8799999, contentRating=null, coverUrl=https://rm.one-way.work/uploads/pics/01/12/559.webp, tags={MangaTag(title=\320\237\320\276\320\262\321\201\320\265\320\264\320\275\320\265\320\262\320\275\320\276\321\201\321\202\321\214, key=slice_of_life, source=READMANGA_RU), MangaTag(title=\320\237\321\200\320\270\320\272\320\273\321\216\321\207\320\265\320\275\320\270\321\217, key=adventure, source=READMANGA_RU)}, state=null, authors=[], largeCoverUrl=null, description=null, chapters=null, source=READMANGA_RU), coil3.Extras$Key@a96e7f4=READMANGA_RU, coil3.Extras$Key@e03883=NetworkHeaders(data={x-manga-source=[READMANGA_RU]})}), defined=Defined(fileSystem=null, interceptorCoroutineContext=null, fetcherCoroutineContext=null, decoderCoroutineContext=null, memoryCachePolicy=null, diskCachePolicy=null, networkCachePolicy=null, placeholderFactory=coil3.request.ImageRequest$Builder$$ExternalSyntheticLambda2@feb71a1, errorFactory=coil3.request.ImageRequest$Builder$$ExternalSyntheticLambda1@7649fc6, fallbackFactory=coil3.request.ImageRequest$Builder$$ExternalSyntheticLambda0@7aa8b87, sizeResolver=io.github.landwarderer.futon.image.ui.CoverImageView$CoverSizeResolver@b8abab4, scale=FILL, precision=INEXACT), defaults=Defaults(fileSystem=NioSystemFileSystem, interceptorCoroutineContext=Dispatchers.IO, fetcherCoroutineContext=Dispatchers.IO, decoderCoroutineContext=Dispatchers.IO, memoryCachePolicy=ENABLED, diskCachePolicy=ENABLED, networkCachePolicy=ENABLED, placeholderFactory=coil3.util.UtilsKt$EMPTY_IMAGE_FACTORY$1@285bff5, errorFactory=coil3.util.UtilsKt$EMPTY_IMAGE_FACTORY$1@285bff5, fallbackFactory=coil3.util.UtilsKt$EMPTY_IMAGE_FACTORY$1@285bff5, sizeResolver=RealSizeResolver(size=Size(width=Undefined, height=Undefined)), scale=FIT, precision=EXACT, extras=Extras(data={coil3.Extras$Key@9a917b3=false}))), throwable=java.io.IOException: Error in interceptor: Unable to load PublicSuffixDatabase.list resource.)\nat org.junit.Assert.fail(Assert.java:89)\nat org.junit.Assert.assertTrue(Assert.java:42)\nat io.github.landwarderer.futon.main.ui.MainScreenDockCoverTest.assertCover(MainScreenDockCoverTest.kt:137)\nat io.github.landwarderer.futon.main.ui.MainScreenDockCoverTest.theContinueButtonShowsTheCoverOnTheFloatingDock(MainScreenDockCoverTest.kt:99)\n"
+    error_type: "java.lang.AssertionError"
+    stack_trace: "java.lang.AssertionError: The dock shows no cover under Continue: dock manga=https://rm.one-way.work/uploads/pics/01/12/559.webp, appearance=DockAppearance(style=FLOATING, isCompact=false, isBesideOnRight=true, labelMode=NONE, heightDp=null, cornerRadiusDp=null, bottomGapDp=16, sideGapDp=null, isFullWidth=false, opacity=1.0, isIndicatorEnabled=true, isAccentColored=false, isContinueCover=true), button visible=true alpha=1.0 196x196, cover=visible=true alpha=1.0 196x196 at 1025,14 drawable=android.graphics.drawable.ColorDrawable@1034608 result=ErrorResult(image=DrawableImage(drawable=android.graphics.drawable.ColorDrawable@1034608, shareable=false), request=ImageRequest(context=androidx.appcompat.view.ContextThemeWrapper@43f0507, data=https://rm.one-way.work/uploads/pics/01/12/559.webp, target=ImageViewTarget(view=io.github.landwarderer.futon.image.ui.CoverImageView{91def9a V.ED..... ........ 1025,14-1221,210}), listener=io.github.landwarderer.futon.image.ui.CoverImageView{91def9a V.ED..... ........ 1025,14-1221,210}, memoryCacheKey=null, memoryCacheKeyExtras={coil#transformations=0:io.github.landwarderer.futon.core.ui.image.TrimTransformation-20}, diskCacheKey=null, fileSystem=NioSystemFileSystem, fetcherFactory=null, decoderFactory=null, interceptorCoroutineContext=Dispatchers.IO, fetcherCoroutineContext=Dispatchers.IO, decoderCoroutineContext=Dispatchers.IO, memoryCachePolicy=ENABLED, diskCachePolicy=ENABLED, networkCachePolicy=ENABLED, placeholderMemoryCacheKey=null, placeholderFactory=coil3.request.ImageRequest$Builder$$ExternalSyntheticLambda2@feb71a1, errorFactory=coil3.request.ImageRequest$Builder$$ExternalSyntheticLambda1@7649fc6, fallbackFactory=coil3.request.ImageRequest$Builder$$ExternalSyntheticLambda0@7aa8b87, sizeResolver=io.github.landwarderer.futon.image.ui.CoverImageView$CoverSizeResolver@b8abab4, scale=FILL, precision=INEXACT, extras=Extras(data={coil3.Extras$Key@fff258a=androidx.lifecycle.LifecycleRegistry@a2c86dd, coil3.Extras$Key@fcf37fb=coil3.transition.NoneTransition$Factory@7f492c, coil3.Extras$Key@9a917b3=true, coil3.Extras$Key@3b20192=[TrimTransformation(cacheKey=io.github.landwarderer.futon.core.ui.image.TrimTransformation-20)], coil3.Extras$Key@fd21894=Manga(id=-2096681732556647985, title=\320\241\321\202\321\200\320\260\320\275\321\201\321\202\320\262\320\270\321\217 \320\255\320\274\320\260\320\275\320\276\320\275, altTitles=[Emanon: Emanon Wanderer], url=/stranstviia_emanon, publicUrl=https://a.zazaza.me/stranstviia_emanon, rating=1.8799999, contentRating=null, coverUrl=https://rm.one-way.work/uploads/pics/01/12/559.webp, tags={MangaTag(title=\320\237\320\276\320\262\321\201\320\265\320\264\320\275\320\265\320\262\320\275\320\276\321\201\321\202\321\214, key=slice_of_life, source=READMANGA_RU), MangaTag(title=\320\237\321\200\320\270\320\272\320\273\321\216\321\207\320\265\320\275\320\270\321\217, key=adventure, source=READMANGA_RU)}, state=null, authors=[], largeCoverUrl=null, description=null, chapters=null, source=READMANGA_RU), coil3.Extras$Key@a96e7f4=READMANGA_RU, coil3.Extras$Key@e03883=NetworkHeaders(data={x-manga-source=[READMANGA_RU]})}), defined=Defined(fileSystem=null, interceptorCoroutineContext=null, fetcherCoroutineContext=null, decoderCoroutineContext=null, memoryCachePolicy=null, diskCachePolicy=null, networkCachePolicy=null, placeholderFactory=coil3.request.ImageRequest$Builder$$ExternalSyntheticLambda2@feb71a1, errorFactory=coil3.request.ImageRequest$Builder$$ExternalSyntheticLambda1@7649fc6, fallbackFactory=coil3.request.ImageRequest$Builder$$ExternalSyntheticLambda0@7aa8b87, sizeResolver=io.github.landwarderer.futon.image.ui.CoverImageView$CoverSizeResolver@b8abab4, scale=FILL, precision=INEXACT), defaults=Defaults(fileSystem=NioSystemFileSystem, interceptorCoroutineContext=Dispatchers.IO, fetcherCoroutineContext=Dispatchers.IO, decoderCoroutineContext=Dispatchers.IO, memoryCachePolicy=ENABLED, diskCachePolicy=ENABLED, networkCachePolicy=ENABLED, placeholderFactory=coil3.util.UtilsKt$EMPTY_IMAGE_FACTORY$1@285bff5, errorFactory=coil3.util.UtilsKt$EMPTY_IMAGE_FACTORY$1@285bff5, fallbackFactory=coil3.util.UtilsKt$EMPTY_IMAGE_FACTORY$1@285bff5, sizeResolver=RealSizeResolver(size=Size(width=Undefined, height=Undefined)), scale=FIT, precision=EXACT, extras=Extras(data={coil3.Extras$Key@9a917b3=false}))), throwable=java.io.IOException: Error in interceptor: Unable to load PublicSuffixDatabase.list resource.)\nat org.junit.Assert.fail(Assert.java:89)\nat org.junit.Assert.assertTrue(Assert.java:42)\nat io.github.landwarderer.futon.main.ui.MainScreenDockCoverTest.assertCover(MainScreenDockCoverTest.kt:137)\nat io.github.landwarderer.futon.main.ui.MainScreenDockCoverTest.theContinueButtonShowsTheCoverOnTheFloatingDock(MainScreenDockCoverTest.kt:99)\n"
+  }
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/logcat-io.github.landwarderer.futon.main.ui.MainScreenDockCoverTest-theContinueButtonShowsTheCoverOnTheFloatingDock.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/cpuinfo"
+    }
+  }
+}
+output_artifact {
+  label {
+    label: "test-results.log"
+    namespace: "com.google.testing.platform.runtime.android.driver.AndroidInstrumentationDriver"
+  }
+  source_path {
+    path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/testlog/test-results.log"
+  }
+  type: TEST_DATA
+  mime_type: "text/plain"
+}

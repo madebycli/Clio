@@ -1,0 +1,68 @@
+12-03 01:00:38.441  4578  4674 I TestRunner: started: theFloatingBarKeepsItsLengthWhenTheSelectionMoves(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)
+12-03 01:00:38.453  1810  4664 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 01:00:38.454  2311  4081 I .gms.persistent: AssetManager2(0x7f43a1844518) locale list changing from [] to [en-US]
+12-03 01:00:38.457  1810  4670 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 01:00:38.457  1810  4670 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 01:00:38.457  1810  4670 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 01:00:38.458  1810  4668 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 01:00:38.459  1810  4669 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 01:00:38.459  1810  4669 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 01:00:38.459  1810  4669 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.tron.metrics [CONTEXT service_id=340 ]
+12-03 01:00:38.460  1810  4669 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 01:00:38.460  1810  4669 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 01:00:38.460  1810  4669 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 01:00:38.460  1810  4669 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 01:00:38.460  1810  4669 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 01:00:38.461  1810  4668 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 01:00:38.471  2311  4537 I PTCommittedOperation: Receive new configuration for com.google.android.gms.tron.metrics
+12-03 01:00:38.473  2311  4537 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 01:00:38.488  1508  1508 I PhenotypeModule: PhenotypeModule.receiveBroadcast():535 onReceive() urgent = false
+12-03 01:00:38.488  1508  1508 I PhenotypeModule: PhenotypeModule.maybeFetchAndUpdate():220 maybeFetchAndUpdate: start new task to fetch
+12-03 01:00:38.490  1508  1508 I PhenotypeBackgroundRecv: Skipping com.google.android.inputmethod.latin#com.google.android.inputmethod.latin which doesn't use ProcessStable flags.
+12-03 01:00:38.492  2070  3573 W System.err: Seeding context with ref: 28153788
+12-03 01:00:38.492  2070  3573 I HttpGrpcBindableService: Downloading requested for URL 'https://storage.googleapis.com/captions/soda-en-US-v3056.zip'
+12-03 01:00:38.513  2311  4081 I .gms.persistent: AssetManager2(0x7f43a1846778) locale list changing from [] to [en-US]
+12-03 01:00:38.523  1508  1936 E PhenotypeModule: PhenotypeModule.handlePhenotypeConfigurationUpdates():440 Get empty configurations.
+12-03 01:00:38.523  1508  1936 E PhenotypeModule: PhenotypeModule.commitConfigurationInternal():519 Failed to update configurations.
+12-03 01:00:38.523  1508  1936 E PhenotypeModule: java.lang.IllegalStateException: Get empty configurations.
+12-03 01:00:38.523  1508  1936 E PhenotypeModule: 	at lkv.a(PG:401)
+12-03 01:00:38.523  1508  1936 E PhenotypeModule: 	at hjg.run(PG:114)
+12-03 01:00:38.523  1508  1936 E PhenotypeModule: 	at jab.run(PG:51)
+12-03 01:00:38.523  1508  1936 E PhenotypeModule: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-03 01:00:38.523  1508  1936 E PhenotypeModule: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-03 01:00:38.523  1508  1936 E PhenotypeModule: 	at java.lang.Thread.run(Thread.java:1119)
+12-03 01:00:38.523  1508  1936 E PhenotypeModule: 	at izq.run(PG:8)
+12-03 01:00:38.523  1508  1936 E PhenotypeModule: PhenotypeModule.fetchAndUpdate():268
+12-03 01:00:38.523  1508  1936 E PhenotypeModule: java.lang.IllegalStateException: Get empty configurations.
+12-03 01:00:38.523  1508  1936 E PhenotypeModule: 	at lkv.a(PG:401)
+12-03 01:00:38.523  1508  1936 E PhenotypeModule: 	at hjg.run(PG:114)
+12-03 01:00:38.523  1508  1936 E PhenotypeModule: 	at jab.run(PG:51)
+12-03 01:00:38.523  1508  1936 E PhenotypeModule: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-03 01:00:38.523  1508  1936 E PhenotypeModule: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-03 01:00:38.523  1508  1936 E PhenotypeModule: 	at java.lang.Thread.run(Thread.java:1119)
+12-03 01:00:38.523  1508  1936 E PhenotypeModule: 	at izq.run(PG:8)
+12-03 01:00:38.524  1508  1936 I PhenotypeModule: PhenotypeModule.handleResult():322 fetchAndUpdate() : Failure, hasFlags=false, fetchStatus=PhenotypeFetchStatus{reason=BROADCAST, timestamp=1796259638488, isFullFetch=false, success=false, fetchedFlagsCount=-1, deletedFlagsCount=-1, isEmpty=false, isDelta=true, totalTime=35, failureMessage=Unknown, registeredFormFactor=phone, fetchedFormFactor=phone, serverToken=CAMSMQ0o15vyAAPvD8cZnhsHmz-XIskTA_4F8g2eg9wDBOkDD7wBBAEEuxcEKQQBBLof9gM=}
+12-03 01:00:38.528  1810  4706 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 01:00:38.528  1810  4499 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 01:00:38.528  1810  4706 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-03 01:00:38.528  1810  4499 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-03 01:00:38.529  1810  4499 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-03 01:00:38.530  1810  4704 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-03 01:00:38.530  1810  4704 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-03 01:00:38.530  1810  4704 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.wearable [CONTEXT service_id=340 ]
+12-03 01:00:38.530  1810  4704 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 01:00:38.530  1810  4484 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-03 01:00:38.530  1810  4484 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-03 01:00:38.530  1810  4484 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-03 01:00:38.530  1810  4484 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-03 01:00:38.534  1810  4664 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-03 01:00:38.535  2070  3573 I HttpGrpcBindableService: Responding with header information for URL 'https://storage.googleapis.com/captions/soda-en-US-v3056.zip'
+12-03 01:00:38.536  2311  4535 I PTCommittedOperation: Receive new configuration for com.google.android.gms.wearable
+12-03 01:00:38.541  1635  3506 I AstreaHttpConnection: Started download from url='https://storage.googleapis.com/captions/soda-en-US-v3056.zip'
+12-03 01:00:38.543  2311  4492 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-03 01:00:38.565  2311  2625 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.clearcut.uploader.QosUploaderService started execution. cause:5 exec_start_elapsed_seconds: 154 [CONTEXT service_id=218 ]
+12-03 01:00:38.576  2311  4081 I HeterodyneSyncer: Finished notifying packages after sync. syncLatency: 2386 [CONTEXT service_id=51 ]
+12-03 01:00:38.584  2311  4081 I HeterodyneSyncScheduler: Scheduling adaptive one off task with window [14400, 604800] in seconds [CONTEXT service_id=51 ]
+12-03 01:00:38.663  1810  4706 I PhoneskyRecoveryLogs: Experiments updated. Start recovery checks. [CONTEXT service_id=242 ]
+12-03 01:00:38.666  1810  4706 W ChimeraUtils: Module com.google.android.gms.phonesky_recovery missing resource null(0)
+12-03 01:00:38.668  4578  4674 I TestRunner: finished: theFloatingBarKeepsItsLengthWhenTheSelectionMoves(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)
