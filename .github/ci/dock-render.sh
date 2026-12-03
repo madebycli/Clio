@@ -461,6 +461,14 @@ if [ "$IS_LEGACY" = 0 ]; then
 		adb shell am start -W -n "$DETAILS" --el id 700001 > /dev/null
 		sleep 6
 		dismiss_dialogs
+		# Without the network the source cannot load the manga, and "Content unavailable" covers the details.
+		for _ in 1 2; do
+			dump_ui
+			read -r cx ctop cbottom <<< "$(node_bounds button_close)"
+			[ -n "$ctop" ] || break
+			adb shell input tap "$cx" $(((ctop + cbottom) / 2))
+			sleep 1.5
+		done
 	}
 	# Top and bottom of the node with resource id $1 in the last dump, as "x top bottom".
 	node_bounds() {
