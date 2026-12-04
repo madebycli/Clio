@@ -1,5 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+	<string-array name="history_wheel_styles" translatable="false">
+		<item>@string/history_wheel_click</item>
+		<item>@string/history_wheel_arc</item>
+	</string-array>
+	<string-array name="history_wheel_styles_values" translatable="false">
+		<item>CLICK_WHEEL</item>
+		<item>ARC</item>
+	</string-array>
 	<string-array name="themes" translatable="false">
 		<item>@string/follow_system</item>
 		<item>@string/light</item>
@@ -105,6 +113,10 @@
 		<item>@string/single_cbz_file</item>
 		<item>@string/multiple_cbz_files</item>
 	</string-array>
+	<string-array name="updates_shelf_windows" translatable="false">
+		<item>@string/updates_shelf_since_last_check</item>
+		<item>@string/updates_shelf_last_24_hours</item>
+	</string-array>
 	<string-array name="tracker_frequency" translatable="false">
 		<item>@string/manual</item>
 		<item>@string/less_frequently</item>
@@ -175,5 +187,13 @@
 		<item>BOLD</item>
 		<item>EXTRA_BOLD</item>
 		<item>NONE</item>
+	</string-array>
+	<string-array name="app_modes" translatable="false">
+		<item>@string/content_type_manga</item>
+		<item>@string/content_type_novel</item>
+	</string-array>
+	<string-array name="values_app_modes" translatable="false">
+		<item>MANGA</item>
+		<item>NOVEL</item>
 	</string-array>
 </resources>

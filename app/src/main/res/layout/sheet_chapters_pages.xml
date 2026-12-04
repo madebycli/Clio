@@ -70,6 +70,14 @@
 
             </com.google.android.material.button.MaterialSplitButton>
 
+            <io.github.landwarderer.futon.details.ui.pager.DetailsPillDock
+                android:id="@+id/pill_dock"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:layout_weight="1"
+                android:visibility="gone" />
+
         </LinearLayout>
 
     </com.google.android.material.appbar.MaterialToolbar>

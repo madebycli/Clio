@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:title="@string/navigation_bar">
+
+    <io.github.landwarderer.futon.settings.nav.NavBarPreviewPreference
+        android:key="nav_bar_preview" />
+
+    <PreferenceCategory android:title="@string/navigation_bar_style">
+
+        <io.github.landwarderer.futon.settings.nav.DockStylePreference
+            android:defaultValue="FLOATING"
+            android:key="dock_style"
+            android:title="@string/navigation_bar_style" />
+
+        <SwitchPreferenceCompat
+            android:defaultValue="false"
+            android:key="dock_full_width"
+            android:summary="@string/dock_full_width_summary"
+            android:title="@string/dock_full_width" />
+
+        <SwitchPreferenceCompat
+            android:defaultValue="true"
+            android:key="dock_beside_right"
+            android:summary="@string/dock_beside_right_summary"
+            android:title="@string/dock_beside_right" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="@string/navigation_bar">
+
+        <PreferenceScreen
+            android:fragment="io.github.landwarderer.futon.settings.nav.NavConfigFragment"
+            android:key="nav_main"
+            android:title="@string/main_screen_sections" />
+
+        <ListPreference
+            android:entries="@array/nav_label_modes"
+            android:entryValues="@array/values_nav_label_modes"
+            android:key="nav_label_mode"
+            android:title="@string/show_labels_in_navbar"
+            app:useSimpleSummaryProvider="true" />
+
+        <SwitchPreferenceCompat
+            android:defaultValue="false"
+            android:key="minimal_theme"
+            android:summary="@string/minimal_theme_summary"
+            android:title="@string/minimal_theme" />
+
+        <SwitchPreferenceCompat
+            android:defaultValue="false"
+            android:key="nav_pinned"
+            android:summary="@string/pin_navigation_ui_summary"
+            android:title="@string/pin_navigation_ui" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="nav_bar_look"
+        android:title="@string/nav_bar_look">
+
+        <io.github.landwarderer.futon.settings.utils.SliderPreference
+            android:key="nav_height"
+            android:stepSize="4"
+            android:title="@string/nav_height_min"
+            android:valueFrom="48"
+            android:valueTo="96"
+            app:defaultValue="80" />
+
+        <io.github.landwarderer.futon.settings.utils.SliderPreference
+            android:key="nav_corner_radius"
+            android:stepSize="2"
+            android:title="@string/nav_corner_radius"
+            android:valueFrom="0"
+            android:valueTo="40"
+            app:defaultValue="40" />
+
+        <io.github.landwarderer.futon.settings.utils.SliderPreference
+            android:key="nav_spacing"
+            android:stepSize="2"
+            android:title="@string/nav_spacing"
+            android:valueFrom="0"
+            android:valueTo="32"
+            app:defaultValue="8" />
+
+        <io.github.landwarderer.futon.settings.utils.SliderPreference
+            android:key="nav_side_spacing"
+            android:stepSize="2"
+            android:title="@string/nav_side_spacing"
+            android:valueFrom="0"
+            android:valueTo="48"
+            app:defaultValue="12" />
+
+        <io.github.landwarderer.futon.settings.utils.SliderPreference
+            android:key="nav_opacity"
+            android:stepSize="5"
+            android:title="@string/nav_opacity"
+            android:valueFrom="40"
+            android:valueTo="100"
+            app:defaultValue="100" />
+
+        <SwitchPreferenceCompat
+            android:defaultValue="true"
+            android:key="nav_capsule"
+            android:summary="@string/nav_capsule_summary"
+            android:title="@string/nav_capsule" />
+
+        <SwitchPreferenceCompat
+            android:defaultValue="false"
+            android:key="nav_accent"
+            android:summary="@string/nav_accent_summary"
+            android:title="@string/nav_accent" />
+
+        <SwitchPreferenceCompat
+            android:defaultValue="true"
+            android:key="nav_press_effect"
+            android:summary="@string/nav_press_effect_summary"
+            android:title="@string/nav_press_effect" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="@string/_continue">
+
+        <SwitchPreferenceCompat
+            android:defaultValue="true"
+            android:key="main_fab"
+            android:summary="@string/main_screen_fab_summary"
+            android:title="@string/main_screen_fab" />
+
+        <SwitchPreferenceCompat
+            android:defaultValue="false"
+            android:dependency="main_fab"
+            android:key="main_fab_round"
+            android:summary="@string/main_fab_round_summary"
+            android:title="@string/main_fab_round" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

@@ -72,8 +72,11 @@ open class BaseApp : Application(), Configuration.Provider {
 	override fun onCreate() {
 		super.onCreate()
 		PlatformRegistry.applicationContext = this // TODO replace with OkHttp.initialize
+		settings.checkAppUpdate()
 		AppCompatDelegate.setDefaultNightMode(settings.theme)
 		settings.migrateNavLabelMode()
+		settings.migrateDockLookPerStyle()
+		settings.migrateBesideToFloating()
 		if (BuildConfig.DEBUG) {
 			DebugSlowDetails.delayMs = settings.debugDetailsDelayMs
 		}

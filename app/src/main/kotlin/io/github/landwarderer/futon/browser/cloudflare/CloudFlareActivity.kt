@@ -37,9 +37,11 @@ import io.github.landwarderer.futon.core.nav.AppRouter
 import io.github.landwarderer.futon.core.network.cookies.MutableCookieJar
 import io.github.landwarderer.futon.core.network.webview.CF_STATE_JS
 import io.github.landwarderer.futon.core.parser.ParserMangaRepository
+import io.github.landwarderer.futon.core.prefs.SourceSettings
 import io.github.landwarderer.futon.core.util.ext.getDisplayMessage
 import io.github.landwarderer.futon.core.util.ext.printStackTraceDebug
 import io.github.landwarderer.futon.core.util.ext.processLifecycleScope
+import io.github.landwarderer.futon.novel.data.source.NovelParserSource
 import org.koitharu.kotatsu.parsers.config.ConfigKey
 import org.koitharu.kotatsu.parsers.model.MangaSource
 import org.koitharu.kotatsu.parsers.network.CloudFlareHelper
@@ -108,7 +110,10 @@ open class CloudFlareActivity : BaseBrowserActivity(), CloudFlareCallback {
 			return
 		}
 		clearanceAtLaunch = CloudFlareHelper.getClearanceCookie(cookieJar, url)
-		alignUserAgentWithEngine(repository)
+		// Clio: only Futon parser and novel sources. Mihon extensions keep their own User-Agent handling.
+		if (repository != null || source is NovelParserSource) {
+			alignUserAgentWithEngine()
+		}
 
 		// Check if source needs header interception
 		val needsInterception = shouldUseInterception(source, repository)
@@ -419,8 +424,7 @@ open class CloudFlareActivity : BaseBrowserActivity(), CloudFlareCallback {
 	 * platform, touch points, WebGL renderer), so the challenge reloads forever. Realign such an agent
 	 * with the engine's own; sources whose agent already looks like Android are left untouched.
 	 */
-	private fun alignUserAgentWithEngine(repository: ParserMangaRepository?) {
-		if (repository == null) return
+	private fun alignUserAgentWithEngine() {
 		val engineUserAgent = runCatching { WebSettings.getDefaultUserAgent(this) }.getOrNull()
 		if (engineUserAgent.isNullOrEmpty() || ANDROID_UA_TOKEN !in engineUserAgent) return
 		val currentUserAgent = viewBinding.webView.settings.userAgentString
@@ -437,9 +441,7 @@ open class CloudFlareActivity : BaseBrowserActivity(), CloudFlareCallback {
 		val userAgent = alignedUserAgent ?: return
 		val source = intent?.getStringExtra(AppRouter.KEY_SOURCE) ?: return
 		runCatching {
-			(mangaRepositoryFactory.create(MangaSource(source)) as? ParserMangaRepository)
-				?.getConfig()
-				?.cloudFlareUserAgent = userAgent
+			SourceSettings(this, MangaSource(source)).cloudFlareUserAgent = userAgent
 		}.onFailure {
 			it.printStackTraceDebug("CloudFlareActivity::rememberAlignedUserAgent")
 		}

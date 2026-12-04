@@ -10,6 +10,8 @@ import com.google.android.material.bottomsheet.BottomSheetBehavior
 
 class PeekHeightController(
 	private val views: Array<View>,
+	/** Room kept free below the views, above the navigation bar (Kototoro's dock clearance). */
+	private val extraBottom: Int = 0,
 ) : View.OnLayoutChangeListener, OnApplyWindowInsetsListener {
 
 	private var behavior: BottomSheetBehavior<*>? = null
@@ -47,7 +49,7 @@ class PeekHeightController(
 	}
 
 	private fun updatePeekHeight() {
-		behavior?.peekHeight = views.sumOf { it.height } + getBottomInset()
+		behavior?.peekHeight = views.sumOf { it.height } + extraBottom + getBottomInset()
 	}
 
 	private fun getBottomInset(): Int = ViewCompat.getRootWindowInsets(views.first())

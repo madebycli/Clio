@@ -81,20 +81,113 @@ class NavLabelModeTest {
 	}
 
 	@Test
-	fun floatingBarValuesStayInTheirRange() {
+	fun formerFloatingBarBecomesFloatingStyle() {
 		val prefs = InMemoryPreferences()
 		val settings = AppSettings(mock(Context::class.java), prefs)
-		assertEquals(52, settings.navFloatingHeight)
-		assertEquals(28, settings.navCornerRadius)
-		assertEquals(16, settings.navSpacing)
+		// Clio's own style is the default.
+		assertEquals(DockStyle.FLOATING, settings.dockStyle)
+		prefs.edit().putBoolean("nav_floating", true).putInt("nav_floating_height", 60).commit()
+		assertEquals(DockStyle.FLOATING, settings.dockStyle)
+		assertEquals(64, settings.navHeight())
+		// A style picked later wins, and the former height then no longer applies.
+		prefs.edit().putString(AppSettings.KEY_DOCK_STYLE, DockStyle.MERGED.name).commit()
+		assertEquals(DockStyle.MERGED, settings.dockStyle)
+		assertEquals(null, settings.navHeight())
+	}
+
+	@Test
+	fun dockValuesStayInTheirRange() {
+		val prefs = InMemoryPreferences()
+		val settings = AppSettings(mock(Context::class.java), prefs)
+		assertEquals(null, settings.navHeight())
+		assertEquals(null, settings.navCornerRadius())
+		assertEquals(null, settings.navSpacing())
+		settings.setDockLookInt(AppSettings.KEY_NAV_HEIGHT, 500)
+		settings.setDockLookInt(AppSettings.KEY_NAV_CORNER_RADIUS, -3)
+		settings.setDockLookInt(AppSettings.KEY_NAV_SPACING, 99)
+		assertEquals(96, settings.navHeight())
+		assertEquals(0, settings.navCornerRadius())
+		assertEquals(32, settings.navSpacing())
+	}
+
+	/** Bug of the 11.0 preview: what was set for one style moved and reshaped the others. */
+	@Test
+	fun eachStyleKeepsItsOwnSizeShapeGapAndOpacity() {
+		val prefs = InMemoryPreferences()
+		val settings = AppSettings(mock(Context::class.java), prefs)
+		prefs.edit().putString(AppSettings.KEY_DOCK_STYLE, DockStyle.FLOATING.name).commit()
+		settings.setDockLookInt(AppSettings.KEY_NAV_HEIGHT, 72)
+		settings.setDockLookInt(AppSettings.KEY_NAV_SPACING, 24)
+		settings.setDockLookInt(AppSettings.KEY_NAV_CORNER_RADIUS, 12)
+		settings.setDockLookInt(AppSettings.KEY_NAV_OPACITY, 60)
+		for (other in DockStyle.entries - DockStyle.FLOATING) {
+			assertEquals("$other", null, settings.navHeight(other))
+			assertEquals("$other", null, settings.navSpacing(other))
+			assertEquals("$other", null, settings.navCornerRadius(other))
+			assertEquals("$other", 100, settings.navOpacity(other))
+		}
+		assertEquals(72, settings.navHeight(DockStyle.FLOATING))
+		assertEquals(24, settings.navSpacing(DockStyle.FLOATING))
+		assertEquals(12, settings.navCornerRadius(DockStyle.FLOATING))
+		assertEquals(60, settings.navOpacity(DockStyle.FLOATING))
+	}
+
+	/** Clio 11.1 offers four styles: Futon's Beside became the Floating style over the full width, its look kept. */
+	@Test
+	fun theBesideStyleBecomesTheFloatingStyleOverTheFullWidth() {
+		val prefs = InMemoryPreferences()
+		val settings = AppSettings(mock(Context::class.java), prefs)
+		prefs.edit().putString(AppSettings.KEY_DOCK_STYLE, DockStyle.BESIDE.name).commit()
+		settings.setDockLookInt(AppSettings.KEY_NAV_SPACING, 20, DockStyle.BESIDE)
+		assertEquals(DockStyle.FLOATING, settings.dockStyle)
+		settings.migrateBesideToFloating()
+		assertEquals(DockStyle.FLOATING.name, prefs.getString(AppSettings.KEY_DOCK_STYLE, null))
+		assertTrue(settings.isDockFullWidth)
+		// Beside had Continue on the left.
+		assertFalse(settings.isDockBesideRight)
+		assertEquals(20, settings.navSpacing(DockStyle.FLOATING))
+	}
+
+	@Test
+	fun clioOptionsOnlyReachTheFloatingStyle() {
+		val prefs = InMemoryPreferences()
+		val settings = AppSettings(mock(Context::class.java), prefs)
 		prefs.edit()
-			.putInt(AppSettings.KEY_NAV_FLOATING_HEIGHT, 500)
-			.putInt(AppSettings.KEY_NAV_CORNER_RADIUS, -3)
-			.putInt(AppSettings.KEY_NAV_SPACING, 99)
+			.putString(AppSettings.KEY_NAV_LABEL_MODE, NavLabelMode.SELECTED_BESIDE.name)
+			.putBoolean(AppSettings.KEY_MAIN_FAB_ROUND, true)
+			.putBoolean(AppSettings.KEY_NAV_ACCENT, true)
 			.commit()
-		assertEquals(84, settings.navFloatingHeight)
-		assertEquals(0, settings.navCornerRadius)
-		assertEquals(32, settings.navSpacing)
+		for (style in DockStyle.SELECTABLE) {
+			settings.setDockLookInt(AppSettings.KEY_NAV_HEIGHT, 72, style)
+			val look = io.github.landwarderer.futon.core.ui.widgets.DockAppearance.from(settings, style)
+			if (style == DockStyle.FLOATING) {
+				assertEquals(NavLabelMode.SELECTED_BESIDE, look.labelMode)
+				assertTrue(look.isContinueCover)
+				assertEquals(72, look.heightDp)
+			} else {
+				assertEquals("$style", NavLabelMode.SELECTED, look.labelMode)
+				assertFalse("$style", look.isContinueCover)
+				assertFalse("$style", look.isAccentColored)
+				assertEquals("$style", null, look.heightDp)
+			}
+		}
+	}
+
+	@Test
+	fun theSharedValuesOfClio11MoveToTheStyleInUse() {
+		val prefs = InMemoryPreferences()
+		val settings = AppSettings(mock(Context::class.java), prefs)
+		prefs.edit()
+			.putString(AppSettings.KEY_DOCK_STYLE, DockStyle.TUFTED.name)
+			.putInt(AppSettings.KEY_NAV_HEIGHT, 64)
+			.putInt(AppSettings.KEY_NAV_SPACING, 20)
+			.commit()
+		settings.migrateDockLookPerStyle()
+		assertEquals(64, settings.navHeight(DockStyle.TUFTED))
+		assertEquals(20, settings.navSpacing(DockStyle.TUFTED))
+		assertEquals(null, settings.navHeight(DockStyle.MERGED))
+		assertFalse(prefs.contains(AppSettings.KEY_NAV_HEIGHT))
+		assertFalse(prefs.contains(AppSettings.KEY_NAV_SPACING))
 	}
 }
 
@@ -104,21 +197,21 @@ class NavBarSettingsTest {
 	fun theDockedHeightIsUnsetUntilItIsChosen() {
 		val prefs = InMemoryPreferences()
 		val settings = AppSettings(mock(Context::class.java), prefs)
-		assertEquals(null, settings.navHeight)
-		prefs.edit().putInt(AppSettings.KEY_NAV_HEIGHT, 64).commit()
-		assertEquals(64, settings.navHeight)
-		prefs.edit().putInt(AppSettings.KEY_NAV_HEIGHT, 10).commit()
-		assertEquals(AppSettings.NAV_HEIGHT_MIN, settings.navHeight)
+		assertEquals(null, settings.navHeight())
+		settings.setDockLookInt(AppSettings.KEY_NAV_HEIGHT, 64)
+		assertEquals(64, settings.navHeight())
+		settings.setDockLookInt(AppSettings.KEY_NAV_HEIGHT, 10)
+		assertEquals(AppSettings.NAV_HEIGHT_MIN, settings.navHeight())
 	}
 
 	@Test
 	fun opacityAndAccentHaveTheOldLookByDefault() {
 		val prefs = InMemoryPreferences()
 		val settings = AppSettings(mock(Context::class.java), prefs)
-		assertEquals(100, settings.navOpacity)
+		assertEquals(100, settings.navOpacity())
 		assertFalse(settings.isNavAccentColored)
-		prefs.edit().putInt(AppSettings.KEY_NAV_OPACITY, 5).commit()
-		assertEquals(AppSettings.NAV_OPACITY_MIN, settings.navOpacity)
+		settings.setDockLookInt(AppSettings.KEY_NAV_OPACITY, 5)
+		assertEquals(AppSettings.NAV_OPACITY_MIN, settings.navOpacity())
 	}
 }
 

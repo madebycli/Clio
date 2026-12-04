@@ -56,7 +56,6 @@ import io.github.landwarderer.futon.tracker.ui.feed.FeedFragment
 import io.github.landwarderer.futon.tracker.ui.updates.UpdatesFragment
 import java.util.LinkedList
 import kotlin.math.abs
-import com.google.android.material.R as materialR
 
 /**
  * One tag per tab. The tab fragments are created when first opened and then kept, only hidden, so that switching tabs
@@ -159,7 +158,6 @@ class MainNavigationDelegate(
 		observeSettings(lifecycleOwner)
 		val legacyItem = fragmentManager.findFragmentByTag("primary")?.let(::getItemId)
 		syncTabLifecycles()
-		notifyMenuStateChanged()
 		val fragment = primaryFragment
 		if (fragment != null) {
 			onFragmentChanged(fragment, fromUser = false)
@@ -213,18 +211,11 @@ class MainNavigationDelegate(
 			}
 			badge.isVisible = true
 		}
-		notifyMenuStateChanged()
-	}
-
-	/** The floating bar shows the sections of [navBar]; it redraws when they changed. */
-	private fun notifyMenuStateChanged() {
-		(navBar as? SlidingBottomNavigationView)?.notifyMenuStateChanged()
 	}
 
 	fun setItemVisibility(@IdRes itemId: Int, isVisible: Boolean) {
 		val item = navBar.menu.findItem(itemId) ?: return
 		item.isVisible = isVisible
-		notifyMenuStateChanged()
 		if (item.isChecked && !isVisible) {
 			navBar.selectedItemId = firstItem()?.itemId ?: return
 		}
@@ -468,8 +459,11 @@ class MainNavigationDelegate(
 			.onEach {
 				setItemVisibility(R.id.nav_suggestions, settings.isSuggestionsEnabled)
 				setItemVisibility(R.id.nav_feed, settings.isTrackerEnabled)
-				setNavbarLabels(settings.navLabelMode)
-				navBar.isItemActiveIndicatorEnabled = settings.isNavCapsuleEnabled
+				// The dock takes its labels and indicator from its DockAppearance; only the rail is set here.
+				if (navBar !is SlidingBottomNavigationView) {
+					setNavbarLabels(settings.navLabelMode)
+					navBar.isItemActiveIndicatorEnabled = settings.isNavCapsuleEnabled
+				}
 			}.launchIn(lifecycleOwner.lifecycleScope)
 	}
 
@@ -482,21 +476,11 @@ class MainNavigationDelegate(
 	}
 
 	/**
-	 * The labels of the docked bar and of the rail. The floating bar reads the same setting itself. "Beside the icon"
-	 * is a look of the floating bar only; the docked bar and the rail show the label of the selected item below its
-	 * icon then, as the docked NavigationBar of Kototoro ignores its indicator style too.
+	 * The labels of the rail. "Beside the icon" is a look of the dock only; the rail shows the label of the selected
+	 * item below its icon then.
 	 */
 	private fun setNavbarLabels(mode: NavLabelMode) {
 		val isLabeled = mode != NavLabelMode.NONE
-		if (navBar is SlidingBottomNavigationView) {
-			navBar.minimumHeight = navBar.resources.getDimensionPixelSize(
-				if (isLabeled) {
-					materialR.dimen.m3_bottom_nav_min_height
-				} else {
-					R.dimen.nav_bar_height_compact
-				},
-			)
-		}
 		navRailHeader?.buttonExpand?.isVisible = isLabeled
 		if (!isLabeled) {
 			setNavbarIsExpanded(false)
@@ -506,7 +490,6 @@ class MainNavigationDelegate(
 			NavLabelMode.ALL -> NavigationBarView.LABEL_VISIBILITY_LABELED
 			NavLabelMode.SELECTED, NavLabelMode.SELECTED_BESIDE -> NavigationBarView.LABEL_VISIBILITY_SELECTED
 		}
-		notifyMenuStateChanged()
 	}
 
 	private fun setNavbarIsExpanded(value: Boolean) {

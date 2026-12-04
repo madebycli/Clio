@@ -24,6 +24,7 @@ class SliderPreference @JvmOverloads constructor(
 	private var valueTo: Int = 100
 	private var stepSize: Int = 1
 	private var currentValue: Int = 0
+	private var xmlDefaultValue: Int = 0
 	private var isTickVisible: Boolean = false
 
 	var value: Int
@@ -59,7 +60,9 @@ class SliderPreference @JvmOverloads constructor(
 	override fun onBindViewHolder(holder: PreferenceViewHolder) {
 		super.onBindViewHolder(holder)
 		val slider = holder.findViewById(R.id.slider) as? Slider ?: return
-		slider.removeOnChangeListener(sliderListener)
+		// The row may have shown another slider setting before: its listener must go too, or moving this slider would
+		// change both settings at once (removing only this preference's own listener left the other one attached).
+		slider.clearOnChangeListeners()
 		slider.addOnChangeListener(sliderListener)
 		slider.valueFrom = valueFrom.toFloat()
 		slider.valueTo = valueTo.toFloat()
@@ -72,7 +75,42 @@ class SliderPreference @JvmOverloads constructor(
 	override fun onSetInitialValue(defaultValue: Any?) {
 		// Shows the stored value, or the default without writing it: a setting that was never changed stays unset,
 		// exactly as for someone who never opened this screen (the readers in AppSettings have the same defaults).
-		currentValue = getPersistedInt(defaultValue as? Int ?: 0).coerceIn(valueFrom, valueTo)
+		xmlDefaultValue = defaultValue as? Int ?: 0
+		currentValue = getPersistedInt(xmlDefaultValue).coerceIn(valueFrom, valueTo)
+	}
+
+	/**
+	 * While the setting was never changed, shows [value] instead of the XML default, without storing it: for settings
+	 * whose effective default depends on other settings. Null shows the XML default again. A stored value is always
+	 * shown as it is. The value is put on the slider's steps, as the slider would show it anyway.
+	 */
+	fun showUnsetValue(value: Int?) {
+		if (isValueStored) {
+			return
+		}
+		val target = (value ?: xmlDefaultValue).coerceIn(valueFrom, valueTo)
+		val step = stepSize.coerceAtLeast(1)
+		val shown = (valueFrom + (target - valueFrom + step / 2) / step * step).coerceIn(valueFrom, valueTo)
+		if (shown != currentValue) {
+			currentValue = shown
+			notifyChanged()
+		}
+	}
+
+	/** Whether a value is stored, in the preference's data store when it has one. */
+	private val isValueStored: Boolean
+		get() = (preferenceDataStore as? ValueAwareDataStore)?.contains(key) ?: (sharedPreferences?.contains(key) == true)
+
+	/** Reads the value again, for a data store whose meaning changed (the dock settings of another style). */
+	fun reload() {
+		currentValue = getPersistedInt(xmlDefaultValue).coerceIn(valueFrom, valueTo)
+		notifyChanged()
+	}
+
+	/** A data store that can tell whether it holds a value, so a slider can show its unset default. */
+	interface ValueAwareDataStore {
+
+		fun contains(key: String): Boolean
 	}
 
 	override fun onGetDefaultValue(a: TypedArray, index: Int): Any {

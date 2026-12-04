@@ -27,8 +27,12 @@ import io.github.landwarderer.futon.core.util.ext.putEnumValue
 import io.github.landwarderer.futon.core.util.ext.takeIfReadable
 import io.github.landwarderer.futon.core.util.ext.toUriOrNull
 import io.github.landwarderer.futon.explore.data.SourcesSortOrder
+import io.github.landwarderer.futon.history.domain.HistoryViewMode
+import io.github.landwarderer.futon.history.domain.HistoryWheelStyle
 import io.github.landwarderer.futon.list.domain.ListSortOrder
 import io.github.landwarderer.futon.reader.domain.ReaderColorFilter
+import io.github.landwarderer.futon.tracker.domain.UpdatesShelfWindow
+import io.github.landwarderer.futon.tracker.domain.UpdatesViewMode
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.filter
@@ -42,6 +46,7 @@ import org.koitharu.kotatsu.parsers.util.nullIfEmpty
 import java.io.File
 import java.net.Proxy
 import java.util.EnumSet
+import java.util.Locale
 import java.util.concurrent.TimeUnit
 import javax.inject.Inject
 import javax.inject.Singleton
@@ -67,6 +72,28 @@ class AppSettings internal constructor(
 		set(value) = prefs.edit { putEnumValue(KEY_APP_MODE, value) }
 
 	fun observeAppMode(): Flow<AppMode> = observeAsFlow(KEY_APP_MODE) { appMode }
+
+	var isModeSwitcherDisabled: Boolean
+		get() = prefs.getBoolean(KEY_DISABLE_MODE_SWITCHER, false)
+		set(value) = prefs.edit { putBoolean(KEY_DISABLE_MODE_SWITCHER, value) }
+
+	fun observeIsModeSwitcherDisabled(): Flow<Boolean> =
+		observeAsFlow(KEY_DISABLE_MODE_SWITCHER) { isModeSwitcherDisabled }
+
+	var isModeResetMigrationDone: Boolean
+		get() = prefs.getBoolean(KEY_MODE_RESET_MIGRATION_DONE, false)
+		set(value) = prefs.edit { putBoolean(KEY_MODE_RESET_MIGRATION_DONE, value) }
+
+	fun checkAppUpdate() {
+		if (!isModeResetMigrationDone) {
+			prefs.edit {
+				if (!isModeSwitcherDisabled) {
+					putEnumValue(KEY_APP_MODE, AppMode.MANGA)
+				}
+				putBoolean(KEY_MODE_RESET_MIGRATION_DONE, true)
+			}
+		}
+	}
 
 	var homeBackgroundFont: HomeBackgroundFont
 		get() = prefs.getEnumValue(KEY_HOME_BACKGROUND_FONT, HomeBackgroundFont.DEFAULT)
@@ -176,53 +203,101 @@ class AppSettings internal constructor(
 	val isNavBarPinned: Boolean
 		get() = prefs.getBoolean(KEY_NAV_PINNED, false)
 
-	/** The navigation bar floats above the content as a compact rounded bar, instead of being docked to the edge. */
-	val isNavFloating: Boolean
-		get() = prefs.getBoolean(KEY_NAV_FLOATING, false)
-
 	/** The selected item sits in a capsule; off highlights it with the accent color only. */
 	val isNavCapsuleEnabled: Boolean
 		get() = prefs.getBoolean(KEY_NAV_CAPSULE, true)
 
-	/** The floating bar stretches across the full width, instead of wrapping its items. */
-	val isNavFullWidth: Boolean
-		get() = prefs.getBoolean(KEY_NAV_FULL_WIDTH, false)
+	/*
+	 * Clio: the size, shape, gap and opacity of the dock belong to its style. Each style stores its own values under
+	 * "<key>_<style>" (see [dockLookKey]), so a value chosen for one style never moves or reshapes another one.
+	 */
 
-	/** Height of the floating bar's content in dp; the bar itself is 4 dp more, as in Kototoro. */
-	val navFloatingHeight: Int
-		get() = prefs.getInt(KEY_NAV_FLOATING_HEIGHT, NAV_FLOATING_HEIGHT_DEFAULT)
-			.coerceIn(NAV_FLOATING_HEIGHT_MIN, NAV_FLOATING_HEIGHT_MAX)
+	/** The key under which [style] stores the dock setting [key] (one of [DOCK_LOOK_KEYS]). */
+	fun dockLookKey(key: String, style: DockStyle = dockStyle): String = "${key}_${style.name.lowercase(Locale.ROOT)}"
 
-	/** Corner radius of the floating navigation bar, in dp. */
-	val navCornerRadius: Int
-		get() = prefs.getInt(KEY_NAV_CORNER_RADIUS, NAV_CORNER_RADIUS_DEFAULT).coerceIn(0, NAV_CORNER_RADIUS_MAX)
+	fun isDockLookSet(key: String, style: DockStyle = dockStyle): Boolean = prefs.contains(dockLookKey(key, style))
 
-	/** Gap between the floating navigation bar and the bottom edge (above the system navigation), in dp. */
-	val navSpacing: Int
-		get() = prefs.getInt(KEY_NAV_SPACING, NAV_SPACING_DEFAULT).coerceIn(0, NAV_SPACING_MAX)
+	fun getDockLookInt(key: String, defaultValue: Int, style: DockStyle = dockStyle): Int =
+		prefs.getInt(dockLookKey(key, style), defaultValue)
+
+	fun setDockLookInt(key: String, value: Int, style: DockStyle = dockStyle) =
+		prefs.edit { putInt(dockLookKey(key, style), value) }
+
+	/** Corner radius of the dock of [style] in dp, or null for its own (fully round ends). */
+	fun navCornerRadius(style: DockStyle = dockStyle): Int? = if (isDockLookSet(KEY_NAV_CORNER_RADIUS, style)) {
+		getDockLookInt(KEY_NAV_CORNER_RADIUS, NAV_CORNER_RADIUS_DEFAULT, style).coerceIn(0, NAV_CORNER_RADIUS_MAX)
+	} else {
+		null
+	}
+
+	/** Gap between the dock of [style] and the bottom edge (above the system navigation) in dp, or null for its own. */
+	fun navSpacing(style: DockStyle = dockStyle): Int? = if (isDockLookSet(KEY_NAV_SPACING, style)) {
+		getDockLookInt(KEY_NAV_SPACING, NAV_SPACING_DEFAULT, style).coerceIn(0, NAV_SPACING_MAX)
+	} else {
+		null
+	}
 
 	/**
-	 * Height of the docked bar in dp, or null while it was never set: then the bar keeps its own height (taller with
-	 * labels, compact without), as before this setting existed.
+	 * Minimum height of the dock of [style] in dp, or null while it was never set: then the dock keeps its own height
+	 * (taller with labels, compact without), as Futon's dock does.
 	 */
-	val navHeight: Int?
-		get() = if (prefs.contains(KEY_NAV_HEIGHT)) {
-			prefs.getInt(KEY_NAV_HEIGHT, NAV_HEIGHT_DEFAULT).coerceIn(NAV_HEIGHT_MIN, NAV_HEIGHT_MAX)
-		} else {
-			null
-		}
+	fun navHeight(style: DockStyle = dockStyle): Int? = when {
+		isDockLookSet(KEY_NAV_HEIGHT, style) ->
+			getDockLookInt(KEY_NAV_HEIGHT, NAV_HEIGHT_DEFAULT, style).coerceIn(NAV_HEIGHT_MIN, NAV_HEIGHT_MAX)
 
-	/** Opacity of the bar's background in percent; below 100 the content shows through the bar. */
-	val navOpacity: Int
-		get() = prefs.getInt(KEY_NAV_OPACITY, 100).coerceIn(NAV_OPACITY_MIN, 100)
+		// The former floating bar was its content height plus 4 dp.
+		style == DockStyle.FLOATING && prefs.contains(LEGACY_KEY_NAV_FLOATING_HEIGHT) ->
+			(prefs.getInt(LEGACY_KEY_NAV_FLOATING_HEIGHT, 52) + 4).coerceIn(NAV_HEIGHT_MIN, NAV_HEIGHT_MAX)
+
+		else -> null
+	}
+
+	/** Gap between the dock of [style] and the screen's sides in dp, or null for its own. */
+	fun navSideSpacing(style: DockStyle = dockStyle): Int? = if (isDockLookSet(KEY_NAV_SIDE_SPACING, style)) {
+		getDockLookInt(KEY_NAV_SIDE_SPACING, NAV_SIDE_SPACING_DEFAULT, style).coerceIn(0, NAV_SIDE_SPACING_MAX)
+	} else {
+		null
+	}
+
+	/** Opacity of the background of the dock of [style] in percent; below 100 the content shows through it. */
+	fun navOpacity(style: DockStyle = dockStyle): Int =
+		getDockLookInt(KEY_NAV_OPACITY, 100, style).coerceIn(NAV_OPACITY_MIN, 100)
+
+	/**
+	 * Clio 11.0 stored these settings once for every style. They are moved to the style that was in use when they were
+	 * chosen, the only one they were meant for (Clio 10.6: the former floating bar, which became the Floating style).
+	 */
+	fun migrateDockLookPerStyle() {
+		val style = dockStyle
+		val global = DOCK_LOOK_KEYS.filter { prefs.contains(it) }
+		if (global.isEmpty()) {
+			return
+		}
+		prefs.edit {
+			for (key in global) {
+				if (!prefs.contains(dockLookKey(key, style))) {
+					putInt(dockLookKey(key, style), prefs.getInt(key, 0))
+				}
+				remove(key)
+			}
+		}
+	}
 
 	/** The selected section is drawn in the accent color instead of the neutral selected color. */
 	val isNavAccentColored: Boolean
 		get() = prefs.getBoolean(KEY_NAV_ACCENT, false)
 
-	/** The docked bar as a rounded, raised surface with a small margin around it. */
-	val isNavLayeredSurface: Boolean
-		get() = prefs.getBoolean(KEY_NAV_LAYERED_SURFACE, false)
+	/** Touching the dock lights up where it was touched (the ripple); off, the dock does not react visibly. */
+	val isNavPressEffectEnabled: Boolean
+		get() = prefs.getBoolean(KEY_NAV_PRESS_EFFECT, true)
+
+	/** The chapter list of the details shows Kototoro's floating pill dock instead of the tabs and the read button. */
+	val isDetailsPillDockEnabled: Boolean
+		get() = prefs.getBoolean(KEY_DETAILS_PILL_DOCK, false)
+
+	/** Gap in dp between the collapsed modern chapter dock and the navigation bar. */
+	val detailsPillDockGap: Int
+		get() = prefs.getInt(KEY_DETAILS_PILL_DOCK_GAP, DETAILS_PILL_DOCK_GAP_DEFAULT)
 
 	/**
 	 * The search bar (and the category tabs of Favourites) float above the lists of the main screen: the lists scroll
@@ -231,7 +306,7 @@ class AppSettings internal constructor(
 	val isTopBarFloating: Boolean
 		get() = prefs.getBoolean(KEY_TOP_BAR_FLOATING, false)
 
-	/** The continue button is a round button with the cover of the last manga, next to the bar on every main screen. */
+	/** The dock's round Continue button shows the cover of the last manga, on every main screen. */
 	val isMainFabRound: Boolean
 		get() = prefs.getBoolean(KEY_MAIN_FAB_ROUND, false)
 
@@ -708,6 +783,79 @@ class AppSettings internal constructor(
 		get() = prefs.getEnumValue(KEY_HISTORY_ORDER, ListSortOrder.LAST_READ)
 		set(value) = prefs.edit { putEnumValue(KEY_HISTORY_ORDER, value) }
 
+	val isMinimalThemeEnabled: Boolean
+		get() = prefs.getBoolean(KEY_MINIMAL_THEME, false)
+
+	/**
+	 * The dock's style. Until one was picked, whoever had Clio's former floating bar switched on keeps that look as the
+	 * Floating style; everyone else gets Futon's default.
+	 */
+	val dockStyle: DockStyle
+		get() = when {
+			!prefs.contains(KEY_DOCK_STYLE) -> DockStyle.FLOATING
+			else -> prefs.getEnumValue(KEY_DOCK_STYLE, DockStyle.FLOATING).let {
+				// Futon's Beside style is the Floating style over the full width (see migrateBesideToFloating).
+				if (it == DockStyle.BESIDE) DockStyle.FLOATING else it
+			}
+		}
+
+	/** The Floating dock's Continue button on the right, as on Clio's former floating bar, or on the left. */
+	val isDockBesideRight: Boolean
+		get() = prefs.getBoolean(KEY_DOCK_BESIDE_RIGHT, true)
+
+	/** The Floating dock over the full width, as Futon's Beside style, instead of as wide as its tabs. */
+	val isDockFullWidth: Boolean
+		get() = prefs.getBoolean(KEY_DOCK_FULL_WIDTH, false)
+
+	/**
+	 * Clio 11.1 offers four styles: Futon's Beside style became the Floating style over the full width. Whoever picked
+	 * it keeps its look: full width, Continue on the side it had (Beside's default was the left).
+	 */
+	fun migrateBesideToFloating() {
+		if (prefs.getString(KEY_DOCK_STYLE, null) != DockStyle.BESIDE.name) {
+			return
+		}
+		prefs.edit {
+			putString(KEY_DOCK_STYLE, DockStyle.FLOATING.name)
+			putBoolean(KEY_DOCK_FULL_WIDTH, true)
+			if (!prefs.contains(KEY_DOCK_BESIDE_RIGHT)) {
+				putBoolean(KEY_DOCK_BESIDE_RIGHT, false)
+			}
+			// What was set for Beside now belongs to the Floating style.
+			for (key in DOCK_LOOK_KEYS) {
+				val beside = dockLookKey(key, DockStyle.BESIDE)
+				if (prefs.contains(beside)) {
+					putInt(dockLookKey(key, DockStyle.FLOATING), prefs.getInt(beside, 0))
+					remove(beside)
+				}
+			}
+		}
+	}
+
+	var historyViewMode: HistoryViewMode
+		get() = prefs.getEnumValue(KEY_HISTORY_VIEW_MODE, HistoryViewMode.RECENT)
+		set(value) = prefs.edit { putEnumValue(KEY_HISTORY_VIEW_MODE, value) }
+
+	val historyWheelStyle: HistoryWheelStyle
+		get() = prefs.getEnumValue(KEY_HISTORY_WHEEL_STYLE, HistoryWheelStyle.CLICK_WHEEL)
+
+	var updatesViewMode: UpdatesViewMode
+		get() = prefs.getEnumValue(KEY_UPDATES_VIEW_MODE, UpdatesViewMode.MAP)
+		set(value) = prefs.edit { putEnumValue(KEY_UPDATES_VIEW_MODE, value) }
+
+	/*
+	 * NOT RELEASED in Clio: Futon's updates map in the Feed tab (AppFuton/Futon#142). It did not work properly there
+	 * (Clio 11.0 preview), so the Feed tab stays the list of Clio 10.6 and has no view switch. Its setting
+	 * (KEY_FEED_VIEW_MODE) is not read. The map stays on the Updates screen.
+	 */
+
+	val updatesShelfWindow: UpdatesShelfWindow
+		get() = prefs.getEnumValue(KEY_UPDATES_SHELF_WINDOW, UpdatesShelfWindow.LAST_CHECK)
+
+	var trackerLastRunAt: Long
+		get() = prefs.getLong(KEY_TRACKER_LAST_RUN, 0L)
+		set(value) = prefs.edit { putLong(KEY_TRACKER_LAST_RUN, value) }
+
 	var allFavoritesSortOrder: ListSortOrder
 		get() = prefs.getEnumValue(KEY_FAVORITES_ORDER, ListSortOrder.NEWEST)
 		set(value) = prefs.edit { putEnumValue(KEY_FAVORITES_ORDER, value) }
@@ -1136,6 +1284,17 @@ class AppSettings internal constructor(
 		const val KEY_EINK_FLASH_COLOR = "eink_flash_color"
 		const val KEY_LOCAL_LIST_ORDER = "local_order"
 		const val KEY_HISTORY_ORDER = "history_order"
+		const val KEY_HISTORY_VIEW_MODE = "history_view_mode"
+		const val KEY_HISTORY_WHEEL_STYLE = "history_wheel_style"
+		const val KEY_UPDATES_VIEW_MODE = "updates_view_mode"
+		/** Not released: the updates map in the Feed tab, see the note at [updatesViewMode]. */
+		const val KEY_FEED_VIEW_MODE = "feed_view_mode"
+		const val KEY_UPDATES_SHELF_WINDOW = "updates_shelf_window"
+		const val KEY_TRACKER_LAST_RUN = "tracker_last_run"
+		const val KEY_MINIMAL_THEME = "minimal_theme"
+		const val KEY_DOCK_STYLE = "dock_style"
+		const val KEY_DOCK_BESIDE_RIGHT = "dock_beside_right"
+		const val KEY_DOCK_FULL_WIDTH = "dock_full_width"
 		const val KEY_FAVORITES_ORDER = "fav_order"
 		const val KEY_WEBTOON_GAPS = "webtoon_gaps"
 		const val KEY_WEBTOON_ZOOM = "webtoon_zoom"
@@ -1167,30 +1326,41 @@ class AppSettings internal constructor(
 		const val KEY_NAV_MAIN = "nav_main"
 		const val KEY_NAV_LABELS = "nav_labels"
 		const val KEY_NAV_PINNED = "nav_pinned"
-		const val KEY_NAV_FLOATING = "nav_floating"
 		const val KEY_TOP_BAR_FLOATING = "top_bar_floating"
 		const val KEY_NAV_LABEL_MODE = "nav_label_mode"
 		const val KEY_NAV_CAPSULE = "nav_capsule"
-		const val KEY_NAV_FULL_WIDTH = "nav_full_width"
-		const val KEY_NAV_FLOATING_HEIGHT = "nav_floating_height"
-		const val KEY_NAV_LAYERED_SURFACE = "nav_layered_surface"
 		const val KEY_NAV_HEIGHT = "nav_height"
 		const val KEY_NAV_OPACITY = "nav_opacity"
 		const val KEY_NAV_ACCENT = "nav_accent"
+		const val KEY_NAV_PRESS_EFFECT = "nav_press_effect"
+		const val KEY_DETAILS_PILL_DOCK = "details_pill_dock"
+		const val KEY_DETAILS_PILL_DOCK_GAP = "details_pill_dock_gap"
+		const val DETAILS_PILL_DOCK_GAP_DEFAULT = 12
 		const val KEY_NAV_CORNER_RADIUS = "nav_corner_radius"
 		const val KEY_NAV_SPACING = "nav_spacing"
+		const val KEY_NAV_SIDE_SPACING = "nav_side_spacing"
 		const val KEY_MAIN_FAB_ROUND = "main_fab_round"
-		const val NAV_FLOATING_HEIGHT_DEFAULT = 52
-		const val NAV_FLOATING_HEIGHT_MIN = 48
-		const val NAV_FLOATING_HEIGHT_MAX = 84
-		const val NAV_CORNER_RADIUS_DEFAULT = 28
-		const val NAV_CORNER_RADIUS_MAX = 32
-		const val NAV_SPACING_DEFAULT = 16
+		/** Settings of Clio's former floating bar, read once to carry its look over to the Floating dock style. */
+		private const val LEGACY_KEY_NAV_FLOATING_HEIGHT = "nav_floating_height"
+		const val NAV_CORNER_RADIUS_DEFAULT = 40
+		const val NAV_CORNER_RADIUS_MAX = 40
+		const val NAV_SPACING_DEFAULT = 8
 		const val NAV_SPACING_MAX = 32
+		const val NAV_SIDE_SPACING_DEFAULT = 12
+		const val NAV_SIDE_SPACING_MAX = 48
 		const val NAV_HEIGHT_DEFAULT = 80
-		const val NAV_HEIGHT_MIN = 56
+		const val NAV_HEIGHT_MIN = 48
 		const val NAV_HEIGHT_MAX = 96
 		const val NAV_OPACITY_MIN = 40
+
+		/** The dock settings each style stores for itself, see [dockLookKey]. */
+		val DOCK_LOOK_KEYS =
+			arrayOf(KEY_NAV_HEIGHT, KEY_NAV_CORNER_RADIUS, KEY_NAV_SPACING, KEY_NAV_SIDE_SPACING, KEY_NAV_OPACITY)
+
+		/** Every key the dock settings of all styles are stored under. */
+		val DOCK_LOOK_STYLE_KEYS: Array<String> = DockStyle.entries.flatMap { style ->
+			DOCK_LOOK_KEYS.map { "${it}_${style.name.lowercase(Locale.ROOT)}" }
+		}.toTypedArray()
 		const val KEY_MAIN_FAB = "main_fab"
 		const val KEY_32BIT_COLOR = "enhanced_colors"
 		const val KEY_SOURCES_ORDER = "sources_sort_order"
@@ -1214,6 +1384,8 @@ class AppSettings internal constructor(
 		const val KEY_ONBOARDING_VERSION = "onboarding_version"
 		const val CURRENT_ONBOARDING_VERSION = 1
 		const val KEY_MODE_SWITCHER_SPOTLIGHT_SHOWN = "mode_switcher_spotlight_shown"
+		const val KEY_DISABLE_MODE_SWITCHER = "disable_mode_switcher"
+		const val KEY_MODE_RESET_MIGRATION_DONE = "mode_reset_migration_done"
 		const val KEY_ABOUT_ONBOARDING = "about_onboarding"
 		const val KEY_SOURCES_ENABLED_ALL = "sources_enabled_all"
 		const val KEY_ACTIVE_SOURCE_PRESET = "active_source_preset"
