@@ -1,0 +1,35 @@
+12-04 06:39:26.679  4431  4483 I TestRunner: started: floatingBarAndContinueAreCentredOnScreen(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)
+12-04 06:39:26.681   654   683 W IPCThreadState: Sending oneway calls to frozen process.
+12-04 06:39:26.788   455  4565 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10144 0}
+12-04 06:39:26.789   455  4567 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-04 06:39:26.790   455  4566 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-04 06:39:26.793   455  4566 I resolv  : res_nsend: used send_dg 261 terrno: 0
+12-04 06:39:26.794   455  4566 I resolv  : doQuery: rcode=0, ancount=8, return value=261
+12-04 06:39:26.794   455  4567 I resolv  : res_nsend: used send_dg 165 terrno: 0
+12-04 06:39:26.794   455  4567 I resolv  : doQuery: rcode=0, ancount=8, return value=165
+12-04 06:39:26.902   654   945 I system_server: AssetManager2(0x71fd85e4c2f8) locale list changing from [] to [en-US]
+12-04 06:39:26.986   654   945 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-04 06:39:26.989   654   945 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-04 06:39:26.989   654   945 D InetDiagMessage: Destroyed live tcp sockets for uids={10196} in 3ms
+12-04 06:39:27.147  1499  1837 I DataFileManager: DataFileManager.addDataWithoutNotify():185 adding data en-840 mdd
+12-04 06:39:27.147  1499  1837 I DelightKLPDownloader: DelightKLPDownloader$2.onSuccess():222 klp en_840 downloaded with version 2025031300
+12-04 06:39:27.148  1499  1916 I DownloadManager: DownloadManager$4.onSuccess():564 download for __KLP_delight__en-840 is finished with files # mxp@c35dae2c
+12-04 06:39:27.149  1499  1916 I ForegroundDownloadTaskWorker: ForegroundDownloadTaskWorker$1.onSuccess():69 onSuccess
+12-04 06:39:27.152  1499  1859 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=8c80e159-3c67-480e-a8f3-ec0e4224e981, tags={ com.google.android.libraries.inputmethod.mdd.ForegroundDownloadTaskWorker,foreground_download_work } ]
+12-04 06:39:27.152  1499  1967 E MDDSuperpacks: MDDSuperpacks.parseManifest():476 cannot find metadata for delight_overrides
+12-04 06:39:27.153  1499  1917 I SuperDelight: SuperDelightBundledMetadataParser.addSystemLms():202 system lm dir /system/usr/share/ime/google/d3_lms does not exist or is not readable
+12-04 06:39:27.154  1499  1917 I SuperDelight: SuperDelightBundledMetadataParser.parse():192 SuperDelightBundledMetadataParser#parse(): manifest parsed with 1 packs
+12-04 06:39:27.186  2136  2136 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.chimera.container.moduleinstall.ModuleInstallService.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+12-04 06:39:27.420   654   654 D SdkSandboxManager: Property sdksandbox_next_activity_allowlist is empty.
+12-04 06:39:27.420   654   654 D SdkSandboxManager: Property sdksandbox_next_contentprovider_allowlist is empty.
+12-04 06:39:27.420   654   654 D SdkSandboxManager: Property sdksandbox_activity_allowlist_per_targetSdkVersion is empty.
+12-04 06:39:27.420   654   654 D SdkSandboxManager: Property contentprovider_allowlist_per_targetSdkVersion is empty.
+12-04 06:39:27.420   654   654 D SdkSandboxManager: Property services_allowlist_per_targetSdkVersion is empty.
+12-04 06:39:27.590   217   217 I lowmemorykiller: lmkd data connection established
+12-04 06:39:27.613   217   217 I lowmemorykiller: Wakeup counter is reset from 155 to 0
+12-04 06:39:27.613   217   217 I lowmemorykiller: Using psi monitors for memory pressure detection
+12-04 06:39:27.613   217   217 I lowmemorykiller: Properties reinitilized
+12-04 06:39:27.614  4571  4571 I lowmemorykiller: lmkd updated properties successfully
+12-04 06:39:27.614   217   217 I lowmemorykiller: lmkd data connection dropped
+12-04 06:39:27.614   217   217 I lowmemorykiller: closing lmkd data connection
+12-04 06:39:27.829  4431  4483 I TestRunner: finished: floatingBarAndContinueAreCentredOnScreen(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)
