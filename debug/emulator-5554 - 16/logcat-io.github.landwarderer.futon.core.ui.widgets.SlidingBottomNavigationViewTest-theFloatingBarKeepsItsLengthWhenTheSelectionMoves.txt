@@ -1,0 +1,106 @@
+12-10 23:39:05.829  4340  4420 I TestRunner: started: theFloatingBarKeepsItsLengthWhenTheSelectionMoves(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)
+12-10 23:39:05.832  1632  2369 I AiAiCaptions: Would enable com.google.android.apps.miphone.aiai.captions.settingsui.settingsactivity.CaptionsSettingsActivity but already enabled
+12-10 23:39:05.832  1632  2369 I AiAiCaptions: Would enable com.google.android.apps.miphone.aiai.captions.CaptionsSettingsActivity but already enabled
+12-10 23:39:05.832  1632  2369 I AiAiCaptions: Would enable com.google.android.apps.miphone.aiai.captions.downloadservice.CaptionsDownloadService but already enabled
+12-10 23:39:05.841  1632  2369 I AiAiCaptions: initialize(): bound to superpacks service.
+12-10 23:39:05.851  1632  2369 I AiAiCaptions: Enable com.google.android.apps.miphone.aiai.captions.CaptionsForegroundService
+12-10 23:39:05.860  1632  2369 I AiAiCaptions: initialize(): bound to superpacks service.
+12-10 23:39:05.861  2478  2721 W GLSUser : [DeviceKeyStore] Cannot load key: Device key file not found.
+12-10 23:39:05.863  1632  2369 I AiAiCaptions: shouldEnableCaptionsForCalls: isCallCaptioningEnabled is true [CONTEXT ratelimit_period="1 MINUTES" ]
+12-10 23:39:05.863  2478  2721 W GLSUser : [DeviceKeyStore] Cannot load key: Device key file not found.
+12-10 23:39:05.866  1632  2369 I AiAiCaptions: Enable com.google.android.apps.miphone.aiai.captions.tulip.audiosource.impl.CIS
+12-10 23:39:05.869  1632  2369 I AiAiCaptions: initialize(): bound to superpacks service.
+12-10 23:39:05.874  1632  2369 I AiAiCaptions: Enable com.google.android.apps.miphone.aiai.captions.CaptionsOnboardingService
+12-10 23:39:05.877  1632  2369 I AiAiCaptions: initialize(): bound to superpacks service.
+12-10 23:39:05.884  1632  2369 I AiAiCaptions: Enable com.google.android.apps.miphone.aiai.captions.notificationbroadcastreceiver.CaptionsNotificationBroadcastReceiver
+12-10 23:39:05.885  1632  2369 I AiAiCaptions: initialize(): bound to superpacks service.
+12-10 23:39:05.890  1632  2369 I AiAiCaptions: Enable com.google.android.apps.miphone.aiai.captions.quicksetting.CaptionsTileService
+12-10 23:39:05.892  1632  2369 I AiAiCaptions: initialize(): bound to superpacks service.
+12-10 23:39:05.895  1632  2369 I AiAiCaptions: setVolumeControlEnabled() changing volume control state to enabled because: volume control behavior is: ENABLE
+12-10 23:39:05.896  1632  2369 I AiAiCaptions: updateComponents(): Updated components state
+12-10 23:39:05.896  1632  2369 I AiAiCaptions: updateTriggerState(): stopping trigger.
+12-10 23:39:05.900  1632  2369 I AiAiCaptions: stop(): stop is called but CaptionsTriggerImpl already stopped
+12-10 23:39:05.908  2618  4035 W Pay     : Active account was null, notification task will be cancelled. [CONTEXT service_id=198 ]
+12-10 23:39:05.908  1632  1651 I AiAiEcho: Settings changed for uri: content://settings/secure/odi_captions_volume_ui_enabled
+12-10 23:39:05.909  1632  1973 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-10 23:39:05.910  1632  1973 I AiAiEcho: EchoTargets:
+12-10 23:39:05.910  1632  1973 I AiAiEcho: Filtered by AiAi flag check:
+12-10 23:39:05.910  1632  1973 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-10 23:39:05.910  1632  1973 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-10 23:39:05.911  1632  1973 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-10 23:39:05.911  2618  4035 W Pay     : [eMoney txn sync] exiting without init: active tapandpay account not found! [CONTEXT service_id=198 ]
+12-10 23:39:05.912  1632  1973 I AiAiEcho: EchoTargets:
+12-10 23:39:05.912  1632  1973 I AiAiEcho: Filtered by AiAi flag check:
+12-10 23:39:05.912  1632  1973 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-10 23:39:05.913  1632  1973 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-10 23:39:05.913  1632  1973 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-10 23:39:05.914  1632  1973 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-10 23:39:05.914  1319  1319 D SsBaseTemplateCard: No text view can be set up
+12-10 23:39:05.914  1319  1319 D SsBaseTemplateCard: Passed-in item info is null
+12-10 23:39:05.914  1319  1319 D SsBaseTemplateCard: Passed-in item info is null
+12-10 23:39:05.914  1319  1319 D SsBaseTemplateCard: Passed-in item info is null
+12-10 23:39:05.914  1319  1319 I SsBaseTemplateCard: Secondary card pane is null
+12-10 23:39:05.916  1032  1032 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-10 23:39:05.918  2618  4035 I Pay     : Requested immediate check to see whether to show pay module downloading complete notification. [CONTEXT service_id=198 ]
+12-10 23:39:05.920  2618  4035 I BackfillPlatformInstrum: multi device transactions not enabled, backfill task will not be scheduled [CONTEXT service_id=198 ]
+12-10 23:39:05.938   446  4477 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10144 0}
+12-10 23:39:05.938   446  4479 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-10 23:39:05.938   446  4478 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-10 23:39:05.941  2618  4418 E FirstPartyBroadcaster: Signature check failed. The calling package is not google signed. [CONTEXT service_id=39 ]
+12-10 23:39:05.941  2618  4418 E FirstPartyBroadcaster: java.lang.SecurityException: GoogleCertificatesRslt: callingPackage not found (go/gsrlt)
+12-10 23:39:05.941  2618  4418 E FirstPartyBroadcaster: 	at axuq.b(:com.google.android.gms@252635038@25.26.35 (260800-783060121):34)
+12-10 23:39:05.941  2618  4418 E FirstPartyBroadcaster: 	at axuv.d(:com.google.android.gms@252635038@25.26.35 (260800-783060121):14)
+12-10 23:39:05.941  2618  4418 E FirstPartyBroadcaster: 	at aymh.b(:com.google.android.gms@252635038@25.26.35 (260800-783060121):12)
+12-10 23:39:05.941  2618  4418 E FirstPartyBroadcaster: 	at aymh.a(:com.google.android.gms@252635038@25.26.35 (260800-783060121):3)
+12-10 23:39:05.941  2618  4418 E FirstPartyBroadcaster: 	at bmre.apply(:com.google.android.gms@252635038@25.26.35 (260800-783060121):36)
+12-10 23:39:05.941  2618  4418 E FirstPartyBroadcaster: 	at fyaa.apply(:com.google.android.gms@252635038@25.26.35 (260800-783060121):13)
+12-10 23:39:05.941  2618  4418 E FirstPartyBroadcaster: 	at ggbl.d(:com.google.android.gms@252635038@25.26.35 (260800-783060121):3)
+12-10 23:39:05.941  2618  4418 E FirstPartyBroadcaster: 	at ggbm.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):38)
+12-10 23:39:05.941  2618  4418 E FirstPartyBroadcaster: 	at ggcy.execute(:com.google.android.gms@252635038@25.26.35 (260800-783060121):1)
+12-10 23:39:05.941  2618  4418 E FirstPartyBroadcaster: 	at ggaz.f(:com.google.android.gms@252635038@25.26.35 (260800-783060121):1)
+12-10 23:39:05.941  2618  4418 E FirstPartyBroadcaster: 	at ggaz.m(:com.google.android.gms@252635038@25.26.35 (260800-783060121):99)
+12-10 23:39:05.941  2618  4418 E FirstPartyBroadcaster: 	at ggaz.q(:com.google.android.gms@252635038@25.26.35 (260800-783060121):13)
+12-10 23:39:05.941  2618  4418 E FirstPartyBroadcaster: 	at ggbl.e(:com.google.android.gms@252635038@25.26.35 (260800-783060121):1)
+12-10 23:39:05.941  2618  4418 E FirstPartyBroadcaster: 	at ggbm.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):44)
+12-10 23:39:05.941  2618  4418 E FirstPartyBroadcaster: 	at ggcy.execute(:com.google.android.gms@252635038@25.26.35 (260800-783060121):1)
+12-10 23:39:05.941  2618  4418 E FirstPartyBroadcaster: 	at ggaz.f(:com.google.android.gms@252635038@25.26.35 (260800-783060121):1)
+12-10 23:39:05.941  2618  4418 E FirstPartyBroadcaster: 	at ggaz.m(:com.google.android.gms@252635038@25.26.35 (260800-783060121):99)
+12-10 23:39:05.941  2618  4418 E FirstPartyBroadcaster: 	at ggaz.t(:com.google.android.gms@252635038@25.26.35 (260800-783060121):26)
+12-10 23:39:05.941  2618  4418 E FirstPartyBroadcaster: 	at ggdv.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):5)
+12-10 23:39:05.941  2618  4418 E FirstPartyBroadcaster: 	at ggcy.execute(:com.google.android.gms@252635038@25.26.35 (260800-783060121):1)
+12-10 23:39:05.941  2618  4418 E FirstPartyBroadcaster: 	at ggaz.f(:com.google.android.gms@252635038@25.26.35 (260800-783060121):1)
+12-10 23:39:05.941  2618  4418 E FirstPartyBroadcaster: 	at ggaz.m(:com.google.android.gms@252635038@25.26.35 (260800-783060121):99)
+12-10 23:39:05.941  2618  4418 E FirstPartyBroadcaster: 	at ggaz.t(:com.google.android.gms@252635038@25.26.35 (260800-783060121):26)
+12-10 23:39:05.941  2618  4418 E FirstPartyBroadcaster: 	at ggdv.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):5)
+12-10 23:39:05.941  2618  4418 E FirstPartyBroadcaster: 	at ggcy.execute(:com.google.android.gms@252635038@25.26.35 (260800-783060121):1)
+12-10 23:39:05.941  2618  4418 E FirstPartyBroadcaster: 	at ggaz.f(:com.google.android.gms@252635038@25.26.35 (260800-783060121):1)
+12-10 23:39:05.941  2618  4418 E FirstPartyBroadcaster: 	at ggaz.m(:com.google.android.gms@252635038@25.26.35 (260800-783060121):99)
+12-10 23:39:05.941  2618  4418 E FirstPartyBroadcaster: 	at ggaz.q(:com.google.android.gms@252635038@25.26.35 (260800-783060121):13)
+12-10 23:39:05.941  2618  4418 E FirstPartyBroadcaster: 	at ggcv.c(:com.google.android.gms@252635038@25.26.35 (260800-783060121):3)
+12-10 23:39:05.941  2618  4418 E FirstPartyBroadcaster: 	at ggcw.e(:com.google.android.gms@252635038@25.26.35 (260800-783060121):6)
+12-10 23:39:05.941  2618  4418 E FirstPartyBroadcaster: 	at ggek.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):73)
+12-10 23:39:05.941  2618  4418 E FirstPartyBroadcaster: 	at azpj.c(:com.google.android.gms@252635038@25.26.35 (260800-783060121):50)
+12-10 23:39:05.941  2618  4418 E FirstPartyBroadcaster: 	at azpj.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):70)
+12-10 23:39:05.941  2618  4418 E FirstPartyBroadcaster: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-10 23:39:05.941  2618  4418 E FirstPartyBroadcaster: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-10 23:39:05.941  2618  4418 E FirstPartyBroadcaster: 	at azva.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):8)
+12-10 23:39:05.941  2618  4418 E FirstPartyBroadcaster: 	at java.lang.Thread.run(Thread.java:1119)
+12-10 23:39:05.941  2618  4418 E FirstPartyBroadcaster: Caused by: android.content.pm.PackageManager$NameNotFoundException
+12-10 23:39:05.941  2618  4418 E FirstPartyBroadcaster: 	at axui.a(:com.google.android.gms@252635038@25.26.35 (260800-783060121):92)
+12-10 23:39:05.941  2618  4418 E FirstPartyBroadcaster: 	at axuv.a(:com.google.android.gms@252635038@25.26.35 (260800-783060121):79)
+12-10 23:39:05.941  2618  4418 E FirstPartyBroadcaster: 	at axuv.l(:com.google.android.gms@252635038@25.26.35 (260800-783060121):2)
+12-10 23:39:05.941  2618  4418 E FirstPartyBroadcaster: 	at axuv.k(:com.google.android.gms@252635038@25.26.35 (260800-783060121):2)
+12-10 23:39:05.941  2618  4418 E FirstPartyBroadcaster: 	at axuv.d(:com.google.android.gms@252635038@25.26.35 (260800-783060121):10)
+12-10 23:39:05.941  2618  4418 E FirstPartyBroadcaster: 	... 35 more
+12-10 23:39:05.944   446  4479 I resolv  : res_nsend: used send_dg 177 terrno: 0
+12-10 23:39:05.944   446  4479 I resolv  : doQuery: rcode=0, ancount=8, return value=177
+12-10 23:39:05.945  2618  3053 I ChangeFmdSettings: Async FMD settings change. [CONTEXT service_id=284 ]
+12-10 23:39:05.945  2618  3053 I SchedulingUtil: Scheduling one-off SPOT self-reporting registration and owner key sync. [CONTEXT service_id=284 ]
+12-10 23:39:05.973   446  4478 I resolv  : res_nsend: used send_dg 273 terrno: 0
+12-10 23:39:05.973   446  4478 I resolv  : doQuery: rcode=0, ancount=8, return value=273
+12-10 23:39:05.984  2618  4035 W Pay     : Active account was null, notification task will be cancelled. [CONTEXT service_id=198 ]
+12-10 23:39:05.985  2618  4035 W Pay     : [eMoney card recovery task] exiting without init: active tapandpay account not found! [CONTEXT service_id=198 ]
+12-10 23:39:06.012  2618  4035 W Pay     : Active account was null, notification task will be cancelled. [CONTEXT service_id=198 ]
+12-10 23:39:06.012  2618  4035 I Pay     : PendingSeProvisioningTaskOperation: Active account not found! [CONTEXT service_id=198 ]
+12-10 23:39:06.105  1632  1985 E SP.Service.AiAi: captions_i18n_v0_en-US is opened by other clients. It will stay open until all clients close it.
+12-10 23:39:06.230  4340  4420 I TestRunner: finished: theFloatingBarKeepsItsLengthWhenTheSelectionMoves(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)

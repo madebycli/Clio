@@ -1,0 +1,365 @@
+12-10 23:39:42.260  4340  4420 I TestRunner: started: theContinueButtonShowsTheCoverOnTheFloatingDock(io.github.landwarderer.futon.main.ui.MainScreenDockCoverTest)
+12-10 23:39:42.302  4340  4420 I ExtraCerts: Loaded cert isrgrootx1.pem
+12-10 23:39:42.304   647   659 I system_server: NativeAlloc concurrent mark compact GC freed 12MB AllocSpace bytes, 28(680KB) LOS objects, 44% free, 29MB/53MB, paused 4.795ms,1.923ms total 2.596s
+12-10 23:39:42.405  4340  4727 D MihonInjektBridge: Creating MihonNetworkHelper with offscreenCloudflareSolver=true, webViewExecutorPresent=true
+12-10 23:39:42.408  4340  4727 D MihonInjektBridge: Injekt initialized with app dependencies
+12-10 23:39:42.432  4340  4420 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-10 23:39:42.437   647  2248 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10216, packageName = null, attributionTag = null, token = android.os.Binder@80668f8, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-10 23:39:42.447   521   609 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-10 23:39:42.448  1319  1319 W SplitSelectStateCtor: Missing session instanceIds
+12-10 23:39:42.448  1319  1319 D StatsLog: LAUNCHER_SPLIT_SELECTION_EXIT_INTERRUPTED
+12-10 23:39:42.464  4340  4340 I rer.futon.debug: AssetManager2(0x71d364bbd278) locale list changing from [] to [en-US]
+12-10 23:39:42.470  4340  4340 D LifecycleMonitor: Lifecycle status change: io.github.landwarderer.futon.main.ui.MainActivity@447b06 in: PRE_ON_CREATE
+12-10 23:39:42.472  4340  4340 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-10 23:39:42.473  1032  1176 D SplashScreenView: Build android.window.SplashScreenView{577766b V.E...... ......ID 0,0-0,0}
+12-10 23:39:42.473  1032  1176 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-10 23:39:42.473  1032  1176 D SplashScreenView: Branding: view: android.view.View{bb435c8 G.ED..... ......I. 0,0-0,0 #1020541 android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-10 23:39:42.482   521   521 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-10 23:39:42.496  4340  4340 D AutofillManager: Fill dialog is enabled:false, hints=[]
+12-10 23:39:42.760   446   476 I netd    : tetherGetStats() -> {[]} <0.45ms>
+12-10 23:39:42.794  3663  3717 D WM-DelayedWorkTracker: Scheduling work be97bc1e-eeb9-4379-ba39-1320d0fca56d
+12-10 23:39:42.819  3663  3717 D WM-GreedyScheduler: Starting tracking for be97bc1e-eeb9-4379-ba39-1320d0fca56d
+12-10 23:39:42.852   647   679 W system_server: Long monitor contention with owner appscheduling.default (756) at int com.android.server.am.ActivityManagerService.bindServiceInstance(android.app.IApplicationThread, android.os.IBinder, android.content.Intent, java.lang.String, android.app.IServiceConnection, long, java.lang.String, boolean, int, java.lang.String, android.app.IApplicationThread, java.lang.String, int)(ActivityManagerService.java:13982) waiters=0 in void com.android.server.am.BroadcastQueueImpl.handleProcessFreezableChanged(com.android.server.am.ProcessRecord) for 360ms
+12-10 23:39:42.853   647  1826 W system_server: Long monitor contention with owner appscheduling.default (756) at int com.android.server.am.ActivityManagerService.bindServiceInstance(android.app.IApplicationThread, android.os.IBinder, android.content.Intent, java.lang.String, android.app.IServiceConnection, long, java.lang.String, boolean, int, java.lang.String, android.app.IApplicationThread, java.lang.String, int)(ActivityManagerService.java:13982) waiters=1 in void com.android.server.am.ContentProviderHelper.removeContentProvider(android.os.IBinder, boolean) for 333ms
+12-10 23:39:42.877  3663  3663 D WM-SystemJobService: onStartJob for WorkGenerationalId(workSpecId=be97bc1e-eeb9-4379-ba39-1320d0fca56d, generation=0)
+12-10 23:39:42.907  3663  3702 D WM-ConstraintTracker: fkd: initial state = NetworkState(isConnected=true, isValidated=true, isMetered=false, isNotRoaming=true)
+12-10 23:39:42.907  3663  3702 D WM-NetworkStateTracker: Registering network callback
+12-10 23:39:42.912   647  1821 D ConnectivityService: requestNetwork for uid/pid:10137/3663 activeRequest: null callbackRequest: 182 [NetworkRequest [ REQUEST id=183, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10137 RequestorUid: 10137 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647 isUidTracked: false declaredMethods: AVAIL|LOST|NC
+12-10 23:39:42.916  3663  3702 D WM-Processor: fgy: processing WorkGenerationalId(workSpecId=be97bc1e-eeb9-4379-ba39-1320d0fca56d, generation=0)
+12-10 23:39:42.920   647   937 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=183, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10137 RequestorUid: 10137 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-10 23:39:42.921   647   937 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=183, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10137 RequestorUid: 10137 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-10 23:39:42.921   647   943 D ConnectivityService: NetReassign [183 : null → 100] [c 0] [a 3] [i 1]
+12-10 23:39:42.922   647   937 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=183, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10137 RequestorUid: 10137 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-10 23:39:42.922   647   937 V WifiNetworkFactory: Accepted network request NetworkRequest [ REQUEST id=183, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10137 RequestorUid: 10137 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-10 23:39:42.922   647   937 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=183, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10137 RequestorUid: 10137 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+12-10 23:39:42.925  1319  1319 D VRI[NexusLauncherActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-10 23:39:42.930  1319  1319 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=7}
+12-10 23:39:42.935  3663  3996 D WM-NetworkStateTracker: Network capabilities changed: [ Transports: WIFI Capabilities: NOT_METERED&INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN&VALIDATED&NOT_ROAMING&FOREGROUND&NOT_CONGESTED&NOT_SUSPENDED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED LinkUpBandwidth>=12000Kbps LinkDnBandwidth>=30000Kbps TransportInfo: <SSID: <unknown ssid>, BSSID: 02:00:00:00:00:00, MAC: 02:00:00:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 1Mbps, Tx Link speed: 1Mbps, Max Supported Tx Link speed: 54Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 54Mbps, Frequency: 2437MHz, Net ID: -1, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: -1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none><none>MLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>> SignalStrength: -50 UnderlyingNetworks: Null]
+12-10 23:39:42.989  4340  4727 D MihonExtensionLoader: No Mihon extensions found
+12-10 23:39:43.013  4340  4727 D MihonExtensionManager: load_start ecosystem=mihon
+12-10 23:39:43.014  4340  4340 D LifecycleMonitor: Lifecycle status change: io.github.landwarderer.futon.main.ui.MainActivity@447b06 in: CREATED
+12-10 23:39:43.016  4340  4340 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=io.github.landwarderer.futon.main.ui.MainActivity@447b06
+12-10 23:39:43.025  4340  4340 D LifecycleMonitor: Lifecycle status change: io.github.landwarderer.futon.main.ui.MainActivity@447b06 in: STARTED
+12-10 23:39:43.025  4340  4340 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=io.github.landwarderer.futon.main.ui.MainActivity@447b06
+12-10 23:39:43.028  4340  4340 D LifecycleMonitor: Lifecycle status change: io.github.landwarderer.futon.main.ui.MainActivity@447b06 in: RESUMED
+12-10 23:39:43.028  4340  4340 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=io.github.landwarderer.futon.main.ui.MainActivity@447b06
+12-10 23:39:43.028  4340  4727 D MihonExtensionManager: load_complete ecosystem=mihon success=0 failed=0 untrusted=0 sources=0
+12-10 23:39:43.029  4340  4727 I ExtensionRuntime: external results=0 load_ms=608 total_ms=623
+12-10 23:39:43.084   647   943 D ConnectivityService: NetReassign [no changes] [c 0] [a 2] [i 0]
+12-10 23:39:43.313  3663  3663 D WM-WorkerWrapper: Starting work for com.google.apps.tiktok.contrib.work.TikTokListenableWorker
+12-10 23:39:43.331  3663  3723 I DialerSingletonScopedExternalsLogging: com.google.android.dialershared.externals.logging.SingletonScopedExternalsLogging.recordCallMethodInvocation:75 event: TIKTOK_WORK_EXECUTION_MONITOR_ON_WORK_STARTED, function parameters: [be97bc1e-eeb9-4379-ba39-1320d0fca56d,com.android.dialer.voicemail.service.impl.VvmTaskWorker], return value: <empty>
+12-10 23:39:43.332  3663  3723 I DialerVvmTaskWorkerDelegate: com.android.dialer.voicemail.service.impl.scheduler.VvmTaskWorker$VvmTaskWorkerDelegate.executeVvmJob:191 Beginning execution of job ID: 2
+12-10 23:39:43.351  3663  3723 I DialerSingletonScopedExternalsLogging: com.google.android.dialershared.externals.logging.SingletonScopedExternalsLogging.recordCallMethodInvocation:66 event: VVM_TASK_WORKER_EXECUTE_VVM_JOB, function parameters: [2], return value: <empty> [CONTEXT enable_persistent_logger=true ]
+12-10 23:39:43.354  2452  2612 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+12-10 23:39:43.364  3663  4492 I DialerVvmCarrierIdentifierImpl: com.android.dialer.voicemail.service.impl.carriermapping.VvmCarrierIdentifierImpl.getVvmCarrierNameBlocking:120 Looking up carrier name for phone account handle: 1 [CONTEXT ratelimit_period="1 MINUTES" skipped=112 ]
+12-10 23:39:43.372  3663  3723 I DialerRestVoicemailEnabledFn: com.android.dialer.voicemail.service.impl.vvmclients.rest.RestVoicemailEnabledFn.isEnabled:67 device is supported, enabling. [CONTEXT ratelimit_period="1 MINUTES" skipped=674 ]
+12-10 23:39:43.405  3663  3702 D WM-GreedyScheduler: Constraints met: Scheduling work ID WorkGenerationalId(workSpecId=be97bc1e-eeb9-4379-ba39-1320d0fca56d, generation=0)
+12-10 23:39:43.413  4340  4582 D WM-SystemJobScheduler: Scheduling work ID b0d698cd-6166-4fdb-b492-640f72edd620Job ID 2
+12-10 23:39:43.464  4340  4582 D WM-GreedyScheduler: Starting work for b0d698cd-6166-4fdb-b492-640f72edd620
+12-10 23:39:43.469  4340  4582 D WM-Processor: Processor: processing WorkGenerationalId(workSpecId=b0d698cd-6166-4fdb-b492-640f72edd620, generation=0)
+12-10 23:39:43.472  4340  4582 E WM-WorkerFactory: Could not instantiate io.github.landwarderer.futon.local.ui.LocalStorageCleanupWorker
+12-10 23:39:43.472  4340  4582 E WM-WorkerFactory: java.lang.NoSuchMethodException: io.github.landwarderer.futon.local.ui.LocalStorageCleanupWorker.<init> [class android.content.Context, class androidx.work.WorkerParameters]
+12-10 23:39:43.472  4340  4582 E WM-WorkerFactory: 	at java.lang.Class.getConstructor0(Class.java:3385)
+12-10 23:39:43.472  4340  4582 E WM-WorkerFactory: 	at java.lang.Class.getDeclaredConstructor(Class.java:3067)
+12-10 23:39:43.472  4340  4582 E WM-WorkerFactory: 	at androidx.work.WorkerFactory.createWorkerWithDefaultFallback$fallbackToReflection(WorkerFactory.kt:87)
+12-10 23:39:43.472  4340  4582 E WM-WorkerFactory: 	at androidx.work.WorkerFactory.createWorkerWithDefaultFallback(WorkerFactory.kt:96)
+12-10 23:39:43.472  4340  4582 E WM-WorkerFactory: 	at androidx.work.impl.WorkerWrapper.runWorker(WorkerWrapper.kt:234)
+12-10 23:39:43.472  4340  4582 E WM-WorkerFactory: 	at androidx.work.impl.WorkerWrapper.access$runWorker(WorkerWrapper.kt:67)
+12-10 23:39:43.472  4340  4582 E WM-WorkerFactory: 	at androidx.work.impl.WorkerWrapper$launch$1$resolution$1.invokeSuspend(WorkerWrapper.kt:98)
+12-10 23:39:43.472  4340  4582 E WM-WorkerFactory: 	at androidx.work.impl.WorkerWrapper$launch$1$resolution$1.invoke(Unknown Source:8)
+12-10 23:39:43.472  4340  4582 E WM-WorkerFactory: 	at androidx.work.impl.WorkerWrapper$launch$1$resolution$1.invoke(Unknown Source:4)
+12-10 23:39:43.472  4340  4582 E WM-WorkerFactory: 	at kotlinx.coroutines.intrinsics.UndispatchedKt.startUndispatched(Undispatched.kt:66)
+12-10 23:39:43.472  4340  4582 E WM-WorkerFactory: 	at kotlinx.coroutines.intrinsics.UndispatchedKt.startUndispatchedOrReturn(Undispatched.kt:43)
+12-10 23:39:43.472  4340  4582 E WM-WorkerFactory: 	at kotlinx.coroutines.BuildersKt__Builders_commonKt.withContext(Builders.common.kt:497)
+12-10 23:39:43.472  4340  4582 E WM-WorkerFactory: 	at kotlinx.coroutines.BuildersKt.withContext(Unknown Source:1)
+12-10 23:39:43.472  4340  4582 E WM-WorkerFactory: 	at androidx.work.impl.WorkerWrapper$launch$1.invokeSuspend(WorkerWrapper.kt:98)
+12-10 23:39:43.472  4340  4582 E WM-WorkerFactory: 	at androidx.work.impl.WorkerWrapper$launch$1.invoke(Unknown Source:8)
+12-10 23:39:43.472  4340  4582 E WM-WorkerFactory: 	at androidx.work.impl.WorkerWrapper$launch$1.invoke(Unknown Source:4)
+12-10 23:39:43.472  4340  4582 E WM-WorkerFactory: 	at androidx.work.ListenableFutureKt$launchFuture$1$2.invokeSuspend(ListenableFuture.kt:42)
+12-10 23:39:43.472  4340  4582 E WM-WorkerFactory: 	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+12-10 23:39:43.472  4340  4582 E WM-WorkerFactory: 	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)
+12-10 23:39:43.472  4340  4582 E WM-WorkerFactory: 	at androidx.work.impl.utils.SerialExecutorImpl$Task.run(SerialExecutorImpl.java:96)
+12-10 23:39:43.472  4340  4582 E WM-WorkerFactory: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-10 23:39:43.472  4340  4582 E WM-WorkerFactory: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-10 23:39:43.472  4340  4582 E WM-WorkerFactory: 	at java.lang.Thread.run(Thread.java:1119)
+12-10 23:39:43.472  4340  4582 E WM-WorkerWrapper: Could not create Worker io.github.landwarderer.futon.local.ui.LocalStorageCleanupWorker
+12-10 23:39:43.497  3663  3715 D WM-Processor: Work WorkGenerationalId(workSpecId=be97bc1e-eeb9-4379-ba39-1320d0fca56d, generation=0) is already enqueued for processing
+12-10 23:39:43.541   647   670 I ActivityTaskManager: Displayed io.github.landwarderer.futon.debug/io.github.landwarderer.futon.main.ui.MainActivity for user 0: +1s54ms
+12-10 23:39:43.595  3663  3712 I DialerVvmExecutorImpl: com.android.dialer.voicemail.service.impl.scheduler.VvmExecutorImpl.execute:229 Beginning VVM action: SYNC with retryCount: 0 for ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0} [CONTEXT enable_persistent_logger=true ]
+12-10 23:39:43.634  1319  1319 D BaseDepthController: setSurface:
+12-10 23:39:43.634  1319  1319 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-10 23:39:43.634  1319  1319 D BaseDepthController: 	mBaseSurface: null
+12-10 23:39:43.634  1319  1319 D BaseDepthController: mSurface is null and mCurrentBlur is: 0
+12-10 23:39:43.635  1319  1319 D StateManager: goToState - fromState: Normal, toState: Normal, partial trace:
+12-10 23:39:43.635  1319  1319 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 43e00d9cd0eb17b3d9dd30fc1741b1c71445c4c0f7c8c9b81300265c86c5b873:4)
+12-10 23:39:43.635  1319  1319 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 43e00d9cd0eb17b3d9dd30fc1741b1c71445c4c0f7c8c9b81300265c86c5b873:1)
+12-10 23:39:43.635  1319  1319 D StateManager: 	at com.android.launcher3.statemanager.StatefulActivity.onStop(go/retraceme 43e00d9cd0eb17b3d9dd30fc1741b1c71445c4c0f7c8c9b81300265c86c5b873:34)
+12-10 23:39:43.636  1319  1319 D StatsLog: LAUNCHER_ONSTOP
+12-10 23:39:43.658  1319  1319 D StatsLog: LAUNCHER_GOOGLE_SEARCH_RESTORE_LIST_SIZE_AFTER_ACTIVITY_RESTART
+12-10 23:39:43.787  3663  3723 I DialerSingletonScopedExternalsLogging: com.google.android.dialershared.externals.logging.SingletonScopedExternalsLogging.recordCallMethodInvocation:75 event: BROADCAST_RECEIVER, function parameters: [Broadcast to com.google.apps.tiktok.experiments.phenotype.ConfigurationUpdatedReceiver_Receiver com.google.android.gms.phenotype.UPDATE,2026-12-10 23:39:11.360], return value: <empty>
+12-10 23:39:43.826   647   937 D WifiClientModeImpl[46987:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=9 freq=2437 RxLinkSpeed=2
+12-10 23:39:43.826   647   937 D WifiDataStall: tx tput in kbps: 37000
+12-10 23:39:43.826   647   937 D WifiDataStall: rx tput in kbps: 37000
+12-10 23:39:43.826   647   937 V WifiConfigManager: Updating scan detail cache freq=2437 BSSID=02:15:b2:00:00:01 RSSI=-50 for "AndroidWifi"NONE
+12-10 23:39:43.826   647   937 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-10 23:39:43.826   647   937 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-10 23:39:43.826   647   937 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-10 23:39:43.826   647   937 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-10 23:39:43.827   647   937 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-10 23:39:43.827   647   937 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-10 23:39:43.827   647   937 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-10 23:39:43.827   647   937 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-10 23:39:43.847   647   937 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 869390901 SSID: "AndroidWifi", BSSID: 02:15:b2:00:00:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 9Mbps, Tx Link speed: 9Mbps, Max Supported Tx Link speed: 54Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 54Mbps, Frequency: 2437MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-10 23:39:43.864   647   937 D WifiScoreCard: txRate: 3 txSpeed: 9
+12-10 23:39:43.867   647   937 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 2017710724 RSSI -50 txSpeed -1
+12-10 23:39:43.878   647   937 D WifiClientModeImpl[46987:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 02:15:b2:00:00:01 rssi=-50 f=2437 sc=60 link=9 tx=2.7, 0.0, 0.0 rx=29.2 bcn=0 [on:0 tx:0 rx:0 period:3066] from screen [on:0 period:1649654150] score=60
+12-10 23:39:43.900  3663  3712 E DialerRestVvmCarrierService: com.android.dialer.voicemail.service.impl.vvmclients.rest.RestVvmCarrierService.getMsisdn:420 Retrieved phone number in an unexpected format: +15551234567 [CONTEXT disable_client_error_logging=true ]
+12-10 23:39:43.900  3663  3712 E DialerRestVvmCarrierService: zxo: MEDIUM
+12-10 23:39:43.900  3663  3712 E DialerRestVvmCarrierService: 	at a.cN(PG:15)
+12-10 23:39:43.900  3663  3712 E DialerRestVvmCarrierService: 	at pxq.apply(PG:489)
+12-10 23:39:43.900  3663  3712 E DialerRestVvmCarrierService: 	at zcp.apply(PG:13)
+12-10 23:39:43.900  3663  3712 E DialerRestVvmCarrierService: 	at aaka.d(PG:3)
+12-10 23:39:43.900  3663  3712 E DialerRestVvmCarrierService: 	at aakb.run(PG:38)
+12-10 23:39:43.900  3663  3712 E DialerRestVvmCarrierService: 	at umz.run(PG:7)
+12-10 23:39:43.900  3663  3712 E DialerRestVvmCarrierService: 	at aadu.run(PG:44)
+12-10 23:39:43.900  3663  3712 E DialerRestVvmCarrierService: 	at tdt.run(PG:78)
+12-10 23:39:43.900  3663  3712 E DialerRestVvmCarrierService: 	at cp.run(PG:143)
+12-10 23:39:43.900  3663  3712 E DialerRestVvmCarrierService: 	at java.lang.Thread.run(Thread.java:1119)
+12-10 23:39:43.900  3663  3712 E DialerRestVvmCarrierService: 	at uoe.run(PG:61)
+12-10 23:39:44.047  3663  3712 I DialerLogcatLoggingBindings: com.android.dialer.logging.logcat.LogcatLoggingBindings.logImpression:54 Impression: ANDROID_API_UNEXPECTED_PHONE_NUMBER_FORMAT
+12-10 23:39:44.051  3663  3723 I DialerLogcatLoggingBindings: com.android.dialer.logging.logcat.LogcatLoggingBindings.logImpression:47 Impression: VVM_SYNC_STARTED
+12-10 23:39:44.060   446   476 I netd    : tetherGetStats() -> {[]} <3.23ms>
+12-10 23:39:44.071  3663  3723 I DialerSingletonScopedExternalsLogging: com.google.android.dialershared.externals.logging.SingletonScopedExternalsLogging.recordCallMethodInvocation:75 event: TELEPHONY_BOOTSTRAP_AUTHENTICATION_REQUEST, function parameters: [], return value: Default
+12-10 23:39:44.075  3663  3712 W DialerGbaCredentialProvider: com.android.dialer.voicemail.service.impl.vvmclients.rest.GbaCredentialProvider$1.onAuthenticationFailure:93 GBA failed with reason: 1 [CONTEXT disable_client_error_logging=true ]
+12-10 23:39:44.087  3663  3712 I DialerLoggingConsentCheckerImpl: com.google.android.dialershared.logging.consent.impl.LoggingConsentCheckerImpl.getConsent:72 timer stop with success, timer present: false
+12-10 23:39:44.099  3663  3723 W DialerVvmExecutorImpl: com.android.dialer.voicemail.service.impl.scheduler.VvmExecutorImpl.executeWorkOnCarrierService:444 Could not complete vvm work with action: SYNC. Error: [GeneralFailureReason: UNSPECIFIED, RestFailureReason: GBA_AUTHENTICATION_FAILURE_FEATURE_NOT_SUPPORTED, OmtpFailureReason: OMTP_UNSPECIFIED] for ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0} [CONTEXT disable_client_error_logging=true enable_persistent_logger=true ]
+12-10 23:39:44.100  3663  3723 I DialerVvmExecutorImpl: com.android.dialer.voicemail.service.impl.scheduler.VvmExecutorImpl.executeWork:204 VvmResult is: # pug@1db0ddb for ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0}
+12-10 23:39:44.121  3663  3723 I DialerSingletonScopedExternalsLogging: com.google.android.dialershared.externals.logging.SingletonScopedExternalsLogging.recordCallMethodInvocation:75 event: TIKTOK_WORK_EXECUTION_MONITOR_ON_WORK_FINISHED, function parameters: [be97bc1e-eeb9-4379-ba39-1320d0fca56d,com.android.dialer.voicemail.service.impl.VvmTaskWorker], return value: Retry
+12-10 23:39:44.124  3663  3715 I WM-WorkerWrapper: Worker result RETRY for Work [ id=be97bc1e-eeb9-4379-ba39-1320d0fca56d, tags={ com.google.apps.tiktok.contrib.work.TikTokListenableWorker,1,SYNC,TikTokWorker#com.android.dialer.voicemail.service.impl.VvmTaskWorker } ]
+12-10 23:39:44.127  3663  3663 D WM-Processor: fgy be97bc1e-eeb9-4379-ba39-1320d0fca56d executed; reschedule = true
+12-10 23:39:44.127  3663  3663 D WM-GreedyScheduler: Stopping tracking for WorkGenerationalId(workSpecId=be97bc1e-eeb9-4379-ba39-1320d0fca56d, generation=0)
+12-10 23:39:44.127  3663  3663 D WM-SystemJobService: be97bc1e-eeb9-4379-ba39-1320d0fca56d executed on JobScheduler
+12-10 23:39:44.135  3663  3702 D WM-GreedyScheduler: Cancelling work ID be97bc1e-eeb9-4379-ba39-1320d0fca56d
+12-10 23:39:44.137  3663  3702 D WM-SystemJobScheduler: Scheduling work ID 9ed9868d-fda4-4aa1-b011-a058e960a9e3Job ID 25
+12-10 23:39:44.142  3663  3712 I DialerLoggingConsentCheckerImpl: com.google.android.dialershared.logging.consent.impl.LoggingConsentCheckerImpl.getConsent:72 timer stop with success, timer present: false
+12-10 23:39:44.145  3663  3702 D WM-GreedyScheduler: Ignoring {WorkSpec: 763d98da-0cc7-42c7-9740-c91fb3565ea0}. Requires device idle.
+12-10 23:39:44.155  3663  3702 D WM-GreedyScheduler: Ignoring {WorkSpec: ad2593b2-e49c-463a-befa-b7fdaa11b57b}. Requires device idle.
+12-10 23:39:44.155  3663  3702 D WM-GreedyScheduler: Ignoring {WorkSpec: 247dba4d-ef46-4506-98a2-65e44c004ef0}. Requires device idle.
+12-10 23:39:44.155  3663  3702 D WM-GreedyScheduler: Ignoring {WorkSpec: 86336cbf-32a4-4a89-b342-03564f07abba}. Requires device idle.
+12-10 23:39:44.155  3663  3702 D WM-GreedyScheduler: Ignoring {WorkSpec: 6373b40f-38c4-4e3c-8f7d-5dcc9867fb6a}. Requires device idle.
+12-10 23:39:44.155  3663  3702 D WM-NetworkStateTracker: Unregistering network callback
+12-10 23:39:44.159  3663  3712 I DialerLoggingConsentCheckerImpl: com.google.android.dialershared.logging.consent.impl.LoggingConsentCheckerImpl.getConsent:72 timer stop with success, timer present: false
+12-10 23:39:44.162  3663  3712 I DialerLoggingConsentCheckerImpl: com.google.android.dialershared.logging.consent.impl.LoggingConsentCheckerImpl.getConsent:72 timer stop with success, timer present: false
+12-10 23:39:44.168  4340  4340 D WM-Processor: Processor b0d698cd-6166-4fdb-b492-640f72edd620 executed; reschedule = false
+12-10 23:39:44.174  4340  4340 D WM-SystemJobService: b0d698cd-6166-4fdb-b492-640f72edd620 executed on JobScheduler
+12-10 23:39:44.175  4340  4340 I Choreographer: Skipped 36 frames!  The application may be doing too much work on its main thread.
+12-10 23:39:44.177  4340  4582 D WM-GreedyScheduler: Cancelling work ID b0d698cd-6166-4fdb-b492-640f72edd620
+12-10 23:39:44.189  4340  4340 D WM-SystemJobService: onStartJob for WorkGenerationalId(workSpecId=b0d698cd-6166-4fdb-b492-640f72edd620, generation=0)
+12-10 23:39:44.193  4340  4340 D WM-SystemJobService: onStopJob for WorkGenerationalId(workSpecId=b0d698cd-6166-4fdb-b492-640f72edd620, generation=0)
+12-10 23:39:44.197  4340  4821 I System.out: LocalMangaIndex: Starting update
+12-10 23:39:44.202  4340  4340 D LeakCanary: Watching instance of androidx.work.impl.background.systemjob.SystemJobService (androidx.work.impl.background.systemjob.SystemJobService received Service#onDestroy() callback) with key 4162ce33-c8a6-42bd-b8ed-23819b8ab00c
+12-10 23:39:44.205  4340  4340 D LeakCanary: Watching instance of io.github.landwarderer.futon.backups.ui.periodical.PeriodicalBackupService (PeriodicalBackupService service received Service#onDestroy() callback) with key 06f79226-a8c9-4000-a908-39dafedb2a4b
+12-10 23:39:44.206  4340  4340 D LeakCanary: Watching instance of io.github.landwarderer.futon.backups.ui.periodical.PeriodicalBackupService (io.github.landwarderer.futon.backups.ui.periodical.PeriodicalBackupService received Service#onDestroy() callback) with key 09c0f7e3-301a-4151-8cc9-091f27ff6853
+12-10 23:39:44.207  2618  4828 V Backup  : [CustomDownloadSchedulingIO] Received Action: com.google.android.gms.phenotype.com.google.android.gms.backup.COMMITTED
+12-10 23:39:44.207  2618  4828 V Backup  : [CustomDownloadSchedulingIO] customBackupDownloadEnableSuwTriggerWithGmsUpdateCheck flag on
+12-10 23:39:44.209  2618  4828 V Backup  : [GmsBackupSchedulerIO] Phenotype updated, attempting to schedule backup tasks
+12-10 23:39:44.210  2618  4828 V Backup  : [RequireWifiAndChargingBackupTask] Scheduled
+12-10 23:39:44.210  2618  4828 V Backup  : [RequireIdleWifiAndChargingBackupTask] Scheduled
+12-10 23:39:44.210  2618  4828 D Backup  : [KeyValueSchedulerFrequencySetter] Target value already set: key_value_backup_interval_milliseconds=43200000
+12-10 23:39:44.219  4340  4582 D WM-Processor: Processor: processing WorkGenerationalId(workSpecId=b0d698cd-6166-4fdb-b492-640f72edd620, generation=0)
+12-10 23:39:44.219  4340  4582 D WM-Processor: WorkerWrapper interrupted for b0d698cd-6166-4fdb-b492-640f72edd620
+12-10 23:39:44.219  4340  4582 D WM-StopWorkRunnable: StopWorkRunnable for b0d698cd-6166-4fdb-b492-640f72edd620; Processor.stopWork = true
+12-10 23:39:44.213  2618  4825 V Backup  : [G1ModuleInitIntentOperation] Flags updated
+12-10 23:39:44.234  2618  4825 V Backup  : [G1ModuleInitIntentOperation] Running restore operation is disabled by flag
+12-10 23:39:44.234  2618  4825 W ChimeraUtils: Module com.google.android.gms.backup_g1 missing resource null(0)
+12-10 23:39:44.234  4340  4582 D WM-WorkerWrapper: Status for b0d698cd-6166-4fdb-b492-640f72edd620 is FAILED ; not doing any work
+12-10 23:39:44.239  4340  4340 D WM-Processor: Processor b0d698cd-6166-4fdb-b492-640f72edd620 executed; reschedule = false
+12-10 23:39:44.239  2618  4825 W ChimeraUtils: Module com.google.android.gms.backup_g1 missing resource null(0)
+12-10 23:39:44.246  4340  4580 D WM-GreedyScheduler: Cancelling work ID b0d698cd-6166-4fdb-b492-640f72edd620
+12-10 23:39:44.319  2618  4825 W ChimeraUtils: Module com.google.android.gms.backup_g1 missing resource null(0)
+12-10 23:39:44.378  4340  4645 I System.out: LocalMangaIndex: Update completed
+12-10 23:39:44.422  4340  4637 W HWUI    : Image decoding logging dropped!
+12-10 23:39:44.423  2618  4825 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-10 23:39:44.424  2478  4833 I PTCommittedOperation: Receive new configuration for com.google.android.gms.geotimezone
+12-10 23:39:44.427  2478  4850 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-10 23:39:44.434  2618  4841 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-10 23:39:44.437  2618  4841 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-10 23:39:44.443  2618  4828 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-10 23:39:44.443  2618  4853 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-10 23:39:44.443  2618  4852 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-10 23:39:44.443  2618  4815 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-10 23:39:44.444  2618  4815 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-10 23:39:44.444  2618  4815 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.geotimezone [CONTEXT service_id=340 ]
+12-10 23:39:44.445  2618  4839 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-10 23:39:44.445  2618  4828 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-10 23:39:44.446  2618  4839 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-10 23:39:44.446  2618  4839 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-10 23:39:44.446  2618  4839 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-10 23:39:44.478  4340  4728 W HWUI    : Image decoding logging dropped!
+12-10 23:39:44.524  2478  4836 I PTCommittedOperation: Receive new configuration for com.google.android.libraries.consentverifier#com.google.android.gms
+12-10 23:39:44.525  2478  4850 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-10 23:39:44.534   647  1826 W IPCThreadState: Sending oneway calls to frozen process.
+12-10 23:39:44.577  2618  4815 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-10 23:39:44.579  2618  4826 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-10 23:39:44.580  2618  4815 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-10 23:39:44.580  2618  4826 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-10 23:39:44.584  2618  4841 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-10 23:39:44.585  2618  4852 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-10 23:39:44.589  2618  4853 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-10 23:39:44.595  2618  4852 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-10 23:39:44.596  2618  4852 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.libraries.consentverifier#com.google.android.gms [CONTEXT service_id=340 ]
+12-10 23:39:44.598  2618  4839 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-10 23:39:44.602  2618  4839 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-10 23:39:44.602  2618  4839 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-10 23:39:44.602  2618  4839 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-10 23:39:44.602  2618  4839 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-10 23:39:44.632  4340  4340 D LeakCanary: Watching instance of io.github.landwarderer.futon.local.ui.LocalIndexUpdateService (LocalIndexUpdateService service received Service#onDestroy() callback) with key 3a0fbf0e-2829-41f4-b0ba-03e0b60f2cf6
+12-10 23:39:44.632  4340  4340 D LeakCanary: Watching instance of io.github.landwarderer.futon.local.ui.LocalIndexUpdateService (io.github.landwarderer.futon.local.ui.LocalIndexUpdateService received Service#onDestroy() callback) with key a249984b-cf5d-4871-afc7-a5a77afc4ee0
+12-10 23:39:44.634  2618  4841 W SystemServiceRegistry: No service published for: persistent_data_block
+12-10 23:39:44.635  2618  4841 I FRP     : [FrpUpdateIntentOperation] Intent received: Intent { act=com.google.android.gms.auth.FRP_CONFIG_CHANGED cat=[targeted_intent_op_prefix:.auth.frp.FrpUpdateIntentOperation] xflg=0x4 cmp=com.google.android.gms/.chimera.GmsIntentOperationService } [CONTEXT service_id=341 ]
+12-10 23:39:44.636  2618  4841 W FRP     : [FrpUpdateIntentOperation] FRP is not supported for this device / user [CONTEXT service_id=341 ]
+12-10 23:39:44.688  2478  2482 W .gms.persistent: Suspending all threads took: 11.416ms
+12-10 23:39:44.783  2618  4828 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.com.google.android.gms.mlbenchmark#com.google.android.gms.COMMITTED [CONTEXT service_id=340 ]
+12-10 23:39:44.788  2618  4828 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.mlbenchmark#com.google.android.gms [CONTEXT service_id=340 ]
+12-10 23:39:44.788  2618  4828 I MlBenchmarkInstaller: Phenotype configuration committed. [CONTEXT service_id=340 ]
+12-10 23:39:44.789  2618  4828 I MlBenchmarkInstaller: Device sampled out, skipping. [CONTEXT service_id=340 ]
+12-10 23:39:44.790  2478  2490 I .gms.persistent: Waiting for a blocking GC ProfileSaver
+12-10 23:39:44.898  2618  2618 I MlBenchmarkInstaller: Feature unrequest success = true [CONTEXT service_id=340 ]
+12-10 23:39:45.009  2478  4871 I PTCommittedOperation: Receive new configuration for com.google.android.gms.family
+12-10 23:39:45.026  4340  4340 I RealImageLoader: 💾 Successful (DISK) - file:///data/user/0/io.github.landwarderer.futon.debug/files/dock-cover-test.png
+12-10 23:39:45.042  2618  4839 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-10 23:39:45.044  2618  4839 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-10 23:39:45.046  2618  4839 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-10 23:39:45.046  2618  4853 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-10 23:39:45.047  2618  4841 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-10 23:39:45.054  2478  4870 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-10 23:39:45.059  2618  4852 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-10 23:39:45.060  2618  4814 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-10 23:39:45.064  2618  4814 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-10 23:39:45.064  2618  4814 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.family [CONTEXT service_id=340 ]
+12-10 23:39:45.066  2618  4840 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-10 23:39:45.068  2618  4840 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-10 23:39:45.068  2618  4840 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-10 23:39:45.068  2618  4840 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-10 23:39:45.069  2618  4840 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-10 23:39:45.109  4340  4340 I RealImageLoader: 💾 Successful (DISK) - file:///data/user/0/io.github.landwarderer.futon.debug/files/dock-cover-test.png
+12-10 23:39:45.257  2478  2490 I .gms.persistent: WaitForGcToComplete blocked ProfileSaver on Background for 466.838ms
+12-10 23:39:45.323   647  1711 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10217, packageName = null, attributionTag = null, token = android.os.Binder@80668f8, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-10 23:39:45.337   521   596 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-10 23:39:45.352  4340  4340 D LifecycleMonitor: Lifecycle status change: io.github.landwarderer.futon.main.ui.MainActivity@447b06 in: PAUSED
+12-10 23:39:45.352  4340  4340 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=io.github.landwarderer.futon.main.ui.MainActivity@447b06
+12-10 23:39:45.363   521   521 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-10 23:39:45.376  4794  4809 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+12-10 23:39:45.377  4794  4809 I EGL_emulation: Opening libGLESv2_emulation.so
+12-10 23:39:45.382  1032  1176 D SplashScreenView: Build android.window.SplashScreenView{7592ee6 V.E...... ......ID 0,0-0,0}
+12-10 23:39:45.382  1032  1176 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-10 23:39:45.382  1032  1176 D SplashScreenView: Branding: view: android.view.View{9273c27 G.ED..... ......I. 0,0-0,0 #1020541 android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-10 23:39:45.405  4794  4809 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-10 23:39:45.467   446   476 I netd    : tetherGetStats() -> {[]} <0.41ms>
+12-10 23:39:45.525  2478  4870 I Blockstore: [PhenotypeIntentOperation] Blockstore feature flags are updated. [CONTEXT service_id=258 ]
+12-10 23:39:45.526  2478  4870 I Blockstore: [PhenotypeIntentOperation] Scheduling periodic backup task to reflect the config changes from feature flags. [CONTEXT service_id=258 ]
+12-10 23:39:45.535  2478  4870 I Blockstore: [CloudSyncBackupTaskService] scheduling a periodic backup task. [CONTEXT service_id=258 ]
+12-10 23:39:45.547  4794  4794 D AutofillManager: Fill dialog is enabled:false, hints=[]
+12-10 23:39:45.733   647   673 W IPCThreadState: Sending oneway calls to frozen process.
+12-10 23:39:45.733   647   673 W IPCThreadState: Sending oneway calls to frozen process.
+12-10 23:39:45.948  4340  4416 D LeakCanary: LeakCanary is currently disabled: test class org.junit.Test was found in classpath, see https://square.github.io/leakcanary/recipes/#leakcanary-test-environment-detection.
+12-10 23:39:46.012   487   569 I RanchuHwc: logCompositionFallbackIfChanged: layer 43 CompositionType fallback from 3 to 1
+12-10 23:39:46.115  1319  1328 W System  : A resource failed to call release.
+12-10 23:39:46.115  1319  1328 W System  : A resource failed to call release.
+12-10 23:39:46.115  1319  1328 W System  : A resource failed to call release.
+12-10 23:39:46.123  4340  4340 D VRI[MainActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-10 23:39:46.465   521   596 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-10 23:39:46.476   647   670 I ActivityTaskManager: Displayed io.github.landwarderer.futon.debug.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity for user 0: +1s160ms
+12-10 23:39:46.482   521   521 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-10 23:39:46.504  1319  1319 D ViewRootImpl: Skipping stats log for color mode
+12-10 23:39:46.536   446   476 I netd    : tetherGetStats() -> {[]} <0.40ms>
+12-10 23:39:46.546  1319  1319 D VRI[NexusLauncherActivity]: visibilityChanged oldVisibility=false newVisibility=true
+12-10 23:39:46.546  1319  1319 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=6}
+12-10 23:39:46.560  1319  1319 D BaseDepthController: setSurface:
+12-10 23:39:46.560  1319  1319 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-10 23:39:46.560  1319  1319 D BaseDepthController: 	mBaseSurface: Surface(name=com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity)/@0x601738c
+12-10 23:39:46.714  4340  4340 D LifecycleMonitor: Lifecycle status change: io.github.landwarderer.futon.main.ui.MainActivity@447b06 in: STOPPED
+12-10 23:39:46.715  4340  4340 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=io.github.landwarderer.futon.main.ui.MainActivity@447b06
+12-10 23:39:46.836  1319  1319 D StatsLog: LAUNCHER_ONRESUME
+12-10 23:39:46.868  1319  1352 D QuickstepModelDelegate: notifyAppTargetEvent action=1 launchLocation=workspace/0/[-1,-1]/[1,1]
+12-10 23:39:46.876   647   937 D WifiClientModeImpl[46987:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=9 freq=2437 RxLinkSpeed=2
+12-10 23:39:46.879   647   937 D WifiDataStall: tx tput in kbps: 37000
+12-10 23:39:46.882   647   937 D WifiDataStall: rx tput in kbps: 37000
+12-10 23:39:46.887   647   937 V WifiConfigManager: Updating scan detail cache freq=2437 BSSID=02:15:b2:00:00:01 RSSI=-50 for "AndroidWifi"NONE
+12-10 23:39:46.904   647   937 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-10 23:39:46.904   647   937 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-10 23:39:46.904   647   937 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-10 23:39:46.904   647   937 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-10 23:39:46.904   647   937 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-10 23:39:46.904   647   937 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-10 23:39:46.904   647   937 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-10 23:39:46.904   647   937 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-10 23:39:46.918   647   937 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 869390901 SSID: "AndroidWifi", BSSID: 02:15:b2:00:00:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 9Mbps, Tx Link speed: 9Mbps, Max Supported Tx Link speed: 54Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 54Mbps, Frequency: 2437MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-10 23:39:46.918   647   937 D WifiScoreCard: txRate: 1 txSpeed: 9
+12-10 23:39:46.918   647   937 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 2017710724 RSSI -50 txSpeed -1
+12-10 23:39:46.919   647   937 D WifiClientModeImpl[46987:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 02:15:b2:00:00:01 rssi=-50 f=2437 sc=60 link=9 tx=0.9, 0.0, 0.0 rx=10.5 bcn=0 [on:0 tx:0 rx:0 period:3040] from screen [on:0 period:1649657191] score=60
+12-10 23:39:46.938  1632  1973 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-10 23:39:46.938  1632  1973 I AiAiEcho: EchoTargets:
+12-10 23:39:46.938  1632  1973 I AiAiEcho: Filtered by AiAi flag check:
+12-10 23:39:46.938  1632  1973 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-10 23:39:46.939  1632  1973 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-10 23:39:46.939  1632  1973 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-10 23:39:46.940  4340  4340 D LeakCanary: Watching instance of androidx.fragment.app.FragmentManagerViewModel (androidx.fragment.app.FragmentManagerViewModel received ViewModel#onCleared() callback) with key 9d88ea74-02dc-463c-86b7-7755e689a01d
+12-10 23:39:46.941  1319  1319 D SsBaseTemplateCard: No text view can be set up
+12-10 23:39:46.941  1319  1319 D SsBaseTemplateCard: Passed-in item info is null
+12-10 23:39:46.941  1319  1319 D SsBaseTemplateCard: Passed-in item info is null
+12-10 23:39:46.941  1319  1319 D SsBaseTemplateCard: Passed-in item info is null
+12-10 23:39:46.941  1319  1319 I SsBaseTemplateCard: Secondary card pane is null
+12-10 23:39:47.065  4340  4340 D LeakCanary: Watching instance of dagger.hilt.android.internal.managers.ActivityRetainedComponentManager$ActivityRetainedComponentViewModel (dagger.hilt.android.internal.managers.ActivityRetainedComponentManager$ActivityRetainedComponentViewModel received ViewModel#onCleared() callback) with key ebfe7570-7199-4b2e-8fc0-6de7d948b44b
+12-10 23:39:47.065  4340  4340 D LeakCanary: Watching instance of leakcanary.internal.ViewModelClearedWatcher (leakcanary.internal.ViewModelClearedWatcher received ViewModel#onCleared() callback) with key 379fc7ac-e298-4c6f-90c4-e146c76c7d1d
+12-10 23:39:47.065  4340  4340 D LeakCanary: Watching instance of androidx.lifecycle.SavedStateHandlesVM (androidx.lifecycle.SavedStateHandlesVM received ViewModel#onCleared() callback) with key 012da400-c9f5-4fe5-8705-6c2292899538
+12-10 23:39:47.065  4340  4340 D LeakCanary: Watching instance of io.github.landwarderer.futon.main.ui.MainViewModel (io.github.landwarderer.futon.main.ui.MainViewModel received ViewModel#onCleared() callback) with key b2dee9a2-1d4a-4c0d-a571-2a103abc531c
+12-10 23:39:47.065  4340  4340 D LeakCanary: Watching instance of io.github.landwarderer.futon.search.ui.suggestion.SearchSuggestionViewModel (io.github.landwarderer.futon.search.ui.suggestion.SearchSuggestionViewModel received ViewModel#onCleared() callback) with key a375e928-8151-4251-b7c7-1d8f7a8e907c
+12-10 23:39:47.093  1319  1319 D StateManager: createAtomicAnimation - fromState: Background, toState: Normal, partial trace:
+12-10 23:39:47.093  1319  1319 D StateManager: 	at com.android.quickstep.util.WorkspaceRevealAnim.prepareToAnimate(go/retraceme 43e00d9cd0eb17b3d9dd30fc1741b1c71445c4c0f7c8c9b81300265c86c5b873:22)
+12-10 23:39:47.093  1319  1319 D StateManager: 	at com.android.quickstep.util.WorkspaceRevealAnim.<init>(go/retraceme 43e00d9cd0eb17b3d9dd30fc1741b1c71445c4c0f7c8c9b81300265c86c5b873:11)
+12-10 23:39:47.093  1319  1319 D StateManager: 	at com.android.launcher3.QuickstepTransitionManager.createWallpaperOpenAnimations(go/retraceme 43e00d9cd0eb17b3d9dd30fc1741b1c71445c4c0f7c8c9b81300265c86c5b873:339)
+12-10 23:39:47.099  1319  1319 D b/311077782: LauncherAnimationRunner.setAnimation
+12-10 23:39:47.113  1319  1319 D WorkspaceRevealAnim: onAnimationEnd: workspace alpha = 1.0
+12-10 23:39:47.158  2618  4826 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-10 23:39:47.159  2618  4826 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-10 23:39:47.159  2618  4826 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-10 23:39:47.159  2618  4839 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-10 23:39:47.160  2618  4840 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-10 23:39:47.160  2618  4839 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-10 23:39:47.162  2618  4837 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-10 23:39:47.163  2618  4837 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-10 23:39:47.163  2618  4837 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.notifications [CONTEXT service_id=340 ]
+12-10 23:39:47.213  2618  4825 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-10 23:39:47.227  2618  4824 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-10 23:39:47.277  2618  4825 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-10 23:39:47.277  2618  4825 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-10 23:39:47.277  2618  4825 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-10 23:39:47.292  4794  4794 D VRI[InstrumentationActivityInvoker$EmptyActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-10 23:39:47.337  4340  4340 D LeakCanary: Watching instance of androidx.lifecycle.ReportFragment (androidx.lifecycle.ReportFragment received Fragment#onDestroy() callback) with key c9f00127-a7f7-405c-a4f5-f20c4f33f81b
+12-10 23:39:47.337  4340  4340 D LeakCanary: Watching instance of io.github.landwarderer.futon.main.ui.MainActivity (io.github.landwarderer.futon.main.ui.MainActivity received Activity#onDestroy() callback) with key e4a2ab6e-bd06-4433-9e2f-8f5c4cae83f8
+12-10 23:39:47.337  4340  4340 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.app.Activity$$ExternalSyntheticLambda0@47c008a
+12-10 23:39:47.630   647  2248 W system_server: Long monitor contention with owner binder:647_11 (1710) at int com.android.server.wm.WindowManagerService.relayoutWindow(com.android.server.wm.Session, android.view.IWindow, android.view.WindowManager$LayoutParams, int, int, int, int, int, int, android.view.WindowRelayoutResult)(WindowManagerService.java:2771) waiters=0 in int com.android.server.wm.ActivityTaskManagerService.getLastResumedActivityUserId() for 180ms
+12-10 23:39:47.652  2478  4845 I PTCommittedOperation: Receive new configuration for com.google.android.gms.notifications
+12-10 23:39:47.652  2478  4845 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-10 23:39:47.852  4794  4794 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.app.Activity$$ExternalSyntheticLambda0@af06d65
+12-10 23:39:47.894   446   476 I netd    : tetherGetStats() -> {[]} <7.05ms>
+12-10 23:39:47.942  4794  4794 D ViewRootImpl: Skipping stats log for color mode
+12-10 23:39:48.235   647   674 W system_server: Long monitor contention with owner binder:647_1D (2248) at void com.android.server.wm.ActivityClientController.activityDestroyed(android.os.IBinder)(ActivityClientController.java:305) waiters=0 in void com.android.server.wm.WindowAnimator.lambda$new$1(long) for 181ms
+12-10 23:39:48.239  1319  1319 D RecentsView: onTaskRemoved: 13, not handling task stack changes
+12-10 23:39:48.239  1319  1319 D RecentsView: onTaskRemoved: 13, not handling task stack changes
+12-10 23:39:48.240  4340  4340 D LeakCanary: Watching instance of android.widget.FrameLayout (io.github.landwarderer.futon.history.ui.HistoryListFragment received Fragment#onDestroyView() callback (references to its views should be cleared to prevent leaks)) with key dbfc6855-c08e-4c73-ba98-39ce1151912f
+12-10 23:39:48.240  4340  4340 D LeakCanary: Watching instance of androidx.lifecycle.SavedStateHandlesVM (androidx.lifecycle.SavedStateHandlesVM received ViewModel#onCleared() callback) with key b5959e7e-d315-49d5-bd1a-c566b1ec4bba
+12-10 23:39:48.241  4340  4340 D LeakCanary: Watching instance of leakcanary.internal.ViewModelClearedWatcher (leakcanary.internal.ViewModelClearedWatcher received ViewModel#onCleared() callback) with key d8e05d68-d455-4650-826b-6ebabe3200c2
+12-10 23:39:48.241  4340  4340 D LeakCanary: Watching instance of io.github.landwarderer.futon.history.ui.HistoryListViewModel (io.github.landwarderer.futon.history.ui.HistoryListViewModel received ViewModel#onCleared() callback) with key c668a8ac-9b42-4b72-af5b-70638708ba3c
+12-10 23:39:48.241  4340  4340 D LeakCanary: Watching instance of io.github.landwarderer.futon.history.ui.views.HistoryViewsViewModel (io.github.landwarderer.futon.history.ui.views.HistoryViewsViewModel received ViewModel#onCleared() callback) with key dc0f863b-7012-4aa7-a076-fbf93f4501ef
+12-10 23:39:48.241  4340  4340 D LeakCanary: Watching instance of androidx.loader.app.LoaderManagerImpl$LoaderViewModel (androidx.loader.app.LoaderManagerImpl$LoaderViewModel received ViewModel#onCleared() callback) with key 94187d61-0991-4cc0-ba08-117c2ae9c8d7
+12-10 23:39:48.350  1748  1748 V ContactsProvider: Scheduled notifyChange started.
+12-10 23:39:48.391  4340  4340 D LeakCanary: Watching instance of io.github.landwarderer.futon.history.ui.HistoryListFragment (io.github.landwarderer.futon.history.ui.HistoryListFragment received Fragment#onDestroy() callback) with key 0f082e19-6f69-492b-976d-78be56450bb8
+12-10 23:39:48.393  4340  4340 D LifecycleMonitor: Lifecycle status change: io.github.landwarderer.futon.main.ui.MainActivity@447b06 in: DESTROYED
+12-10 23:39:48.393  4340  4340 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-10 23:39:48.434  4340  4340 D ViewRootImpl: Skipping stats log for color mode
+12-10 23:39:48.562  2027  2223 D SharedPreferencesImpl: Time required to fsync /data/user/0/com.google.android.inputmethod.latin/shared_prefs/gms_icing_mdd_shared_files.xml: [<1: 1, <2: 11, <4: 13, <8: 15, <16: 10, <32: 8, <64: 5, <128: 3, <256: 3, <512: 2, <1024: 1, <2048: 0, <4096: 0, <8192: 0, <16384: 0, >=16384: 0]
+12-10 23:39:48.576  1319  1319 D RecentsView: onTaskRemoved: 12, not handling task stack changes
+12-10 23:39:48.577  1319  1319 D RecentsView: onTaskRemoved: 12, not handling task stack changes
+12-10 23:39:48.583  4340  4420 I TestRunner: finished: theContinueButtonShowsTheCoverOnTheFloatingDock(io.github.landwarderer.futon.main.ui.MainScreenDockCoverTest)

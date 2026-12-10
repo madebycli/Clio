@@ -1,0 +1,1005 @@
+12-10 23:39:01.399  4340  4420 I TestRunner: started: theLabelBesideTheIconKeepsTheBarsHeight(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)
+12-10 23:39:01.430  2618  4100 I fceb    : No previous syncToken for corpus GDD_ANDROID_AUTOFILL_FIELD_PREDICTIONS found.
+12-10 23:39:01.480  2618  4418 W hucc    : Failed to create JWT helper. This is unexpected
+12-10 23:39:01.480  2618  4418 W hucc    : java.lang.NoSuchMethodException: fyfj.getScopes []
+12-10 23:39:01.480  2618  4418 W hucc    : 	at java.lang.Class.getMethod(Class.java:2940)
+12-10 23:39:01.480  2618  4418 W hucc    : 	at java.lang.Class.getMethod(Class.java:2440)
+12-10 23:39:01.480  2618  4418 W hucc    : 	at huca.<init>(:com.google.android.gms@252635038@25.26.35 (260800-783060121):15)
+12-10 23:39:01.480  2618  4418 W hucc    : 	at hucc.<clinit>(:com.google.android.gms@252635038@25.26.35 (260800-783060121):27)
+12-10 23:39:01.480  2618  4418 W hucc    : 	at fceb.c(:com.google.android.gms@252635038@25.26.35 (260800-783060121):90)
+12-10 23:39:01.480  2618  4418 W hucc    : 	at fcdf.a(:com.google.android.gms@252635038@25.26.35 (260800-783060121):32)
+12-10 23:39:01.480  2618  4418 W hucc    : 	at fxzv.a(:com.google.android.gms@252635038@25.26.35 (260800-783060121):20)
+12-10 23:39:01.480  2618  4418 W hucc    : 	at ggcm.c(:com.google.android.gms@252635038@25.26.35 (260800-783060121):8)
+12-10 23:39:01.480  2618  4418 W hucc    : 	at ggch.a(:com.google.android.gms@252635038@25.26.35 (260800-783060121):7)
+12-10 23:39:01.480  2618  4418 W hucc    : 	at ggbk.d(:com.google.android.gms@252635038@25.26.35 (260800-783060121):3)
+12-10 23:39:01.480  2618  4418 W hucc    : 	at ggbm.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):38)
+12-10 23:39:01.480  2618  4418 W hucc    : 	at azpj.c(:com.google.android.gms@252635038@25.26.35 (260800-783060121):50)
+12-10 23:39:01.480  2618  4418 W hucc    : 	at azpj.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):70)
+12-10 23:39:01.480  2618  4418 W hucc    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-10 23:39:01.480  2618  4418 W hucc    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-10 23:39:01.480  2618  4418 W hucc    : 	at azva.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):8)
+12-10 23:39:01.480  2618  4418 W hucc    : 	at java.lang.Thread.run(Thread.java:1119)
+12-10 23:39:01.561  2618  4085 I Checkin : [AndroidCheckinProtoModule] Checkin reason type: 1 attempt count: 1.
+12-10 23:39:01.570   446  4423 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10144 0}
+12-10 23:39:01.571   446  4425 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-10 23:39:01.571   446  4424 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-10 23:39:01.582   446  4424 I resolv  : res_nsend: used send_dg 266 terrno: 0
+12-10 23:39:01.583   446  4424 I resolv  : doQuery: rcode=0, ancount=8, return value=266
+12-10 23:39:01.607  2618  2701 I Checkin : [CheckinApiChimeraService] onGetService
+12-10 23:39:01.608   446  4425 I resolv  : res_nsend: used send_dg 170 terrno: 0
+12-10 23:39:01.608   446  4425 I resolv  : doQuery: rcode=0, ancount=8, return value=170
+12-10 23:39:01.652  2618  4178 E PhenotypeFlagCommitter: Retrieving snapshot for com.google.android.gms.playlog.uploader failed
+12-10 23:39:01.652  2618  4178 E PhenotypeFlagCommitter: java.util.concurrent.TimeoutException: Timed out waiting for Task
+12-10 23:39:01.652  2618  4178 E PhenotypeFlagCommitter: 	at eque.o(:com.google.android.gms@252635038@25.26.35 (260800-783060121):53)
+12-10 23:39:01.652  2618  4178 E PhenotypeFlagCommitter: 	at eeaf.f(:com.google.android.gms@252635038@25.26.35 (260800-783060121):11)
+12-10 23:39:01.652  2618  4178 E PhenotypeFlagCommitter: 	at eeaf.j(:com.google.android.gms@252635038@25.26.35 (260800-783060121):42)
+12-10 23:39:01.652  2618  4178 E PhenotypeFlagCommitter: 	at eeaf.h(:com.google.android.gms@252635038@25.26.35 (260800-783060121):4)
+12-10 23:39:01.652  2618  4178 E PhenotypeFlagCommitter: 	at com.google.android.gms.clearcut.init.ClearcutInitChimeraIntentService.b(:com.google.android.gms@252635038@25.26.35 (260800-783060121):60)
+12-10 23:39:01.652  2618  4178 E PhenotypeFlagCommitter: 	at augs.onHandleIntent(:com.google.android.gms@252635038@25.26.35 (260800-783060121):58)
+12-10 23:39:01.652  2618  4178 E PhenotypeFlagCommitter: 	at com.google.android.gms.clearcut.init.DefaultPriorityClearcutInitChimeraIntentService.onHandleIntent(:com.google.android.gms@252635038@25.26.35 (260800-783060121):11)
+12-10 23:39:01.652  2618  4178 E PhenotypeFlagCommitter: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@252635038@25.26.35 (260800-783060121):2)
+12-10 23:39:01.652  2618  4178 E PhenotypeFlagCommitter: 	at aumo.onHandleIntent(:com.google.android.gms@252635038@25.26.35 (260800-783060121):8)
+12-10 23:39:01.652  2618  4178 E PhenotypeFlagCommitter: 	at vzd.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):64)
+12-10 23:39:01.652  2618  4178 E PhenotypeFlagCommitter: 	at vzc.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):132)
+12-10 23:39:01.652  2618  4178 E PhenotypeFlagCommitter: 	at fyac.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):21)
+12-10 23:39:01.652  2618  4178 E PhenotypeFlagCommitter: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-10 23:39:01.652  2618  4178 E PhenotypeFlagCommitter: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-10 23:39:01.652  2618  4178 E PhenotypeFlagCommitter: 	at java.lang.Thread.run(Thread.java:1119)
+12-10 23:39:01.670  2618  2839 D nativeloader: Load /product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64/libleveldbjni.so using class loader ns product-clns-9 (caller=/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk): ok
+12-10 23:39:01.681   647  1826 V SafetySourceDataValidat: Package: com.google.android.gms has expected signature
+12-10 23:39:01.683   647  1826 V SafetySourceDataValidat: Package: com.google.android.gms has expected signature
+12-10 23:39:01.683   647  1826 V SafetySourceDataValidat: Package: com.google.android.gms has expected signature
+12-10 23:39:01.697  2618  4178 W ChimeraUtils: Module com.google.android.gms.dck_stub missing resource null(0)
+12-10 23:39:01.703  2618  2701 I Checkin : [CheckinApiChimeraService] onGetService
+12-10 23:39:01.712  2478  2788 I PhenotypeResourceReader: unable to find any Phenotype resource metadata for com.google.android.feedback
+12-10 23:39:01.728  1191  2450 I AdapterProperties: getBondedDevices: length=0
+12-10 23:39:01.735  2618  2950 I constellation: [intent_handler] on init with intent Intent { act=android.intent.action.BOOT_COMPLETED flg=0x89000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }
+12-10 23:39:01.739  2618  4178 I DckStubModuleInit: Loading stub module components [CONTEXT service_id=289 ]
+12-10 23:39:01.741  2618  4178 W Dck     : Disable DCK module - Android debug build without fullaccess [CONTEXT service_id=289 ]
+12-10 23:39:01.743  2478  2478 W ChimeraUtils: Module com.google.android.gms.crisisalerts missing resource crisisalerts_module_name(0)
+12-10 23:39:01.741  2618  4178 W Dck     : Dck module not eligible for asynchronous downloading [CONTEXT service_id=289 ]
+12-10 23:39:01.801  2478  2478 W ChimeraUtils: Module com.google.android.gms.crisisalerts missing resource crisisalerts_module_name(0)
+12-10 23:39:01.814  2618  2636 W gle.android.gms: Suspending all threads took: 17.864ms
+12-10 23:39:01.844  2618  2950 I EnterpriseLoader: [ConditionsChecker] ZT config not present. [CONTEXT service_id=225 ]
+12-10 23:39:01.846  2618  2618 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.credential.manager.service.zeroparty.checkup.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+12-10 23:39:01.847  2618  2618 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.credential.manager.service.zeroparty.checkup.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+12-10 23:39:01.851  2618  4086 W ProximityAuth: [GetSyncedDevices] Attestation: No devices out of 0 passed verification.
+12-10 23:39:01.855  2618  4102 I Fido    : [FidoInitIntentOperation] Initializing Fido module, InitRuntimeState=2
+12-10 23:39:01.856  2618  2950 I EsimModuleInit: onHandleIntent action: android.intent.action.BOOT_COMPLETED [CONTEXT service_id=333 ]
+12-10 23:39:01.858  2618  2950 I EsimPhSyncer: p/h flags sync is already completed. [CONTEXT service_id=333 ]
+12-10 23:39:01.869  2478  2617 I NearbyUWB: Client com.google.android.gms (com.google.android.gms57598917) disconnecting  [CONTEXT service_id=49 ]
+12-10 23:39:01.908  2618  2950 W ChimeraUtils: Module com.google.android.gms.growth missing resource growth_module_display_name(0)
+12-10 23:39:01.912  2478  2788 I .gms.persistent: AssetManager2(0x71d364bb61f8) locale list changing from [] to [en-US]
+12-10 23:39:01.919  2478  2478 I Fido    : [AuthenticatorChimeraService] Unregistered the broadcast receiver [CONTEXT service_id=287 ]
+12-10 23:39:01.925  2618  2950 W ChimeraUtils: Module com.google.android.gms.growth missing resource growth_module_display_name(0)
+12-10 23:39:01.952   446   476 I netd    : setProcSysNet(4, 2, wlan0, retrans_time_ms, 750) <0.06ms>
+12-10 23:39:01.955  2618  4035 I GmsIntrusionDetection: [IntrusionDetectionSettingsInitIntentOperation] Disabling component: com.google.android.gms.intrusiondetection.ui.IntrusionDetectionSettingsActivity [CONTEXT service_id=437 ]
+12-10 23:39:01.959   446   476 I netd    : setProcSysNet(4, 2, wlan0, ucast_solicit, 10) <0.04ms>
+12-10 23:39:01.960   446   476 I netd    : setProcSysNet(6, 2, wlan0, retrans_time_ms, 750) <0.13ms>
+12-10 23:39:01.962   446   476 I netd    : setProcSysNet(6, 2, wlan0, ucast_solicit, 10) <0.03ms>
+12-10 23:39:01.963  2478  2617 I NearbyConnections: Client 0p:com.google.android.gms.nearby.presence disconnecting
+12-10 23:39:01.964  2478  2617 I Nearby  : Successfully shutdown executor ClientBridge.alarmExecutor. [CONTEXT service_id=49 ]
+12-10 23:39:01.969   647  1821 D FileUtils: Rounded bytes from 4110614528 to 8000000000
+12-10 23:39:01.979  2478  2816 I NearbyUWB: User opted in for analytics reporting: false. [CONTEXT service_id=49 ]
+12-10 23:39:01.979  2478  2816 I NearbyUWB: AnalyticsLogger is shutdown. [CONTEXT service_id=49 ]
+12-10 23:39:01.992  2478  4430 I NearbyConnections: Because they unbound from our service, all state for client 68986439 will now be cleaned up.
+12-10 23:39:02.008  2618  4102 I Fido    : [FidoV2EnrollmentController] Attempting to enroll Autofill Keystore keys
+12-10 23:39:02.010  2618  4102 I Fido    : [FidoV2EnrollmentController] No screen lock set.
+12-10 23:39:02.019  2618  2660 I fkev    : Shared storage file not found for com.google.android.gms.lockbox
+12-10 23:39:02.020  2618  2660 I fkev    : Unable to retrieve flag snapshot for com.google.android.gms.lockbox, using defaults.
+12-10 23:39:02.029  2618  4102 I Google Maps Android API: Validating conditions for requesting maps_core feature. [CONTEXT service_id=71 ]
+12-10 23:39:02.030  2618  4102 I Google Maps Android API: maps_core feature installed, but update is required. [CONTEXT service_id=71 ]
+12-10 23:39:02.030  2618  4102 I Google Maps Android API: Eligible to request maps_core feature. [CONTEXT service_id=71 ]
+12-10 23:39:02.030  2618  4102 I Google Maps Android API: Requesting maps_core feature using ModuleInstallApi. [CONTEXT service_id=71 ]
+12-10 23:39:02.032  2478  2494 I fkev    : Shared storage file not found for com.google.android.gms.lockbox
+12-10 23:39:02.036  2478  2494 I fkev    : Unable to retrieve flag snapshot for com.google.android.gms.lockbox, using defaults.
+12-10 23:39:02.038  2478  3241 I NearbyUWB: stop ranging called. [CONTEXT service_id=49 ]
+12-10 23:39:02.043  2618  4102 I MS_Utils: version of com.google.android.apps.maps = 1067973246
+12-10 23:39:02.071  2618  4035 I MdiSyncModule: initializing module...
+12-10 23:39:02.075   647  2189 I WifiService: getVerboseLoggingLevel uid=10144
+12-10 23:39:02.077  2478  4274 I MagicTether: [TetherService] starting runnable [CONTEXT service_id=276 ]
+12-10 23:39:02.082  2618  4035 I MdiSyncModule: module initialization completed
+12-10 23:39:02.089  2618  2950 I LSRModuleInit: Attempting to change container components state to enabled: true [CONTEXT service_id=277 ]
+12-10 23:39:02.090  2478  4430 I Nearby  : Successfully shutdown executor AnalyticsRecorder.analyticsExecutor. [CONTEXT service_id=49 ]
+12-10 23:39:02.091  2478  4274 I MagicTether: [LaunchUtils] No accounts found for enabling Instant Wifi. [CONTEXT service_id=276 ]
+12-10 23:39:02.095  2478  4274 I MagicTether: [TetherService] Registering Bluetooth state change receiver [CONTEXT service_id=276 ]
+12-10 23:39:02.105  2478  4274 I MagicTether: [TetherService] Starting Instant Hotspot feature. [CONTEXT service_id=276 ]
+12-10 23:39:02.109  2618  2636 W gle.android.gms: Suspending all threads took: 9.614ms
+12-10 23:39:02.116  2478  3412 I LSR     : Handling LSR module init in persistent process [CONTEXT service_id=277 ]
+12-10 23:39:02.136  2478  4274 I MagicTether: [LaunchUtils] No accounts found for enabling Instant Wifi. [CONTEXT service_id=276 ]
+12-10 23:39:02.145  2478  4274 I MagicTether: [ClientTetherRole] Client is disabled. [CONTEXT service_id=276 ]
+12-10 23:39:02.151  2618  4086 I MlBenchmarkInstaller: Intent: android.intent.action.BOOT_COMPLETED [CONTEXT service_id=340 ]
+12-10 23:39:02.151  2618  4086 I MlBenchmarkInstaller: onInitRuntimeState(), intent action=android.intent.action.BOOT_COMPLETED [CONTEXT service_id=340 ]
+12-10 23:39:02.152  2618  4178 I MS_RegisterService: Tachyon host: www.google.com, Tachyon port: 443
+12-10 23:39:02.156  2618  4086 W libc    : Access denied finding property "ro.hardware.chipname"
+12-10 23:39:02.156  2618  4086 W ChipsetHelper: Unknown chipset! [CONTEXT service_id=301 ]
+12-10 23:39:02.163  2618  2618 W ProviderHelper: Unknown dynamite feature providerinstaller.dynamite
+12-10 23:39:02.163  2618  2618 I DynamiteModule: Considering local module com.google.android.gms.providerinstaller.dynamite:1 and remote module com.google.android.gms.providerinstaller.dynamite:0
+12-10 23:39:02.165  2618  2618 I DynamiteModule: Selected local version of com.google.android.gms.providerinstaller.dynamite
+12-10 23:39:02.169  2478  4274 I MagicTether: [ClientNearbyCoordinator] ClientNearbyCoordinator.initialize [CONTEXT service_id=276 ]
+12-10 23:39:02.176  2618  4086 I MlBenchmarkInstallerSch: ML Benchmark installer scheduler periodic task was set up. [CONTEXT service_id=340 ]
+12-10 23:39:02.182  2618  4086 I MlBenchmarkInstaller: Device sampled out, skipping. [CONTEXT service_id=340 ]
+12-10 23:39:02.204   647  1015 I RemoteProvisionSysSvc: getRegistration(android.hardware.security.keymint.IRemotelyProvisionedComponent/default)
+12-10 23:39:02.215   647   647 I RegistrationProxy: onServiceConnected: com.android.rkpdapp.service.RemoteProvisioningService
+12-10 23:39:02.217  2618  4086 I motion_sickness: [Initializer] onInitRuntimeState, isMinSdk=true, isFeatureFlagEnabled=true, isDrivingDetectionEnabled=false isFeatureSettingEnabled=false [CONTEXT service_id=398 ]
+12-10 23:39:02.222   647  1706 I RegistrationProxy: IGetRegistrationCallback.onSuccess
+12-10 23:39:02.224  2618  2618 I MlBenchmarkInstaller: Feature unrequest success = true [CONTEXT service_id=340 ]
+12-10 23:39:02.235  2618  4102 W ChimeraUtils: Module com.google.android.gms.mobiledataplan missing resource null(0)
+12-10 23:39:02.235   647  1705 I RemoteProvisionSysSvc: Fetching key 10144 for client 214961352
+12-10 23:39:02.235   647  1705 I RegistrationProxy: getKeyAsync operation started with callback 53121377
+12-10 23:39:02.236  3365  3419 I RkpdRegistrationBinder: Key requested for : android.hardware.security.keymint.IRemotelyProvisionedComponent/default, clientUid: 1017, keyId: 10144, callback: 94072993
+12-10 23:39:02.238  3365  3419 I RkpdRegistrationBinder: Key successfully assigned to client
+12-10 23:39:02.239   647   647 I RemoteProvisionSysSvc: Successfully fetched key for client 214961352
+12-10 23:39:02.246  2478  4430 I Nearby  : Successfully shutdown executor AnalyticsRecorder.analyticsExecutor. [CONTEXT service_id=49 ]
+12-10 23:39:02.250  2618  4102 W Glide   : Failed to find GeneratedAppGlideModule. You should include an annotationProcessor compile dependency on com.github.bumptech.glide:compiler in your application and a @GlideModule annotated AppGlideModule implementation or LibraryGlideModules will be silently ignored
+12-10 23:39:02.267  1032  1032 D TileServices: Couldn't find tile for ComponentInfo{com.google.android.gms/com.google.android.gms.motionsicknessassist.settings.MotionSicknessAssistTileService}(0)
+12-10 23:39:02.269   239   239 D SoftKeymaster: system/keymaster/km_openssl/certificate_utils.cpp, Line 148: Using TAG_CERTIFICATE_NOT_BEFORE: 0
+12-10 23:39:02.269   239   239 D SoftKeymaster: system/keymaster/km_openssl/certificate_utils.cpp, Line 154: Using TAG_CERTIFICATE_NOT_AFTER: 2461449600000
+12-10 23:39:02.269   239   239 D SoftKeymaster: system/keymaster/km_openssl/certificate_utils.cpp, Line 159: Got certificate date params:  NotBefore = 0, NotAfter = 2461449600000
+12-10 23:39:02.269   239   239 D SoftKeymaster: system/keymaster/km_openssl/certificate_utils.cpp, Line 273: Setting notBefore to 0
+12-10 23:39:02.269   239   239 D SoftKeymaster: system/keymaster/km_openssl/certificate_utils.cpp, Line 282: Setting notAfter to 2461449600
+12-10 23:39:02.272  2618  4086 I Multidevice: [MultideviceModuleInitIntentOperation] Running data migration for feature settings [CONTEXT service_id=348 ]
+12-10 23:39:02.274   446   476 I netd    : tetherGetStats() -> {[]} <0.71ms>
+12-10 23:39:02.284  2478  2478 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.nearby.presence.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiServiceNoInstantApps }
+12-10 23:39:02.286  2618  4085 W KeyAttestationHandler: Certificate chain has 3 numbers of certificates [CONTEXT service_id=130 ]
+12-10 23:39:02.288  2618  4085 W KeyAttestationHandler: Certificate chain has payload byte size 1732 [CONTEXT service_id=130 ]
+12-10 23:39:02.289  2478  3241 I NearbyPresence: BroadcastEngineImplV1: Start BleAdvertiseBluetoothProvider. [CONTEXT service_id=317 ]
+12-10 23:39:02.290  2478  3241 I NearbyPresence: cyjw verified [!=] new request BroadcastEngineRequest:<priority: 400, identityManager: null, broadcastOobContext: BroadcastOobContext:<peerDevice: {}, localUwbCapabilities: {}, peerUwbConnectionInfoMap: {}, tcpServerPort: null, AdvertisementMaps: {}, dedupHint: null, isNetworkConnected: false, isBluetoothEnabled false, workSource=WorkSource{}> does not equal to the old request null [CONTEXT service_id=317 ]
+12-10 23:39:02.291  2478  3241 I NearbyPresence: cyjj verified [!=] new request BroadcastEngineRequest:<priority: 400, identityManager: null, broadcastOobContext: BroadcastOobContext:<peerDevice: {}, localUwbCapabilities: {}, peerUwbConnectionInfoMap: {}, tcpServerPort: null, AdvertisementMaps: {}, dedupHint: null, isNetworkConnected: false, isBluetoothEnabled false, workSource=WorkSource{}> does not equal to the old request null [CONTEXT service_id=317 ]
+12-10 23:39:02.292  2478  3241 I NearbyPresence: cyjy verified [!=] new request BroadcastEngineRequest:<priority: 400, identityManager: null, broadcastOobContext: BroadcastOobContext:<peerDevice: {}, localUwbCapabilities: {}, peerUwbConnectionInfoMap: {}, tcpServerPort: null, AdvertisementMaps: {}, dedupHint: null, isNetworkConnected: false, isBluetoothEnabled false, workSource=WorkSource{}> does not equal to the old request null [CONTEXT service_id=317 ]
+12-10 23:39:02.294  2478  3241 E AbstractGmsTracer: Traced class shouldn't be obfuscated: cykt [CONTEXT service_id=259 ]
+12-10 23:39:02.294   647  1826 D ConnectivityService: requestNetwork for uid/pid:10144/2618 activeRequest: null callbackRequest: 166 [NetworkRequest [ REQUEST id=167, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10144 RequestorUid: 10144 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647 isUidTracked: false declaredMethods: AVAIL|LOST
+12-10 23:39:02.295  2478  3241 I NearbyPresence: cyku verified [!=] new request BroadcastEngineRequest:<priority: 400, identityManager: null, broadcastOobContext: BroadcastOobContext:<peerDevice: {}, localUwbCapabilities: {}, peerUwbConnectionInfoMap: {}, tcpServerPort: null, AdvertisementMaps: {}, dedupHint: null, isNetworkConnected: false, isBluetoothEnabled false, workSource=WorkSource{}> does not equal to the old request null [CONTEXT service_id=317 ]
+12-10 23:39:02.297   647   943 D ConnectivityService: NetReassign [167 : null → 100] [c 1] [a 0] [i 1]
+12-10 23:39:02.299  2478  3241 I NearbyPresence: MdnsServerProviderController is not enabled or requested [CONTEXT service_id=317 ]
+12-10 23:39:02.300   647   937 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=167, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10144 RequestorUid: 10144 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ]
+12-10 23:39:02.300   647   937 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=167, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10144 RequestorUid: 10144 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ]
+12-10 23:39:02.300   647   937 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=167, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10144 RequestorUid: 10144 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ]
+12-10 23:39:02.301   647   937 V WifiNetworkFactory: Accepted network request NetworkRequest [ REQUEST id=167, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10144 RequestorUid: 10144 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ]
+12-10 23:39:02.301   647   937 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=167, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10144 RequestorUid: 10144 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ]
+12-10 23:39:02.303   647   943 D ConnectivityService: NetReassign [no changes] [c 0] [a 3] [i 1]
+12-10 23:39:02.303  2478  3241 I NearbyPresence: BleAdvertiseProviderController: request.isRequested() false [CONTEXT service_id=317 ]
+12-10 23:39:02.305  2618  4086 D nativeloader: Load /product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64/libdatastore_shared_counter.so using class loader ns product-clns-9 (caller=/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk): ok
+12-10 23:39:02.307  2618  4086 I MultideviceSync: [Common:MultideviceSyncInitIntentOperation] Init runtime state. flags: 2 [CONTEXT service_id=407 ]
+12-10 23:39:02.315  2478  3241 I NearbyPresence: BroadcastEngineImplV1: Overriding the broadcastV1 request to : BroadcastEngineRequest:<priority: 400, identityManager: null, broadcastOobContext: BroadcastOobContext:<peerDevice: {}, localUwbCapabilities: {}, peerUwbConnectionInfoMap: {}, tcpServerPort: null, AdvertisementMaps: {}, dedupHint: [-35, 66, 78, -21, -99, 7, -86, -20], isNetworkConnected: false, isBluetoothEnabled false, workSource=WorkSource{}> [CONTEXT service_id=317 ]
+12-10 23:39:02.317  2478  4410 I LSR     : No periodic upload requests, periodic reporting should be disabled [CONTEXT service_id=277 ]
+12-10 23:39:02.317  2478  2789 I LSR     : Centralized reporting is disabled for all accounts [CONTEXT service_id=277 ]
+12-10 23:39:02.323  2618  4035 W MDM     : [145] cnxk.d: Q+ devices does not need device admin.
+12-10 23:39:02.338  2618  4102 I Nearby  : is blocked device type false, isAuto=false, isIot=false, isLatchsky=false, isChinaWearable=false, isTv=false, isWearable=false (supportWearOs=false), isChromeOsDevice=false (supportChromeOs=false) [CONTEXT service_id=49 ]
+12-10 23:39:02.343  2618  2950 I NearbyFastPair: onInitRuntimeState isEnableWearableListener: false [CONTEXT service_id=265 ]
+12-10 23:39:02.352  2618  2950 I NearbyFastPair: FastPairInitIntentOperation: check the Footprints sync tasks. [CONTEXT service_id=265 ]
+12-10 23:39:02.352  2618  2950 I NearbyFastPair: TaskSchedulerUtils cancelTask TAG_FOOTPRINTS_PERIODIC_SCHEDULE success. [CONTEXT service_id=265 ]
+12-10 23:39:02.352  2618  2950 I NearbyFastPair: TSS scheduleFootprintsOneOffSync: not enable [CONTEXT service_id=265 ]
+12-10 23:39:02.361  2618  2950 W libc    : Access denied finding property "ro.hardware.chipname"
+12-10 23:39:02.362  2618  2950 W ChipsetHelper: Unknown chipset! [CONTEXT service_id=301 ]
+12-10 23:39:02.363  2618  2950 I NnApiDriverManager: Registering application with chipset 'unknown' [CONTEXT service_id=301 ]
+12-10 23:39:02.365  2478  2478 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.nearby.presence.service.START xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiServiceNoInstantApps }
+12-10 23:39:02.365  2478  2478 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.nearby.presence.service.START xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiServiceNoInstantApps }
+12-10 23:39:02.375  2618  4102 I NearbyDiscovery: Trigger rescan contextual cards [CONTEXT service_id=265 ]
+12-10 23:39:02.379  2618  4102 I NearbyDiscovery: FastPair: HeadsetPieceImage, grant permission files:0 [CONTEXT service_id=265 ]
+12-10 23:39:02.383  2478  3241 I NearbyPresence: BroadcastEngineImplV1: Enabling engine. [CONTEXT service_id=317 ]
+12-10 23:39:02.387  2478  2478 I NearbyDiscovery: DiscoveryService onStartCommand action: com.google.android.gms.nearby.discovery:ACTION_INIT_RUNTIME_STATE [CONTEXT service_id=265 ]
+12-10 23:39:02.391  2478  3412 I LSR     : Refreshing periodic location reporting state [CONTEXT service_id=277 ]
+12-10 23:39:02.396  2478  3241 I NearbyPresence: cyjy verified [!=] new request BroadcastEngineRequest:<priority: 400, identityManager: null, broadcastOobContext: BroadcastOobContext:<peerDevice: {}, localUwbCapabilities: {}, peerUwbConnectionInfoMap: {}, tcpServerPort: null, AdvertisementMaps: {}, dedupHint: [-35, 66, 78, -21, -99, 7, -86, -20], isNetworkConnected: false, isBluetoothEnabled true, workSource=WorkSource{}> does not equal to the old request BroadcastEngineRequest:<priority: 400, identityManager: null, broadcastOobContext: BroadcastOobContext:<peerDevice: {}, localUwbCapabilities: {}, peerUwbConnectionInfoMap: {}, tcpServerPort: null, AdvertisementMaps: {}, dedupHint: null, isNetworkConnected: false, isBluetoothEnabled false, workSource=WorkSource{}> [CONTEXT service_id=317 ]
+12-10 23:39:02.397  2618  3055 I Multidevice: [faop] Running data migration for XdFeature parent setting -> categories [CONTEXT service_id=348 ]
+12-10 23:39:02.398  2618  4086 I NearbySharing: onBindSlice failed since shareTargets is empty
+12-10 23:39:02.402  2618  4035 I Pay     : Pay module init: 2 / 0 / 0 [CONTEXT service_id=198 ]
+12-10 23:39:02.404  2618  4086 I NearbySharing: Granted slice and uri permissions to android
+12-10 23:39:02.409  2618  4178 I MS_RegUtils: checking registration with Lighter
+12-10 23:39:02.412  2618  4086 I NearbySharing: Granted slice and uri permissions to com.google.android.apps.nbu.files
+12-10 23:39:02.412  2618  2618 I NearbySharing: SharingTileService created.
+12-10 23:39:02.416  2478  3241 I NearbyPresence: cyku verified [==] new request BroadcastEngineRequest:<priority: 400, identityManager: null, broadcastOobContext: BroadcastOobContext:<peerDevice: {}, localUwbCapabilities: {}, peerUwbConnectionInfoMap: {}, tcpServerPort: null, AdvertisementMaps: {}, dedupHint: [-35, 66, 78, -21, -99, 7, -86, -20], isNetworkConnected: false, isBluetoothEnabled true, workSource=WorkSource{}> equals to the old request [CONTEXT service_id=317 ]
+12-10 23:39:02.416  2478  3241 W NearbyPresence: TidepoolIdentityProvider: Main Tidepool status toggle not enabled! Returned empty broadcast credentials. [CONTEXT service_id=317 ]
+12-10 23:39:02.427  2618  2839 W ConfigurationContentLdr: ContentProvider query returned null cursor, using default values
+12-10 23:39:02.429  2618  2950 I NnApiDriverManager: Registering application with GPU 'Android Emulator OpenGL ES Translator (Google SwiftShader)' by 'Google (Google Inc.)' [CONTEXT service_id=301 ]
+12-10 23:39:02.430  2618  4086 I NearbySharing: com.google.android.gms.nearby.sharing.receive.SamsungQrCodeActivity enable=false
+12-10 23:39:02.431  2618  2839 I LT_StubFactory: tachyonHostName = instantmessaging-pa.googleapis.com and tachyonPortNumber = 443
+12-10 23:39:02.431  2618  2839 D LT_OkHttpChannelBuilder: Using Spatula header keyless authentication.
+12-10 23:39:02.444  2478  2478 I NearbySharing: ReceiveSurfaceService started
+12-10 23:39:02.446  2618  2950 I DeletedNullContactsCleanup: Scheduling the service.
+12-10 23:39:02.447  2478  2478 I NearbySharing: SendSurfaceService started
+12-10 23:39:02.451  2618  2950 I BackupAndSyncValidation: Scheduling the service.
+12-10 23:39:02.456  2618  2950 I BackupAndSyncValidation: Scheduling the service.
+12-10 23:39:02.456  2618  4086 I NearbySharing: Runtime state initialization complete. Sharing is enabled.
+12-10 23:39:02.458  2618  2618 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.auth.service.START xflg=0x4 pkg=com.google.android.gms }
+12-10 23:39:02.458  2618  2618 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.auth.service.START xflg=0x4 pkg=com.google.android.gms }
+12-10 23:39:02.462  2478  4274 I MagicTether: [LaunchUtils] No accounts found for enabling Instant Wifi. [CONTEXT service_id=276 ]
+12-10 23:39:02.464  1632  1651 I AiAiEcho: Settings changed for uri: content://settings/secure/nearby_sharing_component
+12-10 23:39:02.465  2618  2950 I PeopleInitIntentOp: Not initializing debuggability [CONTEXT service_id=5 ]
+12-10 23:39:02.468  2618  4102 W PeoplePU: getServiceInfo failed.
+12-10 23:39:02.468  2618  4102 W PeoplePU: android.content.pm.PackageManager$NameNotFoundException: ComponentInfo{com.google.android.gms/com.google.android.gms.people.sync.focus.ContactsSyncAdapterService}
+12-10 23:39:02.468  2618  4102 W PeoplePU: 	at android.app.ApplicationPackageManager.getServiceInfo(ApplicationPackageManager.java:650)
+12-10 23:39:02.468  2618  4102 W PeoplePU: 	at android.app.ApplicationPackageManager.getServiceInfo(ApplicationPackageManager.java:633)
+12-10 23:39:02.468  2618  4102 W PeoplePU: 	at ecwn.a(:com.google.android.gms@252635038@25.26.35 (260800-783060121):33)
+12-10 23:39:02.468  2618  4102 W PeoplePU: 	at com.google.android.gms.people.sync.focus.ContactsSyncIntentOperation.onHandleIntent(:com.google.android.gms@252635038@25.26.35 (260800-783060121):946)
+12-10 23:39:02.468  2618  4102 W PeoplePU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@252635038@25.26.35 (260800-783060121):2)
+12-10 23:39:02.468  2618  4102 W PeoplePU: 	at aumo.onHandleIntent(:com.google.android.gms@252635038@25.26.35 (260800-783060121):8)
+12-10 23:39:02.468  2618  4102 W PeoplePU: 	at vzd.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):64)
+12-10 23:39:02.468  2618  4102 W PeoplePU: 	at vzc.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):132)
+12-10 23:39:02.468  2618  4102 W PeoplePU: 	at fyac.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):21)
+12-10 23:39:02.468  2618  4102 W PeoplePU: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-10 23:39:02.468  2618  4102 W PeoplePU: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-10 23:39:02.468  2618  4102 W PeoplePU: 	at java.lang.Thread.run(Thread.java:1119)
+12-10 23:39:02.470  1632  1973 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-10 23:39:02.470  1632  1973 I AiAiEcho: EchoTargets:
+12-10 23:39:02.470  1632  1973 I AiAiEcho: Filtered by AiAi flag check:
+12-10 23:39:02.470  1632  1973 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-10 23:39:02.470  1632  1973 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-10 23:39:02.470  1632  1973 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-10 23:39:02.470  1632  1973 I AiAiEcho: EchoTargets:
+12-10 23:39:02.470  1632  1973 I AiAiEcho: Filtered by AiAi flag check:
+12-10 23:39:02.470  1632  1973 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-10 23:39:02.470  1632  1973 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-10 23:39:02.471  2618  4102 I FSA2_ContactsSyncIntentOp: Sync is disabled. Skip prepareToSync
+12-10 23:39:02.471  1632  1973 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-10 23:39:02.477  1632  1973 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-10 23:39:02.479  1319  1319 D SsBaseTemplateCard: No text view can be set up
+12-10 23:39:02.479  2618  4434 I FA-SVC  : App measurement initialized, version: 252635
+12-10 23:39:02.480  1319  1319 D SsBaseTemplateCard: Passed-in item info is null
+12-10 23:39:02.480  1319  1319 D SsBaseTemplateCard: Passed-in item info is null
+12-10 23:39:02.480  1319  1319 D SsBaseTemplateCard: Passed-in item info is null
+12-10 23:39:02.480  1319  1319 I SsBaseTemplateCard: Secondary card pane is null
+12-10 23:39:02.482  2478  2788 I .gms.persistent: AssetManager2(0x71d364badb98) locale list changing from [] to [en-US]
+12-10 23:39:02.482  2478  4438 I Nearby  : is blocked device type false, isAuto=false, isIot=false, isLatchsky=false, isChinaWearable=false, isTv=false, isWearable=false (supportWearOs=false), isChromeOsDevice=false (supportChromeOs=false) [CONTEXT service_id=49 ]
+12-10 23:39:02.484  1032  1032 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-10 23:39:02.488  2478  4274 I TetheringManager: registerTetheringEventCallback:com.google.android.gms
+12-10 23:39:02.493  2618  4086 I PersonalSafety: onInitRuntimeState [CONTEXT service_id=310 ]
+12-10 23:39:02.494  2618  4086 I PersonalSafety: Attempt to start PersonalSafetyService [CONTEXT service_id=310 ]
+12-10 23:39:02.501  2478  2478 I PersonalSafety: Init [CONTEXT service_id=310 ]
+12-10 23:39:02.502  2618  2618 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.findmydevice.spot.service.management.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+12-10 23:39:02.502  2618  2618 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.findmydevice.spot.service.management.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+12-10 23:39:02.502  2618  4086 I PersonalSafety: Entry under S&E status true, true, true  [CONTEXT service_id=310 ]
+12-10 23:39:02.506  2618  2839 D LT_LitBstrpCntrl: Initializing BootstrapController Instance
+12-10 23:39:02.508  2478  2478 I PersonalSafety: enabling createOptionalComponents [CONTEXT service_id=310 ]
+12-10 23:39:02.508  2478  4438 I LSR     : Centralized reporting is disabled for all accounts [CONTEXT service_id=277 ]
+12-10 23:39:02.511  2478  4438 W Settings: Setting airplane_mode_on has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-10 23:39:02.514  2618  4102 W ChimeraUtils: Module com.google.android.gms.phonesky_recovery missing resource null(0)
+12-10 23:39:02.516  2478  4438 I PersonalSafety: Create createOptionalComponents: true true false false [CONTEXT service_id=310 ]
+12-10 23:39:02.516  2478  2617 I NearbyConnections: Client 202595095 requested setting downloads directory to null.
+12-10 23:39:02.517  2478  2617 I NearbyConnections: Client 202595095 with package name 0p:com.google.android.gms.magictether.nearby and sdk version 252635000 has connected, downloads dir is set to null.
+12-10 23:39:02.518  2478  3241 W NearbyPresence: TidepoolIdentityProvider: Main Tidepool status toggle not enabled! Returned empty shared credentials. [CONTEXT service_id=317 ]
+12-10 23:39:02.519  2478  2996 I Nearby  : is blocked device type false, isAuto=false, isIot=false, isLatchsky=false, isChinaWearable=false, isTv=false, isWearable=false (supportWearOs=false), isChromeOsDevice=false (supportChromeOs=false) [CONTEXT service_id=49 ]
+12-10 23:39:02.520  2478  2996 I NearbyDiscovery: DiscoveryController, showNotification, itemSize=0 [CONTEXT service_id=265 ]
+12-10 23:39:02.520  2478  3241 I NearbyPresence: IdentityManager: register with identity provider name com.google.gms.tidepool broadcast size 0 discover size 0 [CONTEXT service_id=317 ]
+12-10 23:39:02.522  2478  3047 I LSR     : No periodic upload requests, periodic reporting should be disabled [CONTEXT service_id=277 ]
+12-10 23:39:02.522  1608  1615 W FuseDaemon: Suspending all threads took: 12.298ms
+12-10 23:39:02.523  2478  3047 I LSR     : Reporting should be enabled: false [CONTEXT service_id=277 ]
+12-10 23:39:02.525  2478  4430 I Nearby  : Successfully shutdown executor AnalyticsRecorder.analyticsExecutor. [CONTEXT service_id=49 ]
+12-10 23:39:02.526  2478  4430 I Nearby  : Successfully shutdown executor EndpointIdManager.roatateEndpointIdAlarmExecutor. [CONTEXT service_id=49 ]
+12-10 23:39:02.526  2478  4430 I Nearby  : Successfully shutdown executor PayloadManager.streamPayloadExecutor. [CONTEXT service_id=49 ]
+12-10 23:39:02.526  2478  4430 I Nearby  : Successfully shutdown executor PayloadManager.filePayloadExecutor. [CONTEXT service_id=49 ]
+12-10 23:39:02.526  2478  4430 I Nearby  : Successfully shutdown executor PayloadManager.bytesPayloadExecutor. [CONTEXT service_id=49 ]
+12-10 23:39:02.526  2478  4430 I Nearby  : Successfully shutdown executor ClientProxy.endpointRotationAlarmExecutor. [CONTEXT service_id=49 ]
+12-10 23:39:02.526  2478  4430 I Nearby  : Successfully shutdown executor ClientProxy.endpointIdRotationExecutor. [CONTEXT service_id=49 ]
+12-10 23:39:02.533  2478  2617 I NearbyUWB: onGetService: Create client bridge with key com.google.android.gms220555342 [CONTEXT service_id=49 ]
+12-10 23:39:02.543   647   943 D ConnectivityService: NetReassign [no changes] [c 0] [a 0] [i 1]
+12-10 23:39:02.545   446  4448 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10144 0}
+12-10 23:39:02.546   446  4450 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-10 23:39:02.546   446  4449 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-10 23:39:02.546   446  4449 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7e19de914810
+12-10 23:39:02.546   446  4449 I resolv  : doQuery: rcode=0, ancount=8, return value=264
+12-10 23:39:02.546   446  4450 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7e1a1e908610
+12-10 23:39:02.547   446  4450 I resolv  : doQuery: rcode=0, ancount=8, return value=168
+12-10 23:39:02.570  2618  2831 I GmsDebugLogger: [53] +mlkit.barcode.ui:0
+12-10 23:39:02.585  2478  2996 I NearbyDiscovery: Show notifications: 0 total, no changes since last shown, no-op. [CONTEXT service_id=265 ]
+12-10 23:39:02.586  2478  2789 D BluetoothAdapter: isLeEnabled(): ON
+12-10 23:39:02.588  2478  4274 I MagicTether: [LaunchUtils] No accounts found for enabling Instant Wifi. [CONTEXT service_id=276 ]
+12-10 23:39:02.588  2478  3241 I NearbyPresence: NetworkMonitorImpl started. [CONTEXT service_id=317 ]
+12-10 23:39:02.589  2478  2860 I NearbyPresence: NetworkMonitorImpl onAvailable 100 [CONTEXT service_id=317 ]
+12-10 23:39:02.589  2478  3241 I NearbyPresence: Scheduled Presence server sync periodic task with period 72000 seconds. [CONTEXT service_id=317 ]
+12-10 23:39:02.591  2478  3047 I LSR     : Stopping periodic location reporting [CONTEXT service_id=277 ]
+12-10 23:39:02.593  2478  2860 I NearbyPresence: NetworkMonitorImpl onLinkPropertiesChanged 100 [CONTEXT service_id=317 ]
+12-10 23:39:02.594  2618  4255 I ChimeraConfigurator: Starting update, reason: 4 urgentFeatures: mlkit.barcode.ui:0
+12-10 23:39:02.596  2478  4438 D CompatChangeReporter: Compat change id reported: 386727721; UID 10144; state: ENABLED
+12-10 23:39:02.599  2478  3241 I NearbyPresence: cyjy verified [==] new request BroadcastEngineRequest:<priority: 400, identityManager: null, broadcastOobContext: BroadcastOobContext:<peerDevice: {}, localUwbCapabilities: {}, peerUwbConnectionInfoMap: {}, tcpServerPort: null, AdvertisementMaps: {}, dedupHint: [-35, 66, 78, -21, -99, 7, -86, -20], isNetworkConnected: true, isBluetoothEnabled true, workSource=WorkSource{}> equals to the old request [CONTEXT service_id=317 ]
+12-10 23:39:02.600  2478  3241 I NearbyPresence: cyku verified [==] new request BroadcastEngineRequest:<priority: 400, identityManager: null, broadcastOobContext: BroadcastOobContext:<peerDevice: {}, localUwbCapabilities: {}, peerUwbConnectionInfoMap: {}, tcpServerPort: null, AdvertisementMaps: {}, dedupHint: [-35, 66, 78, -21, -99, 7, -86, -20], isNetworkConnected: true, isBluetoothEnabled true, workSource=WorkSource{}> equals to the old request [CONTEXT service_id=317 ]
+12-10 23:39:02.609  2618  4253 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-10 23:39:02.609  2618  4253 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-10 23:39:02.608  2478  4274 W MagicTether: [HostEnablementUtils] Invalid account list. [CONTEXT service_id=276 ]
+12-10 23:39:02.610  2618  4253 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-10 23:39:02.619  2478  2788 I .gms.persistent: AssetManager2(0x71d364bacf18) locale list changing from [] to [en-US]
+12-10 23:39:02.646  2478  4438 I PersonalSafety: InfL empty for accounts on device [CONTEXT service_id=310 ]
+12-10 23:39:02.648  2618  4255 I ChimeraConfigurator: Detected pending changes for urgent request: [mlkit.barcode.ui]. Pending module sets: container:2526359260800+mlkit.barcode.ui+vision.barcode,tflite_dynamite:2640104055100800+tflite_dynamite
+12-10 23:39:02.656  2618  4255 I GmsDebugLogger: [73] 1801
+12-10 23:39:02.669  2478  2617 I NearbyUWB: Analytics is enabled for package uwb.client.3p [CONTEXT service_id=49 ]
+12-10 23:39:02.670  2478  2617 I NearbyUWB: Use the cached context to create the client bridge [CONTEXT service_id=49 ]
+12-10 23:39:02.674  2618  4255 W ZappDownloader: No successful Zapp module downloads for requested modules [MlkitBarcodeUi.optional:252635100800:permitMetered, VisionBarcode.optional:252635100800:permitMetered, TfliteDynamiteDynamite.integ:264010405100800:permitMetered].
+12-10 23:39:02.674  2618  4255 I GmsDebugLogger: [30] [MlkitBarcodeUi.optional:252635100800],[VisionBarcode.optional:252635100800],[TfliteDynamiteDynamite.integ:264010405100800]
+12-10 23:39:02.675  2478  2617 I NearbyUWB: Client 220555342 with package name com.google.android.gms, 0p Identifier null, and sdk version 252635000 has connected. [CONTEXT service_id=49 ]
+12-10 23:39:02.679  2618  4085 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-10 23:39:02.679  2618  4085 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@252635038@25.26.35 (260800-783060121):204)
+12-10 23:39:02.679  2618  4085 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@252635038@25.26.35 (260800-783060121):4)
+12-10 23:39:02.683  2618  2950 I AlarmManager: setExactAndAllowWhileIdle [name: RemindersNSREFRESH_TIME_REMINDERS_ALARM type: 0 triggerAtMillis: 1796947200000]
+12-10 23:39:02.695  2618  4255 W ChimeraConfigService: Retry attempt was throttled. [CONTEXT service_id=264 ]
+12-10 23:39:02.695  2618  4255 I ChimeraConfigurator: Update complete: success
+12-10 23:39:02.696  2478  4274 I MagicTether: [TetherService] Registering Tidepool update listener [CONTEXT service_id=276 ]
+12-10 23:39:02.713  2478  4274 I MagicTether: [LaunchUtils] No accounts found for enabling Instant Wifi. [CONTEXT service_id=276 ]
+12-10 23:39:02.715  2478  2478 I MagicTether: [TetherService] Stopping Instant Hotspot feature. [CONTEXT service_id=276 ]
+12-10 23:39:02.717  2478  2478 I MagicTether: [TetherService] Stopping Nearby component. [CONTEXT service_id=276 ]
+12-10 23:39:02.722  2478  2478 I MagicTether: [LaunchUtils] No accounts found for enabling Instant Wifi. [CONTEXT service_id=276 ]
+12-10 23:39:02.727  2478  4038 I MagicTether: [AutoDisconnectIntentOperation] Canceling task. [CONTEXT service_id=276 ]
+12-10 23:39:02.730  2478  4038 I MagicTether: [LaunchUtils] No accounts found for enabling Instant Wifi. [CONTEXT service_id=276 ]
+12-10 23:39:02.740  2478  4430 I Nearby  : Successfully shutdown executor AnalyticsRecorder.analyticsExecutor. [CONTEXT service_id=49 ]
+12-10 23:39:02.749  2618  4255 I GmsModuleFndr: Beginning GMS chimera module scan
+12-10 23:39:02.758  2452  2452 D CarrierSvcBindHelper: onPackageModified: com.google.android.gms
+12-10 23:39:02.760   647   678 W IPCThreadState: Sending oneway calls to frozen process.
+12-10 23:39:02.760  1319  1352 D PackageUpdatedTask: Package updated: mOp=UPDATE packages=[com.google.android.gms], user=UserHandle{0}
+12-10 23:39:02.763  2452  2612 I SatelliteAppTracker: onPackageModified : com.google.android.gms
+12-10 23:39:02.765  1319  1352 W AllAppsList: updatePackage: no Activities matched updated package, removing any AppInfo with package=com.google.android.gms, user=UserHandle{0}
+12-10 23:39:02.766  1042  2261 I PermissionControllerServiceImpl: Updating user sensitive for uid 10144
+12-10 23:39:02.768  1632  2349 I AiAiEcho: AppIndexer Package:[com.google.android.gms] UserProfile:[0] Enabled:[true].
+12-10 23:39:02.769  2452  2452 D CarrierSvcBindHelper: No carrier app for: 0
+12-10 23:39:02.769  2478  4274 I MagicTether: [LaunchUtils] No accounts found for enabling Instant Wifi. [CONTEXT service_id=276 ]
+12-10 23:39:02.772  1632  2349 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.gms], userId:[0], reason:[package is updated.].
+12-10 23:39:02.785  2478  4038 I MagicTether: [LaunchUtils] No accounts found for enabling Instant Wifi. [CONTEXT service_id=276 ]
+12-10 23:39:02.791  2618  4255 I ModuleSetResolution: Computing pending module set with APKs: [[AdsFdrDynamite.integ:250505301100000], [Cronetdynamite:252635260800], [Dynamiteloader:252635260000], [Dynamitemodulesa:252635260000], [Dynamitemodulesc:252635260000], [Googlecertificates:252635260000], [Mapsdynamite:252635260000], [Measurementdynamite:252635260000]]
+12-10 23:39:02.795  2452  2452 E SmsApplication: com.google.android.apps.messaging lost android:read_cell_broadcasts:  (fixing)
+12-10 23:39:02.796  1032  1032 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-10 23:39:02.797  2618  4036 I SemanticLocation: [Scheduler] Housekeeping Task com.google.android.gms.semanticlocation.mdd.MddDownloadScheduleService.schedule_mdd_task is scheduled to run at cadence ciuz@f54cbcf [CONTEXT service_id=173 ]
+12-10 23:39:02.798  2618  4036 I SemanticLocation: [Scheduler] Housekeeping Task com.google.android.gms.semanticlocation.service.SemanticLocationCleanupJob.SemanticLocationRemovedAccountsCleanup is scheduled to run at cadence ciuz@55f9c24 [CONTEXT service_id=173 ]
+12-10 23:39:02.803  2478  4274 I MagicTether: [TetherService] starting runnable [CONTEXT service_id=276 ]
+12-10 23:39:02.808   647   767 I RoleService: Granting default roles...
+12-10 23:39:02.815  2618  2950 I SemanticLocation: [Scheduler] Housekeeping Task com.google.android.gms.semanticlocationhistory.geller.GellerCleanupService.GellerCleanup is scheduled to run at cadence ciuz@55f9c24 [CONTEXT service_id=173 ]
+12-10 23:39:02.820  2618  2950 I SemanticLocation: [Scheduler] Housekeeping Task com.google.android.gms.semanticlocationhistory.settings.LocationHistoryActiveProcessingService.LocationHistoryActiveProcessing is scheduled to run at cadence ciuz@55f9c24 [CONTEXT service_id=173 ]
+12-10 23:39:02.821  2618  2950 I SemanticLocation: [Scheduler] Housekeeping Task com.google.android.gms.semanticlocationhistory.settings.SettingsSyncService.OdlhSettingsSyncTask is scheduled to run at cadence ciuh@320a38d [CONTEXT service_id=173 ]
+12-10 23:39:02.822  2618  2950 I SemanticLocation: [Scheduler] Housekeeping Task com.google.android.gms.semanticlocationhistory.settings.OdlhTombstonesCleanupJob.OdlhTombstonesCleanupJob is scheduled to run at cadence ciuz@55f9c24 [CONTEXT service_id=173 ]
+12-10 23:39:02.823  2618  2950 I SemanticLocation: [Scheduler] Housekeeping Task com.google.android.gms.semanticlocationhistory.db.OdlhDatabaseCleanupJob.OdlhDatabaseCleanup is scheduled to run at cadence ciuz@55f9c24 [CONTEXT service_id=173 ]
+12-10 23:39:02.824  2618  2950 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.db.OdlhRemovedAccountsCleanupJob.OdlhRemovedAccountsCleanup is scheduled to run EVERY_14_DAYS [CONTEXT service_id=173 ]
+12-10 23:39:02.829  2618  2950 I SemanticLocation: [Scheduler] Housekeeping Task com.google.android.gms.semanticlocationhistory.db.OdlhUserEditSyncJob.OdlhUserEditSync is scheduled to run at cadence ciuz@55f9c24 [CONTEXT service_id=173 ]
+12-10 23:39:02.829  2452  2608 D ImsResolver: maybeAddedImsService, packageName: com.google.android.gms
+12-10 23:39:02.829  2452  2608 V ImsResolver: searchForImsServices: package=com.google.android.gms, users=[UserHandle{0}]
+12-10 23:39:02.830  2452  2608 V ImsResolver: searchForImsServices: package=com.google.android.gms, users=[UserHandle{0}]
+12-10 23:39:02.832  2452  2452 D SatelliteController: packageStateChanged: package:com.google.android.gms DefaultSmsPackageName:com.google.android.apps.messaging
+12-10 23:39:02.834  2452  2452 V SatelliteController: Neither SMS or SatelliteGateway package
+12-10 23:39:02.835  2452  2452 E SmsApplication: com.google.android.apps.messaging lost android:read_cell_broadcasts:  (fixing)
+12-10 23:39:02.837  2618  2950 I SemanticLocation: [Scheduler] Housekeeping Task com.google.android.gms.semanticlocationhistory.monitoring.MonitoringService.MonitoringService is scheduled to run at cadence ciuz@55f9c24 [CONTEXT service_id=173 ]
+12-10 23:39:02.838  2618  2950 I SemanticLocation: [Scheduler] Housekeeping Task com.google.android.gms.semanticlocationhistory.db.OdlhPppCleanupJob.OdlhPppCleanup is scheduled to run at cadence ciuz@55f9c24 [CONTEXT service_id=173 ]
+12-10 23:39:02.838  2618  2950 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.deidentifieddata.storevisits.StoreVisitsProcessingService.StoreVisitsProcessing is scheduled to run EVERY_6_HOURS [CONTEXT service_id=173 ]
+12-10 23:39:02.840  2618  2950 I SemanticLocation: [Scheduler] Housekeeping Task com.google.android.gms.semanticlocationhistory.deidentifieddata.wifi.WifiPlaceVisitProcessingService.WifiPlaceVisit is scheduled to run at cadence ciuz@55f9c24 [CONTEXT service_id=173 ]
+12-10 23:39:02.841  2618  2950 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.deidentifieddata.uploads.BatchDeidentifiedDataUploadService.BatchDeidentifiedDataUpload is scheduled to run EVERY_6_HOURS [CONTEXT service_id=173 ]
+12-10 23:39:02.841  2618  2950 I SemanticLocation: [Scheduler] Housekeeping Task com.google.android.gms.semanticlocationhistory.deidentifieddata.historicalbusyness.TransientHistoricalBusynessProcessingService.TransientHistoricalBusyness is scheduled to run at cadence ciuh@320a38d [CONTEXT service_id=173 ]
+12-10 23:39:02.842   647  1145 W SignedPackage: Package doesn't have required signing certificate: com.google.android.retaildemo
+12-10 23:39:02.848  2618  4255 I ModuleSetResolution: Pending container module APKs: []
+12-10 23:39:02.848  2618  4255 I ModuleSetResolution: Pending non-container module APKs: []
+12-10 23:39:02.849  1042  2261 I PermissionControllerServiceImpl: Updating user sensitive for uid 10144
+12-10 23:39:02.850  2452  2452 D SatelliteAccessController: Current default SMS app:ComponentInfo{com.google.android.apps.messaging/com.google.android.apps.messaging.shared.receiver.SmsDeliverReceiver}
+12-10 23:39:02.851  2452  2452 D SatelliteController: getSelectedSatelliteSubId: subId=-1
+12-10 23:39:02.852  2618  2950 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.pulp.PulpInferenceService.PulpInference is scheduled to run EVERY_DAY [CONTEXT service_id=173 ]
+12-10 23:39:02.856   647  1145 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-10 23:39:02.858  2452  2452 D SatelliteAccessController: supportedMsgApps:com.google.android.apps.messaging
+12-10 23:39:02.858  2618  2950 I SemanticLocation: [Scheduler] Housekeeping Task com.google.android.gms.semanticlocationhistory.pulp.PulpMddDownloadScheduleService.PulpMddRefreshDownloadTask is scheduled to run at cadence ciuz@55f9c24 [CONTEXT service_id=173 ]
+12-10 23:39:02.860  2618  2950 I SemanticLocation: [Scheduler] Housekeeping Task com.google.android.gms.semanticlocationhistory.pulp.PulpMddMaintenanceService.PulpMddMaintenanceTask is scheduled to run at cadence ciuz@55f9c24 [CONTEXT service_id=173 ]
+12-10 23:39:02.861  2618  2950 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.deidentifieddata.pulptraining.PulpTrainingService.PulpTraining is scheduled to run EVERY_7_DAYS [CONTEXT service_id=173 ]
+12-10 23:39:02.863  2618  2950 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.topplace.TopPlaceProcessingService.TopPlaceProcessing is scheduled to run EVERY_3_DAYS [CONTEXT service_id=173 ]
+12-10 23:39:02.866  2478  2617 I NearbyConnections: Client 68986439 requested setting downloads directory to null.
+12-10 23:39:02.869  2618  2950 I SemanticLocation: [Scheduler] Housekeeping Task com.google.android.gms.semanticlocationhistory.federated.FederatedScheduleService.FederatedLocation is scheduled to run at cadence ciuz@55f9c24 [CONTEXT service_id=173 ]
+12-10 23:39:02.887  2618  2950 I SemanticLocation: [Scheduler] Housekeeping Task com.google.android.gms.semanticlocationhistory.federated.FederatedTaskIdentityDataService.FederatedTaskIdentityDataService is scheduled to run at cadence ciuz@55f9c24 [CONTEXT service_id=173 ]
+12-10 23:39:02.888  2618  2950 I SemanticLocation: [Scheduler] Housekeeping Task com.google.android.gms.semanticlocationhistory.federated.FederatedJobHistoryService.FederatedJobHistoryService is scheduled to run at cadence ciuz@55f9c24 [CONTEXT service_id=173 ]
+12-10 23:39:02.889  2618  2950 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.federated.BrellaFrequentInvocationService.BrellaFrequentInvocationService is scheduled to run EVERY_6_HOURS [CONTEXT service_id=173 ]
+12-10 23:39:02.890  2618  2950 I SemanticLocation: [Scheduler] Housekeeping Task com.google.android.gms.semanticlocationhistory.federated.BrellaInvocationService.BrellaInvocationServiceFirstPopulation is scheduled to run at cadence ciuz@55f9c24 [CONTEXT service_id=173 ]
+12-10 23:39:02.891  2478  4443 I SemanticLocation: [MDD] ModelBundleMetadata: File not found: java.io.FileNotFoundException: /data/user/0/com.google.android.gms/files/default_model_bundle_metadata.pb: open failed: ENOENT (No such file or directory) [CONTEXT service_id=173 ]
+12-10 23:39:02.891  2478  4443 I SemanticLocation: java.io.FileNotFoundException: /data/user/0/com.google.android.gms/files/default_model_bundle_metadata.pb: open failed: ENOENT (No such file or directory)
+12-10 23:39:02.891  2478  4443 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:574)
+12-10 23:39:02.891  2478  4443 I SemanticLocation: 	at java.io.FileInputStream.<init>(FileInputStream.java:179)
+12-10 23:39:02.891  2478  4443 I SemanticLocation: 	at android.app.ContextImpl.openFileInput(ContextImpl.java:773)
+12-10 23:39:02.891  2478  4443 I SemanticLocation: 	at android.content.ContextWrapper.openFileInput(ContextWrapper.java:251)
+12-10 23:39:02.891  2478  4443 I SemanticLocation: 	at android.content.ContextWrapper.openFileInput(ContextWrapper.java:251)
+12-10 23:39:02.891  2478  4443 I SemanticLocation: 	at android.content.ContextWrapper.openFileInput(ContextWrapper.java:251)
+12-10 23:39:02.891  2478  4443 I SemanticLocation: 	at ehug.f(:com.google.android.gms@252635038@25.26.35 (260800-783060121):7)
+12-10 23:39:02.891  2478  4443 I SemanticLocation: 	at ehug.k(:com.google.android.gms@252635038@25.26.35 (260800-783060121):7)
+12-10 23:39:02.891  2478  4443 I SemanticLocation: 	at ehtr.d(:com.google.android.gms@252635038@25.26.35 (260800-783060121):19)
+12-10 23:39:02.891  2478  4443 I SemanticLocation: 	at ehtr.<init>(:com.google.android.gms@252635038@25.26.35 (260800-783060121):13)
+12-10 23:39:02.891  2478  4443 I SemanticLocation: 	at eibz.k(:com.google.android.gms@252635038@25.26.35 (260800-783060121):18)
+12-10 23:39:02.891  2478  4443 I SemanticLocation: 	at eibz.i(:com.google.android.gms@252635038@25.26.35 (260800-783060121):47)
+12-10 23:39:02.891  2478  4443 I SemanticLocation: 	at eibz.b(:com.google.android.gms@252635038@25.26.35 (260800-783060121):8)
+12-10 23:39:02.891  2478  4443 I SemanticLocation: 	at com.google.android.gms.semanticlocation.service.SemanticLocationChimeraService.p(:com.google.android.gms@252635038@25.26.35 (260800-783060121):438)
+12-10 23:39:02.891  2478  4443 I SemanticLocation: 	at com.google.android.gms.semanticlocation.service.SemanticLocationChimeraService.j(:com.google.android.gms@252635038@25.26.35 (260800-783060121):117)
+12-10 23:39:02.891  2478  4443 I SemanticLocation: 	at eiax.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):1013)
+12-10 23:39:02.891  2478  4443 I SemanticLocation: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:524)
+12-10 23:39:02.891  2478  4443 I SemanticLocation: 	at java.util.concurrent.FutureTask.run(FutureTask.java:317)
+12-10 23:39:02.891  2478  4443 I SemanticLocation: 	at azpj.c(:com.google.android.gms@252635038@25.26.35 (260800-783060121):50)
+12-10 23:39:02.891  2478  4443 I SemanticLocation: 	at azpj.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):70)
+12-10 23:39:02.891  2478  4443 I SemanticLocation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-10 23:39:02.891  2478  4443 I SemanticLocation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-10 23:39:02.891  2478  4443 I SemanticLocation: 	at azva.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):8)
+12-10 23:39:02.891  2478  4443 I SemanticLocation: 	at java.lang.Thread.run(Thread.java:1119)
+12-10 23:39:02.891  2478  4443 I SemanticLocation: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-10 23:39:02.891  2478  4443 I SemanticLocation: 	at libcore.io.Linux.open(Native Method)
+12-10 23:39:02.891  2478  4443 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:568)
+12-10 23:39:02.891  2478  4443 I SemanticLocation: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
+12-10 23:39:02.891  2478  4443 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:568)
+12-10 23:39:02.891  2478  4443 I SemanticLocation: 	at android.app.ActivityThread$AndroidOs.open(ActivityThread.java:8953)
+12-10 23:39:02.891  2478  4443 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-10 23:39:02.891  2478  4443 I SemanticLocation: 	... 23 more
+12-10 23:39:02.894  2618  2950 I SemanticLocation: [Scheduler] Housekeeping Task com.google.android.gms.semanticlocationhistory.federated.BrellaInvocationService.BrellaInvocationServiceSecondPopulation is scheduled to run at cadence ciuz@55f9c24 [CONTEXT service_id=173 ]
+12-10 23:39:02.894  2618  2950 I SemanticLocation: [Scheduler] Housekeeping Task com.google.android.gms.semanticlocationhistory.federated.BrellaInvocationService.BrellaInvocationServiceThirdPopulation is scheduled to run at cadence ciuz@55f9c24 [CONTEXT service_id=173 ]
+12-10 23:39:02.894  2618  2950 I SemanticLocation: [Scheduler] Housekeeping Task com.google.android.gms.semanticlocationhistory.federated.BrellaInvocationService.BrellaInvocationServiceFourthPopulation is scheduled to run at cadence ciuz@55f9c24 [CONTEXT service_id=173 ]
+12-10 23:39:02.894  2618  2950 I SemanticLocation: [Scheduler] Housekeeping Task com.google.android.gms.semanticlocationhistory.federated.BrellaInvocationService.BrellaInvocationServiceFifthPopulation is scheduled to run at cadence ciuz@55f9c24 [CONTEXT service_id=173 ]
+12-10 23:39:02.897  2618  2950 I SemanticLocation: [Scheduler] Housekeeping Task com.google.android.gms.semanticlocationhistory.federated.regionfetcher.RegionMddMaintenanceService.RegionMddMaintenanceTask is scheduled to run at cadence ciuz@55f9c24 [CONTEXT service_id=173 ]
+12-10 23:39:02.897  2618  2950 I SemanticLocation: [Scheduler] Periodic Task com.google.android.gms.semanticlocationhistory.federated.regionfetcher.RegionMddDownloadScheduleService.RegionMddRefreshDownloadTask is scheduled to run EVERY_6_HOURS [CONTEXT service_id=173 ]
+12-10 23:39:02.897  2618  2950 I SemanticLocation: [Scheduler] Housekeeping Task com.google.android.gms.semanticlocationhistory.db.backup.OdlhBackupService.OdlhBackup is scheduled to run at cadence ciuz@55f9c24 [CONTEXT service_id=173 ]
+12-10 23:39:02.897  2618  2950 I SemanticLocation: [Scheduler] Housekeeping Task com.google.android.gms.semanticlocationhistory.edit.EditUploadJob.EditUploadJob is scheduled to run at cadence ciuz@55f9c24 [CONTEXT service_id=173 ]
+12-10 23:39:02.897  2618  2950 I SemanticLocation: [Scheduler] Housekeeping Task com.google.android.gms.semanticlocationhistory.deidentifieddata.golden.ParcelRefreshTokensJob.ParcelRefreshTokenJob is scheduled to run at cadence ciuz@55f9c24 [CONTEXT service_id=173 ]
+12-10 23:39:02.897  2618  2950 I SemanticLocation: [Scheduler] Housekeeping Task com.google.android.gms.semanticlocationhistory.deidentifieddata.golden.ParcelSynchronizePersonalizationJob.ParcelSynchronizePersonalizationJob is scheduled to run at cadence ciuz@55f9c24 [CONTEXT service_id=173 ]
+12-10 23:39:02.910   647  1145 W SignedPackage: Package doesn't have required signing certificate: com.google.android.apps.work.clouddpc
+12-10 23:39:02.913  2478  2617 I NearbyConnections: Client 68986439 with package name 0p:com.google.android.gms.nearby.presence and sdk version 252635000 has connected, downloads dir is set to null.
+12-10 23:39:02.915  2478  4274 I MagicTether: [LaunchUtils] No accounts found for enabling Instant Wifi. [CONTEXT service_id=276 ]
+12-10 23:39:02.915  2478  4274 I MagicTether: [TetherService] Starting Instant Hotspot feature. [CONTEXT service_id=276 ]
+12-10 23:39:02.918  2478  4274 I MagicTether: [LaunchUtils] No accounts found for enabling Instant Wifi. [CONTEXT service_id=276 ]
+12-10 23:39:02.919  2478  4274 I MagicTether: [ClientTetherRole] Client is disabled. [CONTEXT service_id=276 ]
+12-10 23:39:02.921  2618  4255 I gle.android.gms: AssetManager2(0x71d364bb6e78) locale list changing from [] to [en-US]
+12-10 23:39:02.925  2618  4255 I gle.android.gms: AssetManager2(0x71d364bb6e78) locale list changing from [] to [en-US]
+12-10 23:39:02.929  2618  4255 I gle.android.gms: AssetManager2(0x71d364bb6e78) locale list changing from [] to [en-US]
+12-10 23:39:02.931  2618  4456 W gle.android.gms: Long monitor contention with owner LIT-UnlimitedExecutor #0 (4447) at android.database.sqlite.SQLiteDatabase android.database.sqlite.SQLiteOpenHelper.getWritableDatabase()(SQLiteOpenHelper.java:336) waiters=0 in android.database.sqlite.SQLiteDatabase android.database.sqlite.SQLiteOpenHelper.getWritableDatabase() for 201ms
+12-10 23:39:02.934  2618  4255 I gle.android.gms: AssetManager2(0x71d364bb6e78) locale list changing from [] to [en-US]
+12-10 23:39:02.936  2618  4255 I gle.android.gms: AssetManager2(0x71d364bb6e78) locale list changing from [] to [en-US]
+12-10 23:39:02.937   647   647 W IPCThreadState: Sending oneway calls to frozen process.
+12-10 23:39:02.939  2618  4255 I gle.android.gms: AssetManager2(0x71d364bb6e78) locale list changing from [] to [en-US]
+12-10 23:39:02.941  2618  4255 I gle.android.gms: AssetManager2(0x71d364b9b5d8) locale list changing from [] to [en-US]
+12-10 23:39:02.941  2478  4274 I MagicTether: [LaunchUtils] No accounts found for enabling Instant Wifi. [CONTEXT service_id=276 ]
+12-10 23:39:02.941   647   647 W IPCThreadState: Sending oneway calls to frozen process.
+12-10 23:39:02.948  2618  4255 I gle.android.gms: AssetManager2(0x71d364b9b5d8) locale list changing from [] to [en-US]
+12-10 23:39:02.949  2618  2950 I LocationHistory: [ModuleInit] Triggering settings sync one off task [CONTEXT service_id=314 ]
+12-10 23:39:02.955  2618  4085 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-10 23:39:02.959  2618  4255 I ChimeraConfigurator: Checking 1 listeners. All downloaded: false
+12-10 23:39:02.960  2618  4255 I GmsDebugLogger: [83] 1 [mlkit.barcode.ui]
+12-10 23:39:02.970  2618  4102 V SmartDevice: [ModuleInitializer] ModuleInitializer got intent Intent { act=android.intent.action.BOOT_COMPLETED flg=0x89000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } with flag 2
+12-10 23:39:02.971  2618  4102 W ChimeraUtils: Module com.google.android.gms.smartdevice missing resource null(0)
+12-10 23:39:02.972  2618  4102 D SmartDevice: [ModuleInitializer] Module init - scheduling buffered logs cleanup task
+12-10 23:39:02.973  2618  4102 I SmartDevice: [CleanBufferedLogsService] Periodic task upload_buffered_logs_periodic scheduled!
+12-10 23:39:02.977  2618  4085 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@252635038@25.26.35 (260800-783060121):204)
+12-10 23:39:02.977  2618  4085 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@252635038@25.26.35 (260800-783060121):4)
+12-10 23:39:02.978  2618  4102 I AppLinksModuleInit: onInitRuntimeState [CONTEXT service_id=244 ]
+12-10 23:39:02.996  2618  4102 I AppLinksModuleInit: verifying requested domain links post-boot [CONTEXT service_id=244 ]
+12-10 23:39:02.999  2478  4012 I LSR     : Unregistering for activity transition updates. [CONTEXT service_id=277 ]
+12-10 23:39:03.000  2478  4443 I SemanticLocation: [MDD] ModelBundleMetadata: File not found: java.io.FileNotFoundException: /data/user/0/com.google.android.gms/files/model_bundle_metadata.pb: open failed: ENOENT (No such file or directory) [CONTEXT service_id=173 ]
+12-10 23:39:03.000  2478  4443 I SemanticLocation: java.io.FileNotFoundException: /data/user/0/com.google.android.gms/files/model_bundle_metadata.pb: open failed: ENOENT (No such file or directory)
+12-10 23:39:03.000  2478  4443 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:574)
+12-10 23:39:03.000  2478  4443 I SemanticLocation: 	at java.io.FileInputStream.<init>(FileInputStream.java:179)
+12-10 23:39:03.000  2478  4443 I SemanticLocation: 	at android.app.ContextImpl.openFileInput(ContextImpl.java:773)
+12-10 23:39:03.000  2478  4443 I SemanticLocation: 	at android.content.ContextWrapper.openFileInput(ContextWrapper.java:251)
+12-10 23:39:03.000  2478  4443 I SemanticLocation: 	at android.content.ContextWrapper.openFileInput(ContextWrapper.java:251)
+12-10 23:39:03.000  2478  4443 I SemanticLocation: 	at android.content.ContextWrapper.openFileInput(ContextWrapper.java:251)
+12-10 23:39:03.000  2478  4443 I SemanticLocation: 	at ehug.f(:com.google.android.gms@252635038@25.26.35 (260800-783060121):7)
+12-10 23:39:03.000  2478  4443 I SemanticLocation: 	at ehug.k(:com.google.android.gms@252635038@25.26.35 (260800-783060121):7)
+12-10 23:39:03.000  2478  4443 I SemanticLocation: 	at ehtr.c(:com.google.android.gms@252635038@25.26.35 (260800-783060121):61)
+12-10 23:39:03.000  2478  4443 I SemanticLocation: 	at ehtr.<init>(:com.google.android.gms@252635038@25.26.35 (260800-783060121):16)
+12-10 23:39:03.000  2478  4443 I SemanticLocation: 	at eibz.k(:com.google.android.gms@252635038@25.26.35 (260800-783060121):18)
+12-10 23:39:03.000  2478  4443 I SemanticLocation: 	at eibz.i(:com.google.android.gms@252635038@25.26.35 (260800-783060121):47)
+12-10 23:39:03.000  2478  4443 I SemanticLocation: 	at eibz.b(:com.google.android.gms@252635038@25.26.35 (260800-783060121):8)
+12-10 23:39:03.000  2478  4443 I SemanticLocation: 	at com.google.android.gms.semanticlocation.service.SemanticLocationChimeraService.p(:com.google.android.gms@252635038@25.26.35 (260800-783060121):438)
+12-10 23:39:03.000  2478  4443 I SemanticLocation: 	at com.google.android.gms.semanticlocation.service.SemanticLocationChimeraService.j(:com.google.android.gms@252635038@25.26.35 (260800-783060121):117)
+12-10 23:39:03.000  2478  4443 I SemanticLocation: 	at eiax.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):1013)
+12-10 23:39:03.000  2478  4443 I SemanticLocation: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:524)
+12-10 23:39:03.000  2478  4443 I SemanticLocation: 	at java.util.concurrent.FutureTask.run(FutureTask.java:317)
+12-10 23:39:03.000  2478  4443 I SemanticLocation: 	at azpj.c(:com.google.android.gms@252635038@25.26.35 (260800-783060121):50)
+12-10 23:39:03.000  2478  4443 I SemanticLocation: 	at azpj.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):70)
+12-10 23:39:03.000  2478  4443 I SemanticLocation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-10 23:39:03.000  2478  4443 I SemanticLocation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-10 23:39:03.000  2478  4443 I SemanticLocation: 	at azva.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):8)
+12-10 23:39:03.000  2478  4443 I SemanticLocation: 	at java.lang.Thread.run(Thread.java:1119)
+12-10 23:39:03.000  2478  4443 I SemanticLocation: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-10 23:39:03.000  2478  4443 I SemanticLocation: 	at libcore.io.Linux.open(Native Method)
+12-10 23:39:03.000  2478  4443 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:568)
+12-10 23:39:03.000  2478  4443 I SemanticLocation: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
+12-10 23:39:03.000  2478  4443 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:568)
+12-10 23:39:03.000  2478  4443 I SemanticLocation: 	at android.app.ActivityThread$AndroidOs.open(ActivityThread.java:8953)
+12-10 23:39:03.000  2478  4443 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-10 23:39:03.000  2478  4443 I SemanticLocation: 	... 23 more
+12-10 23:39:03.010  2618  2950 I TelephonySpamInit: On boot completed TelephonySpam module initialized [CONTEXT service_id=150 ]
+12-10 23:39:03.010  2618  2950 I TelephonySpamInit: onModuleUpdated TelephonySpam module initialized [CONTEXT service_id=150 ]
+12-10 23:39:03.011  2618  2950 I SpamListSync: scheduleSyncTasks [CONTEXT service_id=150 ]
+12-10 23:39:03.011  2618  2950 I SpamListSync: schedulePeriodicTask [CONTEXT service_id=150 ]
+12-10 23:39:03.011  2618  2950 I SpamListSync: scheduleOneTimeTask [CONTEXT service_id=150 ]
+12-10 23:39:03.018  2618  4255 I GmsThreadNetwork: [ThreadNetworkModuleInitIntentOperation] Initializing runtime states: 2 [CONTEXT service_id=305 ]
+12-10 23:39:03.018  2618  4255 I GmsThreadNetwork: [ThreadNetworkModuleInitIntentOperation] Enable component com.google.android.gms.threadnetwork.credentials.ui.ShareCredentialsActivity [CONTEXT service_id=305 ]
+12-10 23:39:03.029  2618  2636 W gle.android.gms: Suspending all threads took: 10.371ms
+12-10 23:39:03.052  2478  2788 I PhenotypeResourceReader: unable to find any Phenotype resource metadata for com.google.android.gms.supervision
+12-10 23:39:03.075  2618  4447 D LT_PhenotypeApiImplV12: Retrieve experiment configurations
+12-10 23:39:03.077  2618  4102 I AppLinksRequestHandler: Processing 2 input requests [CONTEXT service_id=244 ]
+12-10 23:39:03.085  2618  4418 I AutofillGeller: Log ageOfDownload. corpora=[] [CONTEXT service_id=177 ]
+12-10 23:39:03.086  2478  4274 I MagicTether: [LaunchUtils] No accounts found for enabling Instant Wifi. [CONTEXT service_id=276 ]
+12-10 23:39:03.095  2618  2636 I gle.android.gms: ThreadFlipBegin blocked for 22.995ms
+12-10 23:39:03.130  2618  4102 I AppLinksUtilsV1: Legacy cross-profile verification enabled [CONTEXT service_id=244 ]
+12-10 23:39:03.132  2478  2617 I NearbyConnections: Add DeviceProvider of type 2.
+12-10 23:39:03.133  2478  2617 I NearbyConnections: Successfully register device provider for endpointType 2 by client 68986439
+12-10 23:39:03.134  2618  4085 I gle.android.gms: IncrementDisableThreadFlip blocked for 56.958ms
+12-10 23:39:03.150  2618  4255 I gle.android.gms: IncrementDisableThreadFlip blocked for 67.194ms
+12-10 23:39:03.159  2478  4274 W MagicTether: [HostEnablementUtils] Invalid account list. [CONTEXT service_id=276 ]
+12-10 23:39:03.162  2618  2701 I gle.android.gms: IncrementDisableThreadFlip blocked for 77.861ms
+12-10 23:39:03.174  2618  4255 I GmsThreadNetwork: [BorderRouterSynchronizer] Scheduled periodic Border Router sync task: PeriodicBrSync [CONTEXT service_id=305 ]
+12-10 23:39:03.175  2618  4255 W GmsThreadNetwork: [ThreadNetworkModuleInitIntentOperation] Skip joining preferred or random network: flag disabled [CONTEXT service_id=305 ]
+12-10 23:39:03.175   446  4464 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10144 0}
+12-10 23:39:03.178   446  4465 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-10 23:39:03.178   446  4466 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-10 23:39:03.178   446  4465 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7e19de912190
+12-10 23:39:03.178   446  4466 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7e1a1e907170
+12-10 23:39:03.178   446  4466 I resolv  : doQuery: rcode=0, ancount=8, return value=178
+12-10 23:39:03.178   446  4465 I resolv  : doQuery: rcode=0, ancount=8, return value=274
+12-10 23:39:03.189  2618  4418 I AutofillGeller: Log syncPageLatency. corpora=[] [CONTEXT service_id=177 ]
+12-10 23:39:03.197  2618  4178 I Thunderbird: Refreshing ThunderbirdSettings state: true [CONTEXT service_id=226 ]
+12-10 23:39:03.214  2618  4100 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-10 23:39:03.223   647  1145 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.WALLET
+12-10 23:39:03.214  2618  4100 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@252635038@25.26.35 (260800-783060121):204)
+12-10 23:39:03.224  2618  4100 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@252635038@25.26.35 (260800-783060121):4)
+12-10 23:39:03.226   446   476 I netd    : tetherGetStats() -> {[]} <0.33ms>
+12-10 23:39:03.231  2478  2748 W Settings: Setting airplane_mode_on has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-10 23:39:03.232  2478  2748 I PersonalSafety: start auto-detection [CONTEXT service_id=310 ]
+12-10 23:39:03.232  2478  2748 I PersonalSafety: AutoD Start settings: true true false false [CONTEXT service_id=310 ]
+12-10 23:39:03.252   647  1145 W SignedPackage: Cannot get ApplicationInfo for package: com.google.android.devicelockcontroller
+12-10 23:39:03.253  3792  3908 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of cump@9f5c901
+12-10 23:39:03.259  2618  4178 I ActiveUnlock_FeatureEna: enableSetupEnhancements: true isAllowlisted: false hash: 7984DE9EEFC53253D0A8B7E4F972A04B1ED2E77C1F8AFD2BF2B94E6EB2D160CA
+12-10 23:39:03.264  2618  3234 I PeopleGalProvider: Gal directories started.
+12-10 23:39:03.265  2478  2789 I LSR     : Cancelling periodic location reporting maintenance task [CONTEXT service_id=277 ]
+12-10 23:39:03.268  2618  3234 I PeopleGalProvider: Method 1 completed.
+12-10 23:39:03.268  2618  3234 I PeopleGalProvider: Method 1 finished successfully.
+12-10 23:39:03.270  2478  2617 I Multidevice: [FeatureSettingsApiService] onGetService called from: com.google.android.gms [CONTEXT service_id=348 ]
+12-10 23:39:03.270  2478  4274 I MagicTether: [TetherService] Registering Tidepool update listener [CONTEXT service_id=276 ]
+12-10 23:39:03.271  2478  4274 I MagicTether: [LaunchUtils] No accounts found for enabling Instant Wifi. [CONTEXT service_id=276 ]
+12-10 23:39:03.275  1632  2423 I AiAiEcho: Settings changed for uri: content://settings/secure/active_unlock_provider
+12-10 23:39:03.279  2478  4274 I MagicTether: [LaunchUtils] No accounts found for enabling Instant Wifi. [CONTEXT service_id=276 ]
+12-10 23:39:03.283  1632  1973 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-10 23:39:03.283  1632  1973 I AiAiEcho: EchoTargets:
+12-10 23:39:03.283  1632  1973 I AiAiEcho: Filtered by AiAi flag check:
+12-10 23:39:03.283  1632  1973 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-10 23:39:03.283  1632  1973 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-10 23:39:03.287  1632  1973 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-10 23:39:03.288  1319  1319 D SsBaseTemplateCard: No text view can be set up
+12-10 23:39:03.288  1319  1319 D SsBaseTemplateCard: Passed-in item info is null
+12-10 23:39:03.288  1319  1319 D SsBaseTemplateCard: Passed-in item info is null
+12-10 23:39:03.288  1319  1319 D SsBaseTemplateCard: Passed-in item info is null
+12-10 23:39:03.288  1319  1319 I SsBaseTemplateCard: Secondary card pane is null
+12-10 23:39:03.288  1632  1973 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-10 23:39:03.288  1632  1973 I AiAiEcho: EchoTargets:
+12-10 23:39:03.288  1632  1973 I AiAiEcho: Filtered by AiAi flag check:
+12-10 23:39:03.288  1632  1973 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-10 23:39:03.290  1632  1973 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-10 23:39:03.290  1632  2423 I AiAiEcho: Settings changed for uri: content://settings/secure/active_unlock_target
+12-10 23:39:03.291  1632  1973 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-10 23:39:03.292  1632  1973 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-10 23:39:03.292  2618  4178 W ChimeraUtils: Module com.google.android.gms.activeunlock_primary missing resource null(0)
+12-10 23:39:03.293  2618  4178 I ActiveUnlock_FeatureEna: enableSetupEnhancements: true isAllowlisted: false hash: 7984DE9EEFC53253D0A8B7E4F972A04B1ED2E77C1F8AFD2BF2B94E6EB2D160CA
+12-10 23:39:03.293  1032  1032 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-10 23:39:03.293  1632  1973 I AiAiEcho: EchoTargets:
+12-10 23:39:03.293  1632  1973 I AiAiEcho: Filtered by AiAi flag check:
+12-10 23:39:03.293  1632  1973 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-10 23:39:03.296  1632  1973 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-10 23:39:03.297  1632  1973 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-10 23:39:03.298  1632  1973 I AiAiEcho: EchoTargets:
+12-10 23:39:03.298  1632  1973 I AiAiEcho: Filtered by AiAi flag check:
+12-10 23:39:03.298  1632  1973 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-10 23:39:03.299  1632  1973 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-10 23:39:03.300  1632  1973 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-10 23:39:03.300  2618  2950 I Trustlet_Onbody: onbodyAlreadySet: false [CONTEXT service_id=294 ]
+12-10 23:39:03.300  2618  2950 I Trustlet_Onbody: isOnbodySuggestionEnabledByPhenotype: false [CONTEXT service_id=294 ]
+12-10 23:39:03.301  2618  2950 I Trustlet_Onbody: isTrustAgentEnabled: ggeg@f0d9679[status=SUCCESS, result=[true]] [CONTEXT service_id=294 ]
+12-10 23:39:03.301  2618  2950 I Trustlet_Onbody: Trustlet onbody is supported. [CONTEXT service_id=294 ]
+12-10 23:39:03.301  2618  2950 I Trustlet_Onbody: isSupported: true [CONTEXT service_id=294 ]
+12-10 23:39:03.301  2618  2950 I Trustlet_Onbody: isChromeOsDevice: false [CONTEXT service_id=294 ]
+12-10 23:39:03.303  1319  1319 D SsBaseTemplateCard: No text view can be set up
+12-10 23:39:03.303  1319  1319 D SsBaseTemplateCard: Passed-in item info is null
+12-10 23:39:03.303  1319  1319 D SsBaseTemplateCard: Passed-in item info is null
+12-10 23:39:03.303  1319  1319 D SsBaseTemplateCard: Passed-in item info is null
+12-10 23:39:03.303  1319  1319 I SsBaseTemplateCard: Secondary card pane is null
+12-10 23:39:03.306  1632  1973 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-10 23:39:03.306  1032  1032 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-10 23:39:03.314  2478  2788 I PhenotypeResourceReader: unable to find any Phenotype resource metadata for com.android.settings
+12-10 23:39:03.329  2478  2788 I .gms.persistent: AssetManager2(0x71d364bb3638) locale list changing from [] to [en-US]
+12-10 23:39:03.339  2618  4178 I ChimeraConfigurator: Starting update, reason: 4 urgentFeatures: vision.ocr:-1
+12-10 23:39:03.342  2452  2612 D SatelliteController: iisInCarrierRoamingNbIotNtn: satellite is disabled
+12-10 23:39:03.366  2478  2478 I Thunderbird: starting outgoing sms listener [CONTEXT service_id=226 ]
+12-10 23:39:03.377  2618  2638 W System  : A resource failed to call SQLiteConnectionPool.close.
+12-10 23:39:03.377  2618  2638 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.google.android.gms/databases/backup_d2d_restore_app_info.db' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-10 23:39:03.377  2618  2638 W System  : A resource failed to call SQLiteConnection.close.
+12-10 23:39:03.379  2618  2950 I Wear_Controller: Wearable module requires a companion app to be installed.
+12-10 23:39:03.381   647   943 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-10 23:39:03.382  2478  3412 I MagicTether: [AutoDisconnectIntentOperation] Canceling task. [CONTEXT service_id=276 ]
+12-10 23:39:03.384   647   943 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-10 23:39:03.385  2618  2950 I Wear_Controller: onStartup - Wear is not available on this device.
+12-10 23:39:03.387   647   943 D InetDiagMessage: Destroyed live tcp sockets for uids={10160} in 7ms
+12-10 23:39:03.388  2618  2638 W SQLiteConnectionPool: A SQLiteConnection object for database '/data/user/0/com.google.android.gms/databases/backup_d2d_restore_app_info.db' was leaked!  Please fix your application to end transactions in progress properly and to close the database when it is no longer needed.
+12-10 23:39:03.388  2618  2638 W System  : A resource failed to call SQLiteConnection.close.
+12-10 23:39:03.390   647   943 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-10 23:39:03.392  2478  3412 I MagicTether: [LaunchUtils] No accounts found for enabling Instant Wifi. [CONTEXT service_id=276 ]
+12-10 23:39:03.394   647   943 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-10 23:39:03.398   647   943 D InetDiagMessage: Destroyed live tcp sockets for uids={20160} in 11ms
+12-10 23:39:03.400  2478  2617 I Multidevice: [FeatureSettingsApiService] Created API Stub. [CONTEXT service_id=348 ]
+12-10 23:39:03.407  2478  2926 I UsageReportingOptionsSt: User 0 is opted-in? false [CONTEXT service_id=41 ]
+12-10 23:39:03.407  2478  2926 I UsageReportingOptionsSt: Updating global setting to unknown [CONTEXT service_id=41 ]
+12-10 23:39:03.416  2618  4178 I ChimeraConfigurator: Detected pending changes for urgent request: [vision.ocr]. Pending module sets: container:2526359260800+mlkit.ocr.common+vision.ocr,tflite_dynamite:2640104055100800+tflite_dynamite
+12-10 23:39:03.429  2618  4178 I GmsDebugLogger: [73] 1801
+12-10 23:39:03.435  2618  4178 W ZappDownloader: No successful Zapp module downloads for requested modules [MlkitOcrCommon.optional:252635100800:permitMetered, VisionOcr.optional:252635100000:permitMetered, TfliteDynamiteDynamite.integ:264010405100800:permitMetered].
+12-10 23:39:03.436  2618  4178 I GmsDebugLogger: [30] [MlkitOcrCommon.optional:252635100800],[VisionOcr.optional:252635100000],[TfliteDynamiteDynamite.integ:264010405100800]
+12-10 23:39:03.444  2618  4178 W ChimeraConfigService: Retry attempt was throttled. [CONTEXT service_id=264 ]
+12-10 23:39:03.450  2618  4178 I GmsDebugLogger: [83] 1 [vision.ocr]
+12-10 23:39:03.452   647   943 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-10 23:39:03.452   647   943 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-10 23:39:03.453   647   943 D InetDiagMessage: Destroyed live tcp sockets for uids={10139} in 1ms
+12-10 23:39:03.453   647   943 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-10 23:39:03.458   647   943 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-10 23:39:03.459  2618  4255 W Vision  : Request for optional module download of ocr failed. Request again.
+12-10 23:39:03.459  2618  4255 W Vision  : Would have logged:
+12-10 23:39:03.459  2618  4255 W Vision  : # gptm@44f943d5
+12-10 23:39:03.459  2618  4255 I Vision  : Schedule retrying download ocr at 208125 with backoff 10 seconds
+12-10 23:39:03.460   647   943 D InetDiagMessage: Destroyed live tcp sockets for uids={20139} in 7ms
+12-10 23:39:03.467  2478  4443 D nativeloader: Load /product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64/libsemanticlocation_inference_jni.so using class loader ns product-clns-9 (caller=/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk): ok
+12-10 23:39:03.469   647   943 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-10 23:39:03.471   647   943 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-10 23:39:03.471   647   943 D InetDiagMessage: Destroyed live tcp sockets for uids={10104} in 2ms
+12-10 23:39:03.472  2618  4085 I gle.android.gms: AssetManager2(0x71d364bb2058) locale list changing from [] to [en-US]
+12-10 23:39:03.474  2478  2482 W .gms.persistent: Suspending all threads took: 7.893ms
+12-10 23:39:03.477  2618  4085 W ContextImpl: Failed to ensure /data/user/0/com.google.android.gsf/shared_prefs: mkdir failed: ENOENT (No such file or directory)
+12-10 23:39:03.569  2618  4100 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-10 23:39:03.569  2618  4100 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@252635038@25.26.35 (260800-783060121):204)
+12-10 23:39:03.569  2618  4100 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@252635038@25.26.35 (260800-783060121):4)
+12-10 23:39:03.577  2618  4085 W ContextImpl: Failed to ensure /data/user/0/com.google.android.gsf/files: mkdir failed: ENOENT (No such file or directory)
+12-10 23:39:03.582  2478  2617 I GoogleSignatureVerifier: package info is not set correctly
+12-10 23:39:03.587  2478  2617 I GoogleSignatureVerifier: package info is not set correctly
+12-10 23:39:03.608  2618  4085 E GoogleSettingsUtils: Cannot write token, exception in Context lookup [CONTEXT service_id=130 ]
+12-10 23:39:03.608  2618  4085 E GoogleSettingsUtils: java.io.FileNotFoundException: /data/user/0/com.google.android.gsf/files/security_token: open failed: ENOENT (No such file or directory)
+12-10 23:39:03.608  2618  4085 E GoogleSettingsUtils: 	at libcore.io.IoBridge.open(IoBridge.java:574)
+12-10 23:39:03.608  2618  4085 E GoogleSettingsUtils: 	at java.io.FileOutputStream.<init>(FileOutputStream.java:259)
+12-10 23:39:03.608  2618  4085 E GoogleSettingsUtils: 	at android.app.ContextImpl.openFileOutput(ContextImpl.java:794)
+12-10 23:39:03.608  2618  4085 E GoogleSettingsUtils: 	at atym.a(:com.google.android.gms@252635038@25.26.35 (260800-783060121):1738)
+12-10 23:39:03.608  2618  4085 E GoogleSettingsUtils: 	at atzw.a(:com.google.android.gms@252635038@25.26.35 (260800-783060121):834)
+12-10 23:39:03.608  2618  4085 E GoogleSettingsUtils: 	at com.google.android.gms.checkin.CheckinIntentOperation.onHandleIntent(:com.google.android.gms@252635038@25.26.35 (260800-783060121):30)
+12-10 23:39:03.608  2618  4085 E GoogleSettingsUtils: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@252635038@25.26.35 (260800-783060121):2)
+12-10 23:39:03.608  2618  4085 E GoogleSettingsUtils: 	at aumo.onHandleIntent(:com.google.android.gms@252635038@25.26.35 (260800-783060121):8)
+12-10 23:39:03.608  2618  4085 E GoogleSettingsUtils: 	at vzd.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):64)
+12-10 23:39:03.608  2618  4085 E GoogleSettingsUtils: 	at vzc.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):132)
+12-10 23:39:03.608  2618  4085 E GoogleSettingsUtils: 	at fyac.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):21)
+12-10 23:39:03.608  2618  4085 E GoogleSettingsUtils: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-10 23:39:03.608  2618  4085 E GoogleSettingsUtils: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-10 23:39:03.608  2618  4085 E GoogleSettingsUtils: 	at java.lang.Thread.run(Thread.java:1119)
+12-10 23:39:03.608  2618  4085 E GoogleSettingsUtils: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-10 23:39:03.608  2618  4085 E GoogleSettingsUtils: 	at libcore.io.Linux.open(Native Method)
+12-10 23:39:03.608  2618  4085 E GoogleSettingsUtils: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:568)
+12-10 23:39:03.608  2618  4085 E GoogleSettingsUtils: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
+12-10 23:39:03.608  2618  4085 E GoogleSettingsUtils: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:568)
+12-10 23:39:03.608  2618  4085 E GoogleSettingsUtils: 	at android.app.ActivityThread$AndroidOs.open(ActivityThread.java:8953)
+12-10 23:39:03.608  2618  4085 E GoogleSettingsUtils: 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-10 23:39:03.608  2618  4085 E GoogleSettingsUtils: 	... 13 more
+12-10 23:39:03.613   647  1720 V SafetySourceDataValidat: Package: com.google.android.gms has expected signature
+12-10 23:39:03.614   647  1720 V SafetySourceDataValidat: Package: com.google.android.gms has expected signature
+12-10 23:39:03.614   647  1720 V SafetySourceDataValidat: Package: com.google.android.gms has expected signature
+12-10 23:39:03.647  2478  2788 I .gms.persistent: AssetManager2(0x71d364bb2378) locale list changing from [] to [en-US]
+12-10 23:39:03.650  2618  4085 I Checkin : [CheckinRequestProcessor] updateCheckinIdTokenFileFromResponse, Reading existing AID
+12-10 23:39:03.650  2618  4255 I GmsDebugLogger: [53] +tflite_dynamite:-1
+12-10 23:39:03.657  2618  4085 I Checkin : [CheckinRequestProcessor] Default Task : Checkin Succeeded: https://android.googleapis.com/checkin (fragment #1).
+12-10 23:39:03.664  1632  2423 I AiAiEcho: Settings changed for uri: content://settings/secure/mandatory_biometrics_requirements_satisfied
+12-10 23:39:03.667  1632  1973 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-10 23:39:03.667  1632  1973 I AiAiEcho: EchoTargets:
+12-10 23:39:03.667  1632  1973 I AiAiEcho: Filtered by AiAi flag check:
+12-10 23:39:03.667  1632  1973 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-10 23:39:03.668  1632  1973 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-10 23:39:03.669  1632  1973 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-10 23:39:03.669  1632  1973 I AiAiEcho: EchoTargets:
+12-10 23:39:03.669  1632  1973 I AiAiEcho: Filtered by AiAi flag check:
+12-10 23:39:03.669  1632  1973 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-10 23:39:03.670  1632  1973 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-10 23:39:03.672  1632  1973 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-10 23:39:03.672  1632  1973 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-10 23:39:03.672  1032  1032 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-10 23:39:03.673  1319  1319 D SsBaseTemplateCard: No text view can be set up
+12-10 23:39:03.673  1319  1319 D SsBaseTemplateCard: Passed-in item info is null
+12-10 23:39:03.673  1319  1319 D SsBaseTemplateCard: Passed-in item info is null
+12-10 23:39:03.673  1319  1319 D SsBaseTemplateCard: Passed-in item info is null
+12-10 23:39:03.673  1319  1319 I SsBaseTemplateCard: Secondary card pane is null
+12-10 23:39:03.674   647  1720 D ContextHubService: Added callback, total callbacks 5
+12-10 23:39:03.688  2618  4178 I ChimeraConfigurator: Starting update, reason: 4 urgentFeatures: tflite_dynamite:-1
+12-10 23:39:03.710  2618  4085 I Checkin : [CheckinOperation] Checkin Operation finished with result: SUCCESS finish time: 208376.
+12-10 23:39:03.720  2618  4085 W ContextImpl: Failed to ensure /data/user/0/com.google.android.gsf/files: mkdir failed: ENOENT (No such file or directory)
+12-10 23:39:03.720  2478  2487 W GLSUser : [DeviceKeyStore] Cannot load key: Device key file not found.
+12-10 23:39:03.726  2618  4085 W ContextImpl: Failed to ensure /data/user/0/com.google.android.gsf/shared_prefs: mkdir failed: ENOENT (No such file or directory)
+12-10 23:39:03.728  2618  4086 I EnterpriseLoader: [ConditionsChecker] ZT config not present. [CONTEXT service_id=225 ]
+12-10 23:39:03.734  2618  2831 I AccountSeedingPrefetchI: AccountSeedingPrefetchInit intent operation started. [CONTEXT service_id=42 ]
+12-10 23:39:03.750  2478  2478 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.time.trustedtime.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-10 23:39:03.755   647   767 I RoleService: Granting default roles...
+12-10 23:39:03.769  2618  4178 I ChimeraConfigurator: Detected pending changes for urgent request: [tflite_dynamite]. Pending module sets: container:2526359260800,tflite_dynamite:2640104055100800+tflite_dynamite
+12-10 23:39:03.811   647  1145 W SignedPackage: Package doesn't have required signing certificate: com.google.android.retaildemo
+12-10 23:39:03.813   647  1145 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-10 23:39:03.826  2618  4178 I GmsDebugLogger: [73] 1801
+12-10 23:39:03.831   647  1145 W SignedPackage: Package doesn't have required signing certificate: com.google.android.apps.work.clouddpc
+12-10 23:39:03.835  2618  3055 I AppLinksAsyncVerifierV2: Verification result: checking for a statement with source https://futon.app, relation delegate_permission/common.handle_all_urls, and target io.github.landwarderer.futon.debug --> false. [CONTEXT service_id=244 ]
+12-10 23:39:03.836  2618  4102 I AppLinksHostsVerifierV2: Adding relation extensions for host: futon.app [CONTEXT service_id=244 ]
+12-10 23:39:03.839  2618  4178 W ZappDownloader: No successful Zapp module downloads for requested modules [TfliteDynamiteDynamite.integ:264010405100800:permitMetered].
+12-10 23:39:03.840  2618  4178 I GmsDebugLogger: [30] [TfliteDynamiteDynamite.integ:264010405100800]
+12-10 23:39:03.856   647  1710 I WifiService: isScanAlwaysAvailable uid=10144
+12-10 23:39:03.858  2618  4178 W ChimeraConfigService: Retry attempt was throttled. [CONTEXT service_id=264 ]
+12-10 23:39:03.859  2618  4178 I ChimeraConfigurator: Update complete: success
+12-10 23:39:03.874   647  1710 I WifiService: getWifiEnabledState uid=10144 state=3
+12-10 23:39:03.896  2618  3053 I AppLinksAsyncVerifierV2: Verification result: checking for a statement with source https://futonapp.pages.dev, relation delegate_permission/common.handle_all_urls, and target io.github.landwarderer.futon.debug --> false. [CONTEXT service_id=244 ]
+12-10 23:39:03.897  2618  4178 I GmsModuleFndr: Beginning GMS chimera module scan
+12-10 23:39:03.910  2478  4299 I GCoreUlr: Unbound from all signal providers.
+12-10 23:39:03.913  2618  4102 I AppLinksHostsVerifierV2: Adding relation extensions for host: futonapp.pages.dev [CONTEXT service_id=244 ]
+12-10 23:39:03.913  2618  4102 I AppLinksHostsVerifierV2: Verification io.github.landwarderer.futon.debug complete. Successful hosts: . Failed hosts: futon.app,futonapp.pages.dev. Error hosts: . [CONTEXT service_id=244 ]
+12-10 23:39:03.916  2618  4102 I AppLinksRequestHandler: Updating url filtering rules for io.github.landwarderer.futon.debug: {futon.app=[], futonapp.pages.dev=[]} [CONTEXT service_id=244 ]
+12-10 23:39:03.918  2618  4178 I ModuleSetResolution: Computing pending module set with APKs: [[AdsFdrDynamite.integ:250505301100000], [Cronetdynamite:252635260800], [Dynamiteloader:252635260000], [Dynamitemodulesa:252635260000], [Dynamitemodulesc:252635260000], [Googlecertificates:252635260000], [Mapsdynamite:252635260000], [Measurementdynamite:252635260000]]
+12-10 23:39:03.928  2618  4178 I ModuleSetResolution: Pending container module APKs: []
+12-10 23:39:03.941  2452  2452 D CarrierSvcBindHelper: onPackageModified: com.google.android.gms
+12-10 23:39:03.943  2452  2612 I SatelliteAppTracker: onPackageModified : com.google.android.gms
+12-10 23:39:03.944  2452  2452 D CarrierSvcBindHelper: No carrier app for: 0
+12-10 23:39:03.950   647   678 W IPCThreadState: Sending oneway calls to frozen process.
+12-10 23:39:03.963  1319  1352 D PackageUpdatedTask: Package updated: mOp=UPDATE packages=[com.google.android.gms], user=UserHandle{0}
+12-10 23:39:03.966  2478  4299 I GCoreUlr: DispatchingService ignoring Intent { act=android.net.wifi.WIFI_STATE_CHANGED flg=0x4000010 xflg=0x4 (has extras) } because ULR inactive
+12-10 23:39:03.968  1032  1032 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-10 23:39:03.971  1042  2261 I PermissionControllerServiceImpl: Updating user sensitive for uid 10144
+12-10 23:39:03.972  2618  4178 I ModuleSetResolution: Pending non-container module APKs: []
+12-10 23:39:03.974  2618  4102 I AppLinksUtilsV1: Legacy cross-profile verification enabled [CONTEXT service_id=244 ]
+12-10 23:39:03.985  2478  2478 I GCoreUlr: Unbound from all signal providers.
+12-10 23:39:03.985  2478  2478 I GCoreUlr: Stopping handler for UlrDispSvcFast
+12-10 23:39:03.986  2478  2617 I Multidevice: [FeatureSettingsApiService] registerXdFeatureStatusListener(featureKeys: [4], enableImmediateCallback: true) [CONTEXT service_id=348 ]
+12-10 23:39:03.987  2478  2617 I Multidevice: [FeatureSettingsApiService] registerXdFeatureStatusListener(featureKeys: [4], enableImmediateCallback: true) [CONTEXT service_id=348 ]
+12-10 23:39:03.990  1632  2434 I AiAiEcho: AppIndexer Package:[com.google.android.gms] UserProfile:[0] Enabled:[true].
+12-10 23:39:03.990  1632  2434 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.gms], userId:[0], reason:[package is updated.].
+12-10 23:39:03.991  1319  1352 W AllAppsList: updatePackage: no Activities matched updated package, removing any AppInfo with package=com.google.android.gms, user=UserHandle{0}
+12-10 23:39:03.994  2478  2478 I MagicTether: [TidepoolFeatureStatusManager] Successfully registered TidepoolListener [CONTEXT service_id=276 ]
+12-10 23:39:03.994  2478  2478 I MagicTether: [TidepoolFeatureStatusManager] Successfully unregistered TidepoolListener [CONTEXT service_id=276 ]
+12-10 23:39:03.994  2478  2478 I MagicTether: [TidepoolFeatureStatusManager] Successfully registered TidepoolListener [CONTEXT service_id=276 ]
+12-10 23:39:04.008  2452  2452 E SmsApplication: com.google.android.apps.messaging lost android:read_cell_broadcasts:  (fixing)
+12-10 23:39:04.008  1042  2261 I PermissionControllerServiceImpl: Updating user sensitive for uid 10144
+12-10 23:39:04.030   647   937 D WifiClientModeImpl[46987:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=6 freq=2437 RxLinkSpeed=2
+12-10 23:39:04.030   647   937 D WifiDataStall: tx tput in kbps: 37000
+12-10 23:39:04.034   647   937 D WifiDataStall: rx tput in kbps: 37000
+12-10 23:39:04.034   647   937 V WifiConfigManager: Updating scan detail cache freq=2437 BSSID=02:15:b2:00:00:01 RSSI=-50 for "AndroidWifi"NONE
+12-10 23:39:04.034   647   937 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-10 23:39:04.034   647   937 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-10 23:39:04.034   647   937 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-10 23:39:04.034   647   937 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-10 23:39:04.034   647   937 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-10 23:39:04.034   647   937 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-10 23:39:04.034   647   937 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-10 23:39:04.034   647   937 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-10 23:39:04.035   647   937 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 869390901 SSID: "AndroidWifi", BSSID: 02:15:b2:00:00:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 6Mbps, Tx Link speed: 6Mbps, Max Supported Tx Link speed: 54Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 54Mbps, Frequency: 2437MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-10 23:39:04.036  2618  4178 I gle.android.gms: AssetManager2(0x71d364bb5bb8) locale list changing from [] to [en-US]
+12-10 23:39:04.038   647   937 D WifiScoreCard: txRate: 41 txSpeed: 6
+12-10 23:39:04.038   647   937 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 2017710724 RSSI -50 txSpeed 6
+12-10 23:39:04.038   647   937 D WifiClientModeImpl[46987:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 02:15:b2:00:00:01 rssi=-50 f=2437 sc=60 link=6 tx=40.9, 0.0, 0.0 rx=82.6 bcn=0 [on:0 tx:0 rx:0 period:3006] from screen [on:0 period:1649614310] score=60
+12-10 23:39:04.039  2452  2608 D ImsResolver: maybeAddedImsService, packageName: com.google.android.gms
+12-10 23:39:04.039  2452  2608 V ImsResolver: searchForImsServices: package=com.google.android.gms, users=[UserHandle{0}]
+12-10 23:39:04.040  2452  2608 V ImsResolver: searchForImsServices: package=com.google.android.gms, users=[UserHandle{0}]
+12-10 23:39:04.048  2452  2452 D SatelliteController: packageStateChanged: package:com.google.android.gms DefaultSmsPackageName:com.google.android.apps.messaging
+12-10 23:39:04.050  2452  2452 V SatelliteController: Neither SMS or SatelliteGateway package
+12-10 23:39:04.054  2618  4178 I gle.android.gms: AssetManager2(0x71d364bb5bb8) locale list changing from [] to [en-US]
+12-10 23:39:04.063  2452  2452 E SmsApplication: com.google.android.apps.messaging lost android:read_cell_broadcasts:  (fixing)
+12-10 23:39:04.064  2478  2788 I PhenotypeResourceReader: unable to find any Phenotype resource metadata for com.google.android.apps.wallpaper
+12-10 23:39:04.074  2618  4178 I gle.android.gms: AssetManager2(0x71d364bb5bb8) locale list changing from [] to [en-US]
+12-10 23:39:04.075  2618  4178 I gle.android.gms: AssetManager2(0x71d364bb5bb8) locale list changing from [] to [en-US]
+12-10 23:39:04.078  2478  2478 W Multidevice: [cqhl] onNotifyListenerFailed() for listenerType: XdFeatureStatusListener [CONTEXT service_id=348 ]
+12-10 23:39:04.086  2618  4178 I gle.android.gms: AssetManager2(0x71d364bb5bb8) locale list changing from [] to [en-US]
+12-10 23:39:04.094  2618  4178 I gle.android.gms: AssetManager2(0x71d364bb5bb8) locale list changing from [] to [en-US]
+12-10 23:39:04.098  2618  4178 I gle.android.gms: AssetManager2(0x71d364bb61f8) locale list changing from [] to [en-US]
+12-10 23:39:04.104  2618  4178 I gle.android.gms: AssetManager2(0x71d364bb61f8) locale list changing from [] to [en-US]
+12-10 23:39:04.111  2618  4178 I ChimeraConfigurator: Checking 1 listeners. All downloaded: false
+12-10 23:39:04.115  2618  4178 I GmsDebugLogger: [83] 1 [tflite_dynamite]
+12-10 23:39:04.148   647   659 W system_server: Suspending all threads took: 62.297ms
+12-10 23:39:04.218  1042  1048 I ssioncontroller: Background concurrent mark compact GC freed 3069KB AllocSpace bytes, 17(404KB) LOS objects, 49% free, 4382KB/8765KB, paused 72us,658us total 219.156ms
+12-10 23:39:04.219  2618  3053 I AppLinksAsyncVerifierV2: Verification result: checking for a statement with source https://g.co, relation delegate_permission/common.handle_all_urls, and target com.android.wallpaper --> false. [CONTEXT service_id=244 ]
+12-10 23:39:04.219  2618  4102 I AppLinksHostsVerifierV2: Adding relation extensions for host: g.co [CONTEXT service_id=244 ]
+12-10 23:39:04.219  2618  4102 I AppLinksHostsVerifierV2: Verification com.android.wallpaper complete. Successful hosts: . Failed hosts: g.co. Error hosts: . [CONTEXT service_id=244 ]
+12-10 23:39:04.250  2618  4102 I AppLinksRequestHandler: Updating url filtering rules for com.android.wallpaper: {g.co=[]} [CONTEXT service_id=244 ]
+12-10 23:39:04.252  2618  4102 I AppLinksModuleInit: Rerunning all WIP verifications [CONTEXT service_id=244 ]
+12-10 23:39:04.258  2618  4102 I AppLinksRequestHandler: Processing 0 WIP requests. [CONTEXT service_id=244 ]
+12-10 23:39:04.263  2478  2478 I MagicTether: [LaunchUtils] No accounts found for enabling Instant Wifi. [CONTEXT service_id=276 ]
+12-10 23:39:04.263  2478  2478 I MagicTether: [TidepoolFeatureStatusManager] onFeatureStatusChanged: INTERNET_SHARING_HOTSPOT=false [CONTEXT service_id=276 ]
+12-10 23:39:04.263  2478  2478 I MagicTether: [TetherService] TidepoolUpdateListener#onInstantHotspotUpdate isInstantHotspotEnabled=false [CONTEXT service_id=276 ]
+12-10 23:39:04.263  2478  2478 W MagicTether: [TetherService] PooledThreadPoolExecutor is shutdown, not executing runnable [CONTEXT service_id=276 ]
+12-10 23:39:04.264  2618  4102 I AppLinksModuleInit: Scheduling periodic verification update. [CONTEXT service_id=244 ]
+12-10 23:39:04.268  2618  4102 I AppLinksVerUpdate: Verification update scheduled. [CONTEXT service_id=244 ]
+12-10 23:39:04.270  2452  2452 D SatelliteAccessController: Current default SMS app:ComponentInfo{com.google.android.apps.messaging/com.google.android.apps.messaging.shared.receiver.SmsDeliverReceiver}
+12-10 23:39:04.270  2452  2452 D SatelliteController: getSelectedSatelliteSubId: subId=-1
+12-10 23:39:04.271  2618  4102 I AppLinksModuleInit: Scheduling regular retry verifications. [CONTEXT service_id=244 ]
+12-10 23:39:04.271  2618  4102 I AppLinksVerRegularRetry: Retries scheduled. [CONTEXT service_id=244 ]
+12-10 23:39:04.274  2452  2452 D SatelliteAccessController: supportedMsgApps:com.google.android.apps.messaging
+12-10 23:39:04.302   647   647 W IPCThreadState: Sending oneway calls to frozen process.
+12-10 23:39:04.302   647   647 W IPCThreadState: Sending oneway calls to frozen process.
+12-10 23:39:04.304   647   678 I system_server: AssetManager2(0x71d364bd4338) locale list changing from [] to [en-US]
+12-10 23:39:04.355   647  1145 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.WALLET
+12-10 23:39:04.415   647   678 I system_server: AssetManager2(0x71d364b9c578) locale list changing from [] to [en-US]
+12-10 23:39:04.431  3792  3792 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of cump@9f5c901
+12-10 23:39:04.444   647  1145 I system_server: AssetManager2(0x71d364bcf518) locale list changing from [] to [en-US]
+12-10 23:39:04.461  2618  3234 I PeopleGalProvider: Gal directories started.
+12-10 23:39:04.462  2618  3234 I PeopleGalProvider: Method 1 completed.
+12-10 23:39:04.462  2618  3234 I PeopleGalProvider: Method 1 finished successfully.
+12-10 23:39:04.463   647  1145 W SignedPackage: Cannot get ApplicationInfo for package: com.google.android.devicelockcontroller
+12-10 23:39:04.479   647  1291 I RemoteProvisionSysSvc: getRegistration(android.hardware.security.keymint.IRemotelyProvisionedComponent/default)
+12-10 23:39:04.490   647   647 I RegistrationProxy: onServiceConnected: com.android.rkpdapp.service.RemoteProvisioningService
+12-10 23:39:04.496   647  2248 I RegistrationProxy: IGetRegistrationCallback.onSuccess
+12-10 23:39:04.500   647  1747 I RemoteProvisionSysSvc: Fetching key 10144 for client 165244793
+12-10 23:39:04.500   647  1747 I RegistrationProxy: getKeyAsync operation started with callback 35751102
+12-10 23:39:04.501  3365  3416 I RkpdRegistrationBinder: Key requested for : android.hardware.security.keymint.IRemotelyProvisionedComponent/default, clientUid: 1017, keyId: 10144, callback: 54396340
+12-10 23:39:04.502  3365  3416 I RkpdRegistrationBinder: Key successfully assigned to client
+12-10 23:39:04.502   647   647 I RemoteProvisionSysSvc: Successfully fetched key for client 165244793
+12-10 23:39:04.510   239   239 D SoftKeymaster: system/keymaster/km_openssl/certificate_utils.cpp, Line 148: Using TAG_CERTIFICATE_NOT_BEFORE: 0
+12-10 23:39:04.510   239   239 D SoftKeymaster: system/keymaster/km_openssl/certificate_utils.cpp, Line 154: Using TAG_CERTIFICATE_NOT_AFTER: 2461449600000
+12-10 23:39:04.510   239   239 D SoftKeymaster: system/keymaster/km_openssl/certificate_utils.cpp, Line 159: Got certificate date params:  NotBefore = 0, NotAfter = 2461449600000
+12-10 23:39:04.510   239   239 D SoftKeymaster: system/keymaster/km_openssl/certificate_utils.cpp, Line 273: Setting notBefore to 0
+12-10 23:39:04.510   239   239 D SoftKeymaster: system/keymaster/km_openssl/certificate_utils.cpp, Line 282: Setting notAfter to 2461449600
+12-10 23:39:04.543  2478  4274 I SemanticLocation: [MDD] Loading embedded CSL model. [CONTEXT service_id=173 ]
+12-10 23:39:04.577   647  2248 D FileUtils: Rounded bytes from 4110614528 to 8000000000
+12-10 23:39:04.600  2478  2788 I PhenotypeResourceReader: unable to find any Phenotype resource metadata for com.android.systemui
+12-10 23:39:04.612  2478  4274 I SemanticLocation: [MDD] ModelBundleMetadata: File not found: java.io.FileNotFoundException: /data/user/0/com.google.android.gms/files/model_bundle_metadata.pb: open failed: ENOENT (No such file or directory) [CONTEXT service_id=173 ]
+12-10 23:39:04.612  2478  4274 I SemanticLocation: java.io.FileNotFoundException: /data/user/0/com.google.android.gms/files/model_bundle_metadata.pb: open failed: ENOENT (No such file or directory)
+12-10 23:39:04.612  2478  4274 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:574)
+12-10 23:39:04.612  2478  4274 I SemanticLocation: 	at java.io.FileInputStream.<init>(FileInputStream.java:179)
+12-10 23:39:04.612  2478  4274 I SemanticLocation: 	at android.app.ContextImpl.openFileInput(ContextImpl.java:773)
+12-10 23:39:04.612  2478  4274 I SemanticLocation: 	at android.content.ContextWrapper.openFileInput(ContextWrapper.java:251)
+12-10 23:39:04.612  2478  4274 I SemanticLocation: 	at android.content.ContextWrapper.openFileInput(ContextWrapper.java:251)
+12-10 23:39:04.612  2478  4274 I SemanticLocation: 	at android.content.ContextWrapper.openFileInput(ContextWrapper.java:251)
+12-10 23:39:04.612  2478  4274 I SemanticLocation: 	at ehug.f(:com.google.android.gms@252635038@25.26.35 (260800-783060121):7)
+12-10 23:39:04.612  2478  4274 I SemanticLocation: 	at ehug.k(:com.google.android.gms@252635038@25.26.35 (260800-783060121):7)
+12-10 23:39:04.612  2478  4274 I SemanticLocation: 	at ehtr.c(:com.google.android.gms@252635038@25.26.35 (260800-783060121):61)
+12-10 23:39:04.612  2478  4274 I SemanticLocation: 	at eibs.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):20)
+12-10 23:39:04.612  2478  4274 I SemanticLocation: 	at azpj.c(:com.google.android.gms@252635038@25.26.35 (260800-783060121):50)
+12-10 23:39:04.612  2478  4274 I SemanticLocation: 	at azpj.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):89)
+12-10 23:39:04.612  2478  4274 I SemanticLocation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-10 23:39:04.612  2478  4274 I SemanticLocation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-10 23:39:04.612  2478  4274 I SemanticLocation: 	at azva.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):8)
+12-10 23:39:04.612  2478  4274 I SemanticLocation: 	at java.lang.Thread.run(Thread.java:1119)
+12-10 23:39:04.612  2478  4274 I SemanticLocation: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-10 23:39:04.612  2478  4274 I SemanticLocation: 	at libcore.io.Linux.open(Native Method)
+12-10 23:39:04.612  2478  4274 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:568)
+12-10 23:39:04.612  2478  4274 I SemanticLocation: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
+12-10 23:39:04.612  2478  4274 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:568)
+12-10 23:39:04.612  2478  4274 I SemanticLocation: 	at android.app.ActivityThread$AndroidOs.open(ActivityThread.java:8953)
+12-10 23:39:04.612  2478  4274 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-10 23:39:04.612  2478  4274 I SemanticLocation: 	... 15 more
+12-10 23:39:04.615   647   678 I system_server: AssetManager2(0x71d364bc8498) locale list changing from [] to [en-US]
+12-10 23:39:04.643   446   476 I netd    : tetherGetStats() -> {[]} <0.45ms>
+12-10 23:39:04.645  4340  4347 W rer.futon.debug: Suspending all threads took: 10.992ms
+12-10 23:39:04.663   647   678 I system_server: AssetManager2(0x71d364bcb9b8) locale list changing from [] to [en-US]
+12-10 23:39:04.664   446  4475 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10144 0}
+12-10 23:39:04.692  2618  3055 E ZappPhoneskyConn: Unable to bind to Phonesky
+12-10 23:39:04.692  2618  3055 I GmsDebugLogger: [76]
+12-10 23:39:04.696  2618  3055 E ZappPhoneskyConn: Unable to bind to Phonesky
+12-10 23:39:04.696  2618  3055 E DynamicModuleDownloader: Zapp module request failed: null
+12-10 23:39:04.708  2478  2788 I .gms.persistent: AssetManager2(0x71d364bb0438) locale list changing from [] to [en-US]
+12-10 23:39:04.725   647   659 I system_server: Background concurrent mark compact GC freed 47MB AllocSpace bytes, 75(1560KB) LOS objects, 42% free, 31MB/55MB, paused 104.064ms,29.015ms total 2.513s
+12-10 23:39:04.741  2618  2618 I Google Maps Android API: maps_core feature request succeeded. [CONTEXT service_id=71 ]
+12-10 23:39:04.745  2618  4178 I GmsDebugLogger: [53] +maps_core:1
+12-10 23:39:04.751   647   767 I RoleService: Granting default roles...
+12-10 23:39:04.758  2618  4178 I ChimeraConfigurator: Starting update, reason: 4 urgentFeatures: maps_core:1
+12-10 23:39:04.773   647  1145 W SignedPackage: Package doesn't have required signing certificate: com.google.android.retaildemo
+12-10 23:39:04.788   647  1145 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-10 23:39:04.801   647  1145 W SignedPackage: Package doesn't have required signing certificate: com.google.android.apps.work.clouddpc
+12-10 23:39:04.811  2618  4178 I ChimeraConfigurator: Detected pending changes for urgent request: [maps_core]. Pending module sets: container:2526359260800,maps_core:2643207015100800+maps_core
+12-10 23:39:04.816  3059  3069 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+12-10 23:39:04.817  3059  3069 I EGL_emulation: Opening libGLESv2_emulation.so
+12-10 23:39:04.830  2618  4178 I GmsDebugLogger: [73] 1801
+12-10 23:39:04.836  2618  4178 W ZappDownloader: No successful Zapp module downloads for requested modules [MapsCoreDynamite.integ:264320701100800:permitMetered].
+12-10 23:39:04.837  2618  4178 I GmsDebugLogger: [30] [MapsCoreDynamite.integ:264320701100800]
+12-10 23:39:04.852  2618  4178 W ChimeraConfigService: Retry attempt was throttled. [CONTEXT service_id=264 ]
+12-10 23:39:04.852  2618  4178 I ChimeraConfigurator: Update complete: success
+12-10 23:39:04.885  2618  4178 I GmsModuleFndr: Beginning GMS chimera module scan
+12-10 23:39:04.892  2618  4178 I ModuleSetResolution: Computing pending module set with APKs: [[AdsFdrDynamite.integ:250505301100000], [Cronetdynamite:252635260800], [Dynamiteloader:252635260000], [Dynamitemodulesa:252635260000], [Dynamitemodulesc:252635260000], [Googlecertificates:252635260000], [Mapsdynamite:252635260000], [Measurementdynamite:252635260000]]
+12-10 23:39:04.917  2618  4178 I ModuleSetResolution: Pending container module APKs: []
+12-10 23:39:04.917  2618  4178 I ModuleSetResolution: Pending non-container module APKs: []
+12-10 23:39:04.929   647   943 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-10 23:39:04.934   647   943 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-10 23:39:04.934   647   943 D InetDiagMessage: Destroyed live tcp sockets for uids={10140} in 5ms
+12-10 23:39:04.946   647   943 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-10 23:39:04.946   647   943 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-10 23:39:04.946   647   943 D InetDiagMessage: Destroyed live tcp sockets for uids={20140} in 12ms
+12-10 23:39:04.951  2618  4178 I gle.android.gms: AssetManager2(0x71d364bb45d8) locale list changing from [] to [en-US]
+12-10 23:39:04.957   647  1145 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.WALLET
+12-10 23:39:04.960  2618  4178 I gle.android.gms: AssetManager2(0x71d364bb45d8) locale list changing from [] to [en-US]
+12-10 23:39:04.968   647  1145 W SignedPackage: Cannot get ApplicationInfo for package: com.google.android.devicelockcontroller
+12-10 23:39:04.968  2618  4178 I gle.android.gms: AssetManager2(0x71d364bb45d8) locale list changing from [] to [en-US]
+12-10 23:39:04.974  2618  4178 I gle.android.gms: AssetManager2(0x71d364bb45d8) locale list changing from [] to [en-US]
+12-10 23:39:04.980  2618  4178 I gle.android.gms: AssetManager2(0x71d364bb45d8) locale list changing from [] to [en-US]
+12-10 23:39:04.990  2618  4178 I gle.android.gms: AssetManager2(0x71d364bb45d8) locale list changing from [] to [en-US]
+12-10 23:39:04.992  2618  4178 I gle.android.gms: AssetManager2(0x71d364bb0a78) locale list changing from [] to [en-US]
+12-10 23:39:04.998  2618  4178 I gle.android.gms: AssetManager2(0x71d364bb0a78) locale list changing from [] to [en-US]
+12-10 23:39:05.006  2618  4178 I ChimeraConfigurator: Checking 1 listeners. All downloaded: false
+12-10 23:39:05.006  2618  4178 I GmsDebugLogger: [83] 1 [maps_core]
+12-10 23:39:05.015  2618  2618 W Google Maps Android API: maps_core feature installation failed. Reason unknown. [CONTEXT service_id=71 ]
+12-10 23:39:05.070  3059  3069 W SystemServiceRegistry: No service published for: persistent_data_block
+12-10 23:39:05.079  2618  4447 E PhenotypeFlagCommitter: Retrieving snapshot for com.google.lighter.android#com.google.android.gms failed
+12-10 23:39:05.079  2618  4447 E PhenotypeFlagCommitter: java.util.concurrent.TimeoutException: Timed out waiting for Task
+12-10 23:39:05.079  2618  4447 E PhenotypeFlagCommitter: 	at eque.o(:com.google.android.gms@252635038@25.26.35 (260800-783060121):53)
+12-10 23:39:05.079  2618  4447 E PhenotypeFlagCommitter: 	at eeaf.f(:com.google.android.gms@252635038@25.26.35 (260800-783060121):11)
+12-10 23:39:05.079  2618  4447 E PhenotypeFlagCommitter: 	at eeaf.j(:com.google.android.gms@252635038@25.26.35 (260800-783060121):42)
+12-10 23:39:05.079  2618  4447 E PhenotypeFlagCommitter: 	at eeaf.h(:com.google.android.gms@252635038@25.26.35 (260800-783060121):4)
+12-10 23:39:05.079  2618  4447 E PhenotypeFlagCommitter: 	at ffwn.apply(:com.google.android.gms@252635038@25.26.35 (260800-783060121):125)
+12-10 23:39:05.079  2618  4447 E PhenotypeFlagCommitter: 	at ggbl.d(:com.google.android.gms@252635038@25.26.35 (260800-783060121):3)
+12-10 23:39:05.079  2618  4447 E PhenotypeFlagCommitter: 	at ggbm.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):38)
+12-10 23:39:05.079  2618  4447 E PhenotypeFlagCommitter: 	at ggcy.execute(:com.google.android.gms@252635038@25.26.35 (260800-783060121):1)
+12-10 23:39:05.079  2618  4447 E PhenotypeFlagCommitter: 	at ggaz.f(:com.google.android.gms@252635038@25.26.35 (260800-783060121):1)
+12-10 23:39:05.079  2618  4447 E PhenotypeFlagCommitter: 	at ggaz.m(:com.google.android.gms@252635038@25.26.35 (260800-783060121):99)
+12-10 23:39:05.079  2618  4447 E PhenotypeFlagCommitter: 	at ggaz.q(:com.google.android.gms@252635038@25.26.35 (260800-783060121):13)
+12-10 23:39:05.079  2618  4447 E PhenotypeFlagCommitter: 	at ggfk.e(:com.google.android.gms@252635038@25.26.35 (260800-783060121):3)
+12-10 23:39:05.079  2618  4447 E PhenotypeFlagCommitter: 	at ggek.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):73)
+12-10 23:39:05.079  2618  4447 E PhenotypeFlagCommitter: 	at ggfl.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):5)
+12-10 23:39:05.079  2618  4447 E PhenotypeFlagCommitter: 	at ffws.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):3)
+12-10 23:39:05.079  2618  4447 E PhenotypeFlagCommitter: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-10 23:39:05.079  2618  4447 E PhenotypeFlagCommitter: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-10 23:39:05.079  2618  4447 E PhenotypeFlagCommitter: 	at ffxm.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):10)
+12-10 23:39:05.079  2618  4447 E PhenotypeFlagCommitter: 	at java.lang.Thread.run(Thread.java:1119)
+12-10 23:39:05.109  1292  4123 E WifiPickerTracker: Scan loop called even though app isn't visible anymore! mIsWifiEnabled=true mIsStartedState=true PowerManager.isInteractive()=true
+12-10 23:39:05.171  2478  2788 I .gms.persistent: AssetManager2(0x71d364badb98) locale list changing from [] to [en-US]
+12-10 23:39:05.191  2478  2721 I NearbySharing: A new client has bound to the NearbySharingService ClientBridge for calling package com.google.android.gms and PID 2618
+12-10 23:39:05.212  2618  2618 I MdmInitializer: Updated FMD enabled state successfully. [CONTEXT service_id=247 ]
+12-10 23:39:05.258  2618  4035 W Pay     : Active account was null, notification task will be cancelled. [CONTEXT service_id=198 ]
+12-10 23:39:05.258  2618  4035 I Pay     : Failed to get account info [CONTEXT service_id=198 ]
+12-10 23:39:05.270  2478  4430 I NearbySharing: There is no account metadata, return default instance.
+12-10 23:39:05.271   446   476 I netd    : tetherGetStats() -> {[]} <1.05ms>
+12-10 23:39:05.279  2478  2788 I .gms.persistent: AssetManager2(0x71d364baf178) locale list changing from [] to [en-US]
+12-10 23:39:05.282   446   476 I netd    : bandwidthSetGlobalAlert(2097152) <0.12ms>
+12-10 23:39:05.288   446   476 I netd    : bandwidthRemoveInterfaceQuota(eth0) <4.43ms>
+12-10 23:39:05.290   446   476 I netd    : bandwidthSetInterfaceQuota(eth0, 9223372036854775807) <1.09ms>
+12-10 23:39:05.301   647  1030 D NetworkStatsObservers: Unregistering RequestInfo from pid/uid:647/1000(android) for DataUsageRequest [ requestId=9, networkTemplate=NetworkTemplate: matchRule=MOBILE, matchSubscriberIds=[310260...], matchWifiNetworkKeys=[], metered=YES, defaultNetwork=NO, thresholdInBytes=3448059 ] accessLevel:3
+12-10 23:39:05.305   647   935 D NetworkStatsObservers: Registering observer for RequestInfo from pid/uid:647/1000(android) for DataUsageRequest [ requestId=10, networkTemplate=NetworkTemplate: matchRule=MOBILE, matchSubscriberIds=[310260...], matchWifiNetworkKeys=[], metered=YES, defaultNetwork=NO, thresholdInBytes=3445334 ] accessLevel:3
+12-10 23:39:05.323   446   476 I netd    : tetherGetStats() -> {[]} <0.33ms>
+12-10 23:39:05.320  3059  3059 W binder:3059_2: type=1400 audit(0.0:40): avc:  denied  { read } for  name="u:object_r:system_adbd_prop:s0" dev="tmpfs" ino=338 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:system_adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-10 23:39:05.328  3059  3069 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-10 23:39:05.333  3059  3069 W libc    : Access denied finding property "service.adb.tls.port"
+12-10 23:39:05.324  3059  3059 W binder:3059_2: type=1400 audit(0.0:41): avc:  denied  { read } for  name="u:object_r:adbd_prop:s0" dev="tmpfs" ino=63 scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=0 app=com.google.android.gms
+12-10 23:39:05.335  2618  2618 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.constellation.service.START xflg=0x4 pkg=com.google.android.gms }
+12-10 23:39:05.403  2478  2487 W GmsUrlRequestImpl: Content-Type header is overwritten.
+12-10 23:39:05.462  2618  3055 I ChangeFmdSettings: FMD on [CONTEXT service_id=284 ]
+12-10 23:39:05.477  2478  2478 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.time.trustedtime.singleuserapi.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentSingleUserInternalApiService }
+12-10 23:39:05.477  2478  2478 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.time.trustedtime.singleuserapi.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentSingleUserInternalApiService }
+12-10 23:39:05.493  2618  2635 I gle.android.gms: Compiler allocated 4961KB to compile boolean auhs.i(int, augx, java.util.List, auhr)
+12-10 23:39:05.503  2618  2618 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.pay.service.BIND dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+12-10 23:39:05.504  2618  2618 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.pay.service.BIND dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+12-10 23:39:05.519  2478  2478 D WearableService: Creating wearable service asynchronously.
+12-10 23:39:05.521  2618  4035 W Pay     : Active account was null, notification task will be cancelled. [CONTEXT service_id=198 ]
+12-10 23:39:05.574  2478  2664 I Wear_Controller: Wearable module requires a companion app to be installed.
+12-10 23:39:05.574  2478  2664 I WearableService: onCreate: Wearable Services not starting. Wear is not available on this device.
+12-10 23:39:05.595  2478  2487 W GLSUser : [AppCertManager] Exception while requesting key:
+12-10 23:39:05.595  2478  2487 W GLSUser : java.util.concurrent.ExecutionException: cilv: Parse Proto Exception with response code 400
+12-10 23:39:05.595  2478  2487 W GLSUser : 	at ggaz.j(:com.google.android.gms@252635038@25.26.35 (260800-783060121):21)
+12-10 23:39:05.595  2478  2487 W GLSUser : 	at ggbi.u(:com.google.android.gms@252635038@25.26.35 (260800-783060121):71)
+12-10 23:39:05.595  2478  2487 W GLSUser : 	at agui.b(:com.google.android.gms@252635038@25.26.35 (260800-783060121):439)
+12-10 23:39:05.595  2478  2487 W GLSUser : 	at agug.a(:com.google.android.gms@252635038@25.26.35 (260800-783060121):83)
+12-10 23:39:05.595  2478  2487 W GLSUser : 	at agug.fy(:com.google.android.gms@252635038@25.26.35 (260800-783060121):16)
+12-10 23:39:05.595  2478  2487 W GLSUser : 	at uza.onTransact(:com.google.android.gms@252635038@25.26.35 (260800-783060121):97)
+12-10 23:39:05.595  2478  2487 W GLSUser : 	at android.os.Binder.transact(Binder.java:1273)
+12-10 23:39:05.595  2478  2487 W GLSUser : 	at cack.onTransact(:com.google.android.gms@252635038@25.26.35 (260800-783060121):10)
+12-10 23:39:05.595  2478  2487 W GLSUser : 	at android.os.Binder.transact(Binder.java:1273)
+12-10 23:39:05.595  2478  2487 W GLSUser : 	at bpxw.onTransact(:com.google.android.gms@252635038@25.26.35 (260800-783060121):157)
+12-10 23:39:05.595  2478  2487 W GLSUser : 	at android.os.Binder.execTransactInternal(Binder.java:1421)
+12-10 23:39:05.595  2478  2487 W GLSUser : 	at android.os.Binder.execTransact(Binder.java:1365)
+12-10 23:39:05.595  2478  2487 W GLSUser : Caused by: cilv: Parse Proto Exception with response code 400
+12-10 23:39:05.595  2478  2487 W GLSUser : 	at cina.b(:com.google.android.gms@252635038@25.26.35 (260800-783060121):71)
+12-10 23:39:05.595  2478  2487 W GLSUser : 	at cipp.d(:com.google.android.gms@252635038@25.26.35 (260800-783060121):18)
+12-10 23:39:05.595  2478  2487 W GLSUser : 	at ciqg.onSucceeded(:com.google.android.gms@252635038@25.26.35 (260800-783060121):9)
+12-10 23:39:05.595  2478  2487 W GLSUser : 	at m1.ng.onSucceeded(:com.google.android.gms.dynamite_cronetdynamite@252635038@25.26.35 (260800-0):3)
+12-10 23:39:05.595  2478  2487 W GLSUser : 	at m1.md.run(:com.google.android.gms.dynamite_cronetdynamite@252635038@25.26.35 (260800-0):21)
+12-10 23:39:05.595  2478  2487 W GLSUser : 	at m1.lx.run(:com.google.android.gms.dynamite_cronetdynamite@252635038@25.26.35 (260800-0):31)
+12-10 23:39:05.595  2478  2487 W GLSUser : 	at azpj.c(:com.google.android.gms@252635038@25.26.35 (260800-783060121):50)
+12-10 23:39:05.595  2478  2487 W GLSUser : 	at azpj.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):70)
+12-10 23:39:05.595  2478  2487 W GLSUser : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-10 23:39:05.595  2478  2487 W GLSUser : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-10 23:39:05.595  2478  2487 W GLSUser : 	at azva.run(:com.google.android.gms@252635038@25.26.35 (260800-783060121):8)
+12-10 23:39:05.595  2478  2487 W GLSUser : 	at java.lang.Thread.run(Thread.java:1119)
+12-10 23:39:05.595  2478  2487 W GLSUser : Caused by: gztt: Protocol message contained an invalid tag (zero).
+12-10 23:39:05.595  2478  2487 W GLSUser : 	at gzqp.k(:com.google.android.gms@252635038@25.26.35 (260800-783060121):43)
+12-10 23:39:05.595  2478  2487 W GLSUser : 	at gzut.c(:com.google.android.gms@252635038@25.26.35 (260800-783060121):398)
+12-10 23:39:05.595  2478  2487 W GLSUser : 	at gzut.i(:com.google.android.gms@252635038@25.26.35 (260800-783060121):8)
+12-10 23:39:05.595  2478  2487 W GLSUser : 	at gzsx.oo(:com.google.android.gms@252635038@25.26.35 (260800-783060121):23)
+12-10 23:39:05.595  2478  2487 W GLSUser : 	at gzss.g(:com.google.android.gms@252635038@25.26.35 (260800-783060121):3)
+12-10 23:39:05.595  2478  2487 W GLSUser : 	at gzql.e(:com.google.android.gms@252635038@25.26.35 (260800-783060121):1)
+12-10 23:39:05.595  2478  2487 W GLSUser : 	at gzql.d(:com.google.android.gms@252635038@25.26.35 (260800-783060121):3)
+12-10 23:39:05.595  2478  2487 W GLSUser : 	at gzql.p(:com.google.android.gms@252635038@25.26.35 (260800-783060121):1)
+12-10 23:39:05.595  2478  2487 W GLSUser : 	at cina.g(:com.google.android.gms@252635038@25.26.35 (260800-783060121):69)
+12-10 23:39:05.595  2478  2487 W GLSUser : 	at cina.b(:com.google.android.gms@252635038@25.26.35 (260800-783060121):11)
+12-10 23:39:05.595  2478  2487 W GLSUser : 	... 11 more
+12-10 23:39:05.597  2478  2487 W GLSUser : [DeviceKeyStore] Cannot load key: Device key file not found.
+12-10 23:39:05.614  4340  4347 W rer.futon.debug: Suspending all threads took: 10.871ms
+12-10 23:39:05.680  2618  4035 W Pay     : Active account was null, notification task will be cancelled. [CONTEXT service_id=198 ]
+12-10 23:39:05.681  2618  4035 W Pay     : DownloadSePrepaidCardOnWearOperation: Active account not found! [CONTEXT service_id=198 ]
+12-10 23:39:05.682  2618  4035 I Pay     : Requested check of feature migrations. [CONTEXT service_id=198 ]
+12-10 23:39:05.702  2618  4035 W Pay     : Active account was null, notification task will be cancelled. [CONTEXT service_id=198 ]
+12-10 23:39:05.705  2618  2618 D LT_ClntIntrcptrFctryV12: Spatula header: CjYKFmNvbS5nb29nbGUuYW5kcm9pZC5nbXMaHFdPSEVFejkwUWV3OUxDY0NjS0ZJQXRwSHVnND0Yk8y/pOHrrZ8x
+12-10 23:39:05.736  2478  2691 I SQLiteConnection: Long db operation: /data/user/0/com.google.android.gms/databases/phenotype.db
+12-10 23:39:05.754  2618  2636 W gle.android.gms: Suspending all threads took: 31.613ms
+12-10 23:39:05.773  2618  2827 W ChimeraUtils: Module com.google.android.gms.container missing resource null(0)
+12-10 23:39:05.790  2478  2645 W WearableService: onGetService: Wear is not available on this device.
+12-10 23:39:05.798  1632  2078 I SP.AiAi : Sync for captions_i18n_v0_en-US succeeded in 41288 ms: {added: [asr_en-US_v3003], metadata: false
+12-10 23:39:05.808  1632  2078 I SP.AiAi : GC for 'captions_i18n_v0_en-US' (10) with ttl of 0 ms took 0 ms (0/0/0)
+12-10 23:39:05.809  1632  2078 I AiAiNowPlaying: Superpacks changed. Refreshing FA controller
+12-10 23:39:05.814  1632  3586 I AiAiCaptions: downloadSuperpack(): Successfully downloaded superpack 'captions_i18n_v0_en-US' version 20210623.
+12-10 23:39:05.820  1632  2369 I AiAiCaptions: ComponentsManagerImpl::update()
+12-10 23:39:05.820  1632  2369 I AiAiCaptions: updateBasicComponents::updateBasicComponents()
+12-10 23:39:05.824  4340  4420 I TestRunner: finished: theLabelBesideTheIconKeepsTheBarsHeight(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)
