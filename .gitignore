@@ -41,7 +41,8 @@ replay_pid*.log
 *.keystore
 .idea/
 gradle.properties
-.claude/
+.claude/*
+!.claude/skills/
 .claude.local.md
 .superpowers/
 docs/superpowers/
