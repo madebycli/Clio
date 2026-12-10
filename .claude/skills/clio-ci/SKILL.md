@@ -63,10 +63,9 @@ GraphQL is refused, so `gh pr ...`, `gh release list` and other porcelain comman
 | Create a PR | `gh api repos/madebycli/Clio/pulls -f title=... -f head=<branch> -f base=devel -F draft=true -f body=...` |
 | Draft to ready | `gh api -X POST repos/madebycli/Clio/pulls/<n>/ccr/ready_for_review` |
 | Merge (on the user's OK) | `gh api -X PUT repos/madebycli/Clio/pulls/<n>/merge -f merge_method=merge -f sha=<head sha>` |
-| Delete a branch | `gh api -X DELETE repos/madebycli/Clio/git/refs/heads/<branch>` |
 | Latest release | `gh api repos/madebycli/Clio/releases/latest --jq .tag_name` |
 
-Deleting or editing releases and tags is not permitted for the session (403).
+Deleting branches, and deleting or editing releases and tags, is not permitted for a cloud session (403).
 
 ## Changing workflows
 

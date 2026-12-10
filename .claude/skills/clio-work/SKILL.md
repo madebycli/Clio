@@ -60,8 +60,9 @@ need no approval. After feedback, fix on the same branch and publish the next pr
 
 ## 7. Clean up after the merge
 
-- Delete the merged branch on GitHub: `gh api -X DELETE repos/madebycli/Clio/git/refs/heads/<branch>`.
-- Delete the PR's render branches `test/dock-render-pr-<n>` and `test/dock-tests-pr-<n>` the same way.
+- The merged branch and the PR's render branches `test/dock-render-pr-<n>` and `test/dock-tests-pr-<n>` are no
+  longer needed. Cloud sessions cannot delete branches (the GitHub proxy refuses it), so list them in the report with
+  a ready `git push origin --delete ...` command for the user.
 - Keep: `devel`, `release/*`, branches of unfinished work, and `test/dock-render-v106` (the render reference).
 - Preview branches (`preview/*`) can go once the stable version is out; the tags keep the code.
 
