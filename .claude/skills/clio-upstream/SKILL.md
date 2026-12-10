@@ -1,43 +1,65 @@
 ---
 name: clio-upstream
-description: Use when a task touches upstream or reference repositories - AppFuton/Futon (the parent of this fork), Kototoro, "upstream sync", "Fork-Update", merging or porting upstream commits, or checking whether a new upstream update is worth taking. Defines how Clio takes upstream changes (only as deliberate, versioned updates).
+description: Use when a task involves the parent project AppFuton/Futon - checking for a new upstream release, an upstream update or fork sync, merging or porting upstream commits, resolving upstream conflicts. Also when Kototoro code is to be ported.
 ---
 
-# Upstream and fork updates
+# Upstream updates
 
-## Policy
+Clio follows AppFuton/Futon (`https://github.com/AppFuton/Futon`, branch `devel`) release by release. It takes a
+whole stable upstream release at once, never single commits from upstream `devel` and never unreleased work. This
+keeps every Clio version based on a tested upstream state and makes it clear which upstream version Clio contains.
 
-- **No random or automatic upstream syncs and no standalone sync PRs.** Clio takes upstream changes only as a
-  deliberate, specific update that ships as its own numbered version (11.0 is the December 2026 sync). Being "behind"
-  on GitHub is not a reason to merge anything.
-- **Looking is always allowed, merging is not.** On request, or when the user asks "is there something new upstream",
-  fetch and report: which commits are new, what each does, how large it is, what it touches in Clio, risk, and a
-  recommendation. The user decides what is taken and when.
-- Clio is a fork with large downstream work: Mihon and Comix compatibility, chapter groups, the navigation dock in four
-  styles, history views, the updates map, the modern chapter dock. Upstream code never overwrites that. Where upstream
-  would change the Mihon or Comix path, limit or skip it.
+## What counts as a stable upstream release
 
-## The repositories
+- A tag `vX.Y` (or `vX.Y.Z`) on AppFuton/Futon that is published as a normal release, not a pre-release.
+- Not stable: `nightly-*` tags, pre-releases, branches, commits after the newest stable tag.
 
-- **Parent / "upstream":** `AppFuton/Futon`, branch `devel`. The last sync is recorded in the newest
-  `docs/upstream-comix/APPFUTON-SYNC-<YYYY-MM>.md` (December 2026: merge-base `127c51d`, took `aa46248`, `4671fc9`,
-  `ca1de3e`, `a75167d`; `586e4eb` Smart Resume was left open). Always recompute the merge-base, do not trust old notes.
-- **Reference implementation:** `Kototoro-app/Kototoro`. Same lineage, broader Mihon layer, and the model for UI. When
-  the user says "copy Kototoro", copy values, formulas and animations 1:1 and adapt only names, imports and DI. Port
-  tests with it. Record the Kototoro source path and exact commit SHA in `.ai/context/STATE.md`. Kototoro is Apache-2.0,
-  Clio GPL-3.0: keep the notices and mark modified copied files (details in `.ai/context/README.md`).
+Upstream tags have the same names as Clio's own tags (both have a `v10.0`). Fetch them into their own namespace so
+they cannot overwrite Clio's tags:
 
-## Procedure for an update
+```bash
+git remote add upstream https://github.com/AppFuton/Futon.git
+git fetch upstream devel '+refs/tags/*:refs/upstream-tags/*' --no-tags
+git for-each-ref refs/upstream-tags --sort=-creatordate --format='%(refname:short) %(objectname:short) %(creatordate:short)'
+```
 
-1. `git remote add upstream https://github.com/AppFuton/Futon.git` if missing, fetch, `git merge-base origin/devel
-   upstream/devel`, list the upstream commits since then.
-2. Write `docs/upstream-comix/APPFUTON-SYNC-<YYYY-MM>.md` (German, like the December 2026 file): a table with number,
-   upstream commit, content, size, status (übernommen / offen / abgelehnt), then one section per item with the
-   Clio adjustments and risks.
-3. Let the user decide per item or group. Write the decision and its date into the document.
-4. Implement on one integration branch from `devel`, never on `devel` directly. Resolve conflicts so every downstream
-   feature survives. Keep the Mihon client on its own path (`MihonNetworkHelper` does not use the shared
-   `CloudFlareInterceptor` on purpose).
-5. Verify as in `clio-work`, give the user a preview, then ship it through `clio-release` as the next version.
-6. Update the sync document and `.ai/context/STATE.md` with the new merge-base and what is still open.
-7. Never rebase or force-push `devel`. No new signing key.
+If the repository is attached to the session, `gh api repos/AppFuton/Futon/releases` shows which tags are pre-releases.
+
+## Checking for an update
+
+When asked whether there is something new upstream:
+
+1. Find the newest stable upstream tag and whether Clio already contains it:
+   `git merge-base --is-ancestor refs/upstream-tags/vX.Y origin/devel`.
+2. If not, list what it brings: `git log --oneline --no-merges origin/devel..refs/upstream-tags/vX.Y`, grouped by area
+   (UI, sources, novels, reader, build). Note what touches Clio's own work: the Mihon layer (`mihon/`), the dock and
+   main screen, details and chapter dock, settings keys, the build files.
+3. Report: the upstream version, number of commits, the main changes, the expected conflicts and the Clio version it
+   would become (a stable upstream release is a new Clio major version). The user decides whether to take it.
+
+## Taking an update
+
+1. Branch `upstream/vX.Y` from `origin/devel`.
+2. `git merge refs/upstream-tags/vX.Y` (a merge, not a rebase or cherry-picks, so the history shows which upstream
+   release is in Clio).
+3. Resolve conflicts so that both sides work:
+   - Clio's features win where they replace an upstream feature (the dock options, the modern chapter dock, the Mihon
+     network path). Upstream's fixes inside those files are kept.
+   - Files Clio deleted on purpose stay deleted: `AGENTS.md`, `CI.md`, `.github/copilot-instructions.md`, and the
+     upstream workflows Clio replaced (`debug.yml`, `nightly.yml`, `trigger-site-deploy.yml.dontuse`).
+   - The application id, version and signing setup stay Clio's.
+   - `CHANGELOG.md`: keep Clio's entries; the upstream changes are described in the next Clio entry.
+4. Build and run the full unit suite; fix what the merge broke at its cause.
+5. Open the PR, let CI and the renders run, then follow `clio-release`: version `X+1.0`, previews for testing, stable
+   release on the user's OK. The release notes name the upstream version ("Based on AppFuton/Futon 10.0").
+
+## Kototoro
+
+`Kototoro-app/Kototoro` shares the lineage and is the model for some of Clio's UI and its Mihon layer. Code is copied
+from it only when a task asks for that. Then:
+
+- Read the source at a fixed commit and copy values, formulas and animations as they are; adapt only names, imports,
+  dependency injection, and Compose to Views where needed.
+- Port its tests along with the code.
+- Keep Kototoro's Apache-2.0 notice in a header of each copied or adapted file: the source path, the commit, and that
+  it was modified (license text in `docs/licenses/Kototoro-Apache-2.0.txt`).

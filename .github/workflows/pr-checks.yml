@@ -1,0 +1,149 @@
+name: PR checks
+# Every pull request into devel: the full unit suite, a debug build, compiled instrumented tests, and the signed
+# optimized APKs exactly as a release builds and verifies them.
+on:
+  pull_request:
+    branches: [devel]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: pr-checks-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+jobs:
+  tests:
+    name: Unit tests and debug build
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          java-version: '21'
+          distribution: temurin
+      - uses: android-actions/setup-android@v4
+        with:
+          packages: platform-tools
+      - name: Check the minimum SDK
+        # Mihon and Keiyoushi extensions need API 26. Below it, D8 desugars interfaces and breaks the serializers
+        # that extension APKs load at runtime.
+        run: grep -Eq '^[[:space:]]*minSdk = 26$' app/build.gradle
+      - name: Full unit suite, debug build and instrumented test compilation
+        shell: bash
+        run: |
+          set -euo pipefail
+          MIRROR="$RUNNER_TEMP/clio"
+          mkdir -p "$MIRROR"
+          # The daemon JVM file would make Gradle download its own JDK; the mirror uses the runner's Java 21.
+          tar --exclude='./.git' --exclude='./.gradle' --exclude='*/build' --exclude='./gradle/gradle-daemon-jvm.properties' -cf - . | tar -xf - -C "$MIRROR"
+          cd "$MIRROR"
+          RESULT=1
+          for ATTEMPT in 1 2 3; do
+            set +e
+            ./gradlew -Dorg.gradle.java.home="$JAVA_HOME" testDebugUnitTest assembleDebug compileDebugAndroidTestKotlin --continue --stacktrace --no-configuration-cache 2>&1 | tee "$RUNNER_TEMP/tests.log"
+            RESULT=${PIPESTATUS[0]}
+            set -e
+            if [ "$RESULT" -eq 0 ]; then break; fi
+            if ! grep -Eq '429|Too Many Requests' "$RUNNER_TEMP/tests.log"; then break; fi
+          done
+          exit "$RESULT"
+      - name: Summarize JUnit results
+        if: always()
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import glob, json, os, xml.etree.ElementTree as ET
+          counts = dict(tests=0, failures=0, errors=0, skipped=0)
+          failures = []
+          for path in glob.glob(os.environ["RUNNER_TEMP"] + "/clio/app/build/test-results/testDebugUnitTest/*.xml"):
+              root = ET.parse(path).getroot()
+              for key in counts:
+                  counts[key] += int(root.get(key, 0))
+              for case in root.findall("testcase"):
+                  for kind in ("failure", "error"):
+                      if case.find(kind) is not None:
+                          failures.append(case.get("classname") + "." + case.get("name"))
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as target:
+              target.write("JUnit: " + json.dumps(counts) + "\n")
+              for name in failures:
+                  target.write("- failed: " + name + "\n")
+          print(json.dumps(dict(counts=counts, failures=failures), indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: unit-test-results
+          path: |
+            ${{ runner.temp }}/clio/app/build/test-results/testDebugUnitTest/*.xml
+            ${{ runner.temp }}/tests.log
+          retention-days: 7
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        with:
+          name: debug-apk
+          path: ${{ runner.temp }}/clio/app/build/outputs/apk/debug/app-debug.apk
+          retention-days: 7
+
+  signed-release:
+    name: Signed release APKs
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    # Pull requests from forks get no secrets.
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          java-version: '17'
+          distribution: temurin
+      - uses: android-actions/setup-android@v4
+        with:
+          packages: platform-tools
+      - name: Prepare the release signing key
+        env:
+          KEYSTORE_B64: ${{ secrets.KEYSTORE_FILE }}
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+        run: |
+          set -euo pipefail
+          test -n "$KEYSTORE_B64" && test -n "$KEYSTORE_PASSWORD" && test -n "$KEY_ALIAS" && test -n "$KEY_PASSWORD"
+          KEYSTORE="$RUNNER_TEMP/keystore.jks"
+          printf '%s' "$KEYSTORE_B64" | base64 -d > "$KEYSTORE"
+          echo "::add-mask::$KEYSTORE_PASSWORD"
+          echo "::add-mask::$KEY_ALIAS"
+          echo "::add-mask::$KEY_PASSWORD"
+          {
+            echo "KEYSTORE_FILE=$KEYSTORE"
+            echo "KEYSTORE_PASSWORD=$KEYSTORE_PASSWORD"
+            echo "KEY_ALIAS=$KEY_ALIAS"
+            echo "KEY_PASSWORD=$KEY_PASSWORD"
+          } >> "$GITHUB_ENV"
+      - name: Build the signed optimized APKs
+        env:
+          SENTRY_DSN: ${{ secrets.SENTRY_DSN }}
+        run: |
+          set -euo pipefail
+          VERSION="$(grep -E '^versionName=' gradle.properties | cut -d= -f2-)"
+          VERSION_CODE="$(grep -E '^versionCode=' gradle.properties | cut -d= -f2-)"
+          echo "VERSION=$VERSION" >> "$GITHUB_ENV"
+          echo "VERSION_CODE=$VERSION_CODE" >> "$GITHUB_ENV"
+          ./gradlew assembleRelease -Pstandalone=true -PabiSplits=true --stacktrace --no-build-cache --no-configuration-cache
+          mkdir -p apks
+          for ABI in universal arm64-v8a armeabi-v7a x86_64 x86; do
+            cp "app/build/outputs/apk/release/app-$ABI-release.apk" "apks/Clio-$VERSION-$ABI.apk"
+          done
+      - name: Verify identity, certificate, native libraries and the Mihon ABI
+        run: bash scripts/verify-release-apks.sh "$GITHUB_WORKSPACE/apks" "$VERSION" "$VERSION_CODE"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: signed-apks
+          path: apks/Clio-*
+          retention-days: 7
+      - name: Remove the keystore
+        if: always()
+        run: rm -f "$RUNNER_TEMP/keystore.jks"

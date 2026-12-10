@@ -43,6 +43,7 @@ replay_pid*.log
 gradle.properties
 .claude/*
 !.claude/skills/
+!.claude/rules/
 .claude.local.md
 .superpowers/
 docs/superpowers/

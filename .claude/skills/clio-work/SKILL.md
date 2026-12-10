@@ -1,60 +1,71 @@
 ---
 name: clio-work
-description: Use at the start of any Clio coding, review or CI task - how we work on this repo - language and status reporting, branches and PRs, what needs explicit approval, how a change counts as verified (CI, emulator renders), gh and CI quirks, where documentation lives.
+description: Use for implementing a feature, a fix or a change in Clio - from understanding the task through branch, code, tests, pull request, preview build for testing, and cleanup after the merge. Also for reviewing a PR or investigating a bug report.
 ---
 
-# Working on Clio
+# Working on a feature or a fix
 
-## With the user
+The goal is a change that solves the actual problem, is verified the way the user will experience it, and leaves the
+repository tidy.
 
-- Answer in **German**. Say **how many percent are done** in every status message. Code, commits, PR text and release
-  notes are English.
-- Work autonomously inside the task and report outcomes honestly: failing checks with the reason, skipped steps as
-  skipped, finished and verified work plainly.
-- Ask before: merging a PR, publishing a release or preview that was not requested, closing or deleting PRs and
-  branches, changing the signing setup. Leave PRs and branches that do not belong to the task alone (for example an
-  old Mihon PR when the task is an update). "Clean up" means the user named what to clean.
+## 1. Understand the task
 
-## Branches, commits, PRs
+- Read the code involved before deciding anything. Reproduce a bug where possible: a failing unit test, an emulator
+  test, or a render that shows it.
+- Find the cause. A bug report describes a symptom; the fix belongs where the cause is. If only a workaround is
+  possible (for example the cause is in an extension or in Android), explain why and ask before building it.
+- For UI, look at the current state first (skill `clio-design`): the renders of the last PR, or a new render. Do not
+  assume what a screen looks like from the layout code.
+- When the task names a reference ("like Kototoro"), read the reference source at a fixed commit, not from memory.
+- Ask when the task leaves a real decision open (behaviour, default value, scope). Do not ask about things the code or
+  these rules answer.
 
-- Work on a branch from `devel` (`feat/...`, `fix/...`, `docs/...`; a cloud session may name its own). Never commit to
-  `devel` directly. A PR targets `devel` and starts as a draft. Do not open a PR unless asked.
-- Conventional commits (`feat(scope):`, `fix(scope):`, `docs:`, `ci:`), English, with the attribution trailer the
-  session requires.
-- When the user hands UI work over: copy the reference (Kototoro) 1:1 first, adapt second, and look at the result.
+## 2. Branch
 
-## What counts as verified
+- Branch from the current `origin/devel`: `feat/<topic>`, `fix/<topic>`, `docs/<topic>`, `ci/<topic>`. A cloud session
+  may use the branch name it was given.
+- One topic per branch. Unrelated findings become a note in the report, not part of the diff.
 
-- A green unit test never overrules a real device or emulator failure. Seeing is verifying: open the screenshots.
-- CI is the authority. The checks on a PR: **Full PR review gates** (full unit suite, debug build, instrumented
-  compilation), **Debug Build (PR)**, **Mihon Fix Signed Test Build** (Mihon and Comix regressions, a hard gate),
-  **Main screen Android regression**.
-- The main-screen workflow starts an emulator (Android 14 and 16), seeds a library with
-  `.github/ci/dock-render.sh`, takes screenshots and videos of the main screen and the details dock, and pushes them to
-  the branch `test/dock-render-<sha7>`. The reference of Clio 10.6 is `test/dock-render-v106`. Fetch that branch, read the
-  PNGs, compare with the reference, and only then say the UI is right. If the seed data cannot show a state (for example
-  scrolling needs long details), extend the seed in the script instead of reporting "probably fine".
-- A local compile is optional and fast feedback only (`./gradlew :app:compileDebugKotlin` with the Android SDK). It does
-  not replace CI.
+## 3. Implement
 
-## `gh` and CI quirks
+- Keep the change as small as the solution allows and follow the code around it (`.claude/rules/kotlin.md`).
+- Upstream files stay recognisable: change what the feature needs, not formatting or names, so the next upstream
+  update merges cleanly.
+- New settings keep today's behaviour by default and are migrated when renamed.
+- Add or adjust tests with the change: unit tests for logic, emulator tests for views and Room.
+- User-visible strings go to `res/values/strings.xml` in English; translations come through Weblate.
 
-- GraphQL is refused. `gh pr ...` and `gh release list` fail. Use `gh api` with REST paths
-  (`repos/madebycli/Clio/...`). Draft to ready: `gh api -X POST repos/madebycli/Clio/pulls/<n>/ccr/ready_for_review`.
-  Merge: `gh api -X PUT repos/madebycli/Clio/pulls/<n>/merge -f merge_method=merge -f sha=<head>`.
-- Checks of a commit: `gh api repos/madebycli/Clio/commits/<sha>/check-runs`. Waiting: a background loop that polls
-  until `completed`, not chained `sleep` calls.
-- A new push cancels the runs still going. Rerun failed jobs after infrastructure failures, investigate real ones.
-- The repository was renamed (Futon-MihonFIx to Clio); the old URL redirects. Package ids, Kotlin packages, the signing
-  key and release file names stay as they are.
+## 4. Verify
 
-## Documentation
+- Locally where it is fast: compile, the affected unit tests.
+- Push and let CI run (skill `clio-ci`). All checks green before the PR leaves draft.
+- UI: open the render PNGs of the PR and compare them with the previous state. Every style and option the change
+  touches must have been seen. If the render script cannot show the state, extend `.github/ci/dock-render.sh`.
+- Do not weaken, skip or delete a test to get green. A failing test is either a real bug or a wrong test; decide
+  which and say so.
 
-- `docs/releases/` release notes (English). `docs/upstream-comix/` upstream comparisons and validation (German).
-  `docs/pr-reviews/` reviews of ported PRs. `.ai/context/STATE.md` and `graph.yaml` are the handoff state for the Mihon
-  compatibility work, update them after a release or an upstream sync. `.ai/CONTEXT.md` routes to the central
-  `madebycli/master-context` repository.
-- Keep `AGENTS.md` truthful: it is the first thing a new session reads. Release status belongs in one short block at the
-  top, not in a growing history.
-- Skills and `CLAUDE.md` describe how we work. When a rule changes (the user says "from now on ..."), change the skill in
-  the same run.
+## 5. Pull request
+
+- Open a draft PR into `devel` when the work is pushed. Title in conventional style
+  (`feat(details): ...`, `fix(mihon): ...`).
+- Body: what changes for the user, the cause (for a fix), how it was verified (tests, renders, which emulator), and
+  anything left open. Technical and neutral: no conversation details, no device owner, no personal context.
+- Mark it ready when CI is green. Merging needs the user's OK; then merge with a merge commit.
+
+## 6. Test on a phone through a preview
+
+The user tests on a real phone with a preview release, published from the PR branch (skill `clio-release`). Previews
+need no approval. After feedback, fix on the same branch and publish the next preview number. When the user is happy
+("ist gut", "passt"), the PR can be merged on their OK and the stable release follows.
+
+## 7. Clean up after the merge
+
+- Delete the merged branch on GitHub: `gh api -X DELETE repos/madebycli/Clio/git/refs/heads/<branch>`.
+- Delete the PR's render branches `test/dock-render-pr-<n>` and `test/dock-tests-pr-<n>` the same way.
+- Keep: `devel`, `release/*`, branches of unfinished work, and `test/dock-render-v106` (the render reference).
+- Preview branches (`preview/*`) can go once the stable version is out; the tags keep the code.
+
+## Report
+
+End with a short report to the user: what changed, how it was verified (with links to the PR, the run and the
+renders), what is open, and what needs their decision.

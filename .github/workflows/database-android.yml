@@ -1,0 +1,84 @@
+name: Database Android regression
+# Room tests that need a device: source state, source assimilation and source title updates, on an Android 16 emulator.
+on:
+  pull_request:
+    branches: [devel]
+    paths:
+      - 'app/src/main/kotlin/io/github/landwarderer/futon/explore/data/MangaSourcesRepository.kt'
+      - 'app/src/main/kotlin/io/github/landwarderer/futon/core/db/**'
+      - 'app/src/androidTest/kotlin/io/github/landwarderer/futon/core/db/**'
+      - '.github/workflows/database-android.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: database-android-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+jobs:
+  room:
+    name: Room tests on Android 16
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Use the Android SDK preinstalled on the runner
+        run: |
+          set -euo pipefail
+          SDKMANAGER="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
+          set +o pipefail
+          yes | "$SDKMANAGER" --licenses > /dev/null
+          set -o pipefail
+          "$SDKMANAGER" "platform-tools" "platforms;android-37.0" "build-tools;36.0.0"
+          echo "$ANDROID_HOME/cmdline-tools/latest/bin" >> "$GITHUB_PATH"
+          echo "$ANDROID_HOME/platform-tools" >> "$GITHUB_PATH"
+      - name: Build the app and test APKs
+        shell: bash
+        run: |
+          set -euo pipefail
+          MIRROR="$RUNNER_TEMP/clio"
+          mkdir -p "$MIRROR"
+          tar --exclude='./.git' --exclude='./.gradle' --exclude='*/build' --exclude='./gradle/gradle-daemon-jvm.properties' -cf - . | tar -xf - -C "$MIRROR"
+          cd "$MIRROR"
+          RESULT=1
+          for ATTEMPT in 1 2 3; do
+            set +e
+            ./gradlew -Dorg.gradle.java.home="$JAVA_HOME" assembleDebug assembleDebugAndroidTest --stacktrace --no-configuration-cache 2>&1 | tee "$RUNNER_TEMP/build.log"
+            RESULT=${PIPESTATUS[0]}
+            set -e
+            if [ "$RESULT" -eq 0 ]; then break; fi
+            if ! grep -Eq '429|Too Many Requests|could not resolve plugin artifact' "$RUNNER_TEMP/build.log"; then break; fi
+          done
+          test "$RESULT" -eq 0
+          ./gradlew -Dorg.gradle.java.home="$JAVA_HOME" --stop
+      - name: Enable emulator acceleration
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: Run the Room tests
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 36
+          arch: x86_64
+          target: google_apis
+          profile: pixel_7_pro
+          disable-animations: true
+          script: |
+            cd "$RUNNER_TEMP/clio"
+            ./gradlew -Dorg.gradle.java.home="$JAVA_HOME" connectedDebugAndroidTest -Pandroid.testInstrumentationRunnerArguments.class=io.github.landwarderer.futon.core.db.SourceStatePersistenceTest,io.github.landwarderer.futon.core.db.SourceAssimilationTest,io.github.landwarderer.futon.core.db.MangaSourcesTitleUpdateTest --stacktrace --no-configuration-cache
+      - name: Upload test results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: database-android-results
+          path: |
+            ${{ runner.temp }}/clio/app/build/outputs/androidTest-results/connected/**
+            ${{ runner.temp }}/clio/app/build/reports/androidTests/connected/**
+          if-no-files-found: warn
+          retention-days: 14
