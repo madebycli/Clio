@@ -5,50 +5,34 @@ All notable changes to this project are documented in this file.
 The format is based on "Keep a Changelog" and follows semantic versioning where possible.
 
 ## 11.0
-Date: 2026-12-02
-
-Supersedes the 10.7 preview, which crashed on every start. The preview was rebuilt with the dock rework (PR #43).
-
-### Dock rework (second 11.0 preview build)
-- Four styles: Floating (Clio's former floating bar), Cushion, Merged, Classic. Futon's Beside is the Floating style
-  over the full width; whoever used it keeps its look.
-- Clio's options only show with and only reach the Floating style, and each style stores its own size, shape, gaps and
-  opacity (the 11.0 values move to the style in use).
-- The label beside the icon is drawn by the dock: a capsule that grows out of the icon and moves with the selection;
-  the bar keeps its height and length. Material's horizontal items had cut the label and grown the bar.
-- The Floating bar measures its sections like the former bar and is centred with Continue; it no longer runs into the
-  screen's edge. Its highlight spans the section and slides; a drag along the bar selects again.
-- The cover under Continue loads: it waited forever for a size its layout params never gave.
-- Sliders in the Navigation bar settings no longer move each other.
-- The settings preview is the lower part of a phone at the real screen width.
-- The Feed tab is the list of 10.6 again; the updates map there is not released.
-- CI: the dock is rendered on an emulator in every style and option; emulator tests for centring, height, length and
-  the cover; test APKs are built with retries.
-
-### Fixed since the 10.7 preview
-- The main screen no longer crashes on start: the dock's constructor read its appearance before it was set.
-- The cover of the Continue button follows the button instead of being laid out across the whole dock.
-- A zoomed updates map in a hidden tab no longer takes the back press from the tab that is shown.
-- The Navigation bar settings show the dock style, gap and height in use, also for settings carried over from the
-  former floating bar, and every style can be picked.
-- The capsule and the Continue button beside it keep consistent margins in right-to-left layouts.
-- CI: the release regression gate covers the new history and tracker tests and no longer names a deleted test; a new
-  emulator workflow starts the main screen and builds the dock in every style.
+Date: 2026-12-04
 
 ### Main screen
-- Futon's navigation dock (styles Cushion, Beside, Merged, Classic and Floating, the look of Clio's floating bar) is
-  the one bottom bar. Labels, height,
-  corner radius, gap, opacity, highlight, accent colour and Continue with the cover are options of the dock, on the
-  new Navigation bar settings screen with a live preview.
-- Futon's history views (Recent, Calendar, Shelf, Wheel) and the updates map. Their covers no longer reload over and
-  over.
+- One navigation dock with four styles: Floating, Cushion, Merged and Classic, under Settings > Appearance >
+  Navigation bar, with a live preview. Each style keeps its own size, corners, gaps, opacity, highlight, accent colour
+  and Continue button options. The former Beside style is the Floating style across the full width.
+- The Floating style is the former floating bar: centred with the Continue button, a sliding highlight, drag to
+  select, and the label beside the icon on a capsule that does not change the bar's size.
+- New "Press effect" switch for the Floating style.
+- History views: Recent, Calendar, Shelf and Wheel (Settings > Appearance > History).
+- The Updates screen can show new chapters as a map of tiles, grouped by source or genre.
 - Manga / novel mode: the switcher can be hidden, and novel mode has its own empty texts and search hints.
 
+### Details
+- Modern chapter dock (Settings > Appearance > Details, off by default): two floating pills replace the tabs and the
+  read button. Pulling them up opens the chapter list as a card; the gap is adjustable from 0 to 32 dp.
+- The dock shrinks to the open tab and the Continue icon while the details scroll down.
+
 ### Novels
-- Six new novel sources, more robust LNCrawler and Ranobes, and the reading position of novels is kept.
+- Six new novel sources: NovelRoll, Light Novel World, NovelNuku, LuNovel, ScrollersPub and KatNovels.
+- The novel reader keeps its position within a chapter and shows the correct overall progress.
 
 ### Sources
 - Cloudflare and DDoS-Guard challenges of built-in and novel sources are recognised in more cases.
+
+### Notes
+- The settings "Full width" and "Raised bar" of the former floating bar are replaced by the dock styles.
+- Fixes the start-up crash of the 10.7 preview. Going back to 10.6 requires an uninstall.
 
 ## 10.6
 Date: 2026-11-29

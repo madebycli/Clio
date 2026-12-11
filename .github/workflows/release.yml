@@ -163,7 +163,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: Futon-${{ steps.version.outputs.version }}-Regression-Reports
+          name: Clio-${{ steps.version.outputs.version }}-Regression-Reports
           path: app/build/test-results/testDebugUnitTest/*.xml
           if-no-files-found: warn
           retention-days: 14
@@ -192,24 +192,21 @@ jobs:
           VERSION_CODE: ${{ steps.version.outputs.version_code }}
         run: |
           {
-            echo "Clio (Futon MihonFix) $VERSION ($VERSION_CODE)"
+            echo "Clio $VERSION ($VERSION_CODE)"
             echo "Source commit: $GITHUB_SHA"
-            echo "Upstream: AppFuton/Futon 127c51d6477e96ed313af2d7008d12b6d060f367"
             echo "Signing: repository-release-key"
             echo "Certificate SHA256: 12fe17245decb84c98985ddcc08884b874d10a78e4fb747a6ed3e2a42d77b625"
             echo "Build: optimized release (R8 minify + resource shrinking)"
             echo "Package: io.github.madebycli.futon.mihonfix"
             echo "APKs: universal, arm64-v8a, armeabi-v7a, x86_64, x86"
-            echo "Android emulator installation check: not run in this release"
-            echo "Signed APK identity, certificate and optimized Mihon ABI: verified in the release job"
-            echo "Physical Galaxy S26 Ultra test: pending"
+            echo "Verified in the release job: identity, certificate, native libraries and the Mihon ABI of every APK"
           } > release-artifact/BUILD-INFO.txt
 
-      - name: Upload APKs and installation evidence
+      - name: Upload APKs
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: Futon-${{ steps.version.outputs.version }}-APKs-And-Install-Evidence
+          name: Clio-${{ steps.version.outputs.version }}-APKs
           path: release-artifact/*
           if-no-files-found: warn
           retention-days: 14

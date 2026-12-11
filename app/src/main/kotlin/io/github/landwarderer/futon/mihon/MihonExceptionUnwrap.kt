@@ -1,5 +1,5 @@
 // Adapted from Kototoro b2864d65a9c0f3a427cb06cfb42912fb416f8abf (Apache-2.0).
-// Modified for Futon package names. See docs/upstream-comix/AUDIT.md.
+// Modified for Futon package names. License: docs/licenses/Kototoro-Apache-2.0.txt.
 package io.github.landwarderer.futon.mihon
 
 import io.github.landwarderer.futon.core.exceptions.CloudFlareException

@@ -95,12 +95,14 @@ jobs:
           emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
           # The runner runs each line on its own, so the directory is changed on the same line.
           script: cd "$RUNNER_TEMP/main-screen" && ./gradlew -Dorg.gradle.java.home="$JAVA_HOME" connectedDebugAndroidTest -Pandroid.testInstrumentationRunnerArguments.class=io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest,io.github.landwarderer.futon.main.ui.RapidTabSelectionTest,io.github.landwarderer.futon.main.ui.MainScreenDockCoverTest --stacktrace --no-configuration-cache --console=plain >> "$RUNNER_TEMP/gradle-output.txt" 2>&1 || { tail -150 "$RUNNER_TEMP/gradle-output.txt"; exit 1; }
-      - name: Publish Android test results to test/dock-tests-<commit>
+      - name: Publish Android test results to test/dock-tests-pr-<number>
         if: always()
         run: |
           set -euo pipefail
           SRC="$RUNNER_TEMP/main-screen/app/build/outputs/androidTest-results/connected"
           SHA="${{ github.event.pull_request.head.sha || github.sha }}"
+          PR="${{ github.event.pull_request.number }}"
+          BRANCH="test/dock-tests-${PR:+pr-$PR}"; [ -n "$PR" ] || BRANCH="test/dock-tests-${SHA::7}"
           OUT="$RUNNER_TEMP/dock-tests"
           mkdir -p "$OUT"
           if [ -d "$SRC" ]; then cp -r "$SRC"/. "$OUT"/; fi
@@ -111,10 +113,10 @@ jobs:
           git init -q
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git checkout -q -b "test/dock-tests-${SHA::7}"
+          git checkout -q -b "$BRANCH"
           git add -A
-          git commit -q -m "Android test results of run ${{ github.run_id }}"
-          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" "test/dock-tests-${SHA::7}"
+          git commit -q -m "Android test results of run ${{ github.run_id }} ($SHA)"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" "$BRANCH"
       - name: Upload Android test reports
         if: always()
         uses: actions/upload-artifact@v4
@@ -127,7 +129,8 @@ jobs:
           retention-days: 14
   dock-render:
     # Draws the dock in every style and option (.github/ci/dock-render.sh) and publishes the screenshots to
-    # test/dock-render-<commit>, so the dock is looked at, not only measured. The reference, Clio 10.6 with its former
+    # test/dock-render-pr-<number> (one branch per pull request, replaced on every run), so the dock is looked at, not
+    # only measured. The reference, Clio 10.6 with its former
     # floating bar, is drawn once (test/dock-render-v106) and then kept.
     runs-on: ubuntu-latest
     timeout-minutes: 120
@@ -208,13 +211,13 @@ jobs:
         run: |
           set -euo pipefail
           test -d dock-render || exit 0
-          if [ "${{ matrix.target }}" = v106 ]; then BRANCH=test/dock-render-v106; else SHA="${{ github.event.pull_request.head.sha || github.sha }}"; BRANCH="test/dock-render-${SHA::7}"; fi
+          if [ "${{ matrix.target }}" = v106 ]; then BRANCH=test/dock-render-v106; elif [ -n "${{ github.event.pull_request.number }}" ]; then BRANCH="test/dock-render-pr-${{ github.event.pull_request.number }}"; else BRANCH="test/dock-render-${GITHUB_SHA::7}"; fi
           cd dock-render
           git init -q
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -q -b "$BRANCH"
           git add -A
-          git commit -q -m "Dock render ${{ matrix.target }} of run ${{ github.run_id }} (${{ github.sha }})"
+          git commit -q -m "Dock render ${{ matrix.target }} of run ${{ github.run_id }} (${{ github.event.pull_request.head.sha || github.sha }})"
           git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" "$BRANCH"
           echo "published $BRANCH" >> "$GITHUB_STEP_SUMMARY"
