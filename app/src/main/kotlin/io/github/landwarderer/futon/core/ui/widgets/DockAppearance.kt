@@ -38,6 +38,8 @@ data class DockAppearance(
 	val isAccentColored: Boolean = false,
 	/** The Continue button shows the cover of the manga it continues, under a scrim. Round styles only. */
 	val isContinueCover: Boolean = false,
+	/** The Continue button shows the read icon instead of the play icon. The Floating style always does. */
+	val isReadIcon: Boolean = false,
 	/** A touch on the dock or its Continue button lights up (the ripple). */
 	val isPressEffectEnabled: Boolean = true,
 ) {
@@ -92,8 +94,15 @@ data class DockAppearance(
 				if (it == NavLabelMode.SELECTED_BESIDE && !isClio) NavLabelMode.SELECTED else it
 			}
 			if (style == DockStyle.COMPACT) {
-				// Futon's Beside look as it is: no labels and none of Clio's options.
-				return DockAppearance(style = style, labelMode = NavLabelMode.NONE)
+				// Futon's Beside look: no labels and none of Clio's bar options. Continue has its own side, cover and
+				// icon settings, so the Floating style's do not change it.
+				return DockAppearance(
+					style = style,
+					isBesideOnRight = settings.isCompactContinueRight,
+					labelMode = NavLabelMode.NONE,
+					isContinueCover = settings.isCompactContinueCover,
+					isReadIcon = settings.isCompactReadIcon,
+				)
 			}
 			if (!isClio) {
 				return DockAppearance(

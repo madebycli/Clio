@@ -166,7 +166,7 @@ class SlidingBottomNavigationView @JvmOverloads constructor(
 
 	/**
 	 * The cover of the manga Continue opens, under the round Continue button (Clio). It follows the button's place,
-	 * size and animation; the button above it becomes a scrim with the play icon.
+	 * size and animation; the button above it becomes a scrim with a white icon.
 	 */
 	private var continueCover: CoverImageView? = null
 
@@ -499,8 +499,8 @@ class SlidingBottomNavigationView @JvmOverloads constructor(
 				else -> px(MERGED_ICON_DP)
 			}
 			foreground = if (isTufted) stitchRing() else null
-			// Clio's former round button showed the read icon.
-			setIconResource(if (isFloatingStyle) R.drawable.ic_read else R.drawable.ic_play)
+			// Clio's former round button showed the read icon; the Compact style shows it when set.
+			setIconResource(if (isFloatingStyle || appearance.isReadIcon) R.drawable.ic_read else R.drawable.ic_play)
 		}
 		mergedShapeRtl = null
 		applyContinueCover()

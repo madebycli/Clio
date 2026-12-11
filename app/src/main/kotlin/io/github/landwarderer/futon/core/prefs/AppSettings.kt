@@ -838,6 +838,21 @@ class AppSettings internal constructor(
 		get() = prefs.getBoolean(KEY_DOCK_FULL_WIDTH, false)
 
 	/**
+	 * The Compact style's Continue button on the right. Off keeps it on the left, as Futon 10.0's Beside bar had it;
+	 * the Floating style has its own setting ([isDockBesideRight]).
+	 */
+	val isCompactContinueRight: Boolean
+		get() = prefs.getBoolean(KEY_COMPACT_CONTINUE_RIGHT, false)
+
+	/** The Compact style's Continue button shows the cover of the last manga, as the Floating style can. */
+	val isCompactContinueCover: Boolean
+		get() = prefs.getBoolean(KEY_COMPACT_CONTINUE_COVER, false)
+
+	/** The Compact style's Continue button shows the read icon of the Floating style instead of Futon's play icon. */
+	val isCompactReadIcon: Boolean
+		get() = prefs.getBoolean(KEY_COMPACT_READ_ICON, false)
+
+	/**
 	 * Clio 11.1 offers four styles: Futon's Beside style became the Floating style over the full width. Whoever picked
 	 * it keeps its look: full width, Continue on the side it had (Beside's default was the left).
 	 */
@@ -1346,6 +1361,9 @@ class AppSettings internal constructor(
 		const val KEY_DOCK_STYLE = "dock_style"
 		const val KEY_DOCK_BESIDE_RIGHT = "dock_beside_right"
 		const val KEY_DOCK_FULL_WIDTH = "dock_full_width"
+		const val KEY_COMPACT_CONTINUE_RIGHT = "dock_compact_continue_right"
+		const val KEY_COMPACT_CONTINUE_COVER = "dock_compact_continue_cover"
+		const val KEY_COMPACT_READ_ICON = "dock_compact_read_icon"
 		const val KEY_FAVORITES_ORDER = "fav_order"
 		const val KEY_WEBTOON_GAPS = "webtoon_gaps"
 		const val KEY_WEBTOON_ZOOM = "webtoon_zoom"

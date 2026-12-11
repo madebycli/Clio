@@ -924,4 +924,6 @@
     <string name="user_agent_invalid">Nur druckbare ASCII-Zeichen sind erlaubt</string>
     <string name="user_agent_cloudflare_hint">Cloudflare vergleicht den User-Agent mit dem Browser, der die Überprüfung löst, also der System-WebView. Ein anderer User-Agent kann Überprüfungen scheitern lassen. Bereits geladene Quellen behalten ihren User-Agent bis zum Neustart der App</string>
     <string name="sources_clear_cookies_summary">Entfernt die Anmeldungen und Cloudflare-Überprüfungen aller Quellen. Hilft, wenn eine Quelle immer wieder eine Überprüfung verlangt</string>
+    <string name="dock_compact_read_icon">Lese-Symbol auf Weiterlesen</string>
+    <string name="dock_compact_read_icon_summary">Das Lese-Symbol wie beim Stil „Schwebend“ statt des Play-Symbols zeigen</string>
 </resources>

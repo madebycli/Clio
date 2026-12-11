@@ -25,7 +25,7 @@ import javax.inject.Inject
 /**
  * Everything about the bottom navigation bar: its style, a live preview, its tabs and how it behaves. Futon's styles
  * keep Futon's options; Clio's own options belong to the Floating style and only show there. The Compact style has
- * none but those of Continue.
+ * none but those of Continue, which it keeps apart from the Floating style's: side, cover and icon.
  */
 @AndroidEntryPoint
 class NavBarSettingsFragment :
@@ -99,6 +99,9 @@ class NavBarSettingsFragment :
 			AppSettings.KEY_NAV_CAPSULE,
 			AppSettings.KEY_NAV_ACCENT,
 			AppSettings.KEY_NAV_PRESS_EFFECT,
+			AppSettings.KEY_COMPACT_CONTINUE_RIGHT,
+			AppSettings.KEY_COMPACT_CONTINUE_COVER,
+			AppSettings.KEY_COMPACT_READ_ICON,
 				-> bindPreviews()
 
 			in AppSettings.DOCK_LOOK_STYLE_KEYS -> bindPreviews()
@@ -137,6 +140,9 @@ class NavBarSettingsFragment :
 		val isClio = style in DockAppearance.CLIO_STYLES
 		for (key in CLIO_KEYS) {
 			findPreference<Preference>(key)?.isVisible = isClio
+		}
+		for (key in COMPACT_KEYS) {
+			findPreference<Preference>(key)?.isVisible = style == DockStyle.COMPACT
 		}
 		findPreference<Preference>(AppSettings.KEY_MINIMAL_THEME)?.isVisible = style in DockAppearance.COMPACT_STYLES
 		// The Compact style shows icons only.
@@ -180,6 +186,13 @@ class NavBarSettingsFragment :
 			AppSettings.KEY_DOCK_BESIDE_RIGHT,
 			AppSettings.KEY_MAIN_FAB_ROUND,
 			"nav_bar_look",
+		)
+
+		/** The Compact style's own settings of its Continue button. */
+		val COMPACT_KEYS = arrayOf(
+			AppSettings.KEY_COMPACT_CONTINUE_RIGHT,
+			AppSettings.KEY_COMPACT_CONTINUE_COVER,
+			AppSettings.KEY_COMPACT_READ_ICON,
 		)
 	}
 }

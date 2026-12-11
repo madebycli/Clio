@@ -1384,4 +1384,6 @@
     <string name="user_agent_invalid">Only printable ASCII characters are allowed</string>
     <string name="user_agent_cloudflare_hint">Cloudflare checks the user agent against the browser that solves its verification, which is the system WebView. Another agent can make verifications fail. Sources that already loaded keep their agent until the app restarts</string>
     <string name="sources_clear_cookies_summary">Removes the sign-ins and Cloudflare verifications of every source. Helps when a source keeps asking for a verification</string>
+    <string name="dock_compact_read_icon">Read icon on Continue</string>
+    <string name="dock_compact_read_icon_summary">Show the read icon, as the Floating style does, instead of the play icon</string>
 </resources>

@@ -368,6 +368,15 @@ else
 		nav_label_mode=string:ALL main_fab_round=boolean:true nav_accent=boolean:true dock_full_width=boolean:false \
 		minimal_theme=boolean:true dock_beside_right=boolean:true
 	set_prefs nav_accent=remove: dock_full_width=remove: dock_beside_right=remove: minimal_theme=boolean:false
+	# The Compact style's own Continue settings: the right side, the cover and the read icon.
+	render "COMPACT_continue-right" dock_style=string:COMPACT continue_screens=string:HISTORY \
+		nav_label_mode=string:NONE main_fab_round=boolean:false dock_compact_continue_right=boolean:true
+	render "COMPACT_continue-right_cover_read-icon" dock_style=string:COMPACT \
+		dock_compact_continue_right=boolean:true dock_compact_continue_cover=boolean:true \
+		dock_compact_read_icon=boolean:true
+	render "COMPACT_continue-left_read-icon" dock_style=string:COMPACT dock_compact_continue_right=boolean:false \
+		dock_compact_continue_cover=boolean:false dock_compact_read_icon=boolean:true
+	set_prefs dock_compact_continue_right=remove: dock_compact_continue_cover=remove: dock_compact_read_icon=remove:
 	render "FLOATING_SELECTED_continue-ALL" dock_style=string:FLOATING continue_screens=string:ALL \
 		nav_label_mode=string:SELECTED main_fab_round=boolean:false
 	set_prefs continue_screens=string:HISTORY
