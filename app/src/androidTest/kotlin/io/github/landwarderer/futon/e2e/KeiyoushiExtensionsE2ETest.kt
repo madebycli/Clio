@@ -16,6 +16,7 @@ import io.github.landwarderer.futon.mihon.extensions.repo.ExtensionRepoService
 import io.github.landwarderer.futon.mihon.extensions.repo.ExternalExtensionType
 import kotlinx.coroutines.runBlocking
 import kotlinx.coroutines.withTimeout
+import okhttp3.internal.platform.PlatformRegistry
 import org.junit.Assert.assertTrue
 import org.junit.Before
 import org.junit.Rule
@@ -59,6 +60,9 @@ class KeiyoushiExtensionsE2ETest {
 
 	@Before
 	fun setUp() {
+		// BaseApp.onCreate sets this in the app (the androidx.startup provider is removed); the Hilt test application
+		// does not run it, and OkHttp's public suffix list needs it.
+		PlatformRegistry.applicationContext = instrumentation.targetContext.applicationContext
 		hiltRule.inject()
 	}
 

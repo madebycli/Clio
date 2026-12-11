@@ -44,7 +44,7 @@ kill "$LOGCAT_PID" 2>/dev/null || true
 	echo
 	echo "### Cookie tests"
 	echo
-	grep -hoE '<testcase name="[^"]+"|<failure message="[^"]{0,300}' "$OUT"/cookie-tests/*.xml 2>/dev/null \
+	find "$OUT/cookie-tests" -name '*.xml' -exec grep -hoE '<testcase name="[^"]+"|<failure message="[^"]{0,300}' {} + 2>/dev/null \
 		| sed -e 's/<testcase name="/- /' -e 's/<failure message="/  - FAILED: /' || echo "(no results)"
 	echo
 	echo "### Extensions"
@@ -59,7 +59,7 @@ kill "$LOGCAT_PID" 2>/dev/null || true
 	echo
 	echo '```'
 	grep -hE 'MihonNetwork|WebViewClearanceSolver|CloudFlareInterceptor|CloudflareSolve' "$OUT/logcat.txt" \
-		| grep -iE 'cloudflare|clearance|solve|challenge' | sed -E 's/^[0-9-]+ //' | head -150
+		| grep -v 'RequestMeta' | grep -iE 'cloudflare|clearance|solve|challenge' | sed -E 's/^[0-9-]+ //' | head -150
 	echo '```'
 } > "$OUT/summary.md"
 

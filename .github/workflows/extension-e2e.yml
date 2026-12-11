@@ -9,7 +9,7 @@ permissions:
   contents: read
 concurrency:
   group: extension-e2e-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: false
 env:
   E2E_INDEX: https://github.com/keiyoushi/extensions/raw/repo/index.pb
   E2E_PACKAGES: >-
