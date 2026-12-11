@@ -140,7 +140,7 @@ class KeiyoushiExtensionsE2ETest {
 
 	/** Streams the APK into `pm install` through the shell, so no file needs to be readable by the shell user. */
 	private fun installApk(apk: File): String {
-		val streams = instrumentation.uiAutomation.executeShellRwCommand(
+		val streams = instrumentation.uiAutomation.executeShellCommandRw(
 			"pm install -r --bypass-low-target-sdk-block -S ${apk.length()}",
 		)
 		val stdout = streams[0]
