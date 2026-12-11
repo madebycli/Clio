@@ -1,0 +1,469 @@
+# proto-message: google.testing.platform.proto.api.core.TestSuiteResult
+# 2026-12-11T11:29:33.381822492Z:
+test_suite_meta_data {
+  scheduled_test_case_count: 8
+  device {
+    id: "emulator-5554"
+    friendly_name: "primary"
+  }
+}
+test_status: PASSED
+test_result {
+  test_case {
+    test_class: "SlidingBottomNavigationViewTest"
+    test_package: "io.github.landwarderer.futon.core.ui.widgets"
+    test_method: "theLabelBesideTheIconKeepsTheBarsHeight"
+    start_time {
+      seconds: 1796988544
+      nanos: 71000000
+    }
+    end_time {
+      seconds: 1796988545
+      nanos: 313000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/logcat-io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest-theLabelBesideTheIconKeepsTheBarsHeight.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "SlidingBottomNavigationViewTest"
+    test_package: "io.github.landwarderer.futon.core.ui.widgets"
+    test_method: "theFloatingBarKeepsItsLengthWhenTheSelectionMoves"
+    start_time {
+      seconds: 1796988545
+      nanos: 429000000
+    }
+    end_time {
+      seconds: 1796988545
+      nanos: 583000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/logcat-io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest-theFloatingBarKeepsItsLengthWhenTheSelectionMoves.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "SlidingBottomNavigationViewTest"
+    test_package: "io.github.landwarderer.futon.core.ui.widgets"
+    test_method: "buildsInEveryStyleLabelModeAndSize"
+    start_time {
+      seconds: 1796988545
+      nanos: 611000000
+    }
+    end_time {
+      seconds: 1796988550
+      nanos: 326000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/logcat-io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest-buildsInEveryStyleLabelModeAndSize.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "SlidingBottomNavigationViewTest"
+    test_package: "io.github.landwarderer.futon.core.ui.widgets"
+    test_method: "continueButtonNeverOverlapsTheCapsule"
+    start_time {
+      seconds: 1796988550
+      nanos: 353000000
+    }
+    end_time {
+      seconds: 1796988553
+      nanos: 548000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/logcat-io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest-continueButtonNeverOverlapsTheCapsule.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "SlidingBottomNavigationViewTest"
+    test_package: "io.github.landwarderer.futon.core.ui.widgets"
+    test_method: "floatingBarAndContinueAreCentredOnScreen"
+    start_time {
+      seconds: 1796988553
+      nanos: 554000000
+    }
+    end_time {
+      seconds: 1796988554
+      nanos: 462000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/logcat-io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest-floatingBarAndContinueAreCentredOnScreen.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "RapidTabSelectionTest"
+    test_package: "io.github.landwarderer.futon.main.ui"
+    test_method: "latestSelectionOwnsTheOnlyResumedTab"
+    start_time {
+      seconds: 1796988554
+      nanos: 467000000
+    }
+    end_time {
+      seconds: 1796988562
+      nanos: 409000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/logcat-io.github.landwarderer.futon.main.ui.RapidTabSelectionTest-latestSelectionOwnsTheOnlyResumedTab.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "MainScreenDockCoverTest"
+    test_package: "io.github.landwarderer.futon.main.ui"
+    test_method: "theContinueButtonShowsTheCoverOverTheFullWidth"
+    start_time {
+      seconds: 1796988562
+      nanos: 469000000
+    }
+    end_time {
+      seconds: 1796988567
+      nanos: 528000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/logcat-io.github.landwarderer.futon.main.ui.MainScreenDockCoverTest-theContinueButtonShowsTheCoverOverTheFullWidth.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "MainScreenDockCoverTest"
+    test_package: "io.github.landwarderer.futon.main.ui"
+    test_method: "theContinueButtonShowsTheCoverOnTheFloatingDock"
+    start_time {
+      seconds: 1796988567
+      nanos: 532000000
+    }
+    end_time {
+      seconds: 1796988571
+      nanos: 988000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/logcat-io.github.landwarderer.futon.main.ui.MainScreenDockCoverTest-theContinueButtonShowsTheCoverOnTheFloatingDock.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/cpuinfo"
+    }
+  }
+}
+output_artifact {
+  label {
+    label: "test-results.log"
+    namespace: "com.google.testing.platform.runtime.android.driver.AndroidInstrumentationDriver"
+  }
+  source_path {
+    path: "/home/runner/work/_temp/main-screen/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 16/testlog/test-results.log"
+  }
+  type: TEST_DATA
+  mime_type: "text/plain"
+}

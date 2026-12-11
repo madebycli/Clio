@@ -1,0 +1,41 @@
+12-11 11:29:05.268  4607  4723 I TestRunner: started: theFloatingBarKeepsItsLengthWhenTheSelectionMoves(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)
+12-11 11:29:05.328  1512  4733 I NearbyFastPair: TaskSchedulerUtils cancelTask TAG_FOOTPRINTS_PERIODIC_SCHEDULE success. [CONTEXT service_id=265 ]
+12-11 11:29:05.339  2245  2245 I NearbyFastPair: DynamicSupportModule: doReceive update intent [CONTEXT service_id=265 ]
+12-11 11:29:05.374  2245  4532 I NearbyFastPair: DynamicSupportModule: onSupportStateUpdate start [CONTEXT service_id=265 ]
+12-11 11:29:05.375  2245  4532 I NearbyFastPair: DynamicSupportModule: onSupportStateUpdate end [CONTEXT service_id=265 ]
+12-11 11:29:05.379  2245  3216 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.com.google.android.gms.nearby.COMMITTED
+12-11 11:29:05.383  2245  4720 I NearbyConnections: Runtime state initialization complete. Nearby connections setting is disabled
+12-11 11:29:05.383   642  1914 I WifiService: getWifiEnabledState uid=10146 state=3
+12-11 11:29:05.383   642  1914 I WifiService: is5GHzBandSupported uid=10146
+12-11 11:29:05.384   642  1914 I WifiService: getWifiEnabledState uid=10146 state=3
+12-11 11:29:05.388   642  1914 I WifiService: is6GHzBandSupported uid=10146
+12-11 11:29:05.401  2245  4532 I Nearby  : Beginning attempt #1 out of 3 for RestoreDeviceName... [CONTEXT service_id=49 ]
+12-11 11:29:05.407  1512  4726 I NearbySharing: onBindSlice failed since shareTargets is empty
+12-11 11:29:05.416  1512  4726 I NearbySharing: Granted slice and uri permissions to android
+12-11 11:29:05.418  1512  1512 I NearbySharing: SharingTileService created.
+12-11 11:29:05.424  2245  2757 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.clearcut.uploader.QosUploaderService finished executing. cause:5 result: 1 elapsed_millis: 6143 uptime_millis: 6143 exec_start_elapsed_seconds: 166 [CONTEXT service_id=218 ]
+12-11 11:29:05.426  1512  4726 I NearbySharing: Granted slice and uri permissions to com.google.android.apps.nbu.files
+12-11 11:29:05.434  2245  4532 I NearbyMediums: BluetoothAdapter's name was not set by Nearby Connections, ignoring call to restore default scan mode.
+12-11 11:29:05.436  2245  4532 I NearbyMediums: BluetoothAdapter's name was not set by Nearby Connections, ignoring call to restore device name
+12-11 11:29:05.460  1512  4726 I NearbySharing: com.google.android.gms.nearby.sharing.receive.SamsungQrCodeActivity enable=false
+12-11 11:29:05.469  1512  4728 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-11 11:29:05.472  1512  4709 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-11 11:29:05.472  1512  4709 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-11 11:29:05.476  1512  4728 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-11 11:29:05.477  1512  4739 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-11 11:29:05.484  1512  4739 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-11 11:29:05.485  1512  4741 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-11 11:29:05.486  1512  4741 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-11 11:29:05.486  1512  4741 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.tapandpay [CONTEXT service_id=340 ]
+12-11 11:29:05.492  2245  4720 I PTCommittedOperation: Receive new configuration for com.google.android.gms.tapandpay
+12-11 11:29:05.493  2245  4716 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-11 11:29:05.497  1512  4739 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-11 11:29:05.497  1512  4739 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-11 11:29:05.497  1512  4739 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-11 11:29:05.497  1512  4739 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-11 11:29:05.501  1512  4710 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-11 11:29:05.512  2245  4716 I TapAndPay: OffHostSessionManager not initializing - flag is off [CONTEXT service_id=79 ]
+12-11 11:29:05.516  2245  2245 I NearbySharing: ReceiveSurfaceService started
+12-11 11:29:05.530  2245  2245 I NearbySharing: SendSurfaceService started
+12-11 11:29:05.547  1512  4726 I NearbySharing: Runtime state initialization complete. Sharing is enabled.
+12-11 11:29:05.559  4607  4723 I TestRunner: finished: theFloatingBarKeepsItsLengthWhenTheSelectionMoves(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)
