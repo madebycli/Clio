@@ -581,7 +581,7 @@
     <string name="nav_corner_radius">Rundung der Leiste</string>
     <string name="nav_spacing">Abstand zum unteren Rand</string>
     <string name="main_fab_round">Weiterlesen mit Cover</string>
-    <string name="main_fab_round_summary">Das Cover des zuletzt gelesenen Mangas im runden Weiterlesen-Knopf des Docks zeigen, auf jedem Hauptbildschirm. Nur bei den Stilen Daneben, Kissen und Schwebend</string>
+    <string name="main_fab_round_summary">Das Cover des zuletzt gelesenen Mangas im runden Weiterlesen-Knopf zeigen</string>
     <string name="pages_saving">Seiten werden gespeichert</string>
     <string name="ask_for_dest_dir_every_time">Jedes Mal nach dem Zielverzeichnis fragen</string>
     <string name="default_page_save_dir">Standard Speicherordner für Seiten</string>
@@ -742,7 +742,7 @@
     <string name="updates_shelf_label_last_24_hours">Letzte 24 Stunden · %d</string>
     <string name="updates_view_list">Liste</string>
     <string name="updates_view_map">Karte</string>
-    <string name="minimal_theme">Kompakte Leiste</string>
+    <string name="minimal_theme">Minimale Leiste</string>
     <string name="minimal_theme_summary">Eine deutlich kleinere Navigationsleiste nur mit Symbolen</string>
     <string name="disable_mode_switcher">Manga-/Novel-Umschalter ausblenden</string>
     <string name="disable_mode_switcher_summary">Den Umschalter in der Suchleiste ausblenden und im gewählten Modus bleiben</string>
@@ -755,6 +755,12 @@
     <string name="search_hint_novels">Novel-Titel, Genre oder Quelle eingeben</string>
     <string name="dock_style_floating">Schwebend</string>
     <string name="dock_style_floating_summary">Clios Leiste, Weiterlesen daneben, mit allen Optionen</string>
+    <string name="dock_style_compact">Kompakt</string>
+    <string name="dock_style_compact_summary">Schmale Leiste nur mit Symbolen, Weiterlesen daneben</string>
+    <string name="continue_screens">Weiterlesen anzeigen</string>
+    <string name="continue_screens_history">Nur im Verlauf</string>
+    <string name="continue_screens_all">Auf allen Hauptseiten</string>
+    <string name="continue_screens_summary">%s. Tippe in der Vorschau auf einen Tab, um es auszuprobieren</string>
     <string name="dock_full_width">Leiste über die ganze Breite</string>
     <string name="dock_full_width_summary">Die Leiste reicht über den Bildschirm, wie Futons Stil „Daneben“. Aus: so breit wie ihre Bereiche</string>
     <string name="nav_side_spacing">Abstand zum seitlichen Rand</string>

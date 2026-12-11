@@ -655,7 +655,7 @@
     <string name="nav_corner_radius">Corner radius of the bar</string>
     <string name="nav_spacing">Distance from the bottom edge</string>
     <string name="main_fab_round">Continue with the cover</string>
-    <string name="main_fab_round_summary">Show the cover of the last manga in the round Continue button of the dock, on every main screen. Beside, Cushion and Floating styles only</string>
+    <string name="main_fab_round_summary">Show the cover of the last manga in the round Continue button</string>
     <string name="pages_saving">Saving pages</string>
     <string name="ask_for_dest_dir_every_time">Ask for the destination dir every time</string>
     <string name="default_page_save_dir">Default page save directory</string>
@@ -1243,6 +1243,12 @@
     <string name="nav_bar_look">Look</string>
     <string name="dock_style_floating">Floating</string>
     <string name="dock_style_floating_summary">Clio\'s bar, Continue beside it, with all options</string>
+    <string name="dock_style_compact">Compact</string>
+    <string name="dock_style_compact_summary">Slim bar, icons only, Continue beside it</string>
+    <string name="continue_screens">Show Continue</string>
+    <string name="continue_screens_history">On History only</string>
+    <string name="continue_screens_all">On every main screen</string>
+    <string name="continue_screens_summary">%s. Tap a tab in the preview to try it</string>
     <string name="dock_full_width">Bar across the full width</string>
     <string name="dock_full_width_summary">The bar spans the screen, as Futon\'s Beside style. Off: it is as wide as its sections</string>
     <string name="nav_side_spacing">Distance from the side edges</string>

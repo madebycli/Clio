@@ -3,11 +3,13 @@ package io.github.landwarderer.futon.settings.nav
 import android.content.Context
 import android.graphics.Canvas
 import android.graphics.LinearGradient
+import android.graphics.Matrix
 import android.graphics.Paint
 import android.graphics.Path
 import android.graphics.RectF
 import android.graphics.Shader
 import android.util.AttributeSet
+import android.view.MotionEvent
 import android.widget.FrameLayout
 import androidx.core.graphics.ColorUtils
 import io.github.landwarderer.futon.core.util.ext.getThemeColor
@@ -68,6 +70,7 @@ class PhonePreviewView @JvmOverloads constructor(
 	private var phoneScale = 1f
 	private var offsetX = 0f
 	private var offsetY = 0f
+	private val touchMatrix = Matrix()
 
 	init {
 		setWillNotDraw(false)
@@ -178,5 +181,25 @@ class PhonePreviewView @JvmOverloads constructor(
 		canvas.drawRoundRect(rect, height / 2f, height / 2f, paint)
 	}
 
-	override fun onInterceptTouchEvent(ev: android.view.MotionEvent?): Boolean = true
+	/** Whether touches reach the bar, at the place it is drawn, rather than whatever holds the preview. */
+	var isBarTouchable = false
+
+	override fun onInterceptTouchEvent(ev: MotionEvent?): Boolean = !isBarTouchable
+
+	override fun dispatchTouchEvent(ev: MotionEvent): Boolean {
+		val bar = getChildAt(0)
+		if (!isBarTouchable || bar == null || phoneScale <= 0f) {
+			return super.dispatchTouchEvent(ev)
+		}
+		// The bar is laid out at the phone's size and drawn scaled down: touches go the reverse way.
+		touchMatrix.reset()
+		touchMatrix.postTranslate(-offsetX, -offsetY)
+		touchMatrix.postScale(1f / phoneScale, 1f / phoneScale)
+		touchMatrix.postTranslate(-bar.left.toFloat(), -bar.top.toFloat())
+		val event = MotionEvent.obtain(ev)
+		event.transform(touchMatrix)
+		val isHandled = bar.dispatchTouchEvent(event)
+		event.recycle()
+		return isHandled
+	}
 }

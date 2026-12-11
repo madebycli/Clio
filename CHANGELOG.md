@@ -21,6 +21,13 @@ Date: 2026-12-11
 - History tab: a statistics card with the reading of the last 7 days above the list (Settings > Appearance > History >
   Statistics card, with a preview). Shown only while reading statistics are on. Background: blurred cover (default),
   theme colour or no tile; size: Normal (default) or Bar. The shelf and wheel views show it as a bar.
+- New navigation bar style "Compact" (Settings > Appearance > Navigation bar): Futon 10.0's Beside look, a slim bar
+  over the full width with icons only, a pill behind the selected icon and a round Continue button as tall as the bar
+  beside it. It has no options besides those of Continue. Floating stays the default.
+- "Show Continue" (Settings > Appearance > Navigation bar > Continue): on History only or on every main screen, for
+  every style. With History only, Continue leaves on the other tabs and the bar takes its room. Until now the cover in
+  the Continue button also showed it on every screen; whoever had the cover on keeps Continue on every screen.
+- A tab of the large preview in the navigation bar settings can be tapped, to see where Continue shows.
 
 ### Novels
 - The novel reader and the PDF reader record reading time for the statistics. The PDF reader records time only, no

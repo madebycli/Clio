@@ -308,9 +308,27 @@ class AppSettings internal constructor(
 	val isTopBarFloating: Boolean
 		get() = prefs.getBoolean(KEY_TOP_BAR_FLOATING, false)
 
-	/** The dock's round Continue button shows the cover of the last manga, on every main screen. */
+	/** The dock's round Continue button shows the cover of the last manga (Floating style). */
 	val isMainFabRound: Boolean
 		get() = prefs.getBoolean(KEY_MAIN_FAB_ROUND, false)
+
+	/** The main screens that show Continue; see [migrateContinueScreens] for the value before it was a setting. */
+	val continueScreens: ContinueScreens
+		get() = prefs.getEnumValue(KEY_CONTINUE_SCREENS, ContinueScreens.HISTORY)
+
+	/**
+	 * Until Clio 11.1 the cover in the Continue button also showed the button on every main screen, and only the
+	 * Floating style showed the cover. That is now a setting of its own: whoever had it keeps Continue on every screen.
+	 */
+	fun migrateContinueScreens() {
+		if (prefs.contains(KEY_CONTINUE_SCREENS)) {
+			return
+		}
+		val isEverywhere = dockStyle == DockStyle.FLOATING && isMainFabRound
+		prefs.edit {
+			putEnumValue(KEY_CONTINUE_SCREENS, if (isEverywhere) ContinueScreens.ALL else ContinueScreens.HISTORY)
+		}
+	}
 
 	val isMainFabEnabled: Boolean
 		get() = prefs.getBoolean(KEY_MAIN_FAB, true)
@@ -1385,6 +1403,7 @@ class AppSettings internal constructor(
 			DOCK_LOOK_KEYS.map { "${it}_${style.name.lowercase(Locale.ROOT)}" }
 		}.toTypedArray()
 		const val KEY_MAIN_FAB = "main_fab"
+		const val KEY_CONTINUE_SCREENS = "continue_screens"
 		const val KEY_32BIT_COLOR = "enhanced_colors"
 		const val KEY_SOURCES_ORDER = "sources_sort_order"
 		const val KEY_CF_BRIGHTNESS = "cf_brightness"

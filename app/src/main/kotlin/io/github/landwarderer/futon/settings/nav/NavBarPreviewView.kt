@@ -10,6 +10,7 @@ import android.widget.LinearLayout
 import androidx.core.view.isVisible
 import com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton
 import io.github.landwarderer.futon.R
+import io.github.landwarderer.futon.core.prefs.ContinueScreens
 import io.github.landwarderer.futon.core.prefs.DockStyle
 import io.github.landwarderer.futon.core.prefs.NavItem
 import io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationView
@@ -20,7 +21,8 @@ private const val MAX_HEIGHT_DP = 400
 
 /**
  * A look at the navigation bar as the History tab shows it, built from the real bar, so it follows the colour scheme
- * and every setting. It only shows; touches go to whatever holds it.
+ * and every setting. It only shows, and touches go to whatever holds it, unless [isTabSelectable]: then a tab can be
+ * picked, and Continue comes and goes as the main screen would show it there.
  */
 class NavBarPreviewView @JvmOverloads constructor(
 	context: Context,
@@ -43,6 +45,18 @@ class NavBarPreviewView @JvmOverloads constructor(
 	}
 
 	private var tabs: List<NavItem> = emptyList()
+	private var look: NavBarLook? = null
+	private var style = DockStyle.FLOATING
+
+	/** The tab picked in the preview, or null for History. */
+	private var selectedTabId: Int? = null
+
+	/** Whether a tab of the preview can be picked, to see where Continue shows. */
+	var isTabSelectable = false
+		set(value) {
+			field = value
+			bar.isClickable = value
+		}
 
 	/** The system navigation below the bar, which the bar pads itself by as on the main screen. */
 	var systemBottomInset = 0
@@ -65,6 +79,11 @@ class NavBarPreviewView @JvmOverloads constructor(
 			},
 		)
 		addView(bar, LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT))
+		bar.setOnItemSelectedListener { item ->
+			selectedTabId = item.itemId
+			applyContinue()
+			true
+		}
 	}
 
 	fun bind(style: DockStyle, look: NavBarLook, continueManga: Manga? = null) {
@@ -76,16 +95,25 @@ class NavBarPreviewView @JvmOverloads constructor(
 				bar.menu.add(Menu.NONE, item.id, Menu.NONE, item.title).setIcon(item.icon)
 			}
 		}
+		this.look = look
+		this.style = style
 		// The same appearance the main screen applies for this style.
-		val appearance = look.appearance(style)
-		bar.appearance = appearance
-		val isOnHistory = NavItem.HISTORY in tabs
-		if (isOnHistory) {
-			bar.selectedItemId = NavItem.HISTORY.id
+		bar.appearance = look.appearance(style)
+		val selected = selectedTabId?.takeIf { id -> tabs.any { it.id == id } }
+			?: NavItem.HISTORY.id.takeIf { NavItem.HISTORY in tabs }
+		selectedTabId = selected
+		if (selected != null && bar.selectedItemId != selected) {
+			bar.selectedItemId = selected
 		}
-		// Continue appears on the History tab, and with the cover on every tab.
-		val isContinueShown = look.isContinueEnabled && (isOnHistory || appearance.isContinueCover)
 		bar.setContinueManga(continueManga)
+		applyContinue()
+	}
+
+	/** Continue shows on the History tab, or on every tab when so set. */
+	private fun applyContinue() {
+		val look = look ?: return
+		val isOnHistory = selectedTabId == NavItem.HISTORY.id
+		val isContinueShown = look.isContinueEnabled && (isOnHistory || look.continueScreens == ContinueScreens.ALL)
 		bar.setContinueVisible(isContinueShown)
 		fab.isVisible = isContinueShown && !style.isDocked
 	}
@@ -100,7 +128,7 @@ class NavBarPreviewView @JvmOverloads constructor(
 		super.onMeasure(widthMeasureSpec, heightSpec)
 	}
 
-	override fun onInterceptTouchEvent(ev: MotionEvent): Boolean = true
+	override fun onInterceptTouchEvent(ev: MotionEvent): Boolean = !isTabSelectable
 
 	@SuppressLint("ClickableViewAccessibility")
 	override fun onTouchEvent(event: MotionEvent): Boolean = false

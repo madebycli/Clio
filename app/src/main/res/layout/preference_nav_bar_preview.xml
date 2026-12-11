@@ -17,6 +17,7 @@
 		app:cardBackgroundColor="?colorSurfaceContainerLowest">
 
 		<io.github.landwarderer.futon.settings.nav.PhonePreviewView
+			android:id="@+id/phone"
 			android:layout_width="match_parent"
 			android:layout_height="wrap_content">
 

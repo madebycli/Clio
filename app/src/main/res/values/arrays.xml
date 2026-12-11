@@ -53,6 +53,14 @@
 		<item>SELECTED</item>
 		<item>SELECTED_BESIDE</item>
 	</string-array>
+	<string-array name="continue_screens" translatable="false">
+		<item>@string/continue_screens_history</item>
+		<item>@string/continue_screens_all</item>
+	</string-array>
+	<string-array name="values_continue_screens" translatable="false">
+		<item>HISTORY</item>
+		<item>ALL</item>
+	</string-array>
 	<string-array name="list_modes" translatable="false">
 		<item>@string/list</item>
 		<item>@string/detailed_list</item>

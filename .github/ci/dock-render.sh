@@ -330,13 +330,13 @@ if [ "$IS_LEGACY" = 1 ]; then
 		nav_label_mode=string:SELECTED_BESIDE main_fab_round=boolean:true
 	adb shell settings put global debug.force_rtl 0
 else
-	# Clio 11.1: four styles; Clio's options (label beside the icon, cover, side, full width, size) belong to Floating.
+	# Clio 11.1: five styles; Clio's options (label beside the icon, cover, side, full width, size) belong to Floating.
 	for label in NONE ALL SELECTED SELECTED_BESIDE; do
 		for full in false true; do
 			for cover in false true; do
 				render "FLOATING_${label}_full-${full}_cover-${cover}" dock_style=string:FLOATING \
 					nav_label_mode=string:$label dock_full_width=boolean:$full main_fab_round=boolean:$cover \
-					dock_beside_right=remove: minimal_theme=boolean:false
+					dock_beside_right=remove: minimal_theme=boolean:false continue_screens=string:HISTORY
 			done
 		done
 	done
@@ -358,6 +358,19 @@ else
 			nav_accent=boolean:true dock_full_width=boolean:true
 	done
 	set_prefs nav_accent=remove: dock_full_width=remove:
+	# Compact (Futon 10.0's Beside look): Continue on History only, where the bar takes its room on the other tabs, or
+	# on every main screen. Clio's options and the labels set for the other styles must not reach it.
+	for screens in HISTORY ALL; do
+		render "COMPACT_continue-${screens}" dock_style=string:COMPACT continue_screens=string:$screens \
+			nav_label_mode=string:NONE main_fab_round=boolean:false minimal_theme=boolean:false
+	done
+	render "COMPACT_clio-options-set" dock_style=string:COMPACT continue_screens=string:HISTORY \
+		nav_label_mode=string:ALL main_fab_round=boolean:true nav_accent=boolean:true dock_full_width=boolean:false \
+		minimal_theme=boolean:true dock_beside_right=boolean:true
+	set_prefs nav_accent=remove: dock_full_width=remove: dock_beside_right=remove: minimal_theme=boolean:false
+	render "FLOATING_SELECTED_continue-ALL" dock_style=string:FLOATING continue_screens=string:ALL \
+		nav_label_mode=string:SELECTED main_fab_round=boolean:false
+	set_prefs continue_screens=string:HISTORY
 	render "FLOATING_SELECTED_BESIDE_left_full" dock_style=string:FLOATING nav_label_mode=string:SELECTED_BESIDE \
 		dock_beside_right=boolean:false dock_full_width=boolean:true main_fab_round=boolean:true
 	# Size, shape and gaps as chosen in the settings (stored per style).
@@ -380,6 +393,7 @@ else
 		nav_label_mode=string:SELECTED_BESIDE minimal_theme=boolean:false main_fab_round=boolean:true
 	render "FLOATING_SELECTED_full_cover-true_rtl" dock_style=string:FLOATING nav_label_mode=string:SELECTED \
 		dock_full_width=boolean:true main_fab_round=boolean:true
+	render "COMPACT_rtl" dock_style=string:COMPACT nav_label_mode=string:NONE main_fab_round=boolean:false
 	for style in TUFTED MERGED; do
 		render "${style}_SELECTED_rtl" dock_style=string:$style nav_label_mode=string:SELECTED \
 			minimal_theme=boolean:false main_fab_round=boolean:false
@@ -392,6 +406,7 @@ else
 		nav_label_mode=string:SELECTED_BESIDE main_fab_round=boolean:true
 	render "TUFTED_SELECTED_light" dock_style=string:TUFTED nav_label_mode=string:SELECTED \
 		main_fab_round=boolean:false
+	render "COMPACT_light" dock_style=string:COMPACT nav_label_mode=string:NONE main_fab_round=boolean:false
 	adb shell cmd uimode night yes > /dev/null 2>&1
 
 	# The label beside the icon while the selection moves: a few frames right after the tap.
@@ -406,6 +421,24 @@ else
 	done
 	adb shell settings put global animator_duration_scale 1
 
+	# Continue leaving and coming back as the tab changes (History only): the bar widens into its room and gives it
+	# back. Compact and Floating.
+	for style in COMPACT FLOATING; do
+		set_prefs dock_style=string:$style nav_label_mode=string:NONE main_fab_round=boolean:false \
+			continue_screens=string:HISTORY
+		launch 5
+		adb shell settings put global animator_duration_scale 3
+		tap Favorites
+		for n in 1 2 3 4 5 6; do
+			dock_shot "anim_${style}_continue-leaves_f$n"
+		done
+		tap History
+		for n in 1 2 3 4 5 6; do
+			dock_shot "anim_${style}_continue-returns_f$n"
+		done
+		adb shell settings put global animator_duration_scale 1
+	done
+
 	# The dock's view tree with the cover on, to see whether the cover view exists and where it is.
 	set_prefs dock_style=string:FLOATING nav_label_mode=string:SELECTED main_fab_round=boolean:true
 	launch 6
@@ -413,7 +446,7 @@ else
 
 
 	# Whole screens.
-	for style in FLOATING TUFTED MERGED; do
+	for style in FLOATING COMPACT TUFTED MERGED; do
 		set_prefs dock_style=string:$style nav_label_mode=string:SELECTED_BESIDE main_fab_round=boolean:true \
 			minimal_theme=boolean:false
 		launch 6
@@ -437,7 +470,7 @@ else
 	adb logcat -c
 
 	# The settings page of the bar, per style, scrolled through.
-	for style in FLOATING TUFTED MERGED CLASSIC; do
+	for style in FLOATING COMPACT TUFTED MERGED CLASSIC; do
 		set_prefs dock_style=string:$style nav_label_mode=string:SELECTED main_fab_round=boolean:true
 		adb shell am force-stop $PKG
 		adb shell am start -W -n "$SETTINGS" > /dev/null
@@ -451,6 +484,50 @@ else
 			done
 		fi
 	done
+
+	# The large preview of the settings: a tab tapped there moves Continue as the main screen would.
+	set_prefs dock_style=string:COMPACT continue_screens=string:HISTORY main_fab=boolean:true
+	adb shell am force-stop $PKG
+	adb shell am start -W -n "$SETTINGS" > /dev/null
+	sleep 3
+	if scroll_to_and_tap "Appearance" && sleep 2 && scroll_to_and_tap "Navigation bar"; then
+		sleep 3
+		dump_ui
+		SIZE=$(adb shell wm size | tail -1 | tr -d '\r' | sed 's/.*: //')
+		DPI=$(adb shell wm density | tail -1 | tr -d '\r' | sed 's/.*: //')
+		PREVIEW_XY=$(python3 - "$TMP/ui.xml" "Preview of the navigation bar" "$SIZE" "$DPI" <<'PY'
+import re, sys, xml.etree.ElementTree as ET
+root = ET.parse(sys.argv[1]).getroot()
+w, h = map(int, sys.argv[3].split('x'))
+d = int(sys.argv[4]) / 160
+for n in root.iter('node'):
+	if (n.get('content-desc') or '').startswith(sys.argv[2]):
+		x1, y1, x2, y2 = map(int, re.findall(r'\d+', n.get('bounds')))
+		# PhonePreviewView: the phone at the screen's width, drawn scaled into the card less 28 dp on each side, its
+		# bezel 10 dp. The bar's middle sits above the bezel, the gesture inset (24 dp), the gap (8 dp) and half the bar.
+		scale = min(1.0, ((x2 - x1) - 56 * d) / (min(w, h) + 20 * d))
+		print(int(x1 + (x2 - x1) * 0.62), int(y2 - (10 + 24 + 8 + 28) * d * scale))
+		break
+PY
+)
+		full_shot "$OUT/settings/preview-tap_0_history.png"
+		if [ -n "$PREVIEW_XY" ]; then
+			log "preview tab at $PREVIEW_XY"
+			adb shell input tap $PREVIEW_XY
+			sleep 2
+			full_shot "$OUT/settings/preview-tap_1_other-tab.png"
+			set_prefs continue_screens=string:ALL
+			adb shell am start -W -n "$SETTINGS" > /dev/null
+			sleep 3
+			scroll_to_and_tap "Appearance" && sleep 2 && scroll_to_and_tap "Navigation bar" && sleep 3
+			adb shell input tap $PREVIEW_XY
+			sleep 2
+			full_shot "$OUT/settings/preview-tap_2_other-tab_all-screens.png"
+		else
+			log "no preview card found"
+		fi
+	fi
+	set_prefs continue_screens=string:HISTORY
 
 	# Two sliders: moving one must leave the other alone (recycled rows).
 	set_prefs dock_style=string:FLOATING
@@ -752,7 +829,7 @@ PY
 	adb logcat -d > "$OUT/logcat-sources.txt" 2>&1
 	adb logcat -c
 fi
-# Reading statistics (Clio 11.2) over the seeded sessions: the History card in each background and size and in each
+# Reading statistics (Clio 11.1) over the seeded sessions: the History card in each background and size and in each
 # history view, the statistics screen, a title's reading record and the card's settings with its preview, dark and
 # light.
 if [ "$IS_LEGACY" = 0 ]; then
