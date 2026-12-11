@@ -48,7 +48,8 @@ the user changes how we work, update it through `clio-rules`.
   copy without that file and pass `-Dorg.gradle.java.home="$JAVA_HOME"` (what CI does).
 - Commands:
   - `./gradlew assembleDebug`
-  - `./gradlew testDebugUnitTest` (all unit tests), `--tests "io.github.landwarderer.futon.mihon.*"` for a package
+  - `./gradlew testDebugUnitTest` (all unit tests), `--tests "io.github.landwarderer.futon.mihon.*"` for a package;
+    `./gradlew :kototoro-cloudflare:test` for the vendored Kototoro module
   - `./gradlew compileDebugAndroidTestKotlin` (instrumented tests compile)
   - `./gradlew assembleRelease -Pstandalone=true -PabiSplits=true` (signed, needs the `KEYSTORE_*` variables)
 - A local build is fast feedback. CI is the reference (skill `clio-ci`).
@@ -73,6 +74,9 @@ the user changes how we work, update it through `clio-rules`.
 - `DESIGN.md` is upstream's design token reference.
 - `scripts/verify-release-apks.sh` checks every release APK (identity, certificate, native libraries, Mihon ABI).
 - `.github/ci/dock-render.sh` seeds a library on an emulator and records the dock screenshots.
+- `third_party/kototoro/`: Kototoro code vendored verbatim (Gradle project `:kototoro-cloudflare`), updated only by
+  `scripts/sync-kototoro.sh`; Clio's changes to it are patches there. `PORT-STATUS.md` lists upstream changes to the
+  hand-ported files (skill `clio-upstream`).
 
 ## Pitfalls
 
@@ -81,5 +85,8 @@ the user changes how we work, update it through `clio-rules`.
 - Extensions call host classes that R8 cannot see. A class or method that extensions use needs a keep rule, and
   `scripts/verify-release-apks.sh` must list it.
 - Copied Kototoro code keeps its Apache-2.0 header with the source path and commit
-  (`docs/licenses/Kototoro-Apache-2.0.txt`).
+  (`docs/licenses/Kototoro-Apache-2.0.txt`). Vendored files under `third_party/kototoro/` are never edited in place.
+- Cloudflare binds `cf_clearance` to the user agent and stores it for the site's domain. Cookies are removed through
+  `AndroidCookieJar.removeCookies`, which expires every domain identity; a copy written for the host alone leaves the
+  original in place.
 - `versionName` and `versionCode` in `gradle.properties` win over the fallbacks in `app/build.gradle`; keep both equal.
