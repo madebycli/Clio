@@ -1,9 +1,9 @@
 name: Kototoro sync
 # Updates the Kototoro code Clio vendors (third_party/kototoro) to the latest Kototoro release and opens a pull
-# request with the result and the port status of the hand-ported files. Nothing is merged automatically.
+# request with the result and the port status of the hand-ported files. Nothing is merged automatically. Run by hand
+# before a feature release (skill clio-upstream): the vendored module rarely changes, so a schedule would mostly run
+# for nothing.
 on:
-  schedule:
-    - cron: '23 5 * * 1'
   workflow_dispatch:
     inputs:
       ref:

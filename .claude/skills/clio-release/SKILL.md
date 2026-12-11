@@ -76,6 +76,7 @@ Style:
 
 ## Procedure: stable
 
+0. For a feature release (X.Y): the Kototoro check of skill `clio-upstream` is done, and what it brought is in the PR.
 1. The user said the version is good. The PR contains the version, `docs/releases/X.Y.md` and the `CHANGELOG.md`
    entry.
 2. Merge the PR on the user's OK (merge commit).

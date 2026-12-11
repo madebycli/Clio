@@ -52,5 +52,9 @@ The script replaces the vendored sources, applies the patches, adds a provenance
 patch against the new upstream file (without the two header lines) and run it again. Then build, run
 `./gradlew :kototoro-cloudflare:test testDebugUnitTest`, and port what `PORT-STATUS.md` lists.
 
-The workflow `Kototoro sync` runs the script every Monday and on demand, and opens a pull request when Kototoro has a
-new release. The pull request is reviewed and merged like any other.
+The workflow `Kototoro sync` (GitHub Actions, run by hand) does the same on a runner and opens a pull request when
+anything changed. The pull request is reviewed and merged like any other.
+
+When to run it: before each feature release, and when an extension source behind Cloudflare stops working. The
+vendored module changes rarely; Kototoro's Cloudflare and Mihon fixes mostly land in the ported files, so the useful
+part of a run is usually `PORT-STATUS.md`, and porting what it lists is manual work.
