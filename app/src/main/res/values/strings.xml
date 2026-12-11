@@ -1354,7 +1354,7 @@
     <string name="history_stats_metrics">%1$s · %2$s · %3$s</string>
     <string name="history_stats_label">%1$s · %2$s</string>
     <string name="history_stats_week_label">Reading time in the last 7 days</string>
-    <string name="history_stats_week_total">%s in the last 7 days</string>
+    <string name="history_stats_week_total">%s in 7 days</string>
     <string name="history_stats_description">Reading statistics: %1$s in the last 7 days, %2$s</string>
     <string name="history_stats_card">Statistics card</string>
     <string name="history_stats_card_show">Show statistics card</string>

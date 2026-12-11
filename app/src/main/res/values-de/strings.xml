@@ -863,7 +863,7 @@
     <string name="history_stats_metrics">%1$s · %2$s · %3$s</string>
     <string name="history_stats_label">%1$s · %2$s</string>
     <string name="history_stats_week_label">Lesezeit der letzten 7 Tage</string>
-    <string name="history_stats_week_total">%s in den letzten 7 Tagen</string>
+    <string name="history_stats_week_total">%s in 7 Tagen</string>
     <string name="history_stats_description">Lesestatistik: %1$s in den letzten 7 Tagen, %2$s</string>
     <string name="history_stats_card">Statistikkarte</string>
     <string name="history_stats_card_show">Statistikkarte anzeigen</string>
