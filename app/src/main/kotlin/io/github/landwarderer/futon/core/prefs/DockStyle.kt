@@ -32,6 +32,14 @@ enum class DockStyle(
 	 * own options (label beside the icon, cover, size, shape, gaps, opacity, colours) belong to this style.
 	 */
 	FLOATING(R.string.dock_style_floating, R.string.dock_style_floating_summary),
+
+	/**
+	 * Futon's Beside look as Futon 10.0 shipped it: a slim bar over the full width with icons only, Material's pill
+	 * behind the selected icon, and Continue as a round button as tall as the bar beside it. It has no options of its
+	 * own besides those of Continue. Stored under its own name, so the move of [BESIDE] to the Floating style does not
+	 * touch it.
+	 */
+	COMPACT(R.string.dock_style_compact, R.string.dock_style_compact_summary),
 	;
 
 	/** Whether Continue is part of the floating dock, rather than a floating button of its own. */
@@ -40,7 +48,10 @@ enum class DockStyle(
 
 	companion object {
 
-		/** The styles offered in the settings: Futon's Beside lives on as the Floating style over the full width. */
-		val SELECTABLE: List<DockStyle> = listOf(FLOATING, TUFTED, MERGED, CLASSIC)
+		/**
+		 * The styles offered in the settings. Futon's Beside lives on as the Floating style over the full width and,
+		 * with Futon's look, as the Compact style.
+		 */
+		val SELECTABLE: List<DockStyle> = listOf(FLOATING, COMPACT, TUFTED, MERGED, CLASSIC)
 	}
 }

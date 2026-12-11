@@ -68,6 +68,7 @@ class TypedListSpacingDecoration(
 			ListItemType.NAV_ITEM,
 			ListItemType.CHAPTER_LIST,
 			ListItemType.INFO,
+			ListItemType.HISTORY_STATS,
 			null,
 				-> outRect.set(0)
 

@@ -2,6 +2,7 @@ package io.github.landwarderer.futon.history.ui.views
 
 import android.view.View
 import io.github.landwarderer.futon.history.domain.model.HistoryEntry
+import io.github.landwarderer.futon.history.ui.stats.HistoryStatsCardModel
 import java.util.concurrent.TimeUnit
 
 interface HistoryModeView {
@@ -13,6 +14,12 @@ interface HistoryModeView {
 
 	/** Room to leave below the content for the navigation dock and system bars. */
 	fun setBottomInset(inset: Int)
+
+	/**
+	 * Shows the statistics card as the first row, or removes it with null. Views that do not scroll leave the card to
+	 * their host, which places it above them.
+	 */
+	fun setStatsCard(model: HistoryStatsCardModel?) = Unit
 }
 
 internal fun View.dp(value: Int): Int = (value * resources.displayMetrics.density).toInt()

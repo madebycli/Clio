@@ -24,6 +24,8 @@ import io.github.landwarderer.futon.history.domain.HistoryViewMode
 import io.github.landwarderer.futon.history.domain.HistoryWheelStyle
 import io.github.landwarderer.futon.history.domain.model.HistoryEntry
 import io.github.landwarderer.futon.history.domain.model.ReadingSession
+import io.github.landwarderer.futon.history.ui.stats.HistoryStatsCardModel
+import io.github.landwarderer.futon.history.ui.stats.ObserveHistoryStatsCardUseCase
 import io.github.landwarderer.futon.list.domain.ListSortOrder
 import io.github.landwarderer.futon.stats.data.StatsRepository
 
@@ -36,6 +38,7 @@ private const val MAX_ENTRIES = 2000
 class HistoryViewsViewModel @Inject constructor(
 	historyRepository: HistoryRepository,
 	statsRepository: StatsRepository,
+	observeHistoryStatsCard: ObserveHistoryStatsCardUseCase,
 	private val settings: AppSettings,
 ) : BaseViewModel() {
 
@@ -56,6 +59,10 @@ class HistoryViewsViewModel @Inject constructor(
 		key = AppSettings.KEY_STATS_ENABLED,
 		valueProducer = { isStatsEnabled },
 	)
+
+	/** The statistics card for the views; null while statistics or the card are off. */
+	val statsCard: StateFlow<HistoryStatsCardModel?> = observeHistoryStatsCard()
+		.stateIn(viewModelScope + Dispatchers.Default, SharingStarted.WhileSubscribed(5000), null)
 
 	/** Null until the first load, so the views do not flash their empty text. Prepared on a background thread. */
 	val state: StateFlow<HistoryViewsState?> = isStatsEnabled.flatMapLatest { isStatsOn ->

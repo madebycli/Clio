@@ -165,7 +165,9 @@ class NavLabelModeTest {
 				assertTrue(look.isContinueCover)
 				assertEquals(72, look.heightDp)
 			} else {
-				assertEquals("$style", NavLabelMode.SELECTED, look.labelMode)
+				// The Compact style shows icons only.
+				val labels = if (style == DockStyle.COMPACT) NavLabelMode.NONE else NavLabelMode.SELECTED
+				assertEquals("$style", labels, look.labelMode)
 				assertFalse("$style", look.isContinueCover)
 				assertFalse("$style", look.isAccentColored)
 				assertEquals("$style", null, look.heightDp)
@@ -216,7 +218,7 @@ class NavBarSettingsTest {
 }
 
 /** A plain map behind the SharedPreferences interface, enough for the settings that are read and written here. */
-private class InMemoryPreferences : SharedPreferences {
+internal class InMemoryPreferences : SharedPreferences {
 
 	private val values = HashMap<String, Any?>()
 

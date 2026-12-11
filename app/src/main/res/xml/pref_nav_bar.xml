@@ -128,6 +128,14 @@
             android:summary="@string/main_screen_fab_summary"
             android:title="@string/main_screen_fab" />
 
+        <ListPreference
+            android:defaultValue="HISTORY"
+            android:dependency="main_fab"
+            android:entries="@array/continue_screens"
+            android:entryValues="@array/values_continue_screens"
+            android:key="continue_screens"
+            android:title="@string/continue_screens" />
+
         <SwitchPreferenceCompat
             android:defaultValue="false"
             android:dependency="main_fab"

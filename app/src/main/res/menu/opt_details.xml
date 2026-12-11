@@ -41,7 +41,7 @@
 	<item
 		android:id="@+id/action_stats"
 		android:orderInCategory="50"
-		android:title="@string/statistics"
+		android:title="@string/reading_record"
 		app:showAsAction="never" />
 
 	<item

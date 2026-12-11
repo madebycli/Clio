@@ -4,6 +4,62 @@ All notable changes to this project are documented in this file.
 
 The format is based on "Keep a Changelog" and follows semantic versioning where possible.
 
+## 11.1
+Date: 2026-12-11
+
+### Statistics
+- New statistics screen (Settings > Services > Reading statistics, or the History menu): total reading time, active
+  days, sessions, titles and the current streak for a day, a week, a month, three months or all time, for all content,
+  manga or novels, and for chosen categories. Cards for the daily activity, the reading times by hour, the time by
+  content type, the genres and the most read titles.
+- All reading time recorded since statistics were turned on is used. Overlapping sessions count once, and time is
+  split into the local days and hours it was spent in.
+- Reading record of a title (details menu > Reading record): total time, sessions, reading days, progress, time per
+  session, the activity of the last 90 days and the last 30 sessions.
+
+### Main screen
+- History tab: a statistics card with the reading of the last 7 days above the list (Settings > Appearance > History >
+  Statistics card, with a preview). Shown only while reading statistics are on. Background: blurred cover (default),
+  theme colour or no tile; size: Normal (default) or Bar. The shelf and wheel views show it as a bar.
+- New navigation bar style "Compact" (Settings > Appearance > Navigation bar): Futon 10.0's Beside look, a slim bar
+  over the full width with icons only, a pill behind the selected icon and a round Continue button as tall as the bar
+  beside it. It has no options besides those of Continue. Floating stays the default.
+- "Show Continue" (Settings > Appearance > Navigation bar > Continue): on History only or on every main screen, for
+  every style. With History only, Continue leaves on the other tabs and the bar takes its room. Until now the cover in
+  the Continue button also showed it on every screen; whoever had the cover on keeps Continue on every screen.
+- A tab of the large preview in the navigation bar settings can be tapped, to see where Continue shows.
+
+### Novels
+- The novel reader and the PDF reader record reading time for the statistics. The PDF reader records time only, no
+  pages.
+
+### Sources
+- "Sources & extensions": one screen with the tabs Sources, Mihon and Kotatsu replaces the source manager, the
+  extension manager and the source catalog. It opens from the Catalog / Manage button of the Explore tab (Sources tab)
+  and from Settings > Manga sources.
+- Sources tab: drag to sort, pin, move to the top, shortcut, settings and disable. The sources of a multi-language
+  Mihon extension are one row that opens. Filters for language, type and origin.
+- While manga and novel sources are both enabled, the Sources tab lists them in two sections, Manga and Novel, each
+  sorted on its own, as each app mode shows only its own sources.
+- Kotatsu tab: the built-in manga and novel sources that are not enabled yet, by language, with filters for language,
+  type and new sources. Source presets are edited here.
+
+### Extensions
+- Mihon tab: updates, installed, failed and available extensions by language; install, update, uninstall, and a switch
+  for each source of an extension. "Update all" opens one system installer after the other.
+- Repositories are added after a confirmation with name, link and signing key, also from repository links.
+- The Mihon tab shows the number of updates right after its title. Install, update and add are icon buttons; the
+  repositories open from the menu, and the list names them only while one of them cannot be reached.
+- Filters with many choices (languages) have a search field.
+- Names and section headers in right-to-left scripts start at the same edge as all other rows.
+- Explore: the update button of the list view is an icon. In the grid view the tiles no longer name their origin; a
+  source with an update shows a tint with the update icon, and a tap asks whether to update, open it without updating
+  or be reminded later (the question then stays away for 6 hours).
+
+### Settings
+- "Enable all manga sources" is now "Enable all built-in sources": it applies to the built-in sources only.
+- The gap slider of the modern chapter dock no longer leaves a large empty space in the Appearance settings.
+
 ## 11.0
 Date: 2026-12-04
 

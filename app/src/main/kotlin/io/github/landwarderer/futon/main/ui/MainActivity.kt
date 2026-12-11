@@ -52,6 +52,7 @@ import io.github.landwarderer.futon.core.exceptions.resolve.SnackbarErrorObserve
 import io.github.landwarderer.futon.core.nav.router
 import io.github.landwarderer.futon.core.os.VoiceInputContract
 import io.github.landwarderer.futon.core.prefs.AppSettings
+import io.github.landwarderer.futon.core.prefs.ContinueScreens
 import io.github.landwarderer.futon.core.prefs.HomeBackgroundFont
 import io.github.landwarderer.futon.core.prefs.NavItem
 import io.github.landwarderer.futon.core.ui.BaseActivity
@@ -577,11 +578,10 @@ class MainActivity : BaseActivity<ActivityMainBinding>(), AppBarOwner, BottomNav
 		isSearchOpened: Boolean = viewBinding.searchView.isShowing,
 	) {
 		navigationDelegate.navRailHeader?.railFab?.isVisible = isResumeEnabled
-		// Continue lives in the dock, or is the floating button above the Classic bar. With the cover (Clio) it shows on
-		// every main screen, otherwise on History only, as in Futon.
+		// Continue lives in the dock, or is the floating button above the Classic bar. It shows on History only, as in
+		// Futon, or on every main screen, as set. On the other tabs the dock takes the room it leaves.
 		val isIdle = !actionModeDelegate.isActionModeStarted && !isSearchOpened
-		// Only where the style can show the cover: the setting of another style must not move Continue here.
-		val isOnThisScreen = viewBinding.bottomNav?.appearance?.isContinueCover == true || topFragment is HistoryListFragment
+		val isOnThisScreen = settings.continueScreens == ContinueScreens.ALL || topFragment is HistoryListFragment
 		val isShown = isResumeEnabled && isIdle && isOnThisScreen
 		val isDocked = viewBinding.bottomNav?.dockStyle?.isDocked != false
 		viewBinding.bottomNav?.setContinueVisible(isShown && isDocked)
@@ -810,6 +810,7 @@ private val BAR_LAYOUT_KEYS = arrayOf(
 	AppSettings.KEY_NAV_ACCENT,
 	AppSettings.KEY_NAV_PRESS_EFFECT,
 	AppSettings.KEY_MAIN_FAB_ROUND,
+	AppSettings.KEY_CONTINUE_SCREENS,
 	AppSettings.KEY_NAV_PINNED,
 	AppSettings.KEY_TOP_BAR_FLOATING,
 )

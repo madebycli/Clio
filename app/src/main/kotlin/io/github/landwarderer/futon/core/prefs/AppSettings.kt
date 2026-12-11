@@ -28,6 +28,8 @@ import io.github.landwarderer.futon.core.util.ext.takeIfReadable
 import io.github.landwarderer.futon.core.util.ext.toUriOrNull
 import io.github.landwarderer.futon.explore.data.SourcesSortOrder
 import io.github.landwarderer.futon.history.domain.HistoryViewMode
+import io.github.landwarderer.futon.history.domain.HistoryStatsCardBackground
+import io.github.landwarderer.futon.history.domain.HistoryStatsCardSize
 import io.github.landwarderer.futon.history.domain.HistoryWheelStyle
 import io.github.landwarderer.futon.list.domain.ListSortOrder
 import io.github.landwarderer.futon.reader.domain.ReaderColorFilter
@@ -306,9 +308,27 @@ class AppSettings internal constructor(
 	val isTopBarFloating: Boolean
 		get() = prefs.getBoolean(KEY_TOP_BAR_FLOATING, false)
 
-	/** The dock's round Continue button shows the cover of the last manga, on every main screen. */
+	/** The dock's round Continue button shows the cover of the last manga (Floating style). */
 	val isMainFabRound: Boolean
 		get() = prefs.getBoolean(KEY_MAIN_FAB_ROUND, false)
+
+	/** The main screens that show Continue; see [migrateContinueScreens] for the value before it was a setting. */
+	val continueScreens: ContinueScreens
+		get() = prefs.getEnumValue(KEY_CONTINUE_SCREENS, ContinueScreens.HISTORY)
+
+	/**
+	 * Until Clio 11.1 the cover in the Continue button also showed the button on every main screen, and only the
+	 * Floating style showed the cover. That is now a setting of its own: whoever had it keeps Continue on every screen.
+	 */
+	fun migrateContinueScreens() {
+		if (prefs.contains(KEY_CONTINUE_SCREENS)) {
+			return
+		}
+		val isEverywhere = dockStyle == DockStyle.FLOATING && isMainFabRound
+		prefs.edit {
+			putEnumValue(KEY_CONTINUE_SCREENS, if (isEverywhere) ContinueScreens.ALL else ContinueScreens.HISTORY)
+		}
+	}
 
 	val isMainFabEnabled: Boolean
 		get() = prefs.getBoolean(KEY_MAIN_FAB, true)
@@ -839,6 +859,15 @@ class AppSettings internal constructor(
 	val historyWheelStyle: HistoryWheelStyle
 		get() = prefs.getEnumValue(KEY_HISTORY_WHEEL_STYLE, HistoryWheelStyle.CLICK_WHEEL)
 
+	val isHistoryStatsCardEnabled: Boolean
+		get() = prefs.getBoolean(KEY_HISTORY_STATS_CARD, true)
+
+	val historyStatsCardBackground: HistoryStatsCardBackground
+		get() = prefs.getEnumValue(KEY_HISTORY_STATS_CARD_BACKGROUND, HistoryStatsCardBackground.BLURRED_COVER)
+
+	val historyStatsCardSize: HistoryStatsCardSize
+		get() = prefs.getEnumValue(KEY_HISTORY_STATS_CARD_SIZE, HistoryStatsCardSize.NORMAL)
+
 	var updatesViewMode: UpdatesViewMode
 		get() = prefs.getEnumValue(KEY_UPDATES_VIEW_MODE, UpdatesViewMode.MAP)
 		set(value) = prefs.edit { putEnumValue(KEY_UPDATES_VIEW_MODE, value) }
@@ -1149,6 +1178,14 @@ class AppSettings internal constructor(
 		get() = prefs.getString(KEY_EXTENSION_UPDATE_PENDING, null).orEmpty()
 		set(value) = prefs.edit { putString(KEY_EXTENSION_UPDATE_PENDING, value) }
 
+	/**
+	 * Until when the explore grid does not ask about an extension update again, as `package:until` pairs in
+	 * milliseconds (see ExtensionUpdatePrompt). Empty: it asks on every tap.
+	 */
+	var extensionUpdatePromptSnooze: String
+		get() = prefs.getString(KEY_EXTENSION_UPDATE_PROMPT_SNOOZE, null).orEmpty()
+		set(value) = prefs.edit { putString(KEY_EXTENSION_UPDATE_PROMPT_SNOOZE, value) }
+
 	var lastExtensionUpdateCheck: Long
 		get() = getLongCompat(KEY_EXTENSION_UPDATE_LAST_CHECK, 0L)
 		set(value) = prefs.edit { putLong(KEY_EXTENSION_UPDATE_LAST_CHECK, value) }
@@ -1240,6 +1277,7 @@ class AppSettings internal constructor(
 		const val KEY_EXTENSION_UPDATE_LAST_CHECK = "extension_update_last_check"
 		const val KEY_EXTENSION_UPDATE_NOTIFIED = "extension_update_notified"
 		const val KEY_EXTENSION_UPDATE_PENDING = "extension_update_pending"
+		const val KEY_EXTENSION_UPDATE_PROMPT_SNOOZE = "extension_update_prompt_snooze"
 		const val KEY_INCOGNITO_NSFW = "incognito_nsfw"
 		const val KEY_PAGES_NUMBERS = "pages_numbers"
 		const val KEY_SCREENSHOTS_POLICY = "screenshots_policy"
@@ -1286,6 +1324,9 @@ class AppSettings internal constructor(
 		const val KEY_HISTORY_ORDER = "history_order"
 		const val KEY_HISTORY_VIEW_MODE = "history_view_mode"
 		const val KEY_HISTORY_WHEEL_STYLE = "history_wheel_style"
+		const val KEY_HISTORY_STATS_CARD = "history_stats_card"
+		const val KEY_HISTORY_STATS_CARD_BACKGROUND = "history_stats_card_background"
+		const val KEY_HISTORY_STATS_CARD_SIZE = "history_stats_card_size"
 		const val KEY_UPDATES_VIEW_MODE = "updates_view_mode"
 		/** Not released: the updates map in the Feed tab, see the note at [updatesViewMode]. */
 		const val KEY_FEED_VIEW_MODE = "feed_view_mode"
@@ -1362,10 +1403,9 @@ class AppSettings internal constructor(
 			DOCK_LOOK_KEYS.map { "${it}_${style.name.lowercase(Locale.ROOT)}" }
 		}.toTypedArray()
 		const val KEY_MAIN_FAB = "main_fab"
+		const val KEY_CONTINUE_SCREENS = "continue_screens"
 		const val KEY_32BIT_COLOR = "enhanced_colors"
 		const val KEY_SOURCES_ORDER = "sources_sort_order"
-		const val KEY_SOURCES_CATALOG = "sources_catalog"
-		const val KEY_EXTENSION_DOWNLOADER = "extension_downloader"
 		const val KEY_CF_BRIGHTNESS = "cf_brightness"
 		const val KEY_CF_CONTRAST = "cf_contrast"
 		const val KEY_CF_INVERTED = "cf_inverted"

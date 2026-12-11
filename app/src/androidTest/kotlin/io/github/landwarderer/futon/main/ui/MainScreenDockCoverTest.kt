@@ -18,6 +18,7 @@ import io.github.landwarderer.futon.SampleData
 import io.github.landwarderer.futon.core.db.MangaDatabase
 import io.github.landwarderer.futon.core.network.MangaHttpClient
 import io.github.landwarderer.futon.core.prefs.AppSettings
+import io.github.landwarderer.futon.core.prefs.ContinueScreens
 import io.github.landwarderer.futon.core.prefs.DockStyle
 import io.github.landwarderer.futon.history.data.HistoryRepository
 import io.github.landwarderer.futon.image.ui.CoverImageView
@@ -56,6 +57,7 @@ class MainScreenDockCoverTest {
 	private val keys = listOf(
 		AppSettings.KEY_DOCK_STYLE,
 		AppSettings.KEY_MAIN_FAB_ROUND,
+		AppSettings.KEY_CONTINUE_SCREENS,
 		AppSettings.KEY_MAIN_FAB,
 		AppSettings.KEY_DOCK_FULL_WIDTH,
 	)
@@ -111,6 +113,7 @@ class MainScreenDockCoverTest {
 		prefs.edit {
 			putString(AppSettings.KEY_DOCK_STYLE, DockStyle.FLOATING.name)
 			putBoolean(AppSettings.KEY_MAIN_FAB_ROUND, true)
+			putString(AppSettings.KEY_CONTINUE_SCREENS, ContinueScreens.ALL.name)
 			putBoolean(AppSettings.KEY_MAIN_FAB, true)
 			putBoolean(AppSettings.KEY_DOCK_FULL_WIDTH, fullWidth)
 		}

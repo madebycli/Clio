@@ -51,6 +51,7 @@ data class DockAppearance(
 		heightDp != null -> heightDp
 		isCompact && style.isDocked -> COMPACT_HEIGHT_DP.roundToInt()
 		style == DockStyle.FLOATING -> FLOATING_HEIGHT_DP.roundToInt()
+		style == DockStyle.COMPACT -> SLIM_HEIGHT_DP.roundToInt()
 		labelMode == NavLabelMode.ALL || labelMode == NavLabelMode.SELECTED ->
 			(resources.getDimension(materialR.dimen.m3_bottom_nav_min_height) / resources.displayMetrics.density)
 				.roundToInt()
@@ -89,6 +90,10 @@ data class DockAppearance(
 			val isClio = style in CLIO_STYLES
 			val labelMode = settings.navLabelMode.let {
 				if (it == NavLabelMode.SELECTED_BESIDE && !isClio) NavLabelMode.SELECTED else it
+			}
+			if (style == DockStyle.COMPACT) {
+				// Futon's Beside look as it is: no labels and none of Clio's options.
+				return DockAppearance(style = style, labelMode = NavLabelMode.NONE)
 			}
 			if (!isClio) {
 				return DockAppearance(

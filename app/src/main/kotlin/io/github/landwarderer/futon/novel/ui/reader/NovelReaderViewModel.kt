@@ -16,6 +16,8 @@ import io.github.landwarderer.futon.novel.data.epub.EpubParser
 import io.github.landwarderer.futon.novel.data.pdf.PdfRendererHelper
 import io.github.landwarderer.futon.core.nav.ReaderIntent
 import io.github.landwarderer.futon.reader.ui.ReaderState
+import io.github.landwarderer.futon.stats.domain.ReadingActivityThrottle
+import io.github.landwarderer.futon.stats.domain.StatsCollector
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -33,6 +35,7 @@ class NovelReaderViewModel @Inject constructor(
 	private val mangaDataRepository: MangaDataRepository,
 	private val mangaRepositoryFactory: io.github.landwarderer.futon.core.parser.MangaRepository.Factory,
 	private val historyRepository: HistoryRepository,
+	private val statsCollector: StatsCollector,
 	val settings: AppSettings,
 ) : BaseViewModel() {
 
@@ -69,6 +72,9 @@ class NovelReaderViewModel @Inject constructor(
 	val isPdf: StateFlow<Boolean> = _isPdf.asStateFlow()
 
 	val onChapterAppended = MutableEventFlow<Pair<String, String>>() // title, html
+
+	private val statsThrottle = ReadingActivityThrottle(STATS_INTERVAL_MS)
+	private var statsState: ReaderState? = null
 
 	private var epubParser: EpubParser? = null
 	private var pdfHelper: PdfRendererHelper? = null
@@ -263,6 +269,35 @@ class NovelReaderViewModel @Inject constructor(
 	fun updateScrollProgress(percent: Float) {
 		_scrollProgress.value = percent
 		saveReadingProgress(percent)
+		onReadingActivity()
+	}
+
+	/**
+	 * Counts reading time into the same statistics as the manga reader. A session starts with the first scroll and
+	 * grows with every later one; a chapter change counts as one unit, as a page turn does for manga.
+	 */
+	private fun onReadingActivity() {
+		val manga = _manga.value ?: return
+		val chapter = _currentChapter.value ?: return
+		if (historyRepository.shouldSkip(manga)) {
+			return
+		}
+		val state = ReaderState(chapterId = chapter.id, page = _currentChapterIndex.value, scroll = 0)
+		statsState = state
+		val now = System.currentTimeMillis()
+		if (statsThrottle.onActivity(now)) {
+			statsCollector.onStateChanged(manga.id, state, now)
+		}
+	}
+
+	fun onPause() {
+		val manga = _manga.value ?: return
+		val pendingAt = statsThrottle.finish()
+		val state = statsState
+		if (pendingAt != null && state != null) {
+			statsCollector.onStateChanged(manga.id, state, pendingAt)
+		}
+		statsCollector.onPause(manga.id)
 	}
 
 	private fun saveReadingProgress(percent: Float) {
@@ -294,4 +329,10 @@ class NovelReaderViewModel @Inject constructor(
 	fun getPdfHelper(): PdfRendererHelper? = pdfHelper
 
 	fun getEpubParser(): EpubParser? = epubParser
+
+	private companion object {
+
+		/** The scroll reports come many times a second; the stats row is rewritten at most this often. */
+		const val STATS_INTERVAL_MS = 10_000L
+	}
 }

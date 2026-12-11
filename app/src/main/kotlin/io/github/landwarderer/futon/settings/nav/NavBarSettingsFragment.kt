@@ -24,7 +24,8 @@ import javax.inject.Inject
 
 /**
  * Everything about the bottom navigation bar: its style, a live preview, its tabs and how it behaves. Futon's styles
- * keep Futon's options; Clio's own options belong to the Floating style and only show there.
+ * keep Futon's options; Clio's own options belong to the Floating style and only show there. The Compact style has
+ * none but those of Continue.
  */
 @AndroidEntryPoint
 class NavBarSettingsFragment :
@@ -46,6 +47,8 @@ class NavBarSettingsFragment :
 		}
 		bindStyleOptions()
 		bindNavSummary()
+		findPreference<ListPreference>(AppSettings.KEY_CONTINUE_SCREENS)?.summaryProvider =
+			Preference.SummaryProvider<ListPreference> { getString(R.string.continue_screens_summary, it.entry) }
 	}
 
 	override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
@@ -88,6 +91,7 @@ class NavBarSettingsFragment :
 			AppSettings.KEY_MINIMAL_THEME,
 			AppSettings.KEY_MAIN_FAB,
 			AppSettings.KEY_MAIN_FAB_ROUND,
+			AppSettings.KEY_CONTINUE_SCREENS,
 			AppSettings.KEY_TRACKER_ENABLED,
 			AppSettings.KEY_SUGGESTIONS,
 			AppSettings.KEY_DOCK_BESIDE_RIGHT,
@@ -135,6 +139,8 @@ class NavBarSettingsFragment :
 			findPreference<Preference>(key)?.isVisible = isClio
 		}
 		findPreference<Preference>(AppSettings.KEY_MINIMAL_THEME)?.isVisible = style in DockAppearance.COMPACT_STYLES
+		// The Compact style shows icons only.
+		findPreference<Preference>(AppSettings.KEY_NAV_LABEL_MODE)?.isVisible = style != DockStyle.COMPACT
 		bindLabelModes(isClio)
 		bindPreviews()
 	}

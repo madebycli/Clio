@@ -30,6 +30,7 @@ import io.github.landwarderer.futon.core.util.ext.toFileOrNull
 import io.github.landwarderer.futon.history.data.HistoryRepository
 import io.github.landwarderer.futon.novel.data.pdf.PdfRendererHelper
 import io.github.landwarderer.futon.reader.ui.ReaderState
+import io.github.landwarderer.futon.stats.domain.StatsCollector
 import java.io.File
 import javax.inject.Inject
 
@@ -38,6 +39,7 @@ class PdfReaderViewModel @Inject constructor(
 	savedStateHandle: SavedStateHandle,
 	private val mangaDataRepository: MangaDataRepository,
 	private val historyRepository: HistoryRepository,
+	private val statsCollector: StatsCollector,
 	@ApplicationContext private val context: Context,
 ) : BaseViewModel() {
 
@@ -207,8 +209,23 @@ class PdfReaderViewModel @Inject constructor(
 		jumpToPage(_currentPage.value + delta)
 	}
 
+	fun onPause() {
+		_manga.value?.let { statsCollector.onPause(it.id) }
+	}
+
+	/**
+	 * Counts reading time into the same statistics as the manga reader: a session starts with the first page change
+	 * and grows with every later one. Turned pages are not counted as units, since a novel's units are chapters.
+	 */
+	private fun recordReadingTime(manga: Manga) {
+		if (!historyRepository.shouldSkip(manga)) {
+			statsCollector.onStateChanged(manga.id, ReaderState(chapterId = 0L, page = 0, scroll = 0))
+		}
+	}
+
 	private fun saveReadingProgress(page: Int) {
 		val cur = _manga.value ?: return
+		recordReadingTime(cur)
 		val count = _pageCount.value
 		val percent = if (count > 0) page.toFloat() / count.toFloat() else 0f
 		viewModelScope.launch(Dispatchers.IO) {

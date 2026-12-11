@@ -12,7 +12,9 @@ import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.combine
 import io.github.landwarderer.futon.core.util.ext.observe
 import io.github.landwarderer.futon.databinding.ViewHistoryViewsBinding
+import io.github.landwarderer.futon.history.domain.HistoryStatsCardSize
 import io.github.landwarderer.futon.history.domain.HistoryViewMode
+import io.github.landwarderer.futon.history.ui.stats.HistoryStatsCardModel
 import io.github.landwarderer.futon.history.domain.SpineCropAnalyzer
 import androidx.core.view.updatePadding
 import io.github.landwarderer.futon.core.ui.util.BottomOverlay
@@ -27,6 +29,7 @@ class HistoryViewsDelegate(
 	private val spineCropAnalyzer: SpineCropAnalyzer,
 	private val lifecycleOwner: LifecycleOwner,
 	private val onOpen: (Manga) -> Unit,
+	private val onStatsClick: () -> Unit,
 	private val appBarScrollRange: () -> Int,
 	private val onFixedViewShown: () -> Unit,
 ) {
@@ -37,6 +40,7 @@ class HistoryViewsDelegate(
 	private val modeViews = HashMap<HistoryViewMode, View>()
 	private var displayedMode: HistoryViewMode? = null
 	private var systemInset = 0
+	private var statsCard: HistoryStatsCardModel? = null
 
 	/** Clio: the real height of the dock over the content, as every other list of the main screen gets it. */
 	private val bottomInset: Int
@@ -53,6 +57,11 @@ class HistoryViewsDelegate(
 		}.observe(lifecycleOwner, ::show)
 		// Only while visible, since reading elsewhere in the app updates statistics on every page.
 		viewModel.state.observe(lifecycleOwner, Lifecycle.State.STARTED, ::updateState)
+		binding.cardStats.setOnClickListener { onStatsClick() }
+		viewModel.statsCard.observe(lifecycleOwner, Lifecycle.State.STARTED) {
+			statsCard = it
+			updateStatsCard()
+		}
 	}
 
 	fun setBottomInset(systemInset: Int) {
@@ -82,6 +91,7 @@ class HistoryViewsDelegate(
 		modeViews.values.forEach { it.isVisible = false }
 		if (isList) {
 			binding.textViewEmpty.isVisible = false
+			binding.cardStats.isVisible = false
 			return
 		}
 		val view = modeViews.getOrPut(mode) { createModeView(mode) }
@@ -90,12 +100,24 @@ class HistoryViewsDelegate(
 			onFixedViewShown()
 		}
 		updateState(viewModel.state.value)
+		updateStatsCard()
+	}
+
+	/** In the scrolling views the card is their first row; above the others it is pinned, always as the slim bar. */
+	private fun updateStatsCard() {
+		val mode = displayedMode
+		val view = mode?.takeIf { it != HistoryViewMode.LIST }?.let { modeViews[it] as? HistoryModeView }
+		val card = statsCard?.takeIf { viewModel.state.value?.entries?.isNotEmpty() == true }
+		modeViews.values.forEach { (it as HistoryModeView).setStatsCard(if (it === view) card else null) }
+		val pinned = card?.takeIf { view != null && !view.scrollsVertically }
+		binding.cardStats.isVisible = pinned != null
+		pinned?.let { binding.cardStats.bind(it.copy(size = HistoryStatsCardSize.BAR)) }
 	}
 
 	private fun createModeView(mode: HistoryViewMode): View {
 		val view: View = when (mode) {
-			HistoryViewMode.RECENT -> HistoryRecentView(context, onOpen)
-			HistoryViewMode.CALENDAR -> HistoryCalendarView(context, onOpen)
+			HistoryViewMode.RECENT -> HistoryRecentView(context, onOpen, onStatsClick)
+			HistoryViewMode.CALENDAR -> HistoryCalendarView(context, onOpen, onStatsClick)
 			HistoryViewMode.SHELF -> HistoryShelfView(context, spineCropAnalyzer, lifecycleOwner.lifecycleScope, onOpen)
 			HistoryViewMode.WHEEL -> HistoryWheelView(context, spineCropAnalyzer, lifecycleOwner.lifecycleScope, onOpen).also {
 				it.style = viewModel.wheelStyle.value
@@ -124,5 +146,6 @@ class HistoryViewsDelegate(
 		binding.textViewEmpty.isVisible = state.entries.isEmpty()
 		binding.containerMode.isVisible = state.entries.isNotEmpty()
 		(modeViews[mode] as? HistoryModeView)?.setState(state)
+		updateStatsCard()
 	}
 }
