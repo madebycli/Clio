@@ -5,9 +5,11 @@ import androidx.appcompat.widget.PopupMenu
 import androidx.core.view.isVisible
 import com.hannesdorfmann.adapterdelegates4.dsl.adapterDelegateViewBinding
 import io.github.landwarderer.futon.R
+import io.github.landwarderer.futon.core.prefs.AppMode
 import io.github.landwarderer.futon.core.ui.ReorderableListAdapter
 import io.github.landwarderer.futon.databinding.ItemSourceManagerBinding
 import io.github.landwarderer.futon.databinding.ItemSourceManagerEmptyBinding
+import io.github.landwarderer.futon.databinding.ItemSourceManagerSectionBinding
 import io.github.landwarderer.futon.databinding.ItemTipBinding
 import io.github.landwarderer.futon.settings.sources.manager.SUMMARY_SEPARATOR
 import io.github.landwarderer.futon.settings.sources.manager.resetRow
@@ -44,6 +46,7 @@ class ActiveSourcesAdapter(listener: ActiveSourcesListener) : ReorderableListAda
 			.addDelegate(VIEW_TYPE_GROUP, groupDelegate(listener))
 			.addDelegate(VIEW_TYPE_TIP, tipDelegate(listener))
 			.addDelegate(VIEW_TYPE_EMPTY, emptyDelegate(listener))
+			.addDelegate(VIEW_TYPE_SECTION, sectionDelegate())
 	}
 
 	companion object {
@@ -52,6 +55,7 @@ class ActiveSourcesAdapter(listener: ActiveSourcesListener) : ReorderableListAda
 		const val VIEW_TYPE_GROUP = 1
 		const val VIEW_TYPE_TIP = 2
 		const val VIEW_TYPE_EMPTY = 3
+		const val VIEW_TYPE_SECTION = 4
 	}
 }
 
@@ -163,6 +167,24 @@ private fun groupDelegate(
 
 private fun ActiveSourcesListener.isDisableAvailable(row: ActiveSourceRow.Group): Boolean =
 	!isAllSourcesEnabled() && row.members.isNotEmpty()
+
+/** "Manga · 12" and "Novel · 3", as the sections of the Mihon tab. */
+private fun sectionDelegate() =
+	adapterDelegateViewBinding<ActiveSourceRow.Section, ActiveSourceRow, ItemSourceManagerSectionBinding>(
+		{ inflater, parent -> ItemSourceManagerSectionBinding.inflate(inflater, parent, false) },
+	) {
+
+		bind {
+			val kind = if (item.isNovel) AppMode.NOVEL else AppMode.MANGA
+			binding.textViewTitle.text = context.getString(
+				R.string.section_title_count,
+				context.getString(kind.titleRes),
+				item.count,
+			)
+			binding.textViewSubtitle.isVisible = false
+			binding.buttonAction.isVisible = false
+		}
+	}
 
 private fun tipDelegate(
 	listener: ActiveSourcesListener,
