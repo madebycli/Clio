@@ -50,7 +50,9 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.combine as combineFlows
+import kotlinx.coroutines.flow.distinctUntilChanged
 import kotlinx.coroutines.flow.flatMapLatest
+import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.flowOf
 import kotlinx.coroutines.flow.mapLatest
 import kotlinx.coroutines.flow.stateIn
@@ -128,6 +130,12 @@ class ExploreViewModel @Inject constructor(
 			createContentFlow()
 		}
 	}.stateIn(viewModelScope + Dispatchers.IO, SharingStarted.Eagerly, getLoadingStateList())
+
+	/** How many installed extensions have an update; the toolbar shows the number on its extension icon. */
+	val extensionUpdateCount: StateFlow<Int> = observeExtensionUpdates()
+		.map { it.size }
+		.distinctUntilChanged()
+		.stateIn(viewModelScope + Dispatchers.Default, SharingStarted.Eagerly, 0)
 
 	init {
 		launchJob(Dispatchers.IO) {
@@ -274,6 +282,22 @@ class ExploreViewModel @Inject constructor(
 				null
 			}
 		}.toMap()
+	}
+
+	/** Whether a tap on a grid tile asks about the update of [pkg] first, or the question was put off. */
+	fun shouldAskForUpdate(pkg: String): Boolean = isUpdatePromptDue(
+		snooze = parseUpdatePromptSnooze(settings.extensionUpdatePromptSnooze),
+		pkg = pkg,
+		now = System.currentTimeMillis(),
+	)
+
+	/** Keeps the update question of [pkg] away for a few hours; the update hint on the tile stays. */
+	fun snoozeUpdateQuestion(pkg: String) {
+		settings.extensionUpdatePromptSnooze = snoozeUpdatePrompt(
+			value = settings.extensionUpdatePromptSnooze,
+			pkg = pkg,
+			now = System.currentTimeMillis(),
+		)
 	}
 
 	fun updateExtension(item: MangaSourceItem) {

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The sources a repository lists for an extension that is not installed yet. -->
+<TextView
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:tools="http://schemas.android.com/tools"
+	android:id="@+id/textView"
+	android:layout_width="match_parent"
+	android:layout_height="wrap_content"
+	android:background="?attr/colorSurfaceContainerLow"
+	android:paddingStart="@dimen/source_manager_names_padding_start"
+	android:paddingTop="@dimen/margin_small"
+	android:paddingEnd="?listPreferredItemPaddingEnd"
+	android:paddingBottom="@dimen/margin_small"
+	android:textAppearance="?attr/textAppearanceBodySmall"
+	android:textColor="?android:attr/textColorSecondary"
+	tools:text="MangaDex (English), MangaDex (Deutsch), MangaDex (Français)" />

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto">
+
+	<item
+		android:id="@+id/action_repositories"
+		android:orderInCategory="20"
+		android:title="@string/extension_repositories"
+		app:showAsAction="never" />
+
+	<item
+		android:id="@+id/action_refresh"
+		android:orderInCategory="21"
+		android:title="@string/check_for_extension_updates"
+		app:showAsAction="never" />
+
+	<item
+		android:id="@+id/action_extension_notifications"
+		android:checkable="true"
+		android:orderInCategory="22"
+		android:title="@string/extension_updates_notifications"
+		app:showAsAction="never" />
+
+</menu>

@@ -14,11 +14,10 @@
         android:key="sources_grid"
         android:title="@string/show_in_grid_view" />
 
-    <PreferenceScreen
-        android:fragment="io.github.landwarderer.futon.settings.sources.manage.SourcesManageFragment"
+    <Preference
         android:key="remote_sources"
         android:persistent="false"
-        android:title="@string/manage_sources" />
+        android:title="@string/sources_and_extensions" />
 
     <SwitchPreferenceCompat
         android:defaultValue="false"
@@ -26,17 +25,6 @@
         android:summary="@string/enable_all_sources_summary"
         android:title="@string/enable_all_sources"
         app:allowDividerAbove="true" />
-
-    <Preference
-        android:key="sources_catalog"
-        android:persistent="false"
-        android:title="@string/sources_catalog" />
-
-    <Preference
-        android:key="extension_downloader"
-        android:persistent="false"
-        android:summary="@string/extensions_manager_summary"
-        android:title="@string/extensions_manager" />
 
     <SwitchPreferenceCompat
         android:defaultValue="true"

@@ -93,8 +93,8 @@ import io.github.landwarderer.futon.settings.override.OverrideConfigActivity
 import io.github.landwarderer.futon.settings.reader.ReaderTapGridConfigActivity
 import io.github.landwarderer.futon.settings.sources.TagsBlacklistActivity
 import io.github.landwarderer.futon.settings.sources.auth.SourceAuthActivity
-import io.github.landwarderer.futon.settings.sources.catalog.SourcesCatalogActivity
-import io.github.landwarderer.futon.settings.sources.extension.ExtensionDownloaderActivity
+import io.github.landwarderer.futon.settings.sources.manager.SourcesManagerActivity
+import io.github.landwarderer.futon.settings.sources.manager.SourcesManagerTab
 import io.github.landwarderer.futon.settings.storage.MangaDirectorySelectDialog
 import io.github.landwarderer.futon.settings.storage.directories.MangaDirectoriesActivity
 import io.github.landwarderer.futon.settings.tracker.categories.TrackerCategoriesConfigSheet
@@ -221,11 +221,17 @@ class AppRouter private constructor(
         startActivity(suggestionsIntent(contextOrNull() ?: return))
     }
 
-    fun openSourcesCatalog() = startActivity(SourcesCatalogActivity::class.java)
+    /** The built-in sources that can be added (the "Kotatsu" tab of the sources screen). */
+    fun openSourcesCatalog() = openSourcesManager(SourcesManagerTab.KOTATSU)
 
     fun openOnboarding() = startActivity(OnboardingActivity::class.java)
 
-    fun openExtensionDownloader() = startActivity(ExtensionDownloaderActivity::class.java)
+    /** Mihon extensions and their repositories (the "Mihon" tab of the sources screen). */
+    fun openExtensionDownloader() = openSourcesManager(SourcesManagerTab.MIHON)
+
+    fun openSourcesManager(tab: SourcesManagerTab? = null) {
+        startActivity(SourcesManagerActivity.newIntent(contextOrNull() ?: return, tab))
+    }
 
     fun openDownloads() = startActivity(DownloadsActivity::class.java)
 
@@ -328,11 +334,8 @@ class AppRouter private constructor(
         startActivity(sourceAuthIntent(contextOrNull() ?: return, source))
     }
 
-    fun openManageSources() {
-        startActivity(
-            manageSourcesIntent(contextOrNull() ?: return),
-        )
-    }
+    /** The enabled sources (the "Sources" tab of the sources screen). */
+    fun openManageSources() = openSourcesManager(SourcesManagerTab.SOURCES)
 
     fun openTagsBlacklist() = startActivity(TagsBlacklistActivity::class.java)
 
@@ -806,8 +809,7 @@ class AppRouter private constructor(
                 .setAction(ACTION_SOURCES)
 
         fun manageSourcesIntent(context: Context) =
-            Intent(context, SettingsActivity::class.java)
-                .setAction(ACTION_MANAGE_SOURCES)
+            SourcesManagerActivity.newIntent(context, SourcesManagerTab.SOURCES)
 
         fun downloadsSettingsIntent(context: Context) =
             Intent(context, SettingsActivity::class.java)
@@ -871,7 +873,6 @@ class AppRouter private constructor(
 
         const val ACTION_HISTORY = "${BuildConfig.APPLICATION_ID}.action.MANAGE_HISTORY"
         const val ACTION_MANAGE_DOWNLOADS = "${BuildConfig.APPLICATION_ID}.action.MANAGE_DOWNLOADS"
-        const val ACTION_MANAGE_SOURCES = "${BuildConfig.APPLICATION_ID}.action.MANAGE_SOURCES_LIST"
         const val ACTION_MANGA_EXPLORE = "${BuildConfig.APPLICATION_ID}.action.EXPLORE_MANGA"
         const val ACTION_PROXY = "${BuildConfig.APPLICATION_ID}.action.MANAGE_PROXY"
         const val ACTION_READER = "${BuildConfig.APPLICATION_ID}.action.MANAGE_READER_SETTINGS"

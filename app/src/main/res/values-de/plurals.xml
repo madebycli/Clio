@@ -36,4 +36,16 @@
         <item quantity="one">%1$d Stunde</item>
         <item quantity="other">%1$d Stunden</item>
     </plurals>
+	<plurals name="extension_repositories_summary">
+		<item quantity="one">%1$d Repository</item>
+		<item quantity="other">%1$d Repositories</item>
+	</plurals>
+	<plurals name="extension_repositories_failed">
+		<item quantity="one">%1$d Repository konnte nicht aktualisiert werden</item>
+		<item quantity="other">%1$d Repositories konnten nicht aktualisiert werden</item>
+	</plurals>
+	<plurals name="sources_count">
+		<item quantity="one">%1$d Quelle</item>
+		<item quantity="other">%1$d Quellen</item>
+	</plurals>
 </resources>

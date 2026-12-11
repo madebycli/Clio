@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One row of the source and extension lists: built-in sources, Mihon packages, their sources and groups. -->
+<LinearLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	xmlns:tools="http://schemas.android.com/tools"
+	android:id="@+id/root"
+	android:layout_width="match_parent"
+	android:layout_height="wrap_content"
+	android:background="?selectableItemBackground"
+	android:gravity="center_vertical"
+	android:minHeight="@dimen/source_manager_row_min_height"
+	android:orientation="horizontal"
+	android:paddingStart="?listPreferredItemPaddingStart"
+	android:paddingEnd="@dimen/margin_small"
+	tools:ignore="RtlSymmetry">
+
+	<Space
+		android:id="@+id/space_indent"
+		android:layout_width="0dp"
+		android:layout_height="0dp"
+		android:visibility="gone"
+		tools:layout_width="@dimen/source_manager_indent"
+		tools:visibility="visible" />
+
+	<io.github.landwarderer.futon.core.ui.image.FaviconView
+		android:id="@+id/imageView_icon"
+		android:layout_width="@dimen/source_manager_icon_size"
+		android:layout_height="@dimen/source_manager_icon_size"
+		android:background="?colorControlHighlight"
+		android:labelFor="@id/textView_title"
+		android:scaleType="fitCenter"
+		app:iconStyle="@style/FaviconDrawable.Small"
+		app:shapeAppearance="?shapeAppearanceCornerMedium"
+		tools:src="@tools:sample/avatars" />
+
+	<LinearLayout
+		android:layout_width="0dp"
+		android:layout_height="wrap_content"
+		android:layout_marginStart="?listPreferredItemPaddingStart"
+		android:layout_marginEnd="@dimen/margin_small"
+		android:layout_weight="1"
+		android:orientation="vertical"
+		android:paddingVertical="@dimen/source_manager_row_padding_vertical">
+
+		<LinearLayout
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:gravity="center_vertical"
+			android:orientation="horizontal">
+
+			<TextView
+				android:id="@+id/textView_title"
+				android:layout_width="0dp"
+				android:layout_height="wrap_content"
+				android:layout_weight="1"
+				android:drawablePadding="4dp"
+				android:ellipsize="end"
+				android:singleLine="true"
+				android:textAppearance="?attr/textAppearanceTitleSmall"
+				tools:drawableStart="@drawable/ic_pin_small"
+				tools:text="MangaDex" />
+
+			<TextView
+				android:id="@+id/textView_badge"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:layout_marginStart="@dimen/margin_small"
+				android:background="@drawable/bg_source_manager_badge"
+				android:paddingHorizontal="6dp"
+				android:paddingVertical="1dp"
+				android:singleLine="true"
+				android:textAppearance="?attr/textAppearanceLabelSmall"
+				android:textColor="?attr/colorOnSecondaryContainer"
+				android:visibility="gone"
+				tools:text="18+"
+				tools:visibility="visible" />
+
+		</LinearLayout>
+
+		<TextView
+			android:id="@+id/textView_subtitle"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:layout_marginTop="2dp"
+			android:ellipsize="end"
+			android:maxLines="2"
+			android:textAppearance="?attr/textAppearanceBodySmall"
+			android:textColor="?android:attr/textColorSecondary"
+			tools:text="Deutsch · Manga · 1.4.12" />
+
+		<TextView
+			android:id="@+id/textView_error"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:layout_marginTop="2dp"
+			android:ellipsize="end"
+			android:maxLines="3"
+			android:textAppearance="?attr/textAppearanceBodySmall"
+			android:textColor="?attr/colorError"
+			android:visibility="gone"
+			tools:text="Needs a newer app version"
+			tools:visibility="visible" />
+
+		<com.google.android.material.progressindicator.LinearProgressIndicator
+			android:id="@+id/progress"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:layout_marginTop="6dp"
+			android:visibility="gone"
+			app:trackCornerRadius="2dp"
+			tools:progress="40"
+			tools:visibility="visible" />
+
+	</LinearLayout>
+
+	<com.google.android.material.button.MaterialButton
+		android:id="@+id/button_action"
+		style="@style/Widget.Material3.Button.TonalButton"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:layout_marginEnd="@dimen/margin_small"
+		android:minWidth="0dp"
+		android:visibility="gone"
+		tools:text="@string/update"
+		tools:visibility="visible" />
+
+	<ImageButton
+		android:id="@+id/button_secondary"
+		android:layout_width="@dimen/source_manager_touch_target"
+		android:layout_height="@dimen/source_manager_touch_target"
+		android:background="?selectableItemBackgroundBorderless"
+		android:scaleType="center"
+		android:visibility="gone"
+		app:tint="?colorControlNormal"
+		tools:contentDescription="@string/delete"
+		tools:src="@drawable/ic_delete"
+		tools:visibility="visible" />
+
+	<com.google.android.material.materialswitch.MaterialSwitch
+		android:id="@+id/switch_enabled"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:minHeight="@dimen/source_manager_touch_target"
+		android:visibility="gone"
+		tools:checked="true"
+		tools:visibility="visible" />
+
+	<ImageButton
+		android:id="@+id/button_expand"
+		android:layout_width="@dimen/source_manager_touch_target"
+		android:layout_height="@dimen/source_manager_touch_target"
+		android:background="?selectableItemBackgroundBorderless"
+		android:contentDescription="@string/expand"
+		android:scaleType="center"
+		android:src="@drawable/ic_expand_more"
+		android:visibility="gone"
+		app:tint="?colorControlNormal"
+		tools:visibility="visible" />
+
+	<ImageButton
+		android:id="@+id/button_menu"
+		android:layout_width="@dimen/source_manager_touch_target"
+		android:layout_height="@dimen/source_manager_touch_target"
+		android:background="?selectableItemBackgroundBorderless"
+		android:contentDescription="@string/more"
+		android:scaleType="center"
+		android:src="@drawable/abc_ic_menu_overflow_material"
+		android:tooltipText="@string/more"
+		android:visibility="gone"
+		app:tint="?colorControlNormal"
+		tools:visibility="visible" />
+
+</LinearLayout>

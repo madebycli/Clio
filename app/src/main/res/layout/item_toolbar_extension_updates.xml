@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The extension updates action of the explore toolbar: the extension icon with the number of updates on it. -->
+<FrameLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:tools="http://schemas.android.com/tools"
+	android:id="@+id/button_extension_updates"
+	style="?attr/actionButtonStyle"
+	android:layout_width="wrap_content"
+	android:layout_height="match_parent"
+	android:contentDescription="@string/extension_updates_available"
+	android:tooltipText="@string/extension_updates_available">
+
+	<ImageView
+		android:layout_width="24dp"
+		android:layout_height="24dp"
+		android:layout_gravity="center"
+		android:duplicateParentState="true"
+		android:importantForAccessibility="no"
+		android:src="@drawable/ic_extension_puzzle"
+		android:tint="?colorControlNormal" />
+
+	<TextView
+		android:id="@+id/textView_count"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:layout_gravity="center"
+		android:layout_marginStart="12dp"
+		android:layout_marginBottom="12dp"
+		android:background="@drawable/bg_toolbar_count_badge"
+		android:gravity="center"
+		android:importantForAccessibility="no"
+		android:minWidth="16dp"
+		android:minHeight="16dp"
+		android:paddingHorizontal="4dp"
+		android:textAppearance="?attr/textAppearanceLabelSmall"
+		android:textColor="?attr/colorOnError"
+		android:textSize="10sp"
+		tools:text="3" />
+
+</FrameLayout>

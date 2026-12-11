@@ -18,6 +18,7 @@ import androidx.fragment.app.viewModels
 import androidx.recyclerview.widget.GridLayoutManager
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
+import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import dagger.hilt.android.AndroidEntryPoint
 import io.github.landwarderer.futon.R
 import io.github.landwarderer.futon.core.ui.util.BottomOverlay
@@ -87,7 +88,8 @@ class ExploreFragment :
 			addItemDecoration(TypedListSpacingDecoration(context, false))
 			checkNotNull(sourceSelectionController).attachToRecyclerView(this)
 		}
-		addMenuProvider(ExploreMenuProvider(binding.root.context, router))
+		addMenuProvider(ExploreMenuProvider(binding.root.context, router) { viewModel.extensionUpdateCount.value })
+		viewModel.extensionUpdateCount.observe(viewLifecycleOwner) { activity?.invalidateMenu() }
 		viewModel.content.observe(viewLifecycleOwner, checkNotNull(exploreAdapter))
 		viewModel.onError.observeEvent(viewLifecycleOwner, SnackbarErrorObserver(binding.recyclerView, this))
 		viewModel.onOpenManga.observeEvent(viewLifecycleOwner) { manga ->
@@ -178,7 +180,31 @@ class ExploreFragment :
 		if (sourceSelectionController?.onItemClick(item.id) == true) {
 			return
 		}
+		val pkg = item.updatePackage
+		if (item.isGrid && pkg != null && !item.isUpdating && viewModel.shouldAskForUpdate(pkg)) {
+			showUpdateQuestion(item, pkg, view)
+			return
+		}
 		router.openList(item.source, null, null, item.source.getTitle(view.context))
+	}
+
+	/**
+	 * The grid has no update button: a tap on a tile with an update asks first. Update installs it, the two other
+	 * answers keep the question away for a few hours, and the source can be used with the installed version.
+	 */
+	private fun showUpdateQuestion(item: MangaSourceItem, pkg: String, view: View) {
+		val title = item.source.getTitle(view.context)
+		MaterialAlertDialogBuilder(view.context)
+			.setIcon(R.drawable.ic_app_update)
+			.setTitle(getString(R.string.extension_update_prompt_title, title))
+			.setMessage(R.string.extension_update_prompt_message)
+			.setPositiveButton(R.string.update) { _, _ -> viewModel.updateExtension(item) }
+			.setNegativeButton(R.string.extension_update_prompt_open) { _, _ ->
+				viewModel.snoozeUpdateQuestion(pkg)
+				router.openList(item.source, null, null, title)
+			}
+			.setNeutralButton(R.string.extension_update_prompt_later) { _, _ -> viewModel.snoozeUpdateQuestion(pkg) }
+			.show()
 	}
 
 	override fun onItemLongClick(item: MangaSourceItem, view: View): Boolean {

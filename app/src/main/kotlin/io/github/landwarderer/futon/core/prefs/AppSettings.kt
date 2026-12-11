@@ -1149,6 +1149,14 @@ class AppSettings internal constructor(
 		get() = prefs.getString(KEY_EXTENSION_UPDATE_PENDING, null).orEmpty()
 		set(value) = prefs.edit { putString(KEY_EXTENSION_UPDATE_PENDING, value) }
 
+	/**
+	 * Until when the explore grid does not ask about an extension update again, as `package:until` pairs in
+	 * milliseconds (see ExtensionUpdatePrompt). Empty: it asks on every tap.
+	 */
+	var extensionUpdatePromptSnooze: String
+		get() = prefs.getString(KEY_EXTENSION_UPDATE_PROMPT_SNOOZE, null).orEmpty()
+		set(value) = prefs.edit { putString(KEY_EXTENSION_UPDATE_PROMPT_SNOOZE, value) }
+
 	var lastExtensionUpdateCheck: Long
 		get() = getLongCompat(KEY_EXTENSION_UPDATE_LAST_CHECK, 0L)
 		set(value) = prefs.edit { putLong(KEY_EXTENSION_UPDATE_LAST_CHECK, value) }
@@ -1240,6 +1248,7 @@ class AppSettings internal constructor(
 		const val KEY_EXTENSION_UPDATE_LAST_CHECK = "extension_update_last_check"
 		const val KEY_EXTENSION_UPDATE_NOTIFIED = "extension_update_notified"
 		const val KEY_EXTENSION_UPDATE_PENDING = "extension_update_pending"
+		const val KEY_EXTENSION_UPDATE_PROMPT_SNOOZE = "extension_update_prompt_snooze"
 		const val KEY_INCOGNITO_NSFW = "incognito_nsfw"
 		const val KEY_PAGES_NUMBERS = "pages_numbers"
 		const val KEY_SCREENSHOTS_POLICY = "screenshots_policy"
@@ -1364,8 +1373,6 @@ class AppSettings internal constructor(
 		const val KEY_MAIN_FAB = "main_fab"
 		const val KEY_32BIT_COLOR = "enhanced_colors"
 		const val KEY_SOURCES_ORDER = "sources_sort_order"
-		const val KEY_SOURCES_CATALOG = "sources_catalog"
-		const val KEY_EXTENSION_DOWNLOADER = "extension_downloader"
 		const val KEY_CF_BRIGHTNESS = "cf_brightness"
 		const val KEY_CF_CONTRAST = "cf_contrast"
 		const val KEY_CF_INVERTED = "cf_inverted"

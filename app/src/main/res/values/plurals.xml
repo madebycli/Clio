@@ -48,4 +48,12 @@
 		<item quantity="one">%1$d result</item>
 		<item quantity="other">%1$d results</item>
 	</plurals>
+	<plurals name="extension_repositories_summary">
+		<item quantity="one">%1$d repository</item>
+		<item quantity="other">%1$d repositories</item>
+	</plurals>
+	<plurals name="extension_repositories_failed">
+		<item quantity="one">%1$d repository could not be refreshed</item>
+		<item quantity="other">%1$d repositories could not be refreshed</item>
+	</plurals>
 </resources>

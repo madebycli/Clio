@@ -1,6 +1,5 @@
 package io.github.landwarderer.futon.settings.sources
 
-import android.content.SharedPreferences
 import android.os.Bundle
 import android.view.View
 import androidx.fragment.app.viewModels
@@ -20,8 +19,7 @@ import io.github.landwarderer.futon.explore.data.SourcesSortOrder
 import org.koitharu.kotatsu.parsers.util.names
 
 @AndroidEntryPoint
-class SourcesSettingsFragment : BasePreferenceFragment(R.string.remote_sources),
-	SharedPreferences.OnSharedPreferenceChangeListener {
+class SourcesSettingsFragment : BasePreferenceFragment(R.string.remote_sources) {
 
 	private val viewModel by viewModels<SourcesSettingsViewModel>()
 
@@ -49,37 +47,16 @@ class SourcesSettingsFragment : BasePreferenceFragment(R.string.remote_sources),
 				}
 			}
 		}
-		findPreference<Preference>(AppSettings.KEY_SOURCES_CATALOG)?.let { pref ->
-			viewModel.availableSourcesCount.observe(viewLifecycleOwner) {
-				pref.summary = when {
-					it == 0 -> getString(R.string.all_sources_enabled)
-					it > 0 -> getString(R.string.available_d, it)
-					else -> null
-				}
-			}
-		}
 		findPreference<TwoStatePreference>(AppSettings.KEY_HANDLE_LINKS)?.let { pref ->
 			viewModel.isLinksEnabled.observe(viewLifecycleOwner) {
 				pref.isChecked = it
 			}
 		}
-		updateEnableAllDependencies()
-		settings.subscribe(this)
-	}
-
-	override fun onDestroyView() {
-		settings.unsubscribe(this)
-		super.onDestroyView()
 	}
 
 	override fun onPreferenceTreeClick(preference: Preference): Boolean = when (preference.key) {
-		AppSettings.KEY_SOURCES_CATALOG -> {
-			router.openSourcesCatalog()
-			true
-		}
-
-		AppSettings.KEY_EXTENSION_DOWNLOADER -> {
-			router.openExtensionDownloader()
+		AppSettings.KEY_REMOTE_SOURCES -> {
+			router.openSourcesManager()
 			true
 		}
 
@@ -94,15 +71,5 @@ class SourcesSettingsFragment : BasePreferenceFragment(R.string.remote_sources),
 		}
 
 		else -> super.onPreferenceTreeClick(preference)
-	}
-
-	override fun onSharedPreferenceChanged(sharedPreferences: SharedPreferences?, key: String?) {
-		when (key) {
-			AppSettings.KEY_SOURCES_ENABLED_ALL -> updateEnableAllDependencies()
-		}
-	}
-
-	private fun updateEnableAllDependencies() {
-		findPreference<Preference>(AppSettings.KEY_SOURCES_CATALOG)?.isEnabled = !settings.isAllSourcesEnabled
 	}
 }
