@@ -116,7 +116,6 @@
             android:dependency="details_pill_dock"
             android:key="details_pill_dock_gap"
             android:stepSize="1"
-            android:summary="@string/details_pill_dock_gap_summary"
             android:title="@string/details_pill_dock_gap"
             android:valueFrom="0"
             android:valueTo="32"

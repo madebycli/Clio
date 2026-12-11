@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The empty state of a tab: nothing installed, nothing found or nothing left to add. -->
+<LinearLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	xmlns:tools="http://schemas.android.com/tools"
+	android:layout_width="match_parent"
+	android:layout_height="wrap_content"
+	android:gravity="center_horizontal"
+	android:orientation="vertical"
+	android:paddingHorizontal="@dimen/screen_padding"
+	android:paddingTop="@dimen/source_manager_empty_padding_top"
+	android:paddingBottom="@dimen/margin_normal">
+
+	<ImageView
+		android:id="@+id/imageView_icon"
+		android:layout_width="@dimen/source_manager_empty_icon_size"
+		android:layout_height="@dimen/source_manager_empty_icon_size"
+		android:importantForAccessibility="no"
+		app:tint="?attr/colorOutline"
+		tools:src="@drawable/ic_extension_puzzle" />
+
+	<TextView
+		android:id="@+id/textView_title"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:layout_marginTop="@dimen/margin_normal"
+		android:gravity="center"
+		android:textAppearance="?attr/textAppearanceTitleMedium"
+		tools:text="@string/nothing_found" />
+
+	<TextView
+		android:id="@+id/textView_text"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:layout_marginTop="@dimen/margin_small"
+		android:gravity="center"
+		android:textAppearance="?attr/textAppearanceBodyMedium"
+		android:textColor="?android:attr/textColorSecondary"
+		tools:text="Add an extension repository to see the extensions it offers." />
+
+	<com.google.android.material.button.MaterialButton
+		android:id="@+id/button_action"
+		style="@style/Widget.Material3.Button.TonalButton"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:layout_marginTop="@dimen/margin_normal"
+		android:visibility="gone"
+		tools:text="@string/add_repository"
+		tools:visibility="visible" />
+
+</LinearLayout>

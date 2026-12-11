@@ -25,7 +25,8 @@ import io.github.landwarderer.futon.core.prefs.AppSettings
 import io.github.landwarderer.futon.mihon.MihonExtensionLoader
 import io.github.landwarderer.futon.mihon.extensions.repo.ExternalExtensionRepoRepository
 import io.github.landwarderer.futon.mihon.extensions.repo.ExternalExtensionType
-import io.github.landwarderer.futon.settings.sources.extension.ExtensionDownloaderActivity
+import io.github.landwarderer.futon.settings.sources.manager.SourcesManagerActivity
+import io.github.landwarderer.futon.settings.sources.manager.SourcesManagerTab
 import kotlinx.coroutines.CancellationException
 
 /**
@@ -78,7 +79,7 @@ class ExtensionUpdatesWorker @AssistedInject constructor(
             val system = context.getSystemService(NotificationManager::class.java)
             system.createNotificationChannel(android.app.NotificationChannel(CHANNEL, context.getString(R.string.extension_updates_channel), NotificationManager.IMPORTANCE_DEFAULT))
         }
-        val intent = Intent(context, ExtensionDownloaderActivity::class.java)
+        val intent = SourcesManagerActivity.newIntent(context, SourcesManagerTab.MIHON)
         val pending = PendingIntent.getActivity(context, 0, intent, PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE)
         val notification = NotificationCompat.Builder(context, CHANNEL)
             .setSmallIcon(R.drawable.ic_stat_book_plus)

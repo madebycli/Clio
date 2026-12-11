@@ -58,14 +58,35 @@
 
 	</LinearLayout>
 
-	<com.google.android.material.button.MaterialButton
-		android:id="@+id/button_update"
-		style="@style/Widget.Material3.Button.TonalButton"
+	<!-- An extension update: only an icon, with a spinner over it while the update downloads. -->
+	<FrameLayout
+		android:id="@+id/layout_update"
 		android:layout_width="wrap_content"
 		android:layout_height="wrap_content"
 		android:layout_marginEnd="@dimen/margin_small"
-		android:text="@string/update"
 		android:visibility="gone"
-		tools:visibility="visible" />
+		tools:visibility="visible">
+
+		<com.google.android.material.button.MaterialButton
+			android:id="@+id/button_update"
+			style="?materialIconButtonFilledTonalStyle"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:contentDescription="@string/update"
+			android:tooltipText="@string/update"
+			app:icon="@drawable/ic_app_update" />
+
+		<com.google.android.material.progressindicator.CircularProgressIndicator
+			android:id="@+id/progress_update"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:layout_gravity="center"
+			android:importantForAccessibility="no"
+			android:indeterminate="true"
+			android:visibility="gone"
+			app:indicatorSize="36dp"
+			app:trackThickness="3dp" />
+
+	</FrameLayout>
 
 </LinearLayout>

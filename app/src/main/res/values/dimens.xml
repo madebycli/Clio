@@ -87,4 +87,17 @@
 	<dimen name="cover_selection_stroke">3dp</dimen>
 
 	<dimen name="fab_margin_bottom_padding">16dp</dimen>
+
+	<!-- Sources & extensions screen -->
+	<dimen name="source_manager_row_min_height">64dp</dimen>
+	<dimen name="source_manager_row_padding_vertical">10dp</dimen>
+	<dimen name="source_manager_icon_size">40dp</dimen>
+	<dimen name="source_manager_indent">24dp</dimen>
+	<dimen name="source_manager_touch_target">48dp</dimen>
+	<dimen name="source_manager_badge_radius">6dp</dimen>
+	<dimen name="source_manager_section_min_height">48dp</dimen>
+	<dimen name="source_manager_empty_padding_top">48dp</dimen>
+	<dimen name="source_manager_empty_icon_size">64dp</dimen>
+	<dimen name="source_manager_names_padding_start">80dp</dimen>
+	<dimen name="explore_source_update_radius">12dp</dimen>
 </resources>
