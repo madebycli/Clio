@@ -123,9 +123,28 @@ class MihonPackagesTest {
 			}
 		}
 		assertEquals(
-			listOf("repos", "UPDATES", "upd", "INSTALLED", "own", "AVAILABLE", "AVAILABLE:de", "de.one", "AVAILABLE:fr", "fr.one"),
+			listOf("UPDATES", "upd", "INSTALLED", "own", "AVAILABLE", "AVAILABLE:de", "de.one", "AVAILABLE:fr", "fr.one"),
 			shape,
 		)
+	}
+
+	@Test
+	fun theRepositoriesRowIsShownOnlyWhileARepositoryFails() {
+		val list = merge(offers = listOf(offer("a", 1)), installed = emptyList())
+		val ok = buildMihonRows(list, MihonFilter(), 2, 0, emptyMap(), emptySet(), null) { it.toList() }
+		val failing = buildMihonRows(list, MihonFilter(), 2, 1, emptyMap(), emptySet(), null) { it.toList() }
+		assertEquals(0, ok.count { it is MihonRow.Repositories })
+		assertEquals(MihonRow.Repositories(2, 1), failing.first())
+	}
+
+	@Test
+	fun anAvailablePackageDoesNotOpen() {
+		val list = merge(offers = listOf(offer("multi", 1)), installed = emptyList())
+			.map { it.copy(sourceNames = listOf("One", "Two")) }
+		val rows = buildMihonRows(list, MihonFilter(), 1, 0, emptyMap(), setOf("multi"), null) { it.toList() }
+		assertEquals(listOf("multi"), rows.filterIsInstance<MihonRow.Package>().map { it.info.pkgName })
+		assertEquals(0, rows.count { it is MihonRow.Source })
+		assertEquals(rows.size, rows.count { it is MihonRow.Package || it is MihonRow.Section })
 	}
 
 	@Test

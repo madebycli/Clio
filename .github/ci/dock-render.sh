@@ -665,6 +665,14 @@ PY
 			if tap_visible "Language"; then
 				sleep 2
 				sources_shot "${theme}_2c_language-filter"
+				# The search narrows the list; the checks stay.
+				if tap_id editText_search; then
+					adb shell input text "port"
+					sleep 2
+					adb shell input keyevent KEYCODE_BACK
+					sleep 1
+					sources_shot "${theme}_2c2_language-search"
+				fi
 				adb shell input keyevent KEYCODE_BACK
 				sleep 1
 			fi
@@ -687,6 +695,26 @@ PY
 		fi
 	done
 	adb shell cmd uimode night yes > /dev/null 2>&1
+	# The Explore tab: its toolbar (mode switch, downloads, menu) in the list and the grid view.
+	for grid in false true; do
+		set_prefs sources_grid=boolean:$grid
+		launch 6
+		if tap Explore; then
+			sleep 6
+			sources_shot "explore_grid-$grid"
+		fi
+	done
+	set_prefs sources_grid=remove:
+	# Settings > Appearance with the modern chapter dock on: its gap slider right below the switch.
+	set_prefs details_pill_dock=boolean:true
+	adb shell am force-stop $PKG
+	adb shell am start -W -n "$SETTINGS" > /dev/null
+	sleep 3
+	if scroll_to_and_tap "Appearance" && sleep 2 && scroll_to_and_tap "Chapter dock gap" > /dev/null; then
+		sleep 2
+		sources_shot "settings_chapter-dock-gap"
+	fi
+	set_prefs details_pill_dock=remove:
 	adb logcat -d > "$OUT/logcat-sources.txt" 2>&1
 	adb logcat -c
 fi

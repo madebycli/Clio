@@ -131,12 +131,6 @@ class ExploreViewModel @Inject constructor(
 		}
 	}.stateIn(viewModelScope + Dispatchers.IO, SharingStarted.Eagerly, getLoadingStateList())
 
-	/** How many installed extensions have an update; the toolbar shows the number on its extension icon. */
-	val extensionUpdateCount: StateFlow<Int> = observeExtensionUpdates()
-		.map { it.size }
-		.distinctUntilChanged()
-		.stateIn(viewModelScope + Dispatchers.Default, SharingStarted.Eagerly, 0)
-
 	init {
 		launchJob(Dispatchers.IO) {
 			if (!settings.isSuggestionsEnabled && settings.isTipEnabled(TIP_SUGGESTIONS)) {
@@ -349,9 +343,9 @@ class ExploreViewModel @Inject constructor(
 				badge = if (!allSourcesEnabled && activePreset == null && hasNewSources) "" else null,
 			)
 			sources.mapTo(result) { source ->
-				// The update button only exists in the list view.
+				// The list shows an update button, the grid a tint over the icon that asks before it updates.
 				val pkgName = (source.mangaSource.unwrap() as? MihonMangaSource)?.pkgName
-					?.takeIf { !isGrid && it in extensionUpdates }
+					?.takeIf { it in extensionUpdates }
 				MangaSourceItem(source, isGrid, pkgName, isUpdating = pkgName != null && extensionUpdates[pkgName] == true)
 			}
 		} else {

@@ -51,6 +51,8 @@
 
 			<TextView
 				android:id="@+id/textView_title"
+				android:textAlignment="viewStart"
+				android:textDirection="locale"
 				android:layout_width="0dp"
 				android:layout_height="wrap_content"
 				android:layout_weight="1"
@@ -80,6 +82,8 @@
 
 		<TextView
 			android:id="@+id/textView_subtitle"
+			android:textAlignment="viewStart"
+			android:textDirection="locale"
 			android:layout_width="match_parent"
 			android:layout_height="wrap_content"
 			android:layout_marginTop="2dp"
@@ -123,6 +127,17 @@
 		android:minWidth="0dp"
 		android:visibility="gone"
 		tools:text="@string/update"
+		tools:visibility="visible" />
+
+	<com.google.android.material.button.MaterialButton
+		android:id="@+id/button_icon"
+		style="?materialIconButtonFilledTonalStyle"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:layout_marginEnd="@dimen/margin_small"
+		android:visibility="gone"
+		tools:contentDescription="@string/install"
+		tools:icon="@drawable/ic_download"
 		tools:visibility="visible" />
 
 	<ImageButton

@@ -135,13 +135,6 @@ sealed interface MihonRow : ListModel {
 	}
 
 	/** The names a repository lists for a package that is not installed; they cannot be switched yet. */
-	data class SourceNames(
-		val pkgName: String,
-		val names: List<String>,
-	) : MihonRow {
-
-		override fun areItemsTheSame(other: ListModel): Boolean = other is SourceNames && other.pkgName == pkgName
-	}
 
 	data class Empty(
 		val hasRepositories: Boolean,
@@ -202,7 +195,7 @@ internal fun Collection<MihonPackageInfo>.languages(): Set<String> = buildSet {
 }
 
 /**
- * Builds the rows of the extensions tab: the repositories entry, then updates, installed, failed and available
+ * Builds the rows of the extensions tab: the repositories entry while one fails, then updates, installed, failed and available
  * packages, the available ones under a header per language. A package that is open lists its sources below itself.
  */
 internal fun buildMihonRows(
@@ -217,7 +210,10 @@ internal fun buildMihonRows(
 ): List<MihonRow> {
 	val visible = packages.filter { it.matches(filter) }
 	val result = ArrayList<MihonRow>(visible.size + 8)
-	result += MihonRow.Repositories(repoCount, failedRepoCount)
+	// The repositories open from the menu; the list names them only while one of them fails.
+	if (failedRepoCount > 0) {
+		result += MihonRow.Repositories(repoCount, failedRepoCount)
+	}
 	if (visible.isEmpty()) {
 		result += MihonRow.Empty(hasRepositories = repoCount > 0, isFiltered = filter.isActive && packages.isNotEmpty())
 		return result
@@ -246,13 +242,10 @@ internal fun buildMihonRows(
 			isExpanded = isExpanded,
 			visibleSources = visibleSources,
 		)
+		// Only installed packages open: their sources can be switched. An available package names its count instead.
 		if (!isExpanded) return
-		if (visibleSources.isNotEmpty()) {
-			visibleSources.forEachIndexed { index, source ->
-				result += MihonRow.Source(info.pkgName, source, isLast = index == visibleSources.lastIndex)
-			}
-		} else if (info.sourceNames.isNotEmpty()) {
-			result += MihonRow.SourceNames(info.pkgName, info.sourceNames)
+		visibleSources.forEachIndexed { index, source ->
+			result += MihonRow.Source(info.pkgName, source, isLast = index == visibleSources.lastIndex)
 		}
 	}
 

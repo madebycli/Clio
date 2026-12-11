@@ -9,7 +9,8 @@ Date: 2026-12-11
 
 ### Sources
 - "Sources & extensions": one screen with the tabs Sources, Mihon and Kotatsu replaces the source manager, the
-  extension manager and the source catalog. It opens from the Explore tab and from Settings > Manga sources.
+  extension manager and the source catalog. It opens from the Catalog / Manage button of the Explore tab (Sources tab)
+  and from Settings > Manga sources.
 - Sources tab: drag to sort, pin, move to the top, shortcut, settings and disable. The sources of a multi-language
   Mihon extension are one row that opens. Filters for language, type and origin.
 - Kotatsu tab: the built-in manga and novel sources that are not enabled yet, by language, with filters for language,
@@ -19,10 +20,16 @@ Date: 2026-12-11
 - Mihon tab: updates, installed, failed and available extensions by language; install, update, uninstall, and a switch
   for each source of an extension. "Update all" opens one system installer after the other.
 - Repositories are added after a confirmation with name, link and signing key, also from repository links.
-- An extension icon with the number of updates appears in the Explore toolbar when updates exist.
+- The Mihon tab shows the number of updates right after its title. Install, update and add are icon buttons; the
+  repositories open from the menu, and the list names them only while one of them cannot be reached.
+- Filters with many choices (languages) have a search field.
 - Explore: the update button of the list view is an icon. In the grid view the tiles no longer name their origin; a
   source with an update shows a tint with the update icon, and a tap asks whether to update, open it without updating
   or be reminded later (the question then stays away for 6 hours).
+
+### Settings
+- "Enable all manga sources" is now "Enable all built-in sources": it applies to the built-in sources only.
+- The gap slider of the modern chapter dock no longer leaves a large empty space in the Appearance settings.
 
 ## 11.0
 Date: 2026-12-04

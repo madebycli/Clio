@@ -9,10 +9,10 @@ import io.github.landwarderer.futon.R
 import io.github.landwarderer.futon.core.ui.BaseListAdapter
 import io.github.landwarderer.futon.databinding.ItemSourceManagerBinding
 import io.github.landwarderer.futon.databinding.ItemSourceManagerEmptyBinding
-import io.github.landwarderer.futon.databinding.ItemSourceManagerNamesBinding
 import io.github.landwarderer.futon.databinding.ItemSourceManagerSectionBinding
 import io.github.landwarderer.futon.settings.sources.manager.SUMMARY_SEPARATOR
 import io.github.landwarderer.futon.settings.sources.manager.resetRow
+import io.github.landwarderer.futon.settings.sources.manager.setIconAction
 import io.github.landwarderer.futon.settings.sources.manager.setExpanded
 import io.github.landwarderer.futon.settings.sources.manager.setIndented
 
@@ -49,7 +49,6 @@ class MihonExtensionsAdapter(listener: MihonExtensionsListener) : BaseListAdapte
 			.addDelegate(sectionDelegate(listener))
 			.addDelegate(packageDelegate(listener))
 			.addDelegate(sourceDelegate(listener))
-			.addDelegate(sourceNamesDelegate())
 			.addDelegate(emptyDelegate(listener))
 	}
 }
@@ -142,7 +141,7 @@ private fun packageDelegate(
 
 	binding.root.setOnClickListener { listener.onPackageClick(item) }
 	binding.buttonExpand.setOnClickListener { listener.onPackageClick(item) }
-	binding.buttonAction.setOnClickListener { listener.onPackageAction(item) }
+	binding.buttonIcon.setOnClickListener { listener.onPackageAction(item) }
 	binding.buttonMenu.setOnClickListener { v ->
 		val row = item
 		val isInstalled = row.info.installedVersionCode != null || row.info.state == MihonPackageState.FAILED
@@ -208,14 +207,12 @@ private fun packageDelegate(
 				binding.progress.setProgressCompat(percent, true)
 			}
 		}
-		val actionRes = when {
-			isBusy -> android.R.string.cancel
-			info.state == MihonPackageState.UPDATE_AVAILABLE -> R.string.update
-			info.state == MihonPackageState.AVAILABLE -> R.string.install
-			else -> 0
+		when {
+			isBusy -> binding.setIconAction(androidx.appcompat.R.drawable.abc_ic_clear_material, android.R.string.cancel)
+			info.state == MihonPackageState.UPDATE_AVAILABLE -> binding.setIconAction(R.drawable.ic_app_update, R.string.update)
+			info.state == MihonPackageState.AVAILABLE -> binding.setIconAction(R.drawable.ic_download, R.string.install)
+			else -> Unit
 		}
-		binding.buttonAction.isVisible = actionRes != 0
-		if (actionRes != 0) binding.buttonAction.setText(actionRes)
 		if (item.isQueued && !item.isDownloading) {
 			binding.textViewSubtitle.text = context.getString(R.string.extension_queued)
 		}
@@ -229,7 +226,7 @@ private fun packageDelegate(
 				listener.onPackageEnabledChanged(item, isChecked)
 			}
 		}
-		val isExpandable = info.sources.size > 1 || (info.sources.isEmpty() && info.sourceNames.size > 1)
+		val isExpandable = info.sources.size > 1
 		binding.buttonExpand.isVisible = isExpandable
 		if (isExpandable) binding.setExpanded(item.isExpanded, animate = false)
 		binding.buttonMenu.isVisible = isInstalled || info.state == MihonPackageState.FAILED
@@ -258,16 +255,6 @@ private fun sourceDelegate(
 		}
 	}
 }
-
-private fun sourceNamesDelegate() =
-	adapterDelegateViewBinding<MihonRow.SourceNames, MihonRow, ItemSourceManagerNamesBinding>(
-		{ inflater, parent -> ItemSourceManagerNamesBinding.inflate(inflater, parent, false) },
-	) {
-
-		bind {
-			binding.textView.text = item.names.joinToString(", ")
-		}
-	}
 
 private fun emptyDelegate(
 	listener: MihonExtensionsListener,
@@ -322,8 +309,9 @@ private fun View.packageSummary(info: MihonPackageInfo, languageName: (String) -
 	} else {
 		null
 	}
-	val sources = if (info.sources.size > 1) {
-		context.resources.getQuantityString(R.plurals.sources_count, info.sources.size, info.sources.size)
+	val sourceCount = maxOf(info.sources.size, info.sourceNames.size)
+	val sources = if (sourceCount > 1) {
+		context.resources.getQuantityString(R.plurals.sources_count, sourceCount, sourceCount)
 	} else {
 		null
 	}
