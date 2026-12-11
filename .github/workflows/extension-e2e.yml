@@ -1,0 +1,118 @@
+name: Extension end-to-end
+# Device test of Mihon extensions from a real repository and of the cookie jar, on an Android 16 emulator. Runs the
+# same tests against two app revisions: this branch and a base revision, so their results can be compared.
+on:
+  push:
+    branches: [claude/beautiful-ptolemy-4iy3l7]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: extension-e2e-${{ github.ref }}
+  cancel-in-progress: true
+env:
+  E2E_INDEX: https://github.com/keiyoushi/extensions/raw/repo/index.pb
+  E2E_PACKAGES: >-
+    eu.kanade.tachiyomi.extension.all.mangadex,eu.kanade.tachiyomi.extension.all.webtoons,
+    eu.kanade.tachiyomi.extension.all.mangafire,eu.kanade.tachiyomi.extension.en.weebcentral,
+    eu.kanade.tachiyomi.extension.en.asurascans,eu.kanade.tachiyomi.extension.en.flamecomics,
+    eu.kanade.tachiyomi.extension.en.mangabuddy,eu.kanade.tachiyomi.extension.en.mangago,
+    eu.kanade.tachiyomi.extension.en.mangakakalot,eu.kanade.tachiyomi.extension.en.manhuaplus,
+    eu.kanade.tachiyomi.extension.en.manhuaus,eu.kanade.tachiyomi.extension.en.manhwaclan,
+    eu.kanade.tachiyomi.extension.en.toonily,eu.kanade.tachiyomi.extension.en.topmanhua,
+    eu.kanade.tachiyomi.extension.en.aquamanga,eu.kanade.tachiyomi.extension.en.mangatown,
+    eu.kanade.tachiyomi.extension.en.nyxscans,eu.kanade.tachiyomi.extension.en.madaradex
+jobs:
+  e2e:
+    name: Extensions on Android 16 (${{ matrix.label }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - label: PR 48 head
+            ref: ''
+          - label: PR 48 base (feat/compact-dock)
+            ref: ec667aa3a33a8053f8f840f758bda28bf6a0a318
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: harness
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        if: matrix.ref != ''
+        with:
+          ref: ${{ matrix.ref }}
+          path: target
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Use the Android SDK preinstalled on the runner
+        run: |
+          set -euo pipefail
+          SDKMANAGER="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
+          set +o pipefail
+          yes | "$SDKMANAGER" --licenses > /dev/null
+          set -o pipefail
+          "$SDKMANAGER" "platform-tools" "platforms;android-37.0" "build-tools;36.0.0"
+          echo "$ANDROID_HOME/platform-tools" >> "$GITHUB_PATH"
+      - name: Build the app and test APKs
+        shell: bash
+        run: |
+          set -euo pipefail
+          SOURCE="$GITHUB_WORKSPACE/harness"
+          if [ -n "${{ matrix.ref }}" ]; then
+            SOURCE="$GITHUB_WORKSPACE/target"
+            # The base revision gets the same device tests as this branch.
+            mkdir -p "$SOURCE/app/src/androidTest/kotlin/io/github/landwarderer/futon/e2e" \
+              "$SOURCE/app/src/androidTest/kotlin/io/github/landwarderer/futon/core/network/cookies"
+            cp harness/app/src/androidTest/kotlin/io/github/landwarderer/futon/e2e/KeiyoushiExtensionsE2ETest.kt \
+              "$SOURCE/app/src/androidTest/kotlin/io/github/landwarderer/futon/e2e/"
+            cp harness/app/src/androidTest/kotlin/io/github/landwarderer/futon/core/network/cookies/AndroidCookieJarDeviceTest.kt \
+              "$SOURCE/app/src/androidTest/kotlin/io/github/landwarderer/futon/core/network/cookies/"
+          fi
+          MIRROR="$RUNNER_TEMP/clio"
+          mkdir -p "$MIRROR"
+          cd "$SOURCE"
+          tar --exclude='./.git' --exclude='./.gradle' --exclude='*/build' --exclude='./gradle/gradle-daemon-jvm.properties' -cf - . | tar -xf - -C "$MIRROR"
+          cd "$MIRROR"
+          echo "Revision: $(git -C "$SOURCE" rev-parse HEAD)" >> "$GITHUB_STEP_SUMMARY"
+          RESULT=1
+          for ATTEMPT in 1 2 3; do
+            set +e
+            ./gradlew -Dorg.gradle.java.home="$JAVA_HOME" assembleDebug assembleDebugAndroidTest --stacktrace --no-configuration-cache 2>&1 | tee "$RUNNER_TEMP/build.log"
+            RESULT=${PIPESTATUS[0]}
+            set -e
+            if [ "$RESULT" -eq 0 ]; then break; fi
+            if ! grep -Eq '429|Too Many Requests|could not resolve plugin artifact' "$RUNNER_TEMP/build.log"; then break; fi
+          done
+          test "$RESULT" -eq 0
+          ./gradlew -Dorg.gradle.java.home="$JAVA_HOME" --stop
+      - name: Enable emulator acceleration
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: Run the device tests
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 36
+          arch: x86_64
+          target: google_apis
+          profile: pixel_7_pro
+          disable-animations: true
+          script: bash "$GITHUB_WORKSPACE/harness/.github/ci/extension-e2e.sh" "$RUNNER_TEMP/clio" "$RUNNER_TEMP/e2e-out" "${{ matrix.label }}"
+      - name: Summary
+        if: always()
+        run: cat "$RUNNER_TEMP/e2e-out/summary.md" >> "$GITHUB_STEP_SUMMARY" 2>/dev/null || echo "No summary" >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: extension-e2e-${{ matrix.ref == '' && 'head' || 'base' }}
+          path: ${{ runner.temp }}/e2e-out/**
+          if-no-files-found: warn
+          retention-days: 14
