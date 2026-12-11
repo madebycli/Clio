@@ -9,6 +9,7 @@ import io.github.landwarderer.futon.core.model.MangaSourceInfo
 import io.github.landwarderer.futon.core.model.SourceOrigin
 import io.github.landwarderer.futon.core.model.getSummary
 import io.github.landwarderer.futon.core.model.getTitle
+import io.github.landwarderer.futon.core.model.isNovelSource
 import io.github.landwarderer.futon.core.model.isNsfw
 import io.github.landwarderer.futon.core.model.sourceOrigin
 import io.github.landwarderer.futon.core.model.unwrap
@@ -184,16 +185,17 @@ class ActiveSourcesViewModel @Inject constructor(
 		}
 	}
 
-	/** Moves a source or a whole group to the top of its part of the list (pinned or not). */
+	/** Moves a source or a whole group to the top of its part of the list (manga or novels, pinned or not). */
 	fun bringToTop(sources: List<MangaSource>) {
 		val full = entries.value ?: return
 		if (sources.isEmpty()) return
 		val names = sources.mapTo(HashSet()) { it.name }
-		val isPinned = full.firstOrNull { it.source.name in names }?.isPinned ?: return
+		val first = full.firstOrNull { it.source.name in names } ?: return
 		val previous = full.map { it.source }
 		val moved = full.filter { it.source.name in names }
 		val others = full.filterNot { it.source.name in names }
-		val insertAt = others.indexOfFirst { it.isPinned == isPinned }.let { if (it < 0) others.size else it }
+		val insertAt = others.indexOfFirst { it.isPinned == first.isPinned && it.isNovel == first.isNovel }
+			.let { if (it < 0) others.size else it }
 		val reordered = others.subList(0, insertAt) + moved + others.subList(insertAt, others.size)
 		launchJob(Dispatchers.IO) {
 			commitJob?.cancelAndJoin()
@@ -242,6 +244,7 @@ class ActiveSourcesViewModel @Inject constructor(
 			contentType = (mihon ?: source).toKotatsuContentType(),
 			isPinned = isPinned,
 			isNsfw = (mihon ?: source).isNsfw(),
+			isNovel = (mihon ?: source).isNovelSource,
 		)
 	}
 

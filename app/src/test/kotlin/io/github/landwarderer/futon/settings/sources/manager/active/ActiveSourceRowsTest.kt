@@ -84,6 +84,28 @@ class ActiveSourceRowsTest {
 		assertEquals(listOf("de", "en", "A"), flattenActiveSourceRows(rows).map { it.name })
 	}
 
+	@Test
+	fun mangaAndNovelSourcesStandInTwoSectionsInTheirOwnOrder() {
+		val rows = build(novel("N1"), builtIn("A"), novel("N2"), builtIn("B"))
+		assertEquals(listOf("section:manga 2", "A", "B", "section:novel 2", "N1", "N2"), rows.keys())
+		assertEquals(listOf("A", "B", "N1", "N2"), flattenActiveSourceRows(rows).map { it.name })
+	}
+
+	@Test
+	fun onlyOneKindNeedsNoSections() {
+		assertEquals(listOf("N1", "N2"), build(novel("N1"), novel("N2")).keys())
+	}
+
+	@Test
+	fun nothingMovesAcrossTheSectionsOrOntoTheirHeaders() {
+		val rows = build(builtIn("A"), builtIn("B"), novel("N1"), novel("N2"))
+		assertTrue(canSwapActiveSourceRows(rows, 1, 2))
+		assertTrue(canSwapActiveSourceRows(rows, 4, 5))
+		assertFalse(canSwapActiveSourceRows(rows, 2, 4))
+		assertFalse(canSwapActiveSourceRows(rows, 2, 3))
+		assertFalse(canSwapActiveSourceRows(rows, 0, 1))
+	}
+
 	private fun build(
 		vararg entries: ActiveSourceEntry,
 		expanded: Set<String> = emptySet(),
@@ -94,6 +116,7 @@ class ActiveSourceRowsTest {
 		when (it) {
 			is ActiveSourceRow.Group -> "group:${it.key}"
 			is ActiveSourceRow.Source -> it.entry.source.name
+			is ActiveSourceRow.Section -> "section:${if (it.isNovel) "novel" else "manga"} ${it.count}"
 			else -> it.toString()
 		}
 	}
@@ -103,7 +126,15 @@ class ActiveSourceRowsTest {
 	private fun mihon(pkg: String, name: String, pinned: Boolean = false) =
 		entry(name, pkg, pinned, SourceOrigin.MIHON_EXTENSION)
 
-	private fun entry(name: String, pkg: String?, pinned: Boolean, origin: SourceOrigin) = ActiveSourceEntry(
+	private fun novel(name: String) = entry(name, null, false, SourceOrigin.BUILT_IN, isNovel = true)
+
+	private fun entry(
+		name: String,
+		pkg: String?,
+		pinned: Boolean,
+		origin: SourceOrigin,
+		isNovel: Boolean = false,
+	) = ActiveSourceEntry(
 		source = TestSource(name),
 		title = name,
 		summary = null,
@@ -114,6 +145,7 @@ class ActiveSourceRowsTest {
 		contentType = null,
 		isPinned = pinned,
 		isNsfw = false,
+		isNovel = isNovel,
 	)
 
 	private data class TestSource(override val name: String) : MangaSource

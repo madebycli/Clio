@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- A section header of the source and extension lists, with an optional action ("Update all"). -->
+<!-- A section header of the source and extension lists, with an optional action ("Update all"). The text follows the
+     app's direction, so a name in a right-to-left script starts at the same edge as every other header. -->
 <LinearLayout
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	xmlns:tools="http://schemas.android.com/tools"
@@ -21,6 +22,8 @@
 
 		<TextView
 			android:id="@+id/textView_title"
+			android:textAlignment="viewStart"
+			android:textDirection="locale"
 			android:layout_width="match_parent"
 			android:layout_height="wrap_content"
 			android:ellipsize="end"
@@ -31,6 +34,8 @@
 
 		<TextView
 			android:id="@+id/textView_subtitle"
+			android:textAlignment="viewStart"
+			android:textDirection="locale"
 			android:layout_width="match_parent"
 			android:layout_height="wrap_content"
 			android:ellipsize="end"
