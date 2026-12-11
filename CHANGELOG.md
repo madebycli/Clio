@@ -52,12 +52,23 @@ Date: 2026-12-11
   repositories open from the menu, and the list names them only while one of them cannot be reached.
 - Filters with many choices (languages) have a search field.
 - Names and section headers in right-to-left scripts start at the same edge as all other rows.
+- Cloudflare verifications of extension sources renew: the old verification cookie is removed under every domain it
+  can be stored for, so a new verification no longer runs against the rejected one. Clearing the cookies of a source
+  removes them the same way.
+- When the automatic verification cannot pass, for example a checkbox that needs a person, the source offers "Solve"
+  every time instead of reporting it as blocked from the second attempt on.
+- The automatic verification follows Kototoro 2.6.5: laid out at screen size, it watches the challenge page, stops
+  early on a block or a checkbox, follows the proxy settings and "Ignore SSL errors", and recognises Cloudflare
+  challenge pages in more cases.
 - Explore: the update button of the list view is an icon. In the grid view the tiles no longer name their origin; a
   source with an update shows a tint with the update icon, and a tap asks whether to update, open it without updating
   or be reminded later (the question then stays away for 6 hours).
 
 ### Settings
 - "Enable all manga sources" is now "Enable all built-in sources": it applies to the built-in sources only.
+- Settings > Manga sources > Network: "Default user agent" for sources that do not set their own (System WebView by
+  default, Chrome or Firefox for Android, Chrome for Windows, Firefox for Linux, or custom) and "Clear cookies" for all
+  sources.
 - The gap slider of the modern chapter dock no longer leaves a large empty space in the Appearance settings.
 
 ## 11.0
