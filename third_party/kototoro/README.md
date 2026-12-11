@@ -33,9 +33,10 @@ Differences that are deliberate and stay:
 - `MihonMangaRepository`: Clio keeps every scanlator group as its own branch (the details screen decides how groups
   are merged), so Kototoro's scanlator branch rule is not used. Kototoro's chapters-only refresh needs a repository API
   Clio does not have.
-- `CloudFlareInterceptor` (parser and novel sources): those sources keep Futon's resolver with the hidden solver
-  activity. Kototoro's strategy setting (Mihon, browser transport, manual) is not offered; extension requests always
-  use the Mihon strategy, as Mihon does.
+- `CloudFlareInterceptor` (parser and novel sources): Clio runs Kototoro's default (Mihon) strategy, an off-screen
+  solve and one retry, and keeps its own challenge detection and Futon's resolver with the hidden solver activity
+  behind it. Kototoro's strategy setting (Mihon, browser transport, manual) is not offered: the browser transport
+  needs Kototoro's WebView executor, and manual only removes the automatic step.
 - `KotoInjektBridge` and `MihonRequestContext`: Kototoro's source address override (a custom base URL for an
   extension) is not ported yet. It writes the extension's `baseUrl` field by reflection and rewrites request hosts,
   so it needs its own tests on devices first.
