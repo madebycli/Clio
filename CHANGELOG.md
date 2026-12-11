@@ -4,6 +4,28 @@ All notable changes to this project are documented in this file.
 
 The format is based on "Keep a Changelog" and follows semantic versioning where possible.
 
+## 11.2
+Date: 2026-12-11
+
+### Statistics
+- New statistics screen (Settings > Services > Reading statistics, or the History menu): total reading time, active
+  days, sessions, titles and the current streak for a day, a week, a month, three months or all time, for all content,
+  manga or novels, and for chosen categories. Cards for the daily activity, the reading times by hour, the time by
+  content type, the genres and the most read titles.
+- All reading time recorded since statistics were turned on is used. Overlapping sessions count once, and time is
+  split into the local days and hours it was spent in.
+- Reading record of a title (details menu > Reading record): total time, sessions, reading days, progress, time per
+  session, the activity of the last 90 days and the last 30 sessions.
+
+### Main screen
+- History tab: a statistics card with the reading of the last 7 days above the list (Settings > Appearance > History >
+  Statistics card, with a preview). Shown only while reading statistics are on. Background: blurred cover (default),
+  theme colour or no tile; size: Normal (default) or Bar. The shelf and wheel views show it as a bar.
+
+### Novels
+- The novel reader and the PDF reader record reading time for the statistics. The PDF reader records time only, no
+  pages.
+
 ## 11.1
 Date: 2026-12-11
 

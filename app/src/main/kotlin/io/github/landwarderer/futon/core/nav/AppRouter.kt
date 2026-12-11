@@ -99,7 +99,8 @@ import io.github.landwarderer.futon.settings.storage.MangaDirectorySelectDialog
 import io.github.landwarderer.futon.settings.storage.directories.MangaDirectoriesActivity
 import io.github.landwarderer.futon.settings.tracker.categories.TrackerCategoriesConfigSheet
 import io.github.landwarderer.futon.stats.ui.StatsActivity
-import io.github.landwarderer.futon.stats.ui.sheet.MangaStatsSheet
+import io.github.landwarderer.futon.stats.domain.StatsContentKind
+import io.github.landwarderer.futon.stats.ui.sheet.ReadingRecordSheet
 import io.github.landwarderer.futon.suggestions.ui.SuggestionsActivity
 import io.github.landwarderer.futon.tracker.ui.updates.UpdatesActivity
 import org.koitharu.kotatsu.parsers.model.Manga
@@ -339,7 +340,9 @@ class AppRouter private constructor(
 
     fun openTagsBlacklist() = startActivity(TagsBlacklistActivity::class.java)
 
-    fun openStatistic() = startActivity(StatsActivity::class.java)
+    fun openStatistic(kind: StatsContentKind = StatsContentKind.ALL) {
+        startActivity(StatsActivity.newIntent(contextOrNull() ?: return, kind))
+    }
 
     @CheckResult
     fun openExternalBrowser(url: String, chooserTitle: CharSequence? = null): Boolean {
@@ -524,7 +527,7 @@ class AppRouter private constructor(
     }
 
     fun showStatisticSheet(manga: Manga) {
-        MangaStatsSheet().withArgs(1) {
+        ReadingRecordSheet().withArgs(1) {
             putParcelable(KEY_MANGA, ParcelableManga(manga))
         }.showDistinct()
     }

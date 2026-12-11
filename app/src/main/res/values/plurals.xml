@@ -56,4 +56,32 @@
 		<item quantity="one">%1$d repository could not be refreshed</item>
 		<item quantity="other">%1$d repositories could not be refreshed</item>
 	</plurals>
+	<plurals name="stats_activity_days">
+		<item quantity="one">Last %1$d day</item>
+		<item quantity="other">Last %1$d days</item>
+	</plurals>
+	<plurals name="stats_streak">
+		<item quantity="one">%1$d-day streak</item>
+		<item quantity="other">%1$d-day streak</item>
+	</plurals>
+	<plurals name="stats_sessions">
+		<item quantity="one">%1$d session</item>
+		<item quantity="other">%1$d sessions</item>
+	</plurals>
+	<plurals name="stats_pages">
+		<item quantity="one">%1$d page</item>
+		<item quantity="other">%1$d pages</item>
+	</plurals>
+	<plurals name="stats_chapters">
+		<item quantity="one">%1$d chapter</item>
+		<item quantity="other">%1$d chapters</item>
+	</plurals>
+	<plurals name="history_stats_days">
+		<item quantity="one">%1$d active day</item>
+		<item quantity="other">%1$d active days</item>
+	</plurals>
+	<plurals name="history_stats_titles">
+		<item quantity="one">%1$d title</item>
+		<item quantity="other">%1$d titles</item>
+	</plurals>
 </resources>

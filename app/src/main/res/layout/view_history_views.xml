@@ -4,11 +4,28 @@
 	android:layout_width="match_parent"
 	android:layout_height="match_parent">
 
-	<FrameLayout
-		android:id="@+id/container_mode"
+	<LinearLayout
 		android:layout_width="match_parent"
 		android:layout_height="match_parent"
-		android:visibility="gone" />
+		android:orientation="vertical">
+
+		<!-- The statistics card above the views that do not scroll; the others show it as their first row. -->
+		<io.github.landwarderer.futon.history.ui.stats.HistoryStatsCardView
+			android:id="@+id/card_stats"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:layout_marginHorizontal="12dp"
+			android:layout_marginTop="4dp"
+			android:visibility="gone" />
+
+		<FrameLayout
+			android:id="@+id/container_mode"
+			android:layout_width="match_parent"
+			android:layout_height="0dp"
+			android:layout_weight="1"
+			android:visibility="gone" />
+
+	</LinearLayout>
 
 	<TextView
 		android:id="@+id/textView_empty"

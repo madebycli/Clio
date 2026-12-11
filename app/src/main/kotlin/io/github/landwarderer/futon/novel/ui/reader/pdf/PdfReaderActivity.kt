@@ -161,6 +161,11 @@ class PdfReaderActivity :
 		isSliderTracking = true
 	}
 
+	override fun onPause() {
+		super.onPause()
+		viewModel.onPause()
+	}
+
 	override fun onStopTrackingTouch(slider: Slider) {
 		isSliderTracking = false
 		val targetPage = (slider.value.toInt() - 1).coerceAtLeast(0)

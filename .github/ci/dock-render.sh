@@ -2,8 +2,8 @@
 # Test-only: draws the navigation dock in every style and option on a real emulator and keeps the screenshots, so the
 # dock is looked at, not only measured. Usage: dock-render.sh OUT_DIR APK [all|quick]
 # Writes OUT_DIR/dock/*.png (bottom of the screen), OUT_DIR/full/*.png (whole screen), OUT_DIR/settings/*.png,
-# OUT_DIR/views/*.png (history views, feed), OUT_DIR/sources/*.png (sources screen), OUT_DIR/logcat-*.txt and
-# OUT_DIR/run.log.
+# OUT_DIR/views/*.png (history views, feed), OUT_DIR/sources/*.png (sources screen), OUT_DIR/stats/*.png
+# (statistics), OUT_DIR/logcat-*.txt and OUT_DIR/run.log.
 set -u
 OUT=${1:?out dir}
 APK=${2:?apk}
@@ -235,6 +235,40 @@ genres = ['Action', 'Adventure', 'Comedy', 'Drama', 'Fantasy', 'Historical', 'Ho
 for t, genre in enumerate(genres):
 	insert('tags', {'tag_id': 600001 + t, 'title': genre, 'key': genre.lower(), 'source': 'MANGADEX', 'pinned': 0})
 	insert('manga_tags', {'manga_id': 700001, 'tag_id': 600001 + t})
+# Three novels (in the history, hidden in the manga mode) and some genres for the other titles, for the statistics.
+for n, title in enumerate(['River of Stars', 'The Last Archivist', 'Moth and Lantern']):
+	mid = 700017 + n
+	insert('manga', {
+		'manga_id': mid, 'title': title, 'url': f'/novel/{n}', 'public_url': f'https://example.org/novel/{n}',
+		'rating': -1.0, 'nsfw': 0, 'cover_url': f'file://{covers}/{13 + n:02d}.png', 'source': 'ROYALROAD',
+	})
+	insert('history', {
+		'manga_id': mid, 'created_at': now - n * 3600000 * 30, 'updated_at': now - n * 3600000 * 30,
+		'chapter_id': 1, 'page': 0, 'scroll': 0.0, 'percent': 0.3 + n * 0.2, 'deleted_at': 0, 'chapters': 120,
+	})
+for i in range(1, 10):
+	for t in ((i * 3) % 12, (i * 5 + 2) % 12, (i * 7 + 4) % 12):
+		insert('manga_tags', {'manga_id': 700001 + i, 'tag_id': 600001 + t})
+# Reading sessions over the last 75 days, as the reader records them (start, duration in ms, pages), none
+# overlapping. Every day of the last three has reading, so a streak shows.
+import random
+rnd = random.Random(11)
+day0 = time.mktime(time.localtime()[:3] + (0, 0, 0, 0, 0, -1)) * 1000
+readers = [700001 + i for i in range(10)] + [700017, 700018, 700019]
+weights = [9, 6, 5, 4, 3, 3, 2, 2, 1, 1, 4, 3, 2]
+for d in range(75):
+	if d > 2 and rnd.random() > 0.55:
+		continue
+	start = day0 - d * 86400000 + rnd.choice([7, 12, 18, 20, 21, 22]) * 3600000 + rnd.randint(0, 40) * 60000
+	for _ in range(rnd.randint(1, 3)):
+		mid = rnd.choices(readers, weights)[0]
+		minutes = rnd.randint(6, 48)
+		start_ms = int(start)
+		if start_ms + minutes * 60000 > now:
+			break
+		pages = rnd.randint(1, 3) if mid >= 700017 else minutes * rnd.randint(2, 4)
+		insert('stats', {'manga_id': mid, 'started_at': start_ms, 'duration': minutes * 60000, 'pages': pages})
+		start += (minutes + rnd.randint(5, 90)) * 60000
 db.commit()
 db.execute('PRAGMA wal_checkpoint(TRUNCATE)')
 db.close()
@@ -688,6 +722,123 @@ PY
 	done
 	adb shell cmd uimode night yes > /dev/null 2>&1
 	adb logcat -d > "$OUT/logcat-sources.txt" 2>&1
+	adb logcat -c
+fi
+# Reading statistics (Clio 11.2) over the seeded sessions: the History card in each background and size and in each
+# history view, the statistics screen, a title's reading record and the card's settings with its preview, dark and
+# light.
+if [ "$IS_LEGACY" = 0 ]; then
+	mkdir -p "$OUT/stats"
+	STATS=$PKG/io.github.landwarderer.futon.stats.ui.StatsActivity
+	stats_shot() {
+		full_shot "$OUT/stats/$1.png"
+		log "stats $1"
+	}
+	set_prefs stats_enabled=boolean:true history_view_mode=string:RECENT dock_style=string:FLOATING
+	for bg in BLURRED_COVER THEME NONE; do
+		for size in NORMAL BAR; do
+			set_prefs history_stats_card_background=string:$bg history_stats_card_size=string:$size
+			launch 8
+			stats_shot "history_${bg}_${size}"
+		done
+	done
+	set_prefs history_stats_card_background=remove: history_stats_card_size=remove:
+	for mode in LIST CALENDAR SHELF WHEEL; do
+		set_prefs history_view_mode=string:$mode
+		launch 8
+		stats_shot "history_view_$mode"
+	done
+	set_prefs history_view_mode=string:RECENT
+	for theme in dark light; do
+		if [ "$theme" = dark ]; then
+			adb shell cmd uimode night yes > /dev/null 2>&1
+		else
+			adb shell cmd uimode night no > /dev/null 2>&1
+			set_prefs history_stats_card_background=string:THEME
+			launch 8
+			stats_shot "light_history_THEME"
+			set_prefs history_stats_card_background=remove:
+			launch 8
+			stats_shot "light_history_BLURRED_COVER"
+		fi
+		adb shell am force-stop $PKG
+		adb shell am start -W -n "$STATS" > /dev/null
+		sleep 6
+		stats_shot "${theme}_1_week"
+		adb shell input swipe 540 1800 540 700 400
+		sleep 2
+		stats_shot "${theme}_2_week-scrolled"
+		adb shell input swipe 540 1800 540 700 400
+		sleep 2
+		stats_shot "${theme}_3_week-scrolled"
+		adb shell input swipe 540 1800 540 700 400
+		sleep 2
+		stats_shot "${theme}_4_week-end"
+		adb shell input swipe 540 600 540 1900 300
+		adb shell input swipe 540 600 540 1900 300
+		adb shell input swipe 540 600 540 1900 300
+		sleep 1
+		if tap_visible "Week"; then
+			sleep 1
+			stats_shot "${theme}_5_period-menu"
+			if tap_visible "All time"; then
+				sleep 4
+				stats_shot "${theme}_6_all-time"
+				adb shell input swipe 540 1800 540 700 400
+				sleep 2
+				stats_shot "${theme}_7_all-time-scrolled"
+				adb shell input swipe 540 600 540 1900 300
+				adb shell input swipe 540 600 540 1900 300
+				sleep 1
+			fi
+		fi
+		if tap_visible "Novels"; then
+			sleep 4
+			stats_shot "${theme}_8_novels"
+		fi
+		if tap_visible "Manga"; then
+			sleep 4
+			stats_shot "${theme}_9_manga"
+		fi
+		# A title's reading record, from the list of the most read titles.
+		if scroll_to_and_tap "Northern Lights"; then
+			sleep 3
+			stats_shot "${theme}_10_record"
+			adb shell input swipe 540 1700 540 500 400
+			sleep 2
+			stats_shot "${theme}_11_record-scrolled"
+			adb shell input keyevent KEYCODE_BACK
+			sleep 1
+		fi
+	done
+	adb shell cmd uimode night yes > /dev/null 2>&1
+	# The card's settings: its preview follows the chosen background and size; with statistics off it is disabled.
+	for state in on off; do
+		if [ "$state" = off ]; then
+			set_prefs stats_enabled=boolean:false
+		else
+			set_prefs history_stats_card_background=string:BLURRED_COVER
+		fi
+		adb shell am force-stop $PKG
+		adb shell am start -W -n "$SETTINGS" > /dev/null
+		sleep 3
+		if scroll_to_and_tap "Appearance" && sleep 2 && scroll_to_and_tap "History"; then
+			sleep 3
+			scroll_to_and_tap "Statistics card" > /dev/null
+			sleep 2
+			stats_shot "settings_${state}"
+			if [ "$state" = on ] && scroll_to_and_tap "Size"; then
+				sleep 1
+				stats_shot "settings_size-dialog"
+				if tap_visible "Bar"; then
+					sleep 2
+					stats_shot "settings_on_bar"
+				fi
+			fi
+		fi
+	done
+	set_prefs stats_enabled=remove: history_stats_card_background=remove: history_stats_card_size=remove:
+	adb logcat -d > "$OUT/logcat-stats.txt" 2>&1
 	adb logcat -c
 fi
 adb logcat -d > "$OUT/logcat-end.txt" 2>&1

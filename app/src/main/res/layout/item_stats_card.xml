@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Kototoro core-ui ReadingStatsCards.kt StatsCard and StatsCardHeader at 81071b72 (v2.6.5), as a View layout. -->
+<com.google.android.material.card.MaterialCardView
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	xmlns:tools="http://schemas.android.com/tools"
+	style="?materialCardViewFilledStyle"
+	android:layout_width="match_parent"
+	android:layout_height="wrap_content"
+	android:layout_marginBottom="14dp"
+	app:cardBackgroundColor="?attr/colorSurfaceContainerLow"
+	app:cardCornerRadius="24dp">
+
+	<LinearLayout
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:orientation="vertical"
+		android:padding="18dp">
+
+		<LinearLayout
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:gravity="center_vertical"
+			android:orientation="horizontal">
+
+			<LinearLayout
+				android:layout_width="0dp"
+				android:layout_height="wrap_content"
+				android:layout_weight="1"
+				android:orientation="vertical">
+
+				<TextView
+					android:id="@+id/textView_title"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:textAppearance="?attr/textAppearanceTitleMedium"
+					android:textStyle="bold"
+					tools:text="Activity" />
+
+				<TextView
+					android:id="@+id/textView_subtitle"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:textAppearance="?attr/textAppearanceBodySmall"
+					android:textColor="?attr/colorOnSurfaceVariant"
+					android:visibility="gone"
+					tools:text="Last 7 days"
+					tools:visibility="visible" />
+
+			</LinearLayout>
+
+			<TextView
+				android:id="@+id/textView_badge"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:layout_marginStart="12dp"
+				android:background="@drawable/bg_stats_badge"
+				android:paddingHorizontal="12dp"
+				android:paddingVertical="7dp"
+				android:textAppearance="?attr/textAppearanceLabelLarge"
+				android:visibility="gone"
+				tools:text="3 day streak"
+				tools:visibility="visible" />
+
+		</LinearLayout>
+
+		<FrameLayout
+			android:id="@+id/layout_content"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content" />
+
+	</LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>

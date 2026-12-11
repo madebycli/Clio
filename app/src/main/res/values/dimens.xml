@@ -100,4 +100,5 @@
 	<dimen name="source_manager_empty_icon_size">64dp</dimen>
 	<dimen name="source_manager_names_padding_start">80dp</dimen>
 	<dimen name="explore_source_update_radius">12dp</dimen>
+	<dimen name="stats_screen_padding">16dp</dimen>
 </resources>

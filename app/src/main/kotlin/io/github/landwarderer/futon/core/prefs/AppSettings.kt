@@ -28,6 +28,8 @@ import io.github.landwarderer.futon.core.util.ext.takeIfReadable
 import io.github.landwarderer.futon.core.util.ext.toUriOrNull
 import io.github.landwarderer.futon.explore.data.SourcesSortOrder
 import io.github.landwarderer.futon.history.domain.HistoryViewMode
+import io.github.landwarderer.futon.history.domain.HistoryStatsCardBackground
+import io.github.landwarderer.futon.history.domain.HistoryStatsCardSize
 import io.github.landwarderer.futon.history.domain.HistoryWheelStyle
 import io.github.landwarderer.futon.list.domain.ListSortOrder
 import io.github.landwarderer.futon.reader.domain.ReaderColorFilter
@@ -839,6 +841,15 @@ class AppSettings internal constructor(
 	val historyWheelStyle: HistoryWheelStyle
 		get() = prefs.getEnumValue(KEY_HISTORY_WHEEL_STYLE, HistoryWheelStyle.CLICK_WHEEL)
 
+	val isHistoryStatsCardEnabled: Boolean
+		get() = prefs.getBoolean(KEY_HISTORY_STATS_CARD, true)
+
+	val historyStatsCardBackground: HistoryStatsCardBackground
+		get() = prefs.getEnumValue(KEY_HISTORY_STATS_CARD_BACKGROUND, HistoryStatsCardBackground.BLURRED_COVER)
+
+	val historyStatsCardSize: HistoryStatsCardSize
+		get() = prefs.getEnumValue(KEY_HISTORY_STATS_CARD_SIZE, HistoryStatsCardSize.NORMAL)
+
 	var updatesViewMode: UpdatesViewMode
 		get() = prefs.getEnumValue(KEY_UPDATES_VIEW_MODE, UpdatesViewMode.MAP)
 		set(value) = prefs.edit { putEnumValue(KEY_UPDATES_VIEW_MODE, value) }
@@ -1295,6 +1306,9 @@ class AppSettings internal constructor(
 		const val KEY_HISTORY_ORDER = "history_order"
 		const val KEY_HISTORY_VIEW_MODE = "history_view_mode"
 		const val KEY_HISTORY_WHEEL_STYLE = "history_wheel_style"
+		const val KEY_HISTORY_STATS_CARD = "history_stats_card"
+		const val KEY_HISTORY_STATS_CARD_BACKGROUND = "history_stats_card_background"
+		const val KEY_HISTORY_STATS_CARD_SIZE = "history_stats_card_size"
 		const val KEY_UPDATES_VIEW_MODE = "updates_view_mode"
 		/** Not released: the updates map in the Feed tab, see the note at [updatesViewMode]. */
 		const val KEY_FEED_VIEW_MODE = "feed_view_mode"

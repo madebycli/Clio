@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout
+<LinearLayout
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	xmlns:app="http://schemas.android.com/apk/res-auto"
 	xmlns:tools="http://schemas.android.com/tools"
@@ -9,108 +9,108 @@
 
 	<com.google.android.material.appbar.AppBarLayout
 		android:id="@+id/appbar"
-		android:layout_width="0dp"
+		android:layout_width="match_parent"
 		android:layout_height="wrap_content"
-		android:fitsSystemWindows="false"
-		app:layout_constraintEnd_toEndOf="parent"
-		app:layout_constraintStart_toStartOf="parent"
-		app:layout_constraintTop_toTopOf="parent">
+		android:fitsSystemWindows="false">
 
 		<com.google.android.material.appbar.MaterialToolbar
 			android:id="@id/toolbar"
 			android:layout_width="match_parent"
 			android:layout_height="?attr/actionBarSize"
-			app:layout_scrollFlags="noScroll">
+			app:layout_scrollFlags="noScroll" />
 
-		</com.google.android.material.appbar.MaterialToolbar>
+		<LinearLayout
+			android:id="@+id/layout_filters"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:gravity="center_vertical"
+			android:orientation="horizontal"
+			android:paddingHorizontal="16dp"
+			android:paddingVertical="8dp">
+
+			<com.google.android.material.button.MaterialButton
+				android:id="@+id/button_period"
+				style="?materialButtonTonalStyle"
+				android:layout_width="wrap_content"
+				android:layout_height="48dp"
+				android:insetTop="0dp"
+				android:insetBottom="0dp"
+				android:paddingStart="16dp"
+				android:paddingEnd="10dp"
+				app:icon="@drawable/ic_expand_more"
+				app:iconGravity="textEnd"
+				app:iconPadding="4dp"
+				tools:text="@string/week" />
+
+			<io.github.landwarderer.futon.stats.ui.views.StatsKindSelectorView
+				android:id="@+id/selector_kind"
+				android:layout_width="0dp"
+				android:layout_height="48dp"
+				android:layout_marginStart="8dp"
+				android:layout_weight="1" />
+
+		</LinearLayout>
+
+		<HorizontalScrollView
+			android:id="@+id/scrollView_chips"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:clipToPadding="false"
+			android:paddingHorizontal="16dp"
+			android:scrollbars="none"
+			android:visibility="gone"
+			tools:visibility="visible">
+
+			<com.google.android.material.chip.ChipGroup
+				android:id="@+id/layout_chips"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				app:singleLine="true" />
+
+		</HorizontalScrollView>
 
 	</com.google.android.material.appbar.AppBarLayout>
 
-	<com.google.android.material.progressindicator.LinearProgressIndicator
-		android:id="@+id/progressBar"
-		android:layout_width="0dp"
-		android:layout_height="wrap_content"
-		android:indeterminate="true"
-		android:visibility="gone"
-		app:hideAnimationBehavior="outward"
-		app:layout_constraintBottom_toBottomOf="@id/appbar"
-		app:layout_constraintEnd_toEndOf="parent"
-		app:layout_constraintStart_toStartOf="parent"
-		app:layout_constraintTop_toBottomOf="@id/appbar"
-		app:showAnimationBehavior="inward"
-		app:trackCornerRadius="0dp"
-		tools:visibility="visible" />
-
-	<HorizontalScrollView
-		android:id="@+id/scrollView_chips"
-		android:layout_width="0dp"
-		android:layout_height="wrap_content"
-		android:clipToPadding="false"
-		android:paddingHorizontal="12dp"
-		android:scrollbars="none"
-		app:layout_constraintEnd_toEndOf="parent"
-		app:layout_constraintStart_toStartOf="parent"
-		app:layout_constraintTop_toBottomOf="@id/appbar">
-
-		<com.google.android.material.chip.ChipGroup
-			android:id="@+id/layout_chips"
-			android:layout_width="wrap_content"
-			android:layout_height="wrap_content">
-
-			<com.google.android.material.chip.Chip
-				android:id="@+id/chip_period"
-				style="@style/Widget.Futon.Chip.Dropdown"
-				android:layout_width="wrap_content"
-				android:layout_height="wrap_content"
-				android:text="@string/week"
-				app:chipIcon="@drawable/ic_history" />
-
-			<com.google.android.material.chip.Chip
-				android:id="@+id/chip_type"
-				style="@style/Widget.Futon.Chip.Dropdown"
-				android:layout_width="wrap_content"
-				android:layout_height="wrap_content"
-				android:text="@string/manga"
-				app:chipIcon="@drawable/ic_sort" />
-
-		</com.google.android.material.chip.ChipGroup>
-
-	</HorizontalScrollView>
-
-	<io.github.landwarderer.futon.stats.ui.views.PieChartView
-		android:id="@+id/chart"
-		android:layout_width="0dp"
+	<FrameLayout
+		android:layout_width="match_parent"
 		android:layout_height="0dp"
-		android:layout_margin="24dp"
-		app:layout_constraintDimensionRatio="1"
-		app:layout_constraintEnd_toEndOf="parent"
-		app:layout_constraintStart_toStartOf="parent"
-		app:layout_constraintTop_toBottomOf="@id/scrollView_chips" />
+		android:layout_weight="1">
 
-	<androidx.recyclerview.widget.RecyclerView
-		android:id="@+id/recyclerView"
-		android:layout_width="0dp"
-		android:layout_height="0dp"
-		android:layout_marginTop="24dp"
-		android:overScrollMode="ifContentScrolls"
-		android:scrollbars="vertical"
-		app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
-		app:layout_constraintBottom_toBottomOf="parent"
-		app:layout_constraintEnd_toEndOf="parent"
-		app:layout_constraintStart_toStartOf="parent"
-		app:layout_constraintTop_toBottomOf="@id/chart"
-		tools:itemCount="4"
-		tools:listitem="@layout/item_stats" />
+		<androidx.recyclerview.widget.RecyclerView
+			android:id="@+id/recyclerView"
+			android:layout_width="match_parent"
+			android:layout_height="match_parent"
+			android:clipToPadding="false"
+			android:overScrollMode="ifContentScrolls"
+			android:paddingHorizontal="16dp"
+			android:paddingTop="8dp"
+			android:paddingBottom="24dp"
+			android:scrollbars="vertical"
+			app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+			tools:listitem="@layout/item_stats_work" />
 
-	<ViewStub
-		android:id="@+id/stub_empty"
-		android:layout_width="0dp"
-		android:layout_height="0dp"
-		android:layout="@layout/item_empty_state"
-		app:layout_constraintBottom_toBottomOf="parent"
-		app:layout_constraintEnd_toEndOf="parent"
-		app:layout_constraintStart_toStartOf="parent"
-		app:layout_constraintTop_toBottomOf="@id/scrollView_chips"
-		tools:visibility="visible" />
+		<TextView
+			android:id="@+id/textView_empty"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:layout_gravity="center"
+			android:gravity="center"
+			android:padding="24dp"
+			android:text="@string/empty_stats_text"
+			android:textAppearance="?attr/textAppearanceBodyLarge"
+			android:textColor="?attr/colorOnSurfaceVariant"
+			android:visibility="gone" />
 
-</androidx.constraintlayout.widget.ConstraintLayout>
+		<com.google.android.material.progressindicator.LinearProgressIndicator
+			android:id="@+id/progressBar"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:indeterminate="true"
+			android:visibility="gone"
+			app:hideAnimationBehavior="outward"
+			app:showAnimationBehavior="inward"
+			app:trackCornerRadius="0dp" />
+
+	</FrameLayout>
+
+</LinearLayout>

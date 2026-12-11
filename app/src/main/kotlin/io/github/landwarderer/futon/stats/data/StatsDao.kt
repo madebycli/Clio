@@ -26,6 +26,17 @@ abstract class StatsDao {
 	)
 	abstract fun observeDailyTotals(): Flow<List<StatsEntity>>
 
+	/** Rows that overlap `[from, to)`, without those of titles removed from history (as the statistics always did). */
+	@Query(
+		"SELECT stats.* FROM stats INNER JOIN history ON history.manga_id = stats.manga_id " +
+			"WHERE history.deleted_at = 0 AND stats.duration > 0 AND stats.started_at < :to " +
+			"AND stats.started_at + stats.duration > :from",
+	)
+	abstract suspend fun findOverlapping(from: Long, to: Long): List<StatsEntity>
+
+	@Query("SELECT DISTINCT manga_id FROM favourites WHERE deleted_at = 0 AND category_id IN (:categories)")
+	abstract suspend fun findMangaIdsInCategories(categories: Collection<Long>): List<Long>
+
 	@Query("SELECT IFNULL(SUM(pages),0) FROM stats WHERE manga_id = :mangaId")
 	abstract suspend fun getReadPagesCount(mangaId: Long): Int
 

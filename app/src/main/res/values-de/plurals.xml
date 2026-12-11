@@ -48,4 +48,32 @@
 		<item quantity="one">%1$d Quelle</item>
 		<item quantity="other">%1$d Quellen</item>
 	</plurals>
+	<plurals name="stats_activity_days">
+		<item quantity="one">Letzter %1$d Tag</item>
+		<item quantity="other">Letzte %1$d Tage</item>
+	</plurals>
+	<plurals name="stats_streak">
+		<item quantity="one">%1$d Tag in Folge</item>
+		<item quantity="other">%1$d Tage in Folge</item>
+	</plurals>
+	<plurals name="stats_sessions">
+		<item quantity="one">%1$d Sitzung</item>
+		<item quantity="other">%1$d Sitzungen</item>
+	</plurals>
+	<plurals name="stats_pages">
+		<item quantity="one">%1$d Seite</item>
+		<item quantity="other">%1$d Seiten</item>
+	</plurals>
+	<plurals name="stats_chapters">
+		<item quantity="one">%1$d Kapitel</item>
+		<item quantity="other">%1$d Kapitel</item>
+	</plurals>
+	<plurals name="history_stats_days">
+		<item quantity="one">%1$d aktiver Tag</item>
+		<item quantity="other">%1$d aktive Tage</item>
+	</plurals>
+	<plurals name="history_stats_titles">
+		<item quantity="one">%1$d Titel</item>
+		<item quantity="other">%1$d Titel</item>
+	</plurals>
 </resources>
