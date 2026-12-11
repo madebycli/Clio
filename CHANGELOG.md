@@ -13,6 +13,8 @@ Date: 2026-12-11
   and from Settings > Manga sources.
 - Sources tab: drag to sort, pin, move to the top, shortcut, settings and disable. The sources of a multi-language
   Mihon extension are one row that opens. Filters for language, type and origin.
+- While manga and novel sources are both enabled, the Sources tab lists them in two sections, Manga and Novel, each
+  sorted on its own, as each app mode shows only its own sources.
 - Kotatsu tab: the built-in manga and novel sources that are not enabled yet, by language, with filters for language,
   type and new sources. Source presets are edited here.
 
@@ -23,6 +25,7 @@ Date: 2026-12-11
 - The Mihon tab shows the number of updates right after its title. Install, update and add are icon buttons; the
   repositories open from the menu, and the list names them only while one of them cannot be reached.
 - Filters with many choices (languages) have a search field.
+- Names and section headers in right-to-left scripts start at the same edge as all other rows.
 - Explore: the update button of the list view is an icon. In the grid view the tiles no longer name their origin; a
   source with an update shows a tint with the update icon, and a tap asks whether to update, open it without updating
   or be reminded later (the question then stays away for 6 hours).

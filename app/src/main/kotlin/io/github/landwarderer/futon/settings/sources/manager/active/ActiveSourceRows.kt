@@ -22,9 +22,20 @@ data class ActiveSourceEntry(
 	val contentType: ContentType?,
 	val isPinned: Boolean,
 	val isNsfw: Boolean,
+	/** A novel source, shown in novel mode; the others are shown in manga mode. */
+	val isNovel: Boolean = false,
 )
 
 sealed interface ActiveSourceRow : ListModel {
+
+	/** The header of the manga or the novel sources, while both are enabled. */
+	data class Section(
+		val isNovel: Boolean,
+		val count: Int,
+	) : ActiveSourceRow {
+
+		override fun areItemsTheSame(other: ListModel): Boolean = other is Section && other.isNovel == isNovel
+	}
 
 	/** Several enabled sources of one Mihon package (one per language), shown as one row that opens. */
 	data class Group(
@@ -90,11 +101,32 @@ internal fun groupKeyOf(entry: ActiveSourceEntry): String? =
 	entry.packageName?.let { if (entry.isPinned) "$it#pinned" else it }
 
 /**
- * Builds the rows of the sources tab from the enabled sources in their stored order. The sources of one Mihon package
- * with at least two enabled sources become one [ActiveSourceRow.Group] at the position of its first source; the group
- * lists its sources below itself only while it is open ([expandedKeys]). Everything else keeps its own row.
+ * Builds the rows of the sources tab from the enabled sources in their stored order. While manga and novel sources are
+ * both enabled, they stand in two sections, manga first, each under its [ActiveSourceRow.Section] header and sorted on
+ * its own, as each app mode shows only its own sources.
  */
 internal fun buildActiveSourceRows(
+	entries: List<ActiveSourceEntry>,
+	expandedKeys: Set<String>,
+	isReorderable: Boolean,
+	isDisableAvailable: Boolean,
+): List<ActiveSourceRow> {
+	val (novels, manga) = entries.partition { it.isNovel }
+	if (novels.isEmpty() || manga.isEmpty()) {
+		return buildSectionRows(entries, expandedKeys, isReorderable, isDisableAvailable)
+	}
+	return listOf(ActiveSourceRow.Section(isNovel = false, count = manga.size)) +
+		buildSectionRows(manga, expandedKeys, isReorderable, isDisableAvailable) +
+		ActiveSourceRow.Section(isNovel = true, count = novels.size) +
+		buildSectionRows(novels, expandedKeys, isReorderable, isDisableAvailable)
+}
+
+/**
+ * The rows of one section. The sources of one Mihon package with at least two enabled sources become one
+ * [ActiveSourceRow.Group] at the position of its first source; the group lists its sources below itself only while it
+ * is open ([expandedKeys]). Everything else keeps its own row.
+ */
+private fun buildSectionRows(
 	entries: List<ActiveSourceEntry>,
 	expandedKeys: Set<String>,
 	isReorderable: Boolean,
@@ -156,13 +188,14 @@ private fun groupTitle(members: List<ActiveSourceEntry>): String {
 /**
  * Whether the row at [from] may take the place of the row at [to] while dragging. Sources on their own and closed
  * groups move among each other, sources of an open group move only inside it, and nothing crosses between pinned and
- * unpinned sources.
+ * unpinned sources or between the manga and the novel sources.
  */
 internal fun canSwapActiveSourceRows(rows: List<ActiveSourceRow>, from: Int, to: Int): Boolean {
 	val a = rows.getOrNull(from) ?: return false
 	val b = rows.getOrNull(to) ?: return false
 	if (!a.isMovable() || !b.isMovable()) return false
 	if (a.pinState() != b.pinState()) return false
+	if (a.isNovel() != b.isNovel()) return false
 	val aGroup = (a as? ActiveSourceRow.Source)?.groupKey
 	val bGroup = (b as? ActiveSourceRow.Source)?.groupKey
 	return aGroup == bGroup
@@ -172,6 +205,13 @@ private fun ActiveSourceRow.isMovable(): Boolean = when (this) {
 	is ActiveSourceRow.Group -> isDraggable
 	is ActiveSourceRow.Source -> isDraggable
 	else -> false
+}
+
+private fun ActiveSourceRow.isNovel(): Boolean? = when (this) {
+	is ActiveSourceRow.Group -> members.first().isNovel
+	is ActiveSourceRow.Source -> entry.isNovel
+	is ActiveSourceRow.Section -> isNovel
+	else -> null
 }
 
 private fun ActiveSourceRow.pinState(): Boolean? = when (this) {
