@@ -567,6 +567,28 @@ PY
 		done < "$TMP/sliders.txt"
 		adb pull "$PREFS" "$OUT/settings/prefs-after-sliders.xml" > /dev/null 2>&1
 	fi
+	# Settings > Manga sources > Network: the default user agent, a custom one, and clearing every cookie.
+	set_prefs user_agent_preset=string:WEBVIEW
+	adb shell am start -W -n "$SETTINGS" > /dev/null
+	sleep 3
+	if scroll_to_and_tap "Manga sources" && sleep 3 && scroll_to_and_tap "Default user agent"; then
+		sleep 2
+		full_shot "$OUT/settings/sources-network_1_user-agent-dialog.png"
+		if tap "Custom"; then
+			sleep 2
+			full_shot "$OUT/settings/sources-network_2_custom.png"
+		fi
+		if scroll_to_and_tap "Clear cookies"; then
+			sleep 2
+			full_shot "$OUT/settings/sources-network_3_clear-cookies.png"
+			adb shell input keyevent KEYCODE_BACK; sleep 1
+		fi
+		adb pull "$PREFS" "$OUT/settings/prefs-after-sources-network.xml" > /dev/null 2>&1
+	fi
+	adb shell input keyevent KEYCODE_BACK; sleep 1
+	set_prefs user_agent_preset=string:WEBVIEW
+	adb shell am start -W -n "$SETTINGS" > /dev/null
+	sleep 3
 	# The main screen after leaving the settings.
 	adb shell input keyevent KEYCODE_BACK; sleep 1
 	adb shell input keyevent KEYCODE_BACK; sleep 1
