@@ -1,0 +1,8 @@
+12-11 13:57:19.857  4503  4555 I TestRunner: started: floatingBarAndContinueAreCentredOnScreen(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)
+12-11 13:57:19.929  2107  2206 I HttpGrpcBindableService: Responding with header information for URL 'https://storage.googleapis.com/captions/soda-en-US-v3056.zip'
+12-11 13:57:19.931  1604  3118 I AstreaHttpConnection: Started download from url='https://storage.googleapis.com/captions/soda-en-US-v3056.zip'
+12-11 13:57:20.143   449   480 I netd    : tetherGetStats() -> {[]} <0.62ms>
+12-11 13:57:20.230   649   681 W IPCThreadState: Sending oneway calls to frozen process.
+12-11 13:57:20.445  4503  4513 W rer.futon.debug: Suspending all threads took: 5.157ms
+12-11 13:57:20.823  4503  4513 W rer.futon.debug: Suspending all threads took: 15.757ms
+12-11 13:57:20.953  4503  4555 I TestRunner: finished: floatingBarAndContinueAreCentredOnScreen(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)
