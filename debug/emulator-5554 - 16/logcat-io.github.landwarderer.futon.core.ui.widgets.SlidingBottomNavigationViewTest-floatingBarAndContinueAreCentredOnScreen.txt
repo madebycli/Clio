@@ -1,0 +1,57 @@
+12-11 13:57:30.890  4674  4791 I TestRunner: started: floatingBarAndContinueAreCentredOnScreen(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)
+12-11 13:57:30.980   456   516 I netd    : tetherGetStats() -> {[]} <0.27ms>
+12-11 13:57:30.983   456   516 I netd    : bandwidthSetGlobalAlert(2097152) <0.07ms>
+12-11 13:57:31.293  2421  2562 I SP.AiAi : Sync for captions_i18n_v0_en-US succeeded in 13186 ms: {added: [asr_en-US_v3056, input_predictions_en-US_v4], removed: [asr_en-US_v3003], metadata: false
+12-11 13:57:31.302  2421  2562 I SP.AiAi : GC for 'captions_i18n_v0_en-US' (10) with ttl of 0 ms took 0 ms (0/0/0)
+12-11 13:57:31.302  2421  2562 I AiAiNowPlaying: Superpacks changed. Refreshing FA controller
+12-11 13:57:31.303  2421  3896 I AiAiCaptions: downloadSuperpack(): Sync of superpack 'captions_i18n_v0_en-US' version 20240825 was completed but currently using active version 20210623
+12-11 13:57:31.303  2421  3896 I AiAiCaptions: downloadSuperpack(): Successfully downloaded superpack 'captions_i18n_v0_en-US' version 20240825.
+12-11 13:57:31.304  2421  2517 E SP.Service.AiAi: captions_i18n_v0_en-US is opened by other clients. It will stay open until all clients close it.
+12-11 13:57:31.343  1275  1275 D wpa_supplicant: nl80211: Drv Event 34 (NL80211_CMD_NEW_SCAN_RESULTS) received for wlan0
+12-11 13:57:31.343  1275  1275 D wpa_supplicant: wlan0: nl80211: New scan results available
+12-11 13:57:31.343  1275  1275 D wpa_supplicant: nl80211: Scan probed for SSID ''
+12-11 13:57:31.343  1275  1275 D wpa_supplicant: nl80211: Scan included frequencies: 2412 2417 2422 2427 2432 2437 2442 2447 2452 2457 2462 2467 2472 2484
+12-11 13:57:31.343  1275  1275 D wpa_supplicant: wlan0: Event SCAN_RESULTS (3) received
+12-11 13:57:31.343  1275  1275 D wpa_supplicant: nl80211: Received scan results (1 BSSes)
+12-11 13:57:31.344  1275  1275 D wpa_supplicant: nl80211: Scan results indicate BSS status with 02:15:b2:00:00:01 as associated
+12-11 13:57:31.344  1275  1275 D wpa_supplicant: wlan0: BSS: Start scan result update 6
+12-11 13:57:31.344  1275  1275 D wpa_supplicant: BSS: last_scan_res_used=1/32
+12-11 13:57:31.344  1275  1275 D wpa_supplicant: wlan0: New scan results available (own=0 ext=1)
+12-11 13:57:31.344  1275  1275 D wpa_supplicant: wlan0: Do not use results from externally requested scan operation for network selection
+12-11 13:57:31.344  1275  1275 D wpa_supplicant: p2p-dev-wlan0: Updating scan results from sibling
+12-11 13:57:31.344  1275  1275 D wpa_supplicant: nl80211: Received scan results (1 BSSes)
+12-11 13:57:31.344   657  1853 D WifiNl80211Manager: Scan result ready event
+12-11 13:57:31.344  1275  1275 D wpa_supplicant: p2p-dev-wlan0: BSS: Start scan result update 6
+12-11 13:57:31.344  1275  1275 D wpa_supplicant: BSS: last_scan_res_used=1/32
+12-11 13:57:31.344  1275  1275 D wpa_supplicant: p2p-dev-wlan0: New scan results available (own=0 ext=1)
+12-11 13:57:31.344  1275  1275 D wpa_supplicant: p2p-dev-wlan0: Do not use results from externally requested scan operation for network selection
+12-11 13:57:31.344   657  1853 D WifiNative: Scan result ready event
+12-11 13:57:31.346   657   944 D WifiNl80211Manager: get 1 scan results from wificond
+12-11 13:57:31.346   657   944 D WifiNative: get 1 scan results from wificond
+12-11 13:57:31.346   657   944 I WifiScanningService: singleScanResults: ClientInfo[uid=1000, package=com.android.settings, attributionTag=null, android.net.wifi.IWifiScannerListener$Stub$Proxy@c8e62d5],results=1
+12-11 13:57:31.346   657   944 I WifiScanningService: singleScanResults listener: ClientInfo[uid=1000, package=android, attributionTag=null, com.android.server.wifi.scanner.WifiScannerInternal$ScanListener@d33901a],results=1
+12-11 13:57:31.346   657   940 D WifiScanRequestProxy: Scan results received
+12-11 13:57:31.346   657   940 D WifiScanRequestProxy: Received 1 scan results
+12-11 13:57:31.346   657   944 I WifiScanningService: singleScanResults listener: ClientInfo[uid=1000, package=android, attributionTag=null, com.android.server.wifi.scanner.WifiScannerInternal$ScanListener@3971bd4],results=1
+12-11 13:57:31.346   657   940 D WifiHealthMonitor:  2G scanResult count: 1, Above2g scanResult count: 0
+12-11 13:57:31.347   657   944 I WifiScanningService: singleScanResults listener: ClientInfo[uid=1000, package=android, attributionTag=null, com.android.server.wifi.scanner.WifiScannerInternal$ScanListener@e1f9caa],results=1
+12-11 13:57:31.347   657   940 V WifiConfigManager: getSavedNetworkFromScanResult Found "AndroidWifi"NONE for AndroidWifi[[ESS]]
+12-11 13:57:31.347  1286  1302 I WifiScanner: onFullResults
+12-11 13:57:31.348   657   940 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-11 13:57:31.348   657   940 V WifiConnectivityManager: Clearing blocklist for REASON_FRAMEWORK_DISCONNECT_FAST_RECONNECT
+12-11 13:57:31.348   657   940 V WifiConnectivityManager: AllSingleScanListener onResults: start network selection
+12-11 13:57:31.348   657   940 V WifiConfigManager: getSavedNetworkFromScanResult Found "AndroidWifi"NONE for AndroidWifi[[ESS]]
+12-11 13:57:31.348   657   940 D WifiNetworkSelector: Current connected network: 0
+12-11 13:57:31.348   657   940 D WifiNetworkSelector: wlan0: Current connected network already sufficient. Skip network selection.
+12-11 13:57:31.348   657   940 V WifiLastResortWatchdog: updateAvailableNetworks: size = 0
+12-11 13:57:31.348   657   940 V WifiLastResortWatchdog: mWatchdogFeatureEnabled: true
+12-11 13:57:31.348   657   940 V WifiLastResortWatchdog: mWatchdogAllowedToTrigger: true
+12-11 13:57:31.348   657   940 V WifiLastResortWatchdog: mRecentAvailableNetworks: 1
+12-11 13:57:31.348   657   940 V WifiLastResortWatchdog:  02:15:b2:00:00:01: "AndroidWifi" HasEverConnected: false, Failures: {Assoc: 0, Auth: 0, Dhcp: 0}, Age: 5
+12-11 13:57:31.348   657   940 V WifiLastResortWatchdog: mSsidFailureCount:
+12-11 13:57:31.348   657   940 V WifiLastResortWatchdog: "AndroidWifi": 1, HasEverConnected: false, Failures: {Assoc: 0, Auth: 0, Dhcp: 0}
+12-11 13:57:31.348   657   940 V WifiConnectivityManager: AllSingleScanListener:  No candidates
+12-11 13:57:31.348   657   944 I WifiScanningService: singleScanResults listener: ClientInfo[uid=10146, package=com.google.android.gms, attributionTag=network_location_provider, android.net.wifi.IWifiScannerListener$Stub$Proxy@64152f6],results=1
+12-11 13:57:31.348   657   944 I WifiScanningService: Unregistering listener= android.net.wifi.IWifiScannerListener$Stub$Proxy@c8e62d5 uid=1000 packageName=com.android.settings workSource=WorkSource{1000}
+12-11 13:57:31.349  2383  2462 I WifiScanner: onFullResults
+12-11 13:57:31.555  4674  4791 I TestRunner: finished: floatingBarAndContinueAreCentredOnScreen(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)

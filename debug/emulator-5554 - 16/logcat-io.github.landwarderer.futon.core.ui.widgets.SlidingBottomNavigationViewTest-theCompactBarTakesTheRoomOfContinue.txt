@@ -1,0 +1,21 @@
+12-11 13:57:20.477  4674  4791 I TestRunner: started: theCompactBarTakesTheRoomOfContinue(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)
+12-11 13:57:20.505   657   686 W IPCThreadState: Sending oneway calls to frozen process.
+12-11 13:57:20.554  1538  4366 E feyh    : DataFileGroupValidator Group name missing in added group
+12-11 13:57:20.556  1538  4366 E feyh    : DataFileGroupValidator Group name missing in added group
+12-11 13:57:20.556  1538  4366 E feyh    : DataFileGroupValidator Group name missing in added group
+12-11 13:57:20.556  1538  4366 E feyh    : DataFileGroupValidator Group name missing in added group
+12-11 13:57:20.556  1538  4366 E feyh    : DataFileGroupValidator Group name missing in added group
+12-11 13:57:20.556  1538  4366 E feyh    : DataFileGroupValidator Group name missing in added group
+12-11 13:57:20.556  1538  4366 E feyh    : DataFileGroupValidator Group name missing in added group
+12-11 13:57:20.557  1538  4366 E feyh    : DataFileGroupValidator Group name missing in added group
+12-11 13:57:20.557  1538  4366 E feyh    : DataFileGroupValidator Group name missing in added group
+12-11 13:57:20.557  1538  4366 E feyh    : DataFileGroupValidator Group name missing in added group
+12-11 13:57:20.557  1538  4366 E feyh    : DataFileGroupValidator Group name missing in added group
+12-11 13:57:20.559  1538  4366 E feyh    : DataFileGroupValidator Group name missing in added group
+12-11 13:57:20.559  1538  4366 E feyh    : DataFileGroupValidator Group name missing in added group
+12-11 13:57:20.559  1538  4366 E feyh    : DataFileGroupValidator Group name missing in added group
+12-11 13:57:20.560  1538  4366 E feyh    : FileGroupManager: Trying to add expired group enpromo-state-config.
+12-11 13:57:20.560  1538  4366 W feyh    : MDDManager class fegg
+12-11 13:57:20.560  1538  4366 E feyh    : DataFileGroupValidator Group name missing in added group
+12-11 13:57:20.560  1538  4366 E feyh    : DataFileGroupValidator Group name missing in added group
+12-11 13:57:20.723  4674  4791 I TestRunner: finished: theCompactBarTakesTheRoomOfContinue(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)
