@@ -67,6 +67,14 @@ tap() {
 	adb shell input tap $xy
 }
 
+# Opens Clio's settings. A stray swipe can open a system page from them (Appearance > Language starts Android's app
+# language picker in Clio's task); it would then come back on every later start and hide the settings, so the system
+# settings app is stopped first.
+open_settings() {
+	adb shell am force-stop com.android.settings
+	adb shell am start -W -n "$SETTINGS" > /dev/null
+}
+
 scroll_to_and_tap() {
 	for _ in $(seq 1 14); do
 		dump_ui
@@ -482,7 +490,7 @@ else
 	for style in FLOATING COMPACT TUFTED MERGED CLASSIC; do
 		set_prefs dock_style=string:$style nav_label_mode=string:SELECTED main_fab_round=boolean:true
 		adb shell am force-stop $PKG
-		adb shell am start -W -n "$SETTINGS" > /dev/null
+		open_settings
 		sleep 3
 		if scroll_to_and_tap "Appearance" && sleep 2 && scroll_to_and_tap "Navigation bar"; then
 			sleep 3
@@ -497,7 +505,7 @@ else
 	# The large preview of the settings: a tab tapped there moves Continue as the main screen would.
 	set_prefs dock_style=string:COMPACT continue_screens=string:HISTORY main_fab=boolean:true
 	adb shell am force-stop $PKG
-	adb shell am start -W -n "$SETTINGS" > /dev/null
+	open_settings
 	sleep 3
 	if scroll_to_and_tap "Appearance" && sleep 2 && scroll_to_and_tap "Navigation bar"; then
 		sleep 3
@@ -526,7 +534,7 @@ PY
 			sleep 2
 			full_shot "$OUT/settings/preview-tap_1_other-tab.png"
 			set_prefs continue_screens=string:ALL
-			adb shell am start -W -n "$SETTINGS" > /dev/null
+			open_settings
 			sleep 3
 			scroll_to_and_tap "Appearance" && sleep 2 && scroll_to_and_tap "Navigation bar" && sleep 3
 			adb shell input tap $PREVIEW_XY
@@ -541,7 +549,7 @@ PY
 	# Two sliders: moving one must leave the other alone (recycled rows).
 	set_prefs dock_style=string:FLOATING
 	adb shell am force-stop $PKG
-	adb shell am start -W -n "$SETTINGS" > /dev/null
+	open_settings
 	sleep 3
 	if scroll_to_and_tap "Appearance" && sleep 2 && scroll_to_and_tap "Navigation bar"; then
 		sleep 3
@@ -578,7 +586,7 @@ PY
 	fi
 	# Settings > Manga sources > Network: the default user agent, a custom one, and clearing every cookie.
 	set_prefs user_agent_preset=string:WEBVIEW
-	adb shell am start -W -n "$SETTINGS" > /dev/null
+	open_settings
 	sleep 3
 	if scroll_to_and_tap "Manga sources" && sleep 3 && scroll_to_and_tap "Default user agent"; then
 		sleep 2
@@ -596,7 +604,7 @@ PY
 	fi
 	adb shell input keyevent KEYCODE_BACK; sleep 1
 	set_prefs user_agent_preset=string:WEBVIEW
-	adb shell am start -W -n "$SETTINGS" > /dev/null
+	open_settings
 	sleep 3
 	# The main screen after leaving the settings.
 	adb shell input keyevent KEYCODE_BACK; sleep 1
@@ -850,7 +858,7 @@ PY
 	# Settings > Appearance with the modern chapter dock on: its gap slider right below the switch.
 	set_prefs details_pill_dock=boolean:true
 	adb shell am force-stop $PKG
-	adb shell am start -W -n "$SETTINGS" > /dev/null
+	open_settings
 	sleep 3
 	if scroll_to_and_tap "Appearance" && sleep 2 && scroll_to_and_tap "Chapter dock gap" > /dev/null; then
 		sleep 2
@@ -956,7 +964,7 @@ if [ "$IS_LEGACY" = 0 ]; then
 			set_prefs history_stats_card_background=string:BLURRED_COVER
 		fi
 		adb shell am force-stop $PKG
-		adb shell am start -W -n "$SETTINGS" > /dev/null
+		open_settings
 		sleep 3
 		if scroll_to_and_tap "Appearance" && sleep 2 && scroll_to_and_tap "History"; then
 			sleep 3
