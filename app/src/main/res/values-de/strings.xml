@@ -926,4 +926,9 @@
     <string name="sources_clear_cookies_summary">Entfernt die Anmeldungen und Cloudflare-Überprüfungen aller Quellen. Hilft, wenn eine Quelle immer wieder eine Überprüfung verlangt</string>
     <string name="dock_compact_read_icon">Lese-Symbol auf Weiterlesen</string>
     <string name="dock_compact_read_icon_summary">Das Lese-Symbol wie beim Stil „Schwebend“ statt des Play-Symbols zeigen</string>
+    <string name="captcha_auto_solve">Cloudflare-Prüfungen automatisch lösen</string>
+    <string name="captcha_auto_solve_summary">Ist ein Katalog, ein Titel oder ein Kapitel geschützt, läuft die Prüfung im Hintergrund. Braucht sie dich, etwa für eine Checkbox, öffnet sie sich von selbst. In den Einstellungen einer Quelle für diese abschaltbar</string>
+    <string name="clear_site_cookies">Cookies dieser Seite löschen</string>
+    <string name="clear_site_cookies_prompt">Entfernt die Cookies von %s. Anmeldungen und die Cloudflare-Prüfung dieser Seite enden</string>
+    <string name="site_cookies_cleared">Cookies dieser Seite wurden gelöscht</string>
 </resources>

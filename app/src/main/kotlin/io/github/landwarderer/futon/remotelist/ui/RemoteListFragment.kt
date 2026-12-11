@@ -10,14 +10,20 @@ import androidx.fragment.app.viewModels
 import com.google.android.material.snackbar.Snackbar
 import dagger.hilt.android.AndroidEntryPoint
 import eu.kanade.tachiyomi.source.online.HttpSource
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.distinctUntilChangedBy
 import kotlinx.coroutines.flow.drop
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+import okhttp3.HttpUrl
+import okhttp3.HttpUrl.Companion.toHttpUrlOrNull
 import io.github.landwarderer.futon.R
 import io.github.landwarderer.futon.core.model.getTitle
 import io.github.landwarderer.futon.core.nav.AppRouter
 import io.github.landwarderer.futon.core.nav.router
+import io.github.landwarderer.futon.core.network.cookies.MutableCookieJar
 import io.github.landwarderer.futon.core.prefs.SourceSettings
+import io.github.landwarderer.futon.core.ui.dialog.buildAlertDialog
 import io.github.landwarderer.futon.core.ui.list.ListSelectionController
 import io.github.landwarderer.futon.core.ui.util.MenuInvalidator
 import io.github.landwarderer.futon.core.util.ext.addMenuProvider
@@ -31,7 +37,6 @@ import io.github.landwarderer.futon.databinding.FragmentListBinding
 import io.github.landwarderer.futon.filter.ui.FilterCoordinator
 import io.github.landwarderer.futon.list.ui.MangaListFragment
 import io.github.landwarderer.futon.mihon.MihonExtensionManager
-import io.github.landwarderer.futon.mihon.parsers.network.UserAgents
 import org.koitharu.kotatsu.parsers.model.MangaSource
 import io.github.landwarderer.futon.search.domain.SearchKind
 import javax.inject.Inject
@@ -41,6 +46,9 @@ class RemoteListFragment : MangaListFragment(), FilterCoordinator.Owner, View.On
 
     @Inject
     lateinit var mihonExtensionManager: MihonExtensionManager
+
+    @Inject
+    lateinit var cookieJar: MutableCookieJar
 
     override val viewModel by viewModels<RemoteListViewModel>()
 
@@ -133,27 +141,59 @@ class RemoteListFragment : MangaListFragment(), FilterCoordinator.Owner, View.On
      * BrowserActivity uses the same application cookie store as the Mihon OkHttp client. Passing
      * Mihon's exact default User-Agent keeps cf_clearance bound to the same browser identity.
      */
+    /**
+     * Opens the extension's site in the browser with the user agent the extension sends: Cloudflare binds its clearance
+     * to the agent that solved the check, so a check solved under another agent would not let the extension in.
+     */
     private fun openMihonCloudflareWebView() {
-        val url = currentMihonHomeUrl() ?: run {
+        val source = currentMihonSource()
+        val url = source?.getHomeUrl()?.takeIf { it.isHttpUrl() } ?: run {
             showOperationNotSupported()
             return
         }
+        val userAgent = source.headers[USER_AGENT_HEADER] ?: settings.userAgentOverride
         startActivity(
             AppRouter.browserIntent(
                 context = requireContext(),
                 url = url,
                 source = viewModel.source,
                 title = viewModel.source.getTitle(requireContext()),
-            ).putExtra(AppRouter.KEY_USER_AGENT, UserAgents.CHROME_MOBILE),
+            ).apply {
+                if (userAgent != null) putExtra(AppRouter.KEY_USER_AGENT, userAgent)
+            },
         )
     }
 
-    private fun currentMihonHomeUrl(): String? {
+    private fun currentMihonSource(): HttpSource? {
         val sourceName = viewModel.source.name
         if (!sourceName.startsWith(MIHON_SOURCE_PREFIX)) return null
-        val source = mihonExtensionManager.getMihonMangaSourceByName(sourceName)?.catalogueSource as? HttpSource
-            ?: return null
-        return source.getHomeUrl().takeIf { it.isHttpUrl() }
+        return mihonExtensionManager.getMihonMangaSourceByName(sourceName)?.catalogueSource as? HttpSource
+    }
+
+    private fun currentMihonHomeUrl(): String? = currentMihonSource()?.getHomeUrl()?.takeIf { it.isHttpUrl() }
+
+    /** The site whose cookies "Clear cookies" removes: the extension's home page, or the built-in source's domain. */
+    private fun sourceCookieUrl(): HttpUrl? = currentMihonHomeUrl()?.toHttpUrlOrNull() ?: viewModel.parserCookieUrl()
+
+    private fun confirmClearSourceCookies() {
+        val url = sourceCookieUrl() ?: run {
+            showOperationNotSupported()
+            return
+        }
+        buildAlertDialog(requireContext()) {
+            setTitle(R.string.clear_cookies)
+            setMessage(getString(R.string.clear_site_cookies_prompt, url.host))
+            setNegativeButton(android.R.string.cancel, null)
+            setPositiveButton(R.string.clear) { _, _ ->
+                viewLifecycleScope.launch {
+                    withContext(Dispatchers.Default) { cookieJar.removeCookies(url, null) }
+                    viewBinding?.recyclerView?.let {
+                        Snackbar.make(it, R.string.site_cookies_cleared, Snackbar.LENGTH_SHORT).show()
+                    }
+                    viewModel.onRetry()
+                }
+            }
+        }.show()
     }
 
     private fun showOperationNotSupported() {
@@ -188,6 +228,11 @@ class RemoteListFragment : MangaListFragment(), FilterCoordinator.Owner, View.On
                 true
             }
 
+            R.id.action_clear_source_cookies -> {
+                confirmClearSourceCookies()
+                true
+            }
+
             R.id.action_random -> {
                 viewModel.openRandom()
                 true
@@ -211,6 +256,7 @@ class RemoteListFragment : MangaListFragment(), FilterCoordinator.Owner, View.On
             menu.findItem(R.id.action_random)?.isEnabled = !viewModel.isRandomLoading.value
             menu.findItem(R.id.action_filter_reset)?.isVisible = filterCoordinator.isFilterApplied
             menu.findItem(R.id.action_solve_cloudflare_webview)?.isVisible = currentMihonHomeUrl() != null
+            menu.findItem(R.id.action_clear_source_cookies)?.isVisible = sourceCookieUrl() != null
         }
     }
 
@@ -218,6 +264,7 @@ class RemoteListFragment : MangaListFragment(), FilterCoordinator.Owner, View.On
 
         const val ARG_SOURCE = "provider"
         private const val MIHON_SOURCE_PREFIX = "MIHON_"
+        private const val USER_AGENT_HEADER = "User-Agent"
 
         fun newInstance(source: MangaSource) = RemoteListFragment().withArgs(1) {
             putString(ARG_SOURCE, source.name)

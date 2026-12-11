@@ -59,6 +59,12 @@
 
     <PreferenceCategory android:title="@string/network">
 
+        <SwitchPreferenceCompat
+            android:defaultValue="false"
+            android:key="captcha_auto_solve"
+            android:summary="@string/captcha_auto_solve_summary"
+            android:title="@string/captcha_auto_solve" />
+
         <ListPreference
             android:defaultValue="WEBVIEW"
             android:key="user_agent_preset"

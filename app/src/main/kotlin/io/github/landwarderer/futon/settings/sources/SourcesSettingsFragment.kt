@@ -11,6 +11,7 @@ import androidx.preference.TwoStatePreference
 import dagger.hilt.android.AndroidEntryPoint
 import io.github.landwarderer.futon.R
 import io.github.landwarderer.futon.core.nav.router
+import io.github.landwarderer.futon.core.network.UserAgentProvider
 import io.github.landwarderer.futon.core.prefs.AppSettings
 import io.github.landwarderer.futon.core.prefs.TriStateOption
 import io.github.landwarderer.futon.core.prefs.UserAgentPreset
@@ -47,8 +48,17 @@ class SourcesSettingsFragment : BasePreferenceFragment(R.string.remote_sources) 
 			summaryProvider = Preference.SummaryProvider<ListPreference> {
 				it.context.getString(R.string.user_agent_summary, it.entry ?: it.context.getString(R.string.user_agent_webview))
 			}
-			setOnPreferenceChangeListener { _, newValue ->
-				updateCustomUserAgentVisibility(newValue == UserAgentPreset.CUSTOM.name)
+			setOnPreferenceChangeListener { pref, newValue ->
+				val isCustom = newValue == UserAgentPreset.CUSTOM.name
+				if (isCustom) {
+					// Start from the agent in use, so the full "Mozilla/5.0 ..." text can be edited, not typed.
+					findPreference<EditTextPreference>(AppSettings.KEY_USER_AGENT_CUSTOM)?.let { custom ->
+						if (custom.text.isNullOrBlank()) {
+							custom.text = settings.userAgentOverride ?: UserAgentProvider.get(pref.context)
+						}
+					}
+				}
+				updateCustomUserAgentVisibility(isCustom)
 				true
 			}
 			updateCustomUserAgentVisibility(value == UserAgentPreset.CUSTOM.name)
@@ -61,6 +71,9 @@ class SourcesSettingsFragment : BasePreferenceFragment(R.string.remote_sources) 
 			setOnBindEditTextListener { editText ->
 				editText.setSingleLine()
 				editText.setHint(R.string.user_agent_webview)
+				if (editText.text.isNullOrBlank()) {
+					editText.setText(UserAgentProvider.get(editText.context))
+				}
 			}
 			setOnPreferenceChangeListener { pref, newValue ->
 				val isValid = (newValue as? String).orEmpty().trim().all { it == '\t' || it in '\u0020'..'\u007e' }

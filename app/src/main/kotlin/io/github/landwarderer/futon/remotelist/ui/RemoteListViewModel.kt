@@ -9,6 +9,7 @@ import io.github.landwarderer.futon.core.model.MangaSource
 import io.github.landwarderer.futon.core.model.distinctById
 import io.github.landwarderer.futon.core.parser.MangaDataRepository
 import io.github.landwarderer.futon.core.parser.MangaRepository
+import io.github.landwarderer.futon.core.parser.ParserMangaRepository
 import io.github.landwarderer.futon.core.prefs.AppSettings
 import io.github.landwarderer.futon.core.prefs.ListMode
 import io.github.landwarderer.futon.core.util.ext.MutableEventFlow
@@ -30,6 +31,7 @@ import io.github.landwarderer.futon.list.ui.model.toErrorFooter
 import io.github.landwarderer.futon.list.ui.model.toErrorState
 import io.github.landwarderer.futon.local.data.LocalStorageChanges
 import io.github.landwarderer.futon.local.domain.model.LocalManga
+import okhttp3.HttpUrl
 import org.koitharu.kotatsu.parsers.model.Manga
 import org.koitharu.kotatsu.parsers.model.MangaParserSource
 import org.koitharu.kotatsu.parsers.util.sizeOrZero
@@ -137,6 +139,11 @@ open class RemoteListViewModel @Inject constructor(
 
 	override fun onRefresh() {
 		loadList(filterCoordinator.snapshot(), append = false)
+	}
+
+	/** The address of a built-in source whose cookies the list menu can remove; null for other sources. */
+	fun parserCookieUrl(): HttpUrl? = (repository as? ParserMangaRepository)?.let {
+		HttpUrl.Builder().scheme("https").host(it.domain).build()
 	}
 
 	override fun onRetry() {
