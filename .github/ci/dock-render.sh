@@ -734,7 +734,7 @@ if [ "$IS_LEGACY" = 0 ]; then
 		full_shot "$OUT/stats/$1.png"
 		log "stats $1"
 	}
-	set_prefs stats_enabled=boolean:true history_view_mode=string:RECENT dock_style=string:FLOATING
+	set_prefs stats_on=boolean:true history_view_mode=string:RECENT dock_style=string:FLOATING
 	for bg in BLURRED_COVER THEME NONE; do
 		for size in NORMAL BAR; do
 			set_prefs history_stats_card_background=string:$bg history_stats_card_size=string:$size
@@ -815,7 +815,7 @@ if [ "$IS_LEGACY" = 0 ]; then
 	# The card's settings: its preview follows the chosen background and size; with statistics off it is disabled.
 	for state in on off; do
 		if [ "$state" = off ]; then
-			set_prefs stats_enabled=boolean:false
+			set_prefs stats_on=boolean:false
 		else
 			set_prefs history_stats_card_background=string:BLURRED_COVER
 		fi
@@ -837,7 +837,7 @@ if [ "$IS_LEGACY" = 0 ]; then
 			fi
 		fi
 	done
-	set_prefs stats_enabled=remove: history_stats_card_background=remove: history_stats_card_size=remove:
+	set_prefs stats_on=remove: history_stats_card_background=remove: history_stats_card_size=remove:
 	adb logcat -d > "$OUT/logcat-stats.txt" 2>&1
 	adb logcat -c
 fi
