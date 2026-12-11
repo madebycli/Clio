@@ -9,13 +9,12 @@ change needs a look; after porting it, set its commit in `ported-files.txt` and 
 | `KotoInjektBridge.kt` | `MihonInjektBridge.kt` | `f32242d64` | 1 file changed, 11 insertions(+) |
 | `MihonRequestContext.kt` | `MihonRequestContext.kt` | `e036c5940` | 1 file changed, 16 insertions(+), 2 deletions(-) |
 | `SourceRequestContext.kt` | `SourceRequestContext.kt` | `dec0ef781` | none |
-| `MihonMangaRepository.kt` | `MihonMangaRepository.kt` | `e036c5940` | 1 file changed, 59 insertions(+), 33 deletions(-) |
-| `CloudFlareInterceptor.kt` | `CloudFlareInterceptor.kt` | `e036c5940` | 1 file changed, 102 insertions(+), 36 deletions(-) |
+| `MihonMangaRepository.kt` | `MihonMangaRepository.kt` | `81071b72b` | none |
+| `CloudFlareInterceptor.kt` | `CloudFlareInterceptor.kt` | `81071b72b` | none |
 | `UserAgentProvider.kt` | `UserAgentProvider.kt` | `f32242d64` | none |
 | `AndroidCookieJar.kt` | `AndroidCookieJar.kt` | `81071b72b` | none |
 | `SensitiveValueFingerprint.kt` | `SensitiveValueFingerprint.kt` | `f32242d64` | none |
 | `WebViewClearanceSolver.kt` | `WebViewClearanceSolver.kt` | `81071b72b` | none |
 | `WebViewConfig.kt` | `WebViewConfig.kt` | `81071b72b` | none |
-| `UserAgentPresets.kt` | `UserAgentPresets.kt` | `81071b72b` | none |
 | `CloudFlareHelper.kt` | `CloudFlareHelper.kt` | `81071b72b` | none |
 | `UserAgents.kt` | `UserAgents.kt` | `f32242d64` | none |
