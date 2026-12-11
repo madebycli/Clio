@@ -777,6 +777,16 @@ class AppSettings internal constructor(
 		get() = prefs.getBoolean(KEY_SSL_BYPASS, false)
 		set(value) = prefs.edit { putBoolean(KEY_SSL_BYPASS, value) }
 
+	/** The agent sources present by default, or null for the WebView's own agent. See [UserAgentPreset]. */
+	val userAgentOverride: String?
+		get() = when (val preset = prefs.getEnumValue(KEY_USER_AGENT_PRESET, UserAgentPreset.WEBVIEW)) {
+			UserAgentPreset.CUSTOM -> prefs.getString(KEY_USER_AGENT_CUSTOM, null)?.trim()?.takeIf {
+				it.isNotEmpty() && it.all { c -> c == '\t' || c in '\u0020'..'\u007e' }
+			}
+
+			else -> preset.value
+		}
+
 	val proxyType: Proxy.Type
 		get() {
 			val raw = prefs.getString(KEY_PROXY_TYPE, null) ?: return Proxy.Type.DIRECT
@@ -1347,6 +1357,8 @@ class AppSettings internal constructor(
 		const val KEY_UPDATES_UNSTABLE = "updates_unstable"
 		const val KEY_TIPS_CLOSED = "tips_closed"
 		const val KEY_SSL_BYPASS = "ssl_bypass"
+		const val KEY_USER_AGENT_PRESET = "user_agent_preset"
+		const val KEY_USER_AGENT_CUSTOM = "user_agent_custom"
 		const val KEY_READER_AUTOSCROLL_SPEED = "as_speed"
 		const val KEY_READER_AUTOSCROLL_FAB = "as_fab"
 		const val KEY_MIRROR_SWITCHING = "mirror_switching"

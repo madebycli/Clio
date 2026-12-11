@@ -1371,4 +1371,17 @@
     <string name="history_stats_card_size_bar">Bar</string>
     <string name="history_stats_card_size_normal">Normal</string>
     <string name="history_stats_card_stats_off">Reading statistics are off. Turn them on in Settings › Services to show the card.</string>
+    <string name="default_user_agent">Default user agent</string>
+    <string name="user_agent_summary">%s. Sources that set their own user agent keep it</string>
+    <string name="user_agent_webview">System WebView (recommended)</string>
+    <string name="user_agent_chrome_mobile">Chrome for Android</string>
+    <string name="user_agent_firefox_mobile">Firefox for Android</string>
+    <string name="user_agent_chrome_desktop">Chrome for Windows</string>
+    <string name="user_agent_firefox_desktop">Firefox for Linux</string>
+    <string name="user_agent_custom">Custom</string>
+    <string name="user_agent_custom_value">Custom user agent</string>
+    <string name="user_agent_custom_empty">Not set: the system WebView agent is used</string>
+    <string name="user_agent_invalid">Only printable ASCII characters are allowed</string>
+    <string name="user_agent_cloudflare_hint">Cloudflare checks the user agent against the browser that solves its verification, which is the system WebView. Another agent can make verifications fail. Sources that already loaded keep their agent until the app restarts</string>
+    <string name="sources_clear_cookies_summary">Removes the sign-ins and Cloudflare verifications of every source. Helps when a source keeps asking for a verification</string>
 </resources>

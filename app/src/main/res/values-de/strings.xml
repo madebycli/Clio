@@ -911,4 +911,17 @@
     <string name="history_stats_card_size_bar">Leiste</string>
     <string name="history_stats_card_size_normal">Normal</string>
     <string name="history_stats_card_stats_off">Lesestatistiken sind aus. Schalte sie unter Einstellungen › Dienste ein, um die Karte zu zeigen.</string>
+    <string name="default_user_agent">Standard-User-Agent</string>
+    <string name="user_agent_summary">%s. Quellen mit eigenem User-Agent behalten ihn</string>
+    <string name="user_agent_webview">System-WebView (empfohlen)</string>
+    <string name="user_agent_chrome_mobile">Chrome für Android</string>
+    <string name="user_agent_firefox_mobile">Firefox für Android</string>
+    <string name="user_agent_chrome_desktop">Chrome für Windows</string>
+    <string name="user_agent_firefox_desktop">Firefox für Linux</string>
+    <string name="user_agent_custom">Eigener</string>
+    <string name="user_agent_custom_value">Eigener User-Agent</string>
+    <string name="user_agent_custom_empty">Nicht gesetzt: Der User-Agent der System-WebView wird verwendet</string>
+    <string name="user_agent_invalid">Nur druckbare ASCII-Zeichen sind erlaubt</string>
+    <string name="user_agent_cloudflare_hint">Cloudflare vergleicht den User-Agent mit dem Browser, der die Überprüfung löst, also der System-WebView. Ein anderer User-Agent kann Überprüfungen scheitern lassen. Bereits geladene Quellen behalten ihren User-Agent bis zum Neustart der App</string>
+    <string name="sources_clear_cookies_summary">Entfernt die Anmeldungen und Cloudflare-Überprüfungen aller Quellen. Hilft, wenn eine Quelle immer wieder eine Überprüfung verlangt</string>
 </resources>

@@ -3,9 +3,16 @@
 // MockWebServer is replaced by a terminal interceptor, so the test needs no new dependency.
 package io.github.landwarderer.futon.core.network.cloudflare
 
-import io.github.landwarderer.futon.core.network.CloudflareHostCooldown
-import io.github.landwarderer.futon.core.network.webview.CloudFlarePageState
-import io.github.landwarderer.futon.core.network.webview.CloudflareSolveCoordinator
+import org.skepsun.kototoro.core.network.CloudflareHostCooldown
+import org.skepsun.kototoro.core.network.cloudflare.ClearanceSolveDecision
+import org.skepsun.kototoro.core.network.cloudflare.ClearanceSolveTracker
+import org.skepsun.kototoro.core.network.cloudflare.ClearanceSolver
+import org.skepsun.kototoro.core.network.cloudflare.isBrowserRequestHeaderSafe
+import org.skepsun.kototoro.core.network.cloudflare.isMihonCloudflareChallenge
+import org.skepsun.kototoro.core.network.cloudflare.safeForBrowser
+import org.skepsun.kototoro.core.network.cloudflare.solveClearanceAndRetry
+import org.skepsun.kototoro.core.network.webview.CloudFlarePageState
+import org.skepsun.kototoro.core.network.webview.CloudflareSolveCoordinator
 import kotlinx.coroutines.awaitCancellation
 import okhttp3.Headers.Companion.headersOf
 import okhttp3.Interceptor

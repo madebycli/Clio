@@ -1,0 +1,2 @@
+# Kototoro modules vendored verbatim (with the Clio patches). One upstream module directory per line.
+core-cloudflare

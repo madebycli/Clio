@@ -1,0 +1,99 @@
+name: Kototoro sync
+# Updates the Kototoro code Clio vendors (third_party/kototoro) to the latest Kototoro release and opens a pull
+# request with the result and the port status of the hand-ported files. Nothing is merged automatically.
+on:
+  schedule:
+    - cron: '23 5 * * 1'
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: Kototoro tag or commit (empty for the latest release)
+        required: false
+        default: ''
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+concurrency:
+  group: kototoro-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    name: Update vendored Kototoro code
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: devel
+      - name: Run the sync script
+        id: sync
+        shell: bash
+        env:
+          REF_INPUT: ${{ inputs.ref }}
+        run: |
+          set -euo pipefail
+          scripts/sync-kototoro.sh ${REF_INPUT:+"$REF_INPUT"}
+          REF="$(sed -n 's/^ref=//p' third_party/kototoro/UPSTREAM)"
+          BRANCH="kototoro-sync/${REF//[^A-Za-z0-9._-]/-}"
+          echo "ref=$REF" >> "$GITHUB_OUTPUT"
+          echo "branch=$BRANCH" >> "$GITHUB_OUTPUT"
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "Kototoro $REF: nothing to update." >> "$GITHUB_STEP_SUMMARY"
+          elif git ls-remote --exit-code --heads origin "$BRANCH" >/dev/null; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "Kototoro $REF: branch $BRANCH already exists." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/setup-java@v4
+        if: steps.sync.outputs.changed == 'true'
+        with:
+          java-version: '21'
+          distribution: temurin
+      - uses: android-actions/setup-android@v4
+        if: steps.sync.outputs.changed == 'true'
+        with:
+          packages: platform-tools
+      - name: Build and test the vendored module
+        if: steps.sync.outputs.changed == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          MIRROR="$RUNNER_TEMP/clio"
+          mkdir -p "$MIRROR"
+          # The daemon JVM file would make Gradle download its own JDK; the mirror uses the runner's Java 21.
+          tar --exclude='./.git' --exclude='./.gradle' --exclude='*/build' --exclude='./gradle/gradle-daemon-jvm.properties' -cf - . | tar -xf - -C "$MIRROR"
+          cd "$MIRROR"
+          ./gradlew -Dorg.gradle.java.home="$JAVA_HOME" :kototoro-cloudflare:test :app:compileDebugKotlin --stacktrace --no-configuration-cache
+      - name: Open a pull request
+        if: steps.sync.outputs.changed == 'true'
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REF: ${{ steps.sync.outputs.ref }}
+          BRANCH: ${{ steps.sync.outputs.branch }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$BRANCH"
+          git add -A third_party/kototoro
+          git commit -m "chore(kototoro): sync vendored code with Kototoro $REF"
+          git push origin "$BRANCH"
+          {
+            echo "Updates the vendored Kototoro code to \`$REF\` with \`scripts/sync-kototoro.sh\`."
+            echo
+            echo "The ported files listed below need a look where Kototoro changed them; see"
+            echo "\`third_party/kototoro/README.md\`."
+            echo
+            sed '1,2d' third_party/kototoro/PORT-STATUS.md
+          } > "$RUNNER_TEMP/body.md"
+          if gh api "repos/$GITHUB_REPOSITORY/pulls" -f title="chore(kototoro): sync with Kototoro $REF" \
+              -f head="$BRANCH" -f base=devel -F body=@"$RUNNER_TEMP/body.md" --jq .html_url >> "$GITHUB_STEP_SUMMARY"; then
+            # Pull requests opened with the workflow token start no workflows by themselves.
+            gh workflow run pr-checks.yml --ref "$BRANCH"
+          else
+            echo "::warning::The branch $BRANCH was pushed, but the pull request could not be opened. Allow GitHub Actions to create pull requests in the repository settings, or open it by hand."
+          fi

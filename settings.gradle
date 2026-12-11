@@ -29,4 +29,7 @@ dependencyResolutionManagement {
 }
 
 include ':app'
+// Kototoro code vendored by scripts/sync-kototoro.sh (third_party/kototoro/README.md).
+include ':kototoro-cloudflare'
+project(':kototoro-cloudflare').projectDir = file('third_party/kototoro/core-cloudflare')
 rootProject.name = "Futon"

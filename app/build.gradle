@@ -227,6 +227,7 @@ dependencies {
 
     implementation platform(libs.okhttp.bom)
 	implementation libs.okhttp
+	implementation project(':kototoro-cloudflare')
 	// Match Mihon's host classpath: Keiyoushi compiles against these OkHttp APIs,
 	// so resolve them on the same Android variant/classpath as OkHttp itself.
 	implementation 'com.squareup.okhttp3:okhttp-brotli'

@@ -28,6 +28,7 @@ import org.koitharu.kotatsu.parsers.bitmap.Bitmap
 import org.koitharu.kotatsu.parsers.config.MangaSourceConfig
 import org.koitharu.kotatsu.parsers.model.MangaSource
 import io.github.landwarderer.futon.core.network.webview.WebViewRequestInterceptorExecutor
+import io.github.landwarderer.futon.core.prefs.AppSettings
 import org.koitharu.kotatsu.parsers.webview.InterceptedRequest
 import org.koitharu.kotatsu.parsers.webview.InterceptionConfig as ParsersInterceptionConfig
 import org.koitharu.kotatsu.parsers.network.UserAgents
@@ -46,6 +47,7 @@ class MangaLoaderContextImpl @Inject constructor(
     @ApplicationContext private val androidContext: Context,
     private val webViewExecutor: WebViewExecutor,
     private val webViewRequestInterceptorExecutor: WebViewRequestInterceptorExecutor,
+    private val settings: AppSettings,
 ) : MangaLoaderContext() {
 
     private val webViewUserAgent by lazy { obtainWebViewUserAgent() }
@@ -57,7 +59,7 @@ class MangaLoaderContextImpl @Inject constructor(
     override suspend fun evaluateJs(baseUrl: String, script: String, timeout: Long): String? =
         webViewExecutor.evaluateJs(baseUrl, script, timeoutMs = timeout)
 
-    override fun getDefaultUserAgent(): String = webViewUserAgent
+    override fun getDefaultUserAgent(): String = settings.userAgentOverride ?: webViewUserAgent
 
     override fun getConfig(source: MangaSource): MangaSourceConfig {
         return SourceSettings(androidContext, source)

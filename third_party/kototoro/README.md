@@ -1,0 +1,56 @@
+# Kototoro code in Clio
+
+Clio's Mihon extension host and its Cloudflare handling come from
+[Kototoro](https://github.com/Kototoro-app/Kototoro) (Apache-2.0, `docs/licenses/Kototoro-Apache-2.0.txt`). Kototoro
+code reaches Clio in two ways.
+
+## Vendored modules
+
+Modules listed in `modules.txt` are copied verbatim from Kototoro and built as Gradle modules of Clio:
+
+| Kototoro module | Gradle project | Contents |
+|---|---|---|
+| `core-cloudflare` | `:kototoro-cloudflare` | Off-screen Cloudflare solve rules, host single flight and cooldown, page state detection |
+
+Their sources keep Kototoro's package (`org.skepsun.kototoro.*`) and are never edited in place. Clio's changes are
+patches in `patches/`, applied in order on every update:
+
+| Patch | Why |
+|---|---|
+| `0001-solve-coordinator-non-cancellable-release.patch` | A cancelled waiter must release its place in the host gate, or a solve that nobody waits for keeps running |
+| `0002-no-retry-of-one-shot-bodies.patch` | A request whose body can be sent only once is not retried after a solve |
+
+`build.gradle` of a vendored module belongs to Clio and is kept by the update.
+
+## Ported files
+
+Kototoro files that depend on Kototoro's app classes are ported by hand into Clio's packages. `ported-files.txt`
+lists them with the Kototoro commit each was last ported from or reviewed against. `PORT-STATUS.md` shows which of
+them changed upstream since then.
+
+Differences that are deliberate and stay:
+
+- `MihonMangaRepository`: Clio keeps every scanlator group as its own branch (the details screen decides how groups
+  are merged), so Kototoro's scanlator branch rule is not used. Kototoro's chapters-only refresh needs a repository API
+  Clio does not have.
+- `CloudFlareInterceptor` (parser and novel sources): those sources keep Futon's resolver with the hidden solver
+  activity. Kototoro's strategy setting (Mihon, browser transport, manual) is not offered; extension requests always
+  use the Mihon strategy, as Mihon does.
+- `KotoInjektBridge` and `MihonRequestContext`: Kototoro's source address override (a custom base URL for an
+  extension) is not ported yet. It writes the extension's `baseUrl` field by reflection and rewrites request hosts,
+  so it needs its own tests on devices first.
+
+## Updating
+
+```
+scripts/sync-kototoro.sh            # latest Kototoro release (highest vX.Y.Z tag)
+scripts/sync-kototoro.sh v2.7.0     # a given tag or commit
+```
+
+The script replaces the vendored sources, applies the patches, adds a provenance header to every file, writes
+`UPSTREAM` and regenerates `PORT-STATUS.md`. If a patch no longer applies, it stops and changes nothing: update the
+patch against the new upstream file (without the two header lines) and run it again. Then build, run
+`./gradlew :kototoro-cloudflare:test testDebugUnitTest`, and port what `PORT-STATUS.md` lists.
+
+The workflow `Kototoro sync` runs the script every Monday and on demand, and opens a pull request when Kototoro has a
+new release. The pull request is reviewed and merged like any other.

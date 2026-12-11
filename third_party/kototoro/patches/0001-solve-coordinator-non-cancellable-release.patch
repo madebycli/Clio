@@ -1,0 +1,49 @@
+Cancelled waiters release their place in the host gate (Clio fix).
+
+--- a/core-cloudflare/src/main/kotlin/org/skepsun/kototoro/core/network/webview/CloudflareSolveCoordinator.kt
++++ b/core-cloudflare/src/main/kotlin/org/skepsun/kototoro/core/network/webview/CloudflareSolveCoordinator.kt
+@@ -3,6 +3,7 @@
+ import kotlinx.coroutines.CancellationException
+ import kotlinx.coroutines.CoroutineScope
+ import kotlinx.coroutines.Deferred
++import kotlinx.coroutines.NonCancellable
+ import kotlinx.coroutines.Dispatchers
+ import kotlinx.coroutines.SupervisorJob
+ import kotlinx.coroutines.async
+@@ -10,6 +11,7 @@
+ import kotlinx.coroutines.isActive
+ import kotlinx.coroutines.sync.Mutex
+ import kotlinx.coroutines.sync.withLock
++import kotlinx.coroutines.withContext
+ import org.skepsun.kototoro.core.network.CloudflareHostCooldown
+ import java.util.concurrent.ConcurrentHashMap
+ import javax.inject.Inject
+@@ -76,15 +78,19 @@
+             return try {
+                 deferred.await()
+             } finally {
+-                mutex.withLock {
+-                    waiters--
+-                    if (waiters <= 0) {
+-                        waiters = 0
+-                        if (active === deferred) {
+-                            active = null
+-                            if (deferred.isActive) {
+-                                // No one needs the result anymore: stop the solve (destroys the WebView).
+-                                deferred.cancel()
++                // A cancelled waiter must still release its place, or the gate counts it forever and never
++                // cancels a solve that nobody waits for any more.
++                withContext(NonCancellable) {
++                    mutex.withLock {
++                        waiters--
++                        if (waiters <= 0) {
++                            waiters = 0
++                            if (active === deferred) {
++                                active = null
++                                if (deferred.isActive) {
++                                    // No one needs the result anymore: stop the solve (destroys the WebView).
++                                    deferred.cancel()
++                                }
+                             }
+                         }
+                     }

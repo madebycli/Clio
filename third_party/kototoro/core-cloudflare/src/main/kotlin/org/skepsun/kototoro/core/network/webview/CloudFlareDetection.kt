@@ -1,14 +1,14 @@
-// Ported from Kototoro (Kototoro-app/Kototoro, Apache-2.0) at f32242d649471627d8906a523511bc69217897eb:
-// core-cloudflare/src/main/kotlin/org/skepsun/kototoro/core/network/webview/CloudFlareDetection.kt (CF_STATE_JS renamed CF_PAGE_STATE_JS: Futon's CF_STATE_JS is the existing activity solver script)
-package io.github.landwarderer.futon.core.network.webview
+// Vendored from Kototoro-app/Kototoro (Apache-2.0, docs/licenses/Kototoro-Apache-2.0.txt) at 81071b72b14c4ae6aa2114ad21ae6e1ff102c86f:
+// core-cloudflare/src/main/kotlin/org/skepsun/kototoro/core/network/webview/CloudFlareDetection.kt. Do not edit: scripts/sync-kototoro.sh replaces this file; Clio changes are third_party/kototoro/patches.
+package org.skepsun.kototoro.core.network.webview
 
 /**
- * The page-state script ([CF_PAGE_STATE_JS]) returns one of:
- * - "normal": the real page is shown
- * - "loading": still loading or unknown
- * - "managed": a non-interactive Cloudflare challenge (usually passes by itself)
- * - "interactive": a checkbox challenge that needs a person
- * - "hard_block": explicitly blocked
+ * 返回值：
+ * - "normal"：已进入真实页面
+ * - "loading"：仍在加载或状态未知
+ * - "managed"：Cloudflare 非交互 challenge（通常可自动通过）
+ * - "interactive"：需要勾选的交互式 challenge（必须人工）
+ * - "hard_block"：被明确阻断
  */
 public enum class CloudFlarePageState {
     NORMAL,
@@ -61,7 +61,7 @@ public fun parseCloudFlarePageState(raw: String?): CloudFlarePageState = when (r
     else -> CloudFlarePageState.LOADING
 }
 
-public const val CF_PAGE_STATE_JS = """
+public const val CF_STATE_JS = """
 	(function(){
 		try {
 			var href = (document.location && document.location.href) || '';
@@ -72,10 +72,10 @@ public const val CF_PAGE_STATE_JS = """
 			var challenge = document.querySelector('#challenge-running, #challenge-stage, #cf-challenge-running, ' +
 				'.cf-browser-verification, #turnstile-wrapper, .cf-turnstile, #cf-please-wait, #challenge-form');
 			if (challenge) {
-				// A checkbox (interactive) challenge is recognised by
-				// 1) the widget iframe titled "Widget containing a Cloudflare security challenge" (Cloudflare's source), or
-				// 2) the hidden cf-turnstile-response input an explicit render creates in the main document.
-				// DOM presence is used, not visibility: getBoundingClientRect() is always 0 in a hidden WebView.
+				// checkbox（interactive）challenge 的识别：
+				// 1) widget iframe 的 title 是 "Widget containing a Cloudflare security challenge"（Cloudflare 官方源码）
+				// 2) 显式渲染（render=explicit）会在主文档创建 hidden input cf-turnstile-response 用于接收 token
+				// 用 DOM 存在性判断，而非可见性——隐藏 WebView 里 getBoundingClientRect() 恒为 0。
 				var checkboxWidget = document.querySelector(
 					'iframe[title*="Widget containing a Cloudflare security challenge"], input[name="cf-turnstile-response"]'
 				);

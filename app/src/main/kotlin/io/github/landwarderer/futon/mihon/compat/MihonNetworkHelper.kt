@@ -1,6 +1,6 @@
-// Adapted from Kototoro KotoNetworkHelper at f32242d649471627d8906a523511bc69217897eb
-// (earlier adaptation: f4f37a5b7290da05c10b9325912f2a37ebeff0f9).
-// Upstream project: Kototoro-app/Kototoro, Apache-2.0.
+// Adapted from Kototoro (Kototoro-app/Kototoro, Apache-2.0) at 81071b72b14c4ae6aa2114ad21ae6e1ff102c86f:
+// app/src/main/kotlin/org/skepsun/kototoro/mihon/compat/KotoNetworkHelper.kt
+// (earlier adaptations: f32242d649471627d8906a523511bc69217897eb, f4f37a5b7290da05c10b9325912f2a37ebeff0f9).
 package io.github.landwarderer.futon.mihon.compat
 
 import android.os.Looper
@@ -9,23 +9,20 @@ import eu.kanade.tachiyomi.network.NetworkHelper
 import eu.kanade.tachiyomi.network.interceptor.CloudflareInterceptor
 import eu.kanade.tachiyomi.network.interceptor.UncaughtExceptionInterceptor
 import eu.kanade.tachiyomi.network.interceptor.UserAgentInterceptor
+import org.skepsun.kototoro.core.network.cloudflare.ClearanceSolver
+import org.skepsun.kototoro.core.network.cloudflare.solveClearanceAndRetry
+import org.skepsun.kototoro.core.network.webview.CloudflareSolveCoordinator
 import io.github.landwarderer.futon.core.exceptions.CloudFlareBlockedException
 import io.github.landwarderer.futon.core.exceptions.CloudFlareProtectedException
-import io.github.landwarderer.futon.core.exceptions.InteractiveActionRequiredException
 import io.github.landwarderer.futon.core.network.CloudFlareInterceptor as FutonCloudFlareInterceptor
-import io.github.landwarderer.futon.core.network.cloudflare.solveClearanceAndRetry
 import io.github.landwarderer.futon.core.network.cookies.sensitiveValueFingerprint
 import io.github.landwarderer.futon.core.network.cookies.diagnosticIdentity
 import io.github.landwarderer.futon.core.network.cookies.diagnosticHeaders
 import io.github.landwarderer.futon.core.network.cookies.diagnosticSetCookie
-import io.github.landwarderer.futon.core.network.webview.CloudflareSolveCoordinator
-import io.github.landwarderer.futon.core.network.cloudflare.ClearanceSolver
-import io.github.landwarderer.futon.core.network.webview.WebViewExecutor
 import io.github.landwarderer.futon.mihon.model.toMangaSource
 import io.github.landwarderer.futon.mihon.parsers.model.ContentSource
 import io.github.landwarderer.futon.mihon.parsers.network.CloudFlareHelper
 import io.github.landwarderer.futon.mihon.parsers.network.UserAgents
-import kotlinx.coroutines.runBlocking
 import okhttp3.CookieJar
 import okhttp3.HttpUrl.Companion.toHttpUrlOrNull
 import okhttp3.Interceptor
@@ -42,10 +39,10 @@ import java.util.concurrent.ConcurrentHashMap
 class MihonNetworkHelper(
     baseClient: OkHttpClient,
     val cookieJar: CookieJar,
-    private val webViewExecutor: WebViewExecutor? = null,
     private val clearanceSolver: ClearanceSolver? = null,
     private val solveCoordinator: CloudflareSolveCoordinator? = null,
-    private val defaultUserAgent: String = UserAgents.CHROME_MOBILE,
+    /** Read on every request, so a changed User-Agent setting applies without a restart. */
+    private val userAgentProvider: () -> String = { UserAgents.CHROME_MOBILE },
 ) : NetworkHelper() {
 
     private val zstdRuntimeDependency = Zstd
@@ -88,6 +85,10 @@ class MihonNetworkHelper(
             val response = chain.proceed(request)
             val challengeUrl = request.toChallengeUrl()
             val protection = CloudFlareHelper.checkResponseForProtection(response)
+            if (protection != CloudFlareHelper.PROTECTION_NOT_DETECTED) {
+                // The pinned agent was challenged: the next clearance may be issued to another one.
+                acceptedCloudflareUserAgents.remove(request.url.host.lowercase())
+            }
             rememberAcceptedCloudflareUserAgent(request, response, protection)
             if (protection != CloudFlareHelper.PROTECTION_NOT_DETECTED) {
                 Log.w(
@@ -108,41 +109,18 @@ class MihonNetworkHelper(
                 )
 
                 CloudFlareHelper.PROTECTION_CAPTCHA -> {
-                    val host = request.url.host.lowercase()
-                    val previousClearance = getClearanceCookie(request)
-                    val retryResponse = solveAndRetry(chain, request, response, challengeUrl)
-                    if (retryResponse != null) {
-                        val retryClearance = getClearanceCookie(request)
-                        Log.i(
-                            TAG,
-                            "Cloudflare offscreen solve completed host=$host, " +
-                                "clearanceChanged=${retryClearance != null && retryClearance != previousClearance}; " +
-                                "source request retried",
-                        )
-                        val retryProtection = CloudFlareHelper.checkResponseForProtection(retryResponse)
-                        when (retryProtection) {
-                            CloudFlareHelper.PROTECTION_NOT_DETECTED -> {
-                                recentChallengeAttempts.remove(host)
-                                rememberAcceptedCloudflareUserAgent(request, retryResponse, retryProtection)
-                                Log.i(TAG, "Cloudflare retry succeeded host=$host status=${retryResponse.code}")
-                                return@addInterceptor retryResponse
-                            }
-
-                            CloudFlareHelper.PROTECTION_BLOCKED -> retryResponse.closeThrowing(
-                                CloudFlareBlockedException(
-                                    url = challengeUrl,
-                                    source = request.requestSource(),
-                                ),
-                            )
-
-                            else -> {
-                                Log.w(TAG, "Cloudflare retry still protected host=$host status=${retryResponse.code}")
-                                throwUnresolvedChallenge(retryResponse, request, challengeUrl, host)
-                            }
-                        }
-                    }
-
-                    throwUnresolvedChallenge(response, request, challengeUrl, host)
+                    // Thrown when the challenge cannot be solved here: the screen then offers "Solve", which opens
+                    // the challenge in a visible WebView (a checkbox challenge needs the user).
+                    val error = CloudFlareProtectedException(
+                        url = CloudFlareHelper.getBrowserChallengeUrl(request.url.toString()),
+                        source = request.requestSource(),
+                        headers = request.headers,
+                        method = request.method,
+                        body = request.replayableUtf8Body(),
+                        contentType = request.header("Content-Type"),
+                        originalUrl = request.url.toString(),
+                    )
+                    solveAndRetry(chain, request, response, error)
                 }
 
                 else -> response
@@ -198,7 +176,7 @@ class MihonNetworkHelper(
         .addNetworkInterceptor(BrotliInterceptor)
         .build()
 
-    override fun defaultUserAgentProvider(): String = defaultUserAgent
+    override fun defaultUserAgentProvider(): String = userAgentProvider()
 
     private fun Response.closeThrowing(error: Throwable): Nothing {
         try {
@@ -217,51 +195,48 @@ class MihonNetworkHelper(
         return url.newBuilder().username("").password("").encodedPath("/").query(null).fragment(null).build().toString()
     }
 
-    private fun getClearanceCookie(request: Request): String? =
-        cookieJar.loadForRequest(request.url).firstOrNull { it.name == "cf_clearance" }?.value
-
     /**
-     * Solves the challenge once per host in an off-screen WebView and retries [request]. Returns the retried
-     * response, or null when it could not be solved (the challenged [response] is closed in every case).
+     * Kototoro's MIHON strategy: solves the challenge once per host in an off-screen WebView and retries [request]
+     * once. Throws [error] when the challenge could not be solved or the retry is still challenged, and
+     * [CloudFlareBlockedException] when the retry is blocked. The challenged [response] is closed in every case.
      */
     private fun solveAndRetry(
         chain: Interceptor.Chain,
         request: Request,
         response: Response,
-        challengeUrl: String,
-    ): Response? {
+        error: CloudFlareProtectedException,
+    ): Response {
+        val host = request.url.host.lowercase()
+        val solver = clearanceSolver ?: response.closeThrowing(error)
         if (Looper.myLooper() == Looper.getMainLooper()) {
-            Log.w(TAG, "Cloudflare automatic solve skipped on main thread")
-            return null
+            Log.w(TAG, "Cloudflare automatic solve skipped on the main thread host=$host")
+            response.closeThrowing(error)
         }
-
-        val solver = clearanceSolver
-        if (solver != null) {
-            response.close()
-            return runCatching { chain.solveClearanceAndRetry(request, solver, solveCoordinator) }
-                .onFailure { Log.w(TAG, "Cloudflare offscreen solve failed host=${request.url.host} type=${it.javaClass.simpleName}") }
-                .getOrNull()
-        }
-
-        // Compatibility-only fallback for tests or old construction sites. Production Mihon
-        // wiring always supplies the dedicated solver above.
-        val executor = webViewExecutor ?: return null
         response.close()
-        val exception = CloudFlareProtectedException(
-            url = challengeUrl,
-            source = null,
-            headers = request.headers,
-            method = request.method,
-            body = request.replayableUtf8Body(),
-            contentType = request.header("Content-Type"),
-            originalUrl = request.url.toString(),
-        )
-        val resolved = runCatching {
-            runBlocking { executor.tryResolveCaptcha(exception, LEGACY_RESOLVE_TIMEOUT_MS) }
-        }.onFailure {
-            Log.w(TAG, "Legacy Cloudflare resolver failed host=${request.url.host} type=${it.javaClass.simpleName}")
-        }.getOrDefault(false)
-        return if (resolved) chain.proceed(request) else null
+        val retried = runCatching { chain.solveClearanceAndRetry(request, solver, solveCoordinator) }
+            .onFailure { Log.w(TAG, "Cloudflare offscreen solve failed host=$host type=${it.javaClass.simpleName}") }
+            .getOrNull()
+        if (retried == null) {
+            Log.w(TAG, "Cloudflare offscreen solve did not pass host=$host; the user can solve it")
+            throw error
+        }
+        val retryProtection = CloudFlareHelper.checkResponseForProtection(retried)
+        rememberAcceptedCloudflareUserAgent(retried.request, retried, retryProtection)
+        return when (retryProtection) {
+            CloudFlareHelper.PROTECTION_NOT_DETECTED -> {
+                Log.i(TAG, "Cloudflare solved host=$host; retry status=${retried.code}")
+                retried
+            }
+
+            CloudFlareHelper.PROTECTION_BLOCKED -> retried.closeThrowing(
+                CloudFlareBlockedException(url = request.toChallengeUrl(), source = request.requestSource()),
+            )
+
+            else -> {
+                Log.w(TAG, "Cloudflare retry still challenged host=$host status=${retried.code}")
+                retried.closeThrowing(error)
+            }
+        }
     }
 
     private fun Request.requestSource(): MangaSource? =
@@ -338,72 +313,8 @@ class MihonNetworkHelper(
 
     private fun summarizeSetCookie(header: String): String = diagnosticSetCookie(header)
 
-    private fun throwUnresolvedChallenge(
-        response: Response,
-        request: Request,
-        challengeUrl: String,
-        host: String,
-    ): Nothing {
-        val clearance = getClearanceCookie(request)
-        if (shouldSkipInteractiveAction(host, clearance)) {
-            Log.w(TAG, "Skip interactive action for host=$host: repeated challenge with same cf_clearance")
-            response.closeThrowing(
-                CloudFlareBlockedException(
-                    url = challengeUrl,
-                    source = request.requestSource(),
-                ),
-            )
-        }
-
-        val source = request.tag(SourceRequestContext::class.java)?.source ?: request.tag(ContentSource::class.java)
-        if (source == null) {
-            Log.w(TAG, "Cloudflare challenge unresolved for host=$host and request has no ContentSource tag")
-            response.closeThrowing(
-                CloudFlareProtectedException(
-                    url = challengeUrl,
-                    source = null,
-                    headers = request.headers,
-                    method = request.method,
-                    body = request.replayableUtf8Body(),
-                    contentType = request.header("Content-Type"),
-                    originalUrl = request.url.toString(),
-                ),
-            )
-        }
-
-        // Only after the dedicated background solver failed do we preserve Futon's existing
-        // manual fallback contract for callers that can deliberately present interactive UI.
-        response.closeThrowing(
-            InteractiveActionRequiredException(
-                source = source.toMangaSource(),
-                url = challengeUrl,
-            ),
-        )
-    }
-
-    private fun shouldSkipInteractiveAction(host: String, clearance: String?): Boolean {
-        if (clearance.isNullOrBlank()) return false
-        val now = System.currentTimeMillis()
-        val last = recentChallengeAttempts[host]
-        if (last == null || now - last.timestampMs > INTERACTIVE_RETRY_WINDOW_MS || last.clearance != clearance) {
-            recentChallengeAttempts[host] = ChallengeAttempt(clearance, now, 1)
-            return false
-        }
-        val nextCount = last.count + 1
-        recentChallengeAttempts[host] = last.copy(timestampMs = now, count = nextCount)
-        return nextCount >= 2
-    }
-
-    private data class ChallengeAttempt(
-        val clearance: String,
-        val timestampMs: Long,
-        val count: Int,
-    )
-
     companion object {
         private const val TAG = "MihonNetwork"
-        private const val LEGACY_RESOLVE_TIMEOUT_MS = 20_000L
-        private const val INTERACTIVE_RETRY_WINDOW_MS = 10 * 60 * 1000L
         private const val MAX_REPLAY_BODY_BYTES = 2L * 1024L * 1024L
         private val SAFE_COOKIE_ATTRIBUTES = setOf("domain", "path", "max-age", "expires", "samesite", "secure", "httponly")
         private val acceptedCloudflareUserAgents = ConcurrentHashMap<String, String>()
@@ -413,7 +324,6 @@ class MihonNetworkHelper(
             CloudFlareHelper.PROTECTION_BLOCKED -> "blocked"
             else -> "none"
         }
-        private val recentChallengeAttempts = ConcurrentHashMap<String, ChallengeAttempt>()
         private val MIHON_COMPAT_INTERCEPTOR_NAMES = setOf(
             "UncaughtExceptionInterceptor",
             "UserAgentInterceptor",
