@@ -4,7 +4,7 @@ All notable changes to this project are documented in this file.
 
 The format is based on "Keep a Changelog" and follows semantic versioning where possible.
 
-## 11.2
+## 11.1
 Date: 2026-12-11
 
 ### Statistics
@@ -25,9 +25,6 @@ Date: 2026-12-11
 ### Novels
 - The novel reader and the PDF reader record reading time for the statistics. The PDF reader records time only, no
   pages.
-
-## 11.1
-Date: 2026-12-11
 
 ### Sources
 - "Sources & extensions": one screen with the tabs Sources, Mihon and Kotatsu replaces the source manager, the
