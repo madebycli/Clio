@@ -1,0 +1,164 @@
+12-11 13:56:32.539  4756  4791 I TestRunner: started: theLabelBesideTheIconKeepsTheBarsHeight(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)
+12-11 13:56:32.542  2126  2126 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.findmydevice.spot.service.management.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+12-11 13:56:32.543  2126  2126 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.findmydevice.spot.service.management.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+12-11 13:56:32.548  2126  2126 I MdmInitializer: Updated FMD enabled state successfully. [CONTEXT service_id=247 ]
+12-11 13:56:32.554  2126  4777 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-11 13:56:32.556  2225  4422 I PTCommittedOperation: Receive new configuration for com.google.android.gms.locationsharing
+12-11 13:56:32.557  2225  4342 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-11 13:56:32.559  2126  4428 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-11 13:56:32.559  2126  4428 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-11 13:56:32.560  2126  4647 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-11 13:56:32.561  2126  4435 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-11 13:56:32.561  2126  4435 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-11 13:56:32.563  2126  4788 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-11 13:56:32.563  2126  4777 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-11 13:56:32.564  2126  4777 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.locationsharing [CONTEXT service_id=340 ]
+12-11 13:56:32.564  2126  4777 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-11 13:56:32.565  2126  4648 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-11 13:56:32.566  2126  4777 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-11 13:56:32.568  2126  4777 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-11 13:56:32.569  2126  4777 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-11 13:56:32.585  2126  2564 I ChangeFmdSettings: FMD on [CONTEXT service_id=284 ]
+12-11 13:56:32.597  2225  2225 D WearableService: Creating wearable service asynchronously.
+12-11 13:56:32.609  2225  2601 D WearableService: onGetService: waiting for onCreate to be completed.
+12-11 13:56:32.615  2225  2379 I Wear_Controller: Wearable module requires a companion app to be installed.
+12-11 13:56:32.615  2225  2379 I WearableService: onCreate: Wearable Services not starting. Wear is not available on this device.
+12-11 13:56:32.617  2225  2601 W WearableService: onGetService: Wear is not available on this device.
+12-11 13:56:32.659  2126  4788 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-11 13:56:32.662  2126  4777 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-11 13:56:32.663  2126  4435 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-11 13:56:32.663  2126  4435 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-11 13:56:32.663  2126  4788 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-11 13:56:32.664  2126  4788 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-11 13:56:32.664  2126  4428 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-11 13:56:32.664  2126  4428 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-11 13:56:32.664  2126  4428 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.trustlet_place [CONTEXT service_id=340 ]
+12-11 13:56:32.665  2126  4785 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-11 13:56:32.666  2126  4424 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-11 13:56:32.667  2126  4424 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-11 13:56:32.667  2126  4786 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-11 13:56:32.667  2126  4424 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-11 13:56:32.669  2225  2984 I PTCommittedOperation: Receive new configuration for com.google.android.gms.trustlet_place
+12-11 13:56:32.669  2225  4444 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-11 13:56:32.702  2126  4424 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-11 13:56:32.703  2126  4786 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-11 13:56:32.703  2126  4786 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-11 13:56:32.703  2126  4786 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-11 13:56:32.703  2126  4786 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-11 13:56:32.703  2225  4421 I PTCommittedOperation: Receive new configuration for com.google.android.gms.appstate
+12-11 13:56:32.703  2126  4646 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-11 13:56:32.704  2126  4788 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-11 13:56:32.704  2126  4788 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.appstate [CONTEXT service_id=340 ]
+12-11 13:56:32.704  2126  4648 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-11 13:56:32.704  2126  4788 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-11 13:56:32.705  2225  2984 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-11 13:56:32.706  2126  4788 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-11 13:56:32.706  2126  4428 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-11 13:56:32.707  2126  4428 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-11 13:56:32.708  2126  4428 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-11 13:56:32.890  2126  4424 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-11 13:56:32.891  2126  4428 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-11 13:56:32.891  2126  4428 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-11 13:56:32.891  2126  4788 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-11 13:56:32.891  2126  4788 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-11 13:56:32.892  2126  4429 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-11 13:56:32.892  2126  4429 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-11 13:56:32.892  2126  4429 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.credential_manager [CONTEXT service_id=340 ]
+12-11 13:56:32.892  2126  4429 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-11 13:56:32.892  2126  4646 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-11 13:56:32.893  2126  4646 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-11 13:56:32.893  2126  4429 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-11 13:56:32.893  2126  4429 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-11 13:56:32.894  2126  4429 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-11 13:56:32.895  2225  4342 I PTCommittedOperation: Receive new configuration for com.google.android.gms.credential_manager
+12-11 13:56:32.895  2225  4342 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-11 13:56:32.968  2126  2392 I ChimeraPrvdrProxy: Shutting down chimera ContentProvider com.google.android.gms.reminders.provider.RemindersChimeraProvider
+12-11 13:56:33.001  2126  4429 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-11 13:56:33.022  2126  2392 I GmsSyncPolicyEngine: Periodic sync 7 disabled
+12-11 13:56:33.052  2126  2392 I GmsSyncPolicyEngine: Periodic sync 4 disabled by policy, cancelled.
+12-11 13:56:33.072  2126  4429 I AutofillImeRegisterTask: cancelTask(): AutofillImeRegisterTask cancelled [CONTEXT service_id=177 ]
+12-11 13:56:33.120  2126  4424 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-11 13:56:33.122  2126  4788 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-11 13:56:33.122  2126  4424 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-11 13:56:33.127  2126  4786 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-11 13:56:33.128  2126  4788 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-11 13:56:33.129  2126  4424 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-11 13:56:33.130  2126  4435 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-11 13:56:33.130  2126  4435 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-11 13:56:33.131  2126  4435 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.cast [CONTEXT service_id=340 ]
+12-11 13:56:33.131  2126  4788 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-11 13:56:33.131  2126  4788 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-11 13:56:33.132  2225  4422 I PTCommittedOperation: Receive new configuration for com.google.android.gms.cast
+12-11 13:56:33.133  2126  4786 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-11 13:56:33.134  2126  4788 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-11 13:56:33.134  2225  4422 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-11 13:56:33.136  2126  4788 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-11 13:56:33.156  2225  4342 I Fido    : [FidoV2EnrollmentController] Attempting to enroll Autofill Keystore keys
+12-11 13:56:33.157  2225  4342 I Fido    : [FidoV2EnrollmentController] No screen lock set.
+12-11 13:56:33.197  2126  4429 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-11 13:56:33.198  2126  4435 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-11 13:56:33.199  2126  4435 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-11 13:56:33.200  2126  4786 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-11 13:56:33.201  2126  4424 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-11 13:56:33.202  2126  4429 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-11 13:56:33.203  2126  4785 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-11 13:56:33.203  2126  4785 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-11 13:56:33.203  2126  4785 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.gass [CONTEXT service_id=340 ]
+12-11 13:56:33.203  2126  4783 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-11 13:56:33.204  2126  4435 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-11 13:56:33.205  2126  4783 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-11 13:56:33.206  2126  4783 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-11 13:56:33.208  2126  4783 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-11 13:56:33.210  2225  4423 I PTCommittedOperation: Receive new configuration for com.google.android.gms.gass
+12-11 13:56:33.211  2225  3683 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-11 13:56:33.238  2126  4783 I HomeStub: HomeStub re-evaluating module downloads on phenotype flags update [CONTEXT service_id=336 ]
+12-11 13:56:33.243  2126  4783 I HomeStubModuleLoader: Stub sees download_always flag FALSE. [CONTEXT service_id=336 ]
+12-11 13:56:33.288  2126  4788 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-11 13:56:33.289  2225  4451 I PTCommittedOperation: Receive new configuration for com.google.android.gms.auth_folsom
+12-11 13:56:33.291  2126  4646 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-11 13:56:33.291  2126  4646 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-11 13:56:33.292  2126  4788 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-11 13:56:33.293   651   928 D WifiClientModeImpl[37784:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=2 freq=2437 RxLinkSpeed=2
+12-11 13:56:33.293   651   928 D WifiDataStall: tx tput in kbps: 37000
+12-11 13:56:33.295  2126  4783 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-11 13:56:33.295   651   928 D WifiDataStall: rx tput in kbps: 37000
+12-11 13:56:33.296   651   928 V WifiConfigManager: Updating scan detail cache freq=2437 BSSID=02:15:b2:00:00:01 RSSI=-50 for "AndroidWifi"NONE
+12-11 13:56:33.296   651   928 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-11 13:56:33.296   651   928 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-11 13:56:33.296   651   928 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-11 13:56:33.296   651   928 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-11 13:56:33.296   651   928 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-11 13:56:33.297  2225  3683 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-11 13:56:33.298   651   928 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-11 13:56:33.298   651   928 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-11 13:56:33.298   651   928 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-11 13:56:33.298   651   928 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 93107981 SSID: "AndroidWifi", BSSID: 02:15:b2:00:00:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 2Mbps, Tx Link speed: 2Mbps, Max Supported Tx Link speed: 54Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 54Mbps, Frequency: 2437MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-11 13:56:33.298   651   928 D WifiScoreCard: txRate: 254 txSpeed: 2
+12-11 13:56:33.298   651   928 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 1094875254 RSSI -50 txSpeed 2
+12-11 13:56:33.298  2126  4788 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-11 13:56:33.299  2126  4788 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-11 13:56:33.299   651   928 D WifiClientModeImpl[37784:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 02:15:b2:00:00:01 rssi=-50 f=2437 sc=60 link=2 tx=253.6, 0.0, 0.0 rx=2116.6 bcn=0 [on:0 tx:0 rx:0 period:3008] from screen [on:0 period:1701063571] score=60
+12-11 13:56:33.299  2126  4788 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.auth_folsom [CONTEXT service_id=340 ]
+12-11 13:56:33.299  2126  4786 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-11 13:56:33.300  2126  4786 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-11 13:56:33.300  2126  4428 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-11 13:56:33.300  2126  4783 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-11 13:56:33.301  2126  4783 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-11 13:56:33.301  2126  4783 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-11 13:56:33.321  2126  4783 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-11 13:56:33.322  2126  4786 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-11 13:56:33.323  2126  4786 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-11 13:56:33.323  2126  4788 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-11 13:56:33.323  2126  4788 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-11 13:56:33.324  2126  4785 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-11 13:56:33.324  2126  4785 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.trustagent [CONTEXT service_id=340 ]
+12-11 13:56:33.324  2126  4648 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-11 13:56:33.324  2126  4648 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-11 13:56:33.325  2126  4648 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-11 13:56:33.326  2126  4646 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-11 13:56:33.326  2126  4428 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-11 13:56:33.326  2126  4646 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-11 13:56:33.328  2225  4422 I PTCommittedOperation: Receive new configuration for com.google.android.gms.trustagent
+12-11 13:56:33.328  2126  4648 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-11 13:56:33.329  2225  2984 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-11 13:56:33.338  4756  4791 I TestRunner: finished: theLabelBesideTheIconKeepsTheBarsHeight(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)

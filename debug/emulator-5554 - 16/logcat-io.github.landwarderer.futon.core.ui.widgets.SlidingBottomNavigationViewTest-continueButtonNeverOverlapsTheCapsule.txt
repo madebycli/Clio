@@ -1,0 +1,2 @@
+12-11 13:56:34.861  4756  4791 I TestRunner: started: continueButtonNeverOverlapsTheCapsule(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)
+12-11 13:56:36.023  4756  4791 I TestRunner: finished: continueButtonNeverOverlapsTheCapsule(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)

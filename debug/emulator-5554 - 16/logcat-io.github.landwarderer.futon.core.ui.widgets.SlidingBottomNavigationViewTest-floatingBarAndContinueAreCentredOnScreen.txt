@@ -1,0 +1,18 @@
+12-11 13:56:36.024  4756  4791 I TestRunner: started: floatingBarAndContinueAreCentredOnScreen(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)
+12-11 13:56:36.302   651   928 D WifiClientModeImpl[37784:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=2 freq=2437 RxLinkSpeed=2
+12-11 13:56:36.302   651   928 D WifiDataStall: tx tput in kbps: 37000
+12-11 13:56:36.302   651   928 D WifiDataStall: rx tput in kbps: 37000
+12-11 13:56:36.302   651   928 V WifiConfigManager: Updating scan detail cache freq=2437 BSSID=02:15:b2:00:00:01 RSSI=-50 for "AndroidWifi"NONE
+12-11 13:56:36.302   651   928 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-11 13:56:36.302   651   928 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-11 13:56:36.302   651   928 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-11 13:56:36.302   651   928 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-11 13:56:36.302   651   928 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-11 13:56:36.303   651   928 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-11 13:56:36.303   651   928 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-11 13:56:36.303   651   928 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-11 13:56:36.303   651   928 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 93107981 SSID: "AndroidWifi", BSSID: 02:15:b2:00:00:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 2Mbps, Tx Link speed: 2Mbps, Max Supported Tx Link speed: 54Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 54Mbps, Frequency: 2437MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-11 13:56:36.303   651   928 D WifiScoreCard: txRate: 94 txSpeed: 2
+12-11 13:56:36.303   651   928 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 1094875254 RSSI -50 txSpeed 2
+12-11 13:56:36.303   651   928 D WifiClientModeImpl[37784:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 02:15:b2:00:00:01 rssi=-50 f=2437 sc=60 link=2 tx=93.2, 0.0, 0.0 rx=776.2 bcn=0 [on:0 tx:0 rx:0 period:3004] from screen [on:0 period:1701066575] score=60
+12-11 13:56:36.618  4756  4791 I TestRunner: finished: floatingBarAndContinueAreCentredOnScreen(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)

@@ -1,0 +1,37 @@
+12-11 13:56:33.340  4756  4791 I TestRunner: started: theFloatingBarKeepsItsLengthWhenTheSelectionMoves(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)
+12-11 13:56:33.374  2126  4648 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-11 13:56:33.375  2126  4428 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-11 13:56:33.375  2126  4428 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-11 13:56:33.375  2126  4428 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-11 13:56:33.375  2126  4788 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-11 13:56:33.376  2126  4786 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-11 13:56:33.376  2225  4423 I PTCommittedOperation: Receive new configuration for com.google.android.gms.trustlet_onbody
+12-11 13:56:33.376  2225  4423 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-11 13:56:33.377  2126  4785 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-11 13:56:33.377  2126  4785 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-11 13:56:33.377  2126  4785 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.trustlet_onbody [CONTEXT service_id=340 ]
+12-11 13:56:33.381  2126  4788 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-11 13:56:33.382  2126  4788 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-11 13:56:33.382  2126  4428 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-11 13:56:33.383  2126  4788 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-11 13:56:33.384  2126  4788 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-11 13:56:33.389  2126  4648 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-11 13:56:33.390  2126  4648 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-11 13:56:33.390  2126  4648 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-11 13:56:33.390  2126  4776 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-11 13:56:33.390  2126  4785 I fpnvgms : [FpnvIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.COMMITTED xflg=0x4 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) } [CONTEXT service_id=429 ]
+12-11 13:56:33.391  2126  4435 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-11 13:56:33.391  2126  4435 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-11 13:56:33.391  2126  4435 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.languageprofile [CONTEXT service_id=340 ]
+12-11 13:56:33.392  2126  4646 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-11 13:56:33.392  2126  4780 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-11 13:56:33.392  2126  4780 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-11 13:56:33.396  2126  4646 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-11 13:56:33.396  2126  4646 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-11 13:56:33.397  2126  4646 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-11 13:56:33.399  2126  4786 I LPGcmTaskChimeraService: Scheduling sync task. [CONTEXT service_id=167 ]
+12-11 13:56:33.400  2225  4451 I PTCommittedOperation: Receive new configuration for com.google.android.gms.languageprofile
+12-11 13:56:33.402  2225  4444 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-11 13:56:33.404  2126  4786 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-11 13:56:33.406  2126  4786 I GmsSyncPolicyEngine: Periodic sync 6 disabled
+12-11 13:56:33.427  4756  4791 I TestRunner: finished: theFloatingBarKeepsItsLengthWhenTheSelectionMoves(io.github.landwarderer.futon.core.ui.widgets.SlidingBottomNavigationViewTest)
