@@ -57,4 +57,30 @@
         android:summary="@string/handle_links_summary"
         android:title="@string/handle_links" />
 
+    <PreferenceCategory android:title="@string/network">
+
+        <ListPreference
+            android:defaultValue="WEBVIEW"
+            android:key="user_agent_preset"
+            android:title="@string/default_user_agent" />
+
+        <EditTextPreference
+            android:key="user_agent_custom"
+            android:title="@string/user_agent_custom_value" />
+
+        <Preference
+            android:icon="@drawable/ic_info_outline"
+            android:key="user_agent_info"
+            android:persistent="false"
+            android:selectable="false"
+            android:summary="@string/user_agent_cloudflare_hint" />
+
+        <Preference
+            android:key="cookies_clear"
+            android:persistent="false"
+            android:summary="@string/sources_clear_cookies_summary"
+            android:title="@string/clear_cookies" />
+
+    </PreferenceCategory>
+
 </androidx.preference.PreferenceScreen>
