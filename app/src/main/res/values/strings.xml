@@ -648,7 +648,6 @@
     <string name="details_pill_dock">Modern chapter dock</string>
     <string name="details_pill_dock_summary">Above the chapter list, floating pills for Chapters, Pages and Bookmarks and for Read, instead of the tabs and the read button</string>
     <string name="details_pill_dock_gap">Chapter dock gap</string>
-    <string name="details_pill_dock_gap_summary">Distance in dp between the collapsed chapter dock and the navigation bar</string>
     <string name="nav_opacity">Opacity of the bar</string>
     <string name="nav_height_min">Minimum height of the bar</string>
     <string name="top_bar_floating">Floating top bar</string>
@@ -871,8 +870,8 @@
     <string name="open_telegram_bot_summary">Press to open chat with Futon Backup Bot</string>
     <string name="clear_database">Clear database</string>
     <string name="clear_database_summary">Delete information about manga that is not used</string>
-    <string name="enable_all_sources">Enable all manga sources</string>
-    <string name="enable_all_sources_summary">All available manga sources will be enabled permanently</string>
+    <string name="enable_all_sources">Enable all built-in sources</string>
+    <string name="enable_all_sources_summary">All built-in Kotatsu sources stay enabled. Mihon extensions are switched on their own tab.</string>
     <string name="all_sources_enabled">All sources are enabled</string>
     <string name="reader_chapter_toast">Show chapter change popup</string>
     <string name="reader_chapter_toast_summary">Show a pop-up message with a chapter title when it is changed</string>
@@ -1307,7 +1306,6 @@
     <string name="extension_install_failed">%1$s could not be installed: %2$s</string>
     <string name="extensions_updating_progress">Updating %1$d of %2$d</string>
     <string name="update_all">Update all</string>
-    <string name="extension_updates_count">Extension updates (%d)</string>
     <string name="extensions_update_all_finished">Update all finished. Extensions still under Updates were not installed.</string>
     <string name="extension_update_available_short">Update available</string>
     <string name="extension_update_prompt_title">Update %s?</string>

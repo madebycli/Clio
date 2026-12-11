@@ -7,11 +7,13 @@ import android.view.Menu
 import android.view.MenuInflater
 import android.view.MenuItem
 import android.view.View
+import android.widget.TextView
 import androidx.activity.viewModels
 import androidx.appcompat.widget.SearchView
 import androidx.core.graphics.Insets
 import androidx.core.view.MenuProvider
 import androidx.core.view.WindowInsetsCompat
+import androidx.core.view.isVisible
 import androidx.core.view.updatePadding
 import androidx.fragment.app.Fragment
 import androidx.viewpager2.adapter.FragmentStateAdapter
@@ -51,15 +53,16 @@ class SourcesManagerActivity : BaseActivity<ActivitySourcesManagerBinding>(), Ap
 			offscreenPageLimit = tabs.size - 1
 		}
 		TabLayoutMediator(viewBinding.tabs, viewBinding.pager) { tab, position ->
+			// Own view: the title stays centred and the update count follows it on the same line.
+			tab.setCustomView(R.layout.item_sources_manager_tab)
+			tab.customView?.findViewById<TextView>(android.R.id.text1)?.setTextColor(viewBinding.tabs.tabTextColors)
 			tab.setText(tabs[position].titleResId)
 		}.attach()
 		viewModel.mihonUpdates.observe(this) { count ->
-			val tab = viewBinding.tabs.getTabAt(SourcesManagerTab.MIHON.ordinal) ?: return@observe
-			if (count > 0) {
-				tab.orCreateBadge.number = count
-			} else {
-				tab.removeBadge()
-			}
+			val badge = viewBinding.tabs.getTabAt(SourcesManagerTab.MIHON.ordinal)
+				?.customView?.findViewById<TextView>(R.id.textView_badge) ?: return@observe
+			badge.isVisible = count > 0
+			badge.text = if (count > MAX_BADGE_COUNT) "$MAX_BADGE_COUNT+" else count.toString()
 		}
 		if (savedInstanceState == null) {
 			val initial = intent.getStringExtra(EXTRA_TAB)
@@ -162,6 +165,8 @@ class SourcesManagerActivity : BaseActivity<ActivitySourcesManagerBinding>(), Ap
 	}
 
 	companion object {
+
+		private const val MAX_BADGE_COUNT = 99
 
 		const val EXTRA_TAB = "tab"
 

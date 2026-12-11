@@ -10,6 +10,7 @@ import io.github.landwarderer.futon.databinding.ItemSourceManagerBinding
 import io.github.landwarderer.futon.databinding.ItemSourceManagerEmptyBinding
 import io.github.landwarderer.futon.databinding.ItemSourceManagerSectionBinding
 import io.github.landwarderer.futon.settings.sources.manager.resetRow
+import io.github.landwarderer.futon.settings.sources.manager.setIconAction
 import io.github.landwarderer.futon.settings.sources.manager.sourceRowSummary
 
 interface KotatsuSourcesListener {
@@ -57,7 +58,7 @@ private fun sourceDelegate(
 ) {
 
 	binding.root.setOnClickListener { listener.onSourceClick(item) }
-	binding.buttonAction.setOnClickListener { listener.onSourceAction(item) }
+	binding.buttonIcon.setOnClickListener { listener.onSourceAction(item) }
 	binding.switchEnabled.setOnClickListener { listener.onSourceAction(item) }
 
 	bind {
@@ -83,8 +84,7 @@ private fun sourceDelegate(
 			binding.switchEnabled.isVisible = true
 			binding.switchEnabled.isChecked = isInPreset
 		} else {
-			binding.buttonAction.isVisible = true
-			binding.buttonAction.setText(R.string.add)
+			binding.setIconAction(R.drawable.ic_add, R.string.add)
 		}
 	}
 }

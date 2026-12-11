@@ -88,8 +88,7 @@ class ExploreFragment :
 			addItemDecoration(TypedListSpacingDecoration(context, false))
 			checkNotNull(sourceSelectionController).attachToRecyclerView(this)
 		}
-		addMenuProvider(ExploreMenuProvider(binding.root.context, router) { viewModel.extensionUpdateCount.value })
-		viewModel.extensionUpdateCount.observe(viewLifecycleOwner) { activity?.invalidateMenu() }
+		addMenuProvider(ExploreMenuProvider(binding.root.context, router))
 		viewModel.content.observe(viewLifecycleOwner, checkNotNull(exploreAdapter))
 		viewModel.onError.observeEvent(viewLifecycleOwner, SnackbarErrorObserver(binding.recyclerView, this))
 		viewModel.onOpenManga.observeEvent(viewLifecycleOwner) { manga ->
@@ -134,10 +133,9 @@ class ExploreFragment :
 		} else if (viewModel.isPresetActive) {
 			// A preset's sources are picked in the catalog, which switches to preset mode.
 			router.openSourcesCatalog()
-		} else if (viewModel.isAllSourcesEnabled.value) {
-			router.openManageSources()
 		} else {
-			router.openSourcesCatalog()
+			// Catalog and Manage both open the enabled sources; the Kotatsu and Mihon tabs are one swipe away.
+			router.openManageSources()
 		}
 	}
 

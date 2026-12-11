@@ -1,6 +1,8 @@
 package io.github.landwarderer.futon.settings.sources.manager
 
 import android.content.Context
+import androidx.annotation.DrawableRes
+import androidx.annotation.StringRes
 import androidx.core.view.isVisible
 import androidx.core.view.updateLayoutParams
 import io.github.landwarderer.futon.R
@@ -21,11 +23,21 @@ internal fun ItemSourceManagerBinding.resetRow() {
 	textViewError.isVisible = false
 	progress.isVisible = false
 	buttonAction.isVisible = false
+	buttonIcon.isVisible = false
 	buttonSecondary.isVisible = false
 	switchEnabled.isVisible = false
 	switchEnabled.setOnCheckedChangeListener(null)
 	buttonExpand.isVisible = false
 	buttonMenu.isVisible = false
+}
+
+/** The row's one action as an icon (install, update, add, cancel), named by [labelRes] for screen readers. */
+internal fun ItemSourceManagerBinding.setIconAction(@DrawableRes iconRes: Int, @StringRes labelRes: Int) {
+	val label = root.context.getString(labelRes)
+	buttonIcon.isVisible = true
+	buttonIcon.setIconResource(iconRes)
+	buttonIcon.contentDescription = label
+	buttonIcon.tooltipText = label
 }
 
 /** Moves a row to the right, under the group or package it belongs to. */
