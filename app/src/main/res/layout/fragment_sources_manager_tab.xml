@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	xmlns:tools="http://schemas.android.com/tools"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:orientation="vertical">
+
+	<HorizontalScrollView
+		android:id="@+id/scrollView_filters"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:clipToPadding="false"
+		android:paddingHorizontal="@dimen/list_spacing_large"
+		android:scrollbars="none">
+
+		<io.github.landwarderer.futon.core.ui.widgets.ChipsView
+			android:id="@+id/chips_filter"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:clipChildren="false"
+			android:clipToPadding="false"
+			android:paddingVertical="@dimen/margin_small"
+			app:chipStyle="@style/Widget.Futon.Chip.Filter"
+			app:selectionRequired="false"
+			app:singleLine="true"
+			app:singleSelection="false" />
+
+	</HorizontalScrollView>
+
+	<FrameLayout
+		android:layout_width="match_parent"
+		android:layout_height="0dp"
+		android:layout_weight="1">
+
+		<androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+			android:id="@+id/swipeRefresh"
+			android:layout_width="match_parent"
+			android:layout_height="match_parent"
+			android:enabled="false">
+
+			<io.github.landwarderer.futon.core.ui.list.fastscroll.FastScrollRecyclerView
+				android:id="@+id/recyclerView"
+				android:layout_width="match_parent"
+				android:layout_height="match_parent"
+				android:clipToPadding="false"
+				android:paddingBottom="@dimen/list_spacing_large"
+				app:bubbleSize="normal"
+				app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+				tools:listitem="@layout/item_source_manager" />
+
+		</androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+
+		<com.google.android.material.progressindicator.LinearProgressIndicator
+			android:id="@+id/progress"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:layout_gravity="top"
+			android:indeterminate="true"
+			android:visibility="gone"
+			tools:visibility="visible" />
+
+	</FrameLayout>
+
+</LinearLayout>

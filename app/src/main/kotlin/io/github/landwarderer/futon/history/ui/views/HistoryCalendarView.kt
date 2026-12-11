@@ -8,6 +8,7 @@ import android.view.ViewGroup
 import androidx.core.view.isVisible
 import androidx.core.view.updatePadding
 import androidx.recyclerview.widget.GridLayoutManager
+import androidx.recyclerview.widget.ConcatAdapter
 import androidx.recyclerview.widget.RecyclerView
 import androidx.viewbinding.ViewBinding
 import io.github.landwarderer.futon.R
@@ -19,6 +20,8 @@ import io.github.landwarderer.futon.databinding.ItemHistoryCalendarSummaryBindin
 import io.github.landwarderer.futon.databinding.ItemHistoryCalendarWeekdayBinding
 import io.github.landwarderer.futon.databinding.ItemHistorySessionBinding
 import io.github.landwarderer.futon.history.domain.leadingCalendarBlanks
+import io.github.landwarderer.futon.history.ui.stats.HistoryStatsCardModel
+import io.github.landwarderer.futon.history.ui.stats.HistoryStatsHeaderAdapter
 import org.koitharu.kotatsu.parsers.model.Manga
 import java.time.DayOfWeek
 import java.time.LocalDate
@@ -45,6 +48,7 @@ private const val TYPE_SESSION = 5
 class HistoryCalendarView(
 	context: Context,
 	private val onOpen: (Manga) -> Unit,
+	onStatsClick: () -> Unit,
 ) : RecyclerView(context), HistoryModeView {
 
 	private sealed interface Row {
@@ -68,6 +72,8 @@ class HistoryCalendarView(
 	private var month = YearMonth.now()
 	private var selected = LocalDate.now()
 	private var isStatsEnabled = false
+	private val headerAdapter = HistoryStatsHeaderAdapter(onStatsClick)
+	private val contentAdapter = CalendarAdapter()
 
 	init {
 		val horizontal = dp(16)
@@ -76,13 +82,18 @@ class HistoryCalendarView(
 		itemAnimator = null
 		layoutManager = GridLayoutManager(context, DAYS_IN_WEEK).apply {
 			spanSizeLookup = object : GridLayoutManager.SpanSizeLookup() {
-				override fun getSpanSize(position: Int) = when (rows[position]) {
+				override fun getSpanSize(position: Int) = when (rows.getOrNull(position - headerAdapter.itemCount)) {
+					null -> DAYS_IN_WEEK
 					is Row.Weekday, is Row.Blank, is Row.Day -> 1
 					else -> DAYS_IN_WEEK
 				}
 			}
 		}
-		adapter = CalendarAdapter()
+		adapter = ConcatAdapter(
+			ConcatAdapter.Config.Builder().setStableIdMode(ConcatAdapter.Config.StableIdMode.ISOLATED_STABLE_IDS).build(),
+			headerAdapter,
+			contentAdapter,
+		)
 	}
 
 	override fun setState(state: HistoryViewsState) {
@@ -93,6 +104,10 @@ class HistoryCalendarView(
 	}
 
 	override val scrollsVertically = true
+
+	override fun setStatsCard(model: HistoryStatsCardModel?) {
+		headerAdapter.model = model
+	}
 
 	override fun setBottomInset(inset: Int) {
 		updatePadding(bottom = inset)
@@ -123,7 +138,7 @@ class HistoryCalendarView(
 		}
 		rows += Row.Summary
 		reads[selected].orEmpty().mapTo(rows) { Row.Session(it) }
-		adapter?.notifyDataSetChanged()
+		contentAdapter.notifyDataSetChanged()
 	}
 
 	private fun showMonth(target: YearMonth) {

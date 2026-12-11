@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Kototoro app StatsScreen.kt WorkStatsCard at 81071b72 (v2.6.5), as a View layout. -->
+<com.google.android.material.card.MaterialCardView
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	xmlns:tools="http://schemas.android.com/tools"
+	style="?materialCardViewFilledStyle"
+	android:layout_width="match_parent"
+	android:layout_height="wrap_content"
+	android:layout_marginBottom="14dp"
+	app:cardBackgroundColor="?attr/colorSurfaceContainerLow"
+	app:cardCornerRadius="20dp">
+
+	<LinearLayout
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:gravity="center_vertical"
+		android:orientation="horizontal"
+		android:padding="16dp">
+
+		<FrameLayout
+			android:layout_width="50dp"
+			android:layout_height="70dp">
+
+			<io.github.landwarderer.futon.image.ui.CoverImageView
+				android:id="@+id/imageView_cover"
+				android:layout_width="match_parent"
+				android:layout_height="match_parent"
+				android:scaleType="centerCrop"
+				app:shapeAppearanceOverlay="@style/ShapeAppearanceOverlay.Futon.Cover.Stats"
+				tools:src="@tools:sample/backgrounds/scenic" />
+
+			<TextView
+				android:id="@+id/textView_rank"
+				android:layout_width="23dp"
+				android:layout_height="23dp"
+				android:layout_margin="5dp"
+				android:background="@drawable/bg_stats_rank"
+				android:gravity="center"
+				android:textAppearance="?attr/textAppearanceLabelMedium"
+				android:textColor="?attr/colorOnSurface"
+				android:textStyle="bold"
+				tools:text="1" />
+
+		</FrameLayout>
+
+		<LinearLayout
+			android:layout_width="0dp"
+			android:layout_height="wrap_content"
+			android:layout_marginStart="12dp"
+			android:layout_weight="1"
+			android:orientation="vertical">
+
+			<LinearLayout
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:gravity="center_vertical"
+				android:orientation="horizontal">
+
+				<TextView
+					android:id="@+id/textView_title"
+					android:layout_width="0dp"
+					android:layout_height="wrap_content"
+					android:layout_weight="1"
+					android:ellipsize="end"
+					android:maxLines="1"
+					android:textAppearance="?attr/textAppearanceTitleSmall"
+					android:textStyle="bold"
+					tools:text="@tools:sample/lorem[3]" />
+
+				<TextView
+					android:id="@+id/textView_duration"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:layout_marginStart="12dp"
+					android:textAppearance="?attr/textAppearanceTitleSmall"
+					android:textStyle="bold"
+					tools:text="3 h 5 min" />
+
+			</LinearLayout>
+
+			<com.google.android.material.progressindicator.LinearProgressIndicator
+				android:id="@+id/progress"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:layout_marginTop="7dp"
+				android:max="1000"
+				app:indicatorTrackGapSize="0dp"
+				app:trackColor="?attr/colorSurfaceContainerHighest"
+				app:trackCornerRadius="3dp"
+				app:trackStopIndicatorSize="0dp"
+				app:trackThickness="5dp" />
+
+			<LinearLayout
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:layout_marginTop="7dp"
+				android:gravity="center_vertical"
+				android:orientation="horizontal">
+
+				<TextView
+					android:id="@+id/textView_kind"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:background="@drawable/bg_stats_kind"
+					android:paddingHorizontal="8dp"
+					android:paddingVertical="3dp"
+					android:textAppearance="?attr/textAppearanceLabelSmall"
+					android:textColor="?attr/colorOnSurfaceVariant"
+					tools:text="Manga" />
+
+				<TextView
+					android:id="@+id/textView_supporting"
+					android:layout_width="0dp"
+					android:layout_height="wrap_content"
+					android:layout_marginStart="8dp"
+					android:layout_weight="1"
+					android:ellipsize="end"
+					android:maxLines="1"
+					android:textAppearance="?attr/textAppearanceBodySmall"
+					android:textColor="?attr/colorOnSurfaceVariant"
+					tools:text="120 pages · 4 sessions" />
+
+			</LinearLayout>
+
+		</LinearLayout>
+
+	</LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>

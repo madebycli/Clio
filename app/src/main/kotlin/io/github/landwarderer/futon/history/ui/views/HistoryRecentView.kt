@@ -8,6 +8,7 @@ import androidx.core.view.isVisible
 import androidx.core.view.updateLayoutParams
 import androidx.core.view.updatePadding
 import androidx.recyclerview.widget.GridLayoutManager
+import androidx.recyclerview.widget.ConcatAdapter
 import androidx.recyclerview.widget.RecyclerView
 import androidx.viewbinding.ViewBinding
 import io.github.landwarderer.futon.R
@@ -18,6 +19,8 @@ import io.github.landwarderer.futon.databinding.ItemHistoryBentoBinding
 import io.github.landwarderer.futon.databinding.ItemHistoryHeaderBinding
 import io.github.landwarderer.futon.databinding.ItemHistoryTileBinding
 import io.github.landwarderer.futon.history.domain.model.HistoryEntry
+import io.github.landwarderer.futon.history.ui.stats.HistoryStatsCardModel
+import io.github.landwarderer.futon.history.ui.stats.HistoryStatsHeaderAdapter
 import org.koitharu.kotatsu.parsers.model.Manga
 import java.time.Instant
 import java.util.concurrent.TimeUnit
@@ -38,6 +41,7 @@ private const val TYPE_SMALL = 3
 class HistoryRecentView(
 	context: Context,
 	private val onOpen: (Manga) -> Unit,
+	onStatsClick: () -> Unit,
 ) : RecyclerView(context), HistoryModeView {
 
 	private sealed interface Row {
@@ -50,6 +54,8 @@ class HistoryRecentView(
 	private val rows = ArrayList<Row>()
 	private val captionColor = context.getThemeColor(materialR.attr.colorSurface, 0.94f)
 	private var isStatsEnabled = false
+	private val headerAdapter = HistoryStatsHeaderAdapter(onStatsClick)
+	private val contentAdapter = RecentAdapter()
 
 	init {
 		val horizontal = dp(12)
@@ -58,14 +64,19 @@ class HistoryRecentView(
 		itemAnimator = null
 		layoutManager = GridLayoutManager(context, TOTAL_SPANS).apply {
 			spanSizeLookup = object : GridLayoutManager.SpanSizeLookup() {
-				override fun getSpanSize(position: Int) = when (rows[position]) {
+				override fun getSpanSize(position: Int) = when (rows.getOrNull(position - headerAdapter.itemCount)) {
+					null -> TOTAL_SPANS
 					is Row.Medium -> MEDIUM_SPANS
 					is Row.Small -> SMALL_SPANS
 					else -> TOTAL_SPANS
 				}
 			}
 		}
-		adapter = RecentAdapter()
+		adapter = ConcatAdapter(
+			ConcatAdapter.Config.Builder().setStableIdMode(ConcatAdapter.Config.StableIdMode.ISOLATED_STABLE_IDS).build(),
+			headerAdapter,
+			contentAdapter,
+		)
 	}
 
 	@SuppressLint("NotifyDataSetChanged")
@@ -80,10 +91,14 @@ class HistoryRecentView(
 			rows += Row.Header
 			earlier.mapTo(rows) { Row.Small(it) }
 		}
-		adapter?.notifyDataSetChanged()
+		contentAdapter.notifyDataSetChanged()
 	}
 
 	override val scrollsVertically = true
+
+	override fun setStatsCard(model: HistoryStatsCardModel?) {
+		headerAdapter.model = model
+	}
 
 	override fun setBottomInset(inset: Int) {
 		updatePadding(bottom = inset)

@@ -26,11 +26,10 @@ class StatsCollector @Inject constructor(
 	private val stats = LongSparseArray<Entry>(1)
 
 	@Synchronized
-	fun onStateChanged(mangaId: Long, state: ReaderState) {
+	fun onStateChanged(mangaId: Long, state: ReaderState, now: Long = System.currentTimeMillis()) {
 		if (!settings.isStatsEnabled) {
 			return
 		}
-		val now = System.currentTimeMillis()
 		val entry = stats[mangaId]
 		if (entry == null) {
 			stats[mangaId] = Entry(

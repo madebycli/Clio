@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The update hint over a source icon in the grid: a translucent primary tint with a glowing primary edge. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+	<item>
+		<shape android:shape="rectangle">
+			<corners android:radius="@dimen/explore_source_update_radius" />
+			<solid android:color="@color/explore_source_update_tint" />
+			<stroke
+				android:width="2dp"
+				android:color="?attr/colorPrimary" />
+		</shape>
+	</item>
+	<item
+		android:bottom="2dp"
+		android:left="2dp"
+		android:right="2dp"
+		android:top="2dp">
+		<shape android:shape="rectangle">
+			<corners android:radius="@dimen/explore_source_update_radius" />
+			<stroke
+				android:width="3dp"
+				android:color="@color/explore_source_update_glow" />
+		</shape>
+	</item>
+</layer-list>

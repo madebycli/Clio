@@ -316,12 +316,9 @@
 
 		</activity>
 		<activity
-			android:name="io.github.landwarderer.futon.settings.sources.catalog.SourcesCatalogActivity"
-			android:label="@string/sources_catalog" />
-		<activity
-			android:name="io.github.landwarderer.futon.settings.sources.extension.ExtensionDownloaderActivity"
+			android:name="io.github.landwarderer.futon.settings.sources.manager.SourcesManagerActivity"
 			android:exported="true"
-			android:label="@string/extensions_manager">
+			android:label="@string/sources_and_extensions">
 			<intent-filter>
 				<action android:name="android.intent.action.VIEW" />
 				<category android:name="android.intent.category.DEFAULT" />

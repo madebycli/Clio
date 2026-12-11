@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Kototoro app details/ui/compose/DetailsRecords.kt ReadingRecordSheet at 81071b72 (v2.6.5), as a View layout. -->
+<LinearLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	xmlns:tools="http://schemas.android.com/tools"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:orientation="vertical">
+
+	<io.github.landwarderer.futon.core.ui.sheet.AdaptiveSheetHeaderBar
+		android:id="@+id/headerBar"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		app:title="@string/reading_record" />
+
+	<androidx.core.widget.NestedScrollView
+		android:id="@+id/scrollView"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:clipToPadding="false"
+		android:scrollIndicators="top">
+
+		<LinearLayout
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:orientation="vertical"
+			android:paddingHorizontal="20dp"
+			android:paddingBottom="20dp">
+
+			<LinearLayout
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:gravity="center_vertical"
+				android:orientation="horizontal">
+
+				<TextView
+					android:id="@+id/textView_title"
+					android:layout_width="0dp"
+					android:layout_height="wrap_content"
+					android:layout_weight="1"
+					android:ellipsize="end"
+					android:maxLines="2"
+					android:textAppearance="?attr/textAppearanceTitleMedium"
+					tools:text="@tools:sample/lorem[4]" />
+
+				<ImageButton
+					android:id="@+id/button_open"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:background="?selectableItemBackgroundBorderless"
+					android:contentDescription="@string/details"
+					android:minWidth="?minTouchTargetSize"
+					android:minHeight="?minTouchTargetSize"
+					android:tooltipText="@string/details"
+					app:srcCompat="@drawable/ic_open_external" />
+
+			</LinearLayout>
+
+			<com.google.android.material.card.MaterialCardView
+				style="?materialCardViewFilledStyle"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:layout_marginTop="14dp"
+				app:cardBackgroundColor="?attr/colorSurfaceContainerLow"
+				app:cardCornerRadius="22dp">
+
+				<LinearLayout
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:orientation="vertical"
+					android:padding="14dp">
+
+					<LinearLayout
+						android:layout_width="match_parent"
+						android:layout_height="wrap_content"
+						android:orientation="horizontal">
+
+						<include
+							android:id="@+id/metric_total"
+							layout="@layout/item_record_metric"
+							android:layout_width="0dp"
+							android:layout_height="wrap_content"
+							android:layout_weight="1.2" />
+
+						<include
+							android:id="@+id/metric_days"
+							layout="@layout/item_record_metric"
+							android:layout_width="0dp"
+							android:layout_height="wrap_content"
+							android:layout_marginStart="16dp"
+							android:layout_weight="0.8" />
+
+						<include
+							android:id="@+id/metric_progress"
+							layout="@layout/item_record_metric"
+							android:layout_width="0dp"
+							android:layout_height="wrap_content"
+							android:layout_marginStart="16dp"
+							android:layout_weight="0.8" />
+
+					</LinearLayout>
+
+					<com.google.android.material.progressindicator.LinearProgressIndicator
+						android:id="@+id/progress"
+						android:layout_width="match_parent"
+						android:layout_height="wrap_content"
+						android:layout_marginTop="10dp"
+						android:max="1000"
+						app:trackCornerRadius="3dp"
+						app:trackThickness="5dp" />
+
+					<TextView
+						android:id="@+id/textView_last"
+						android:layout_width="match_parent"
+						android:layout_height="wrap_content"
+						android:layout_marginTop="10dp"
+						android:ellipsize="end"
+						android:maxLines="1"
+						android:textAppearance="?attr/textAppearanceLabelMedium"
+						tools:text="Recent reading: 12/03/26, 21:14" />
+
+				</LinearLayout>
+
+			</com.google.android.material.card.MaterialCardView>
+
+			<TextView
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:layout_marginTop="18dp"
+				android:text="@string/reading_stats"
+				android:textAppearance="?attr/textAppearanceTitleMedium"
+				android:textStyle="bold" />
+
+			<LinearLayout
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:layout_marginTop="12dp"
+				android:orientation="horizontal">
+
+				<include
+					android:id="@+id/metric_sessions"
+					layout="@layout/item_record_tile"
+					android:layout_width="0dp"
+					android:layout_height="wrap_content"
+					android:layout_weight="1" />
+
+				<include
+					android:id="@+id/metric_units"
+					layout="@layout/item_record_tile"
+					android:layout_width="0dp"
+					android:layout_height="wrap_content"
+					android:layout_marginStart="8dp"
+					android:layout_weight="1" />
+
+				<include
+					android:id="@+id/metric_average"
+					layout="@layout/item_record_tile"
+					android:layout_width="0dp"
+					android:layout_height="wrap_content"
+					android:layout_marginStart="8dp"
+					android:layout_weight="1" />
+
+			</LinearLayout>
+
+			<com.google.android.material.card.MaterialCardView
+				style="?materialCardViewFilledStyle"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:layout_marginTop="12dp"
+				app:cardBackgroundColor="?attr/colorSurfaceContainerLow"
+				app:cardCornerRadius="16dp">
+
+				<LinearLayout
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:orientation="vertical"
+					android:paddingHorizontal="16dp"
+					android:paddingVertical="12dp">
+
+					<io.github.landwarderer.futon.stats.ui.views.StatsBarsView
+						android:id="@+id/chart"
+						android:layout_width="match_parent"
+						android:layout_height="120dp" />
+
+					<LinearLayout
+						android:layout_width="match_parent"
+						android:layout_height="wrap_content"
+						android:layout_marginTop="6dp"
+						android:orientation="horizontal">
+
+						<TextView
+							android:id="@+id/textView_chart_start"
+							android:layout_width="0dp"
+							android:layout_height="wrap_content"
+							android:layout_weight="1"
+							android:textAppearance="?attr/textAppearanceLabelSmall"
+							android:textColor="?attr/colorOnSurfaceVariant"
+							tools:text="13 Sep" />
+
+						<TextView
+							android:id="@+id/textView_chart_end"
+							android:layout_width="0dp"
+							android:layout_height="wrap_content"
+							android:layout_weight="1"
+							android:gravity="end"
+							android:textAppearance="?attr/textAppearanceLabelSmall"
+							android:textColor="?attr/colorOnSurfaceVariant"
+							tools:text="11 Dec" />
+
+					</LinearLayout>
+
+					<TextView
+						android:id="@+id/textView_started"
+						android:layout_width="match_parent"
+						android:layout_height="wrap_content"
+						android:layout_marginTop="8dp"
+						android:textAppearance="?attr/textAppearanceBodySmall"
+						android:textColor="?attr/colorOnSurfaceVariant"
+						tools:text="First read 3 months ago" />
+
+				</LinearLayout>
+
+			</com.google.android.material.card.MaterialCardView>
+
+			<LinearLayout
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:layout_marginTop="18dp"
+				android:gravity="center_vertical"
+				android:orientation="horizontal">
+
+				<TextView
+					android:layout_width="0dp"
+					android:layout_height="wrap_content"
+					android:layout_weight="1"
+					android:text="@string/reading_sessions"
+					android:textAppearance="?attr/textAppearanceTitleMedium"
+					android:textStyle="bold" />
+
+				<TextView
+					android:id="@+id/textView_sessions_count"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:textAppearance="?attr/textAppearanceLabelMedium"
+					android:textColor="?attr/colorPrimary"
+					tools:text="30" />
+
+			</LinearLayout>
+
+			<LinearLayout
+				android:id="@+id/layout_sessions"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:layout_marginTop="8dp"
+				android:orientation="vertical" />
+
+			<TextView
+				android:id="@+id/textView_empty"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:gravity="center"
+				android:paddingVertical="10dp"
+				android:text="@string/no_reading_record"
+				android:textAppearance="?attr/textAppearanceBodyMedium"
+				android:visibility="gone" />
+
+		</LinearLayout>
+
+	</androidx.core.widget.NestedScrollView>
+
+</LinearLayout>

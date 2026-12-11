@@ -12,18 +12,62 @@
 	android:padding="@dimen/list_spacing"
 	tools:layout_width="120dp">
 
-	<io.github.landwarderer.futon.core.ui.image.FaviconView
-		android:id="@+id/imageView_icon"
+	<FrameLayout
 		android:layout_width="72dp"
-		android:layout_height="72dp"
-		android:background="?colorControlHighlight"
-		android:labelFor="@id/textView_title"
-		android:padding="1dp"
-		android:scaleType="fitCenter"
-		app:iconStyle="@style/FaviconDrawable.Large"
-		app:shapeAppearance="?shapeAppearanceCornerMedium"
-		app:strokeColor="?colorOutline"
-		app:strokeWidth="1dp" />
+		android:layout_height="72dp">
+
+		<io.github.landwarderer.futon.core.ui.image.FaviconView
+			android:id="@+id/imageView_icon"
+			android:layout_width="match_parent"
+			android:layout_height="match_parent"
+			android:background="?colorControlHighlight"
+			android:labelFor="@id/textView_title"
+			android:padding="1dp"
+			android:scaleType="fitCenter"
+			app:iconStyle="@style/FaviconDrawable.Large"
+			app:shapeAppearance="?shapeAppearanceCornerMedium"
+			app:strokeColor="?colorOutline"
+			app:strokeWidth="1dp" />
+
+		<!--
+		An extension update: a translucent tint with a glowing edge and the update icon over the source icon, which
+		stays visible below it. A spinner replaces the icon while the update downloads.
+		-->
+		<FrameLayout
+			android:id="@+id/layout_update"
+			android:layout_width="match_parent"
+			android:layout_height="match_parent"
+			android:background="@drawable/bg_explore_source_update"
+			android:contentDescription="@string/extension_update_available_short"
+			android:visibility="gone"
+			tools:visibility="visible">
+
+			<ImageView
+				android:id="@+id/imageView_update"
+				android:layout_width="28dp"
+				android:layout_height="28dp"
+				android:layout_gravity="center"
+				android:background="@drawable/bg_explore_source_update_icon"
+				android:importantForAccessibility="no"
+				android:padding="4dp"
+				android:src="@drawable/ic_app_update"
+				app:tint="?colorOnPrimary" />
+
+			<com.google.android.material.progressindicator.CircularProgressIndicator
+				android:id="@+id/progress_update"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:layout_gravity="center"
+				android:importantForAccessibility="no"
+				android:indeterminate="true"
+				android:visibility="gone"
+				app:indicatorColor="?colorPrimary"
+				app:indicatorSize="32dp"
+				app:trackThickness="3dp" />
+
+		</FrameLayout>
+
+	</FrameLayout>
 
 	<TextView
 		android:id="@+id/textView_title"
@@ -39,14 +83,5 @@
 		android:textAppearance="?attr/textAppearanceBodyMedium"
 		tools:drawableStart="@drawable/ic_pin_small"
 		tools:text="@tools:sample/lorem[0]" />
-
-	<TextView
-		android:id="@+id/textView_origin"
-		android:layout_width="match_parent"
-		android:layout_height="wrap_content"
-		android:gravity="center_horizontal"
-		android:textAlignment="center"
-		android:textAppearance="?attr/textAppearanceCaption"
-		tools:text="Mihon extension" />
 
 </LinearLayout>

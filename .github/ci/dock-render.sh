@@ -2,7 +2,8 @@
 # Test-only: draws the navigation dock in every style and option on a real emulator and keeps the screenshots, so the
 # dock is looked at, not only measured. Usage: dock-render.sh OUT_DIR APK [all|quick]
 # Writes OUT_DIR/dock/*.png (bottom of the screen), OUT_DIR/full/*.png (whole screen), OUT_DIR/settings/*.png,
-# OUT_DIR/views/*.png (history views, feed), OUT_DIR/logcat-*.txt and OUT_DIR/run.log.
+# OUT_DIR/views/*.png (history views, feed), OUT_DIR/sources/*.png (sources screen), OUT_DIR/stats/*.png
+# (statistics), OUT_DIR/logcat-*.txt and OUT_DIR/run.log.
 set -u
 OUT=${1:?out dir}
 APK=${2:?apk}
@@ -234,6 +235,40 @@ genres = ['Action', 'Adventure', 'Comedy', 'Drama', 'Fantasy', 'Historical', 'Ho
 for t, genre in enumerate(genres):
 	insert('tags', {'tag_id': 600001 + t, 'title': genre, 'key': genre.lower(), 'source': 'MANGADEX', 'pinned': 0})
 	insert('manga_tags', {'manga_id': 700001, 'tag_id': 600001 + t})
+# Three novels (in the history, hidden in the manga mode) and some genres for the other titles, for the statistics.
+for n, title in enumerate(['River of Stars', 'The Last Archivist', 'Moth and Lantern']):
+	mid = 700017 + n
+	insert('manga', {
+		'manga_id': mid, 'title': title, 'url': f'/novel/{n}', 'public_url': f'https://example.org/novel/{n}',
+		'rating': -1.0, 'nsfw': 0, 'cover_url': f'file://{covers}/{13 + n:02d}.png', 'source': 'ROYALROAD',
+	})
+	insert('history', {
+		'manga_id': mid, 'created_at': now - n * 3600000 * 30, 'updated_at': now - n * 3600000 * 30,
+		'chapter_id': 1, 'page': 0, 'scroll': 0.0, 'percent': 0.3 + n * 0.2, 'deleted_at': 0, 'chapters': 120,
+	})
+for i in range(1, 10):
+	for t in ((i * 3) % 12, (i * 5 + 2) % 12, (i * 7 + 4) % 12):
+		insert('manga_tags', {'manga_id': 700001 + i, 'tag_id': 600001 + t})
+# Reading sessions over the last 75 days, as the reader records them (start, duration in ms, pages), none
+# overlapping. Every day of the last three has reading, so a streak shows.
+import random
+rnd = random.Random(11)
+day0 = time.mktime(time.localtime()[:3] + (0, 0, 0, 0, 0, -1)) * 1000
+readers = [700001 + i for i in range(10)] + [700017, 700018, 700019]
+weights = [9, 6, 5, 4, 3, 3, 2, 2, 1, 1, 4, 3, 2]
+for d in range(75):
+	if d > 2 and rnd.random() > 0.55:
+		continue
+	start = day0 - d * 86400000 + rnd.choice([7, 12, 18, 20, 21, 22]) * 3600000 + rnd.randint(0, 40) * 60000
+	for _ in range(rnd.randint(1, 3)):
+		mid = rnd.choices(readers, weights)[0]
+		minutes = rnd.randint(6, 48)
+		start_ms = int(start)
+		if start_ms + minutes * 60000 > now:
+			break
+		pages = rnd.randint(1, 3) if mid >= 700017 else minutes * rnd.randint(2, 4)
+		insert('stats', {'manga_id': mid, 'started_at': start_ms, 'duration': minutes * 60000, 'pages': pages})
+		start += (minutes + rnd.randint(5, 90)) * 60000
 db.commit()
 db.execute('PRAGMA wal_checkpoint(TRUNCATE)')
 db.close()
@@ -574,6 +609,265 @@ PY
 			ffmpeg -v error -i "$f" -vf "fps=20,scale=360:-1" "$OUT/details/frames-$n/%03d.png" || true
 		done
 	fi
+fi
+# The sources screen (Clio 11.1): the three tabs, a repository link with its confirmation, the extension list of a
+# real repository, the repository sheet and a filter dialog, dark and light.
+if [ "$IS_LEGACY" = 0 ]; then
+	mkdir -p "$OUT/sources"
+	SOURCES=$PKG/io.github.landwarderer.futon.settings.sources.manager.SourcesManagerActivity
+	# Taps the node with resource id $1 (android:id/button1 is a dialog's positive button).
+	tap_id() {
+		dump_ui
+		local xy
+		xy=$(python3 - "$TMP/ui.xml" "$1" <<'PY'
+import re, sys, xml.etree.ElementTree as ET
+root = ET.parse(sys.argv[1]).getroot()
+for n in root.iter('node'):
+	if (n.get('resource-id') or '') == sys.argv[2] or (n.get('resource-id') or '').endswith(':id/' + sys.argv[2]):
+		x1, y1, x2, y2 = map(int, re.findall(r'\d+', n.get('bounds')))
+		print((x1 + x2) // 2, (y1 + y2) // 2)
+		break
+PY
+)
+		if [ -z "$xy" ]; then
+			log "no node with id '$1'"
+			return 1
+		fi
+		adb shell input tap $xy
+	}
+	# Taps the first node on screen whose text starts with $1: the tabs next to the shown one are in the tree too.
+	tap_visible() {
+		dump_ui
+		local xy
+		xy=$(python3 - "$TMP/ui.xml" "$1" <<'PY'
+import re, sys, xml.etree.ElementTree as ET
+root = ET.parse(sys.argv[1]).getroot()
+width = int(re.findall(r'\d+', root.find('node').get('bounds'))[2])
+for n in root.iter('node'):
+	text, desc = n.get('text') or '', n.get('content-desc') or ''
+	if not (text.startswith(sys.argv[2]) or desc.startswith(sys.argv[2])):
+		continue
+	x1, y1, x2, y2 = map(int, re.findall(r'\d+', n.get('bounds')))
+	if x2 > x1 and y2 > y1 and 0 <= x1 < width:
+		print((x1 + x2) // 2, (y1 + y2) // 2)
+		break
+PY
+)
+		if [ -z "$xy" ]; then
+			log "no visible node '$1'"
+			return 1
+		fi
+		adb shell input tap $xy
+	}
+	sources_shot() {
+		full_shot "$OUT/sources/$1.png"
+		log "sources $1"
+	}
+	# A repository link, as a browser hands it over: the extension tab opens and asks with name, link and key.
+	adb shell am force-stop $PKG
+	adb shell am start -W -a android.intent.action.VIEW \
+		-d "tachiyomi://add-repo?url=https://raw.githubusercontent.com/keiyoushi/extensions/repo/index.min.json" \
+		$PKG > /dev/null
+	sleep 10
+	sources_shot dark_0_repo-confirm
+	if tap_id android:id/button1; then
+		sleep 15
+		sources_shot dark_0_repo-added
+	fi
+	for theme in dark light; do
+		if [ "$theme" = dark ]; then
+			adb shell cmd uimode night yes > /dev/null 2>&1
+		else
+			adb shell cmd uimode night no > /dev/null 2>&1
+		fi
+		adb shell am force-stop $PKG
+		adb shell am start -W -n "$SOURCES" > /dev/null
+		sleep 6
+		sources_shot "${theme}_1_sources"
+		if tap_id button_menu; then
+			sleep 1
+			sources_shot "${theme}_1b_source-menu"
+			adb shell input keyevent KEYCODE_BACK
+			sleep 1
+		fi
+		if tap_visible "Mihon"; then
+			sleep 8
+			sources_shot "${theme}_2_mihon"
+			adb shell input swipe 540 1700 540 700 400
+			sleep 2
+			sources_shot "${theme}_2b_mihon-scrolled"
+			if tap_visible "Language"; then
+				sleep 2
+				sources_shot "${theme}_2c_language-filter"
+				# The search narrows the list; the checks stay.
+				if tap_id editText_search; then
+					adb shell input text "port"
+					sleep 2
+					adb shell input keyevent KEYCODE_BACK
+					sleep 1
+					sources_shot "${theme}_2c2_language-search"
+				fi
+				adb shell input keyevent KEYCODE_BACK
+				sleep 1
+			fi
+			adb shell input swipe 540 700 540 1900 300
+			adb shell input swipe 540 700 540 1900 300
+			sleep 1
+			if tap_visible "Repositories"; then
+				sleep 3
+				sources_shot "${theme}_2d_repositories"
+				adb shell input keyevent KEYCODE_BACK
+				sleep 1
+			fi
+		fi
+		if tap_visible "Kotatsu"; then
+			sleep 6
+			sources_shot "${theme}_3_kotatsu"
+			adb shell input swipe 540 1700 540 700 400
+			sleep 2
+			sources_shot "${theme}_3b_kotatsu-scrolled"
+		fi
+	done
+	adb shell cmd uimode night yes > /dev/null 2>&1
+	# The Explore tab: its toolbar (mode switch, downloads, menu) in the list and the grid view.
+	for grid in false true; do
+		set_prefs sources_grid=boolean:$grid
+		launch 6
+		if tap Explore; then
+			sleep 6
+			sources_shot "explore_grid-$grid"
+		fi
+	done
+	set_prefs sources_grid=remove:
+	# Settings > Appearance with the modern chapter dock on: its gap slider right below the switch.
+	set_prefs details_pill_dock=boolean:true
+	adb shell am force-stop $PKG
+	adb shell am start -W -n "$SETTINGS" > /dev/null
+	sleep 3
+	if scroll_to_and_tap "Appearance" && sleep 2 && scroll_to_and_tap "Chapter dock gap" > /dev/null; then
+		sleep 2
+		sources_shot "settings_chapter-dock-gap"
+	fi
+	set_prefs details_pill_dock=remove:
+	adb logcat -d > "$OUT/logcat-sources.txt" 2>&1
+	adb logcat -c
+fi
+# Reading statistics (Clio 11.2) over the seeded sessions: the History card in each background and size and in each
+# history view, the statistics screen, a title's reading record and the card's settings with its preview, dark and
+# light.
+if [ "$IS_LEGACY" = 0 ]; then
+	mkdir -p "$OUT/stats"
+	STATS=$PKG/io.github.landwarderer.futon.stats.ui.StatsActivity
+	stats_shot() {
+		full_shot "$OUT/stats/$1.png"
+		log "stats $1"
+	}
+	set_prefs stats_on=boolean:true history_view_mode=string:RECENT dock_style=string:FLOATING
+	for bg in BLURRED_COVER THEME NONE; do
+		for size in NORMAL BAR; do
+			set_prefs history_stats_card_background=string:$bg history_stats_card_size=string:$size
+			launch 8
+			stats_shot "history_${bg}_${size}"
+		done
+	done
+	set_prefs history_stats_card_background=remove: history_stats_card_size=remove:
+	for mode in LIST CALENDAR SHELF WHEEL; do
+		set_prefs history_view_mode=string:$mode
+		launch 8
+		stats_shot "history_view_$mode"
+	done
+	set_prefs history_view_mode=string:RECENT
+	for theme in dark light; do
+		if [ "$theme" = dark ]; then
+			adb shell cmd uimode night yes > /dev/null 2>&1
+		else
+			adb shell cmd uimode night no > /dev/null 2>&1
+			set_prefs history_stats_card_background=string:THEME
+			launch 8
+			stats_shot "light_history_THEME"
+			set_prefs history_stats_card_background=remove:
+			launch 8
+			stats_shot "light_history_BLURRED_COVER"
+		fi
+		adb shell am force-stop $PKG
+		adb shell am start -W -n "$STATS" > /dev/null
+		sleep 6
+		stats_shot "${theme}_1_week"
+		adb shell input swipe 540 1800 540 700 400
+		sleep 2
+		stats_shot "${theme}_2_week-scrolled"
+		adb shell input swipe 540 1800 540 700 400
+		sleep 2
+		stats_shot "${theme}_3_week-scrolled"
+		adb shell input swipe 540 1800 540 700 400
+		sleep 2
+		stats_shot "${theme}_4_week-end"
+		adb shell input swipe 540 600 540 1900 300
+		adb shell input swipe 540 600 540 1900 300
+		adb shell input swipe 540 600 540 1900 300
+		sleep 1
+		if tap_visible "Week"; then
+			sleep 1
+			stats_shot "${theme}_5_period-menu"
+			if tap_visible "All time"; then
+				sleep 4
+				stats_shot "${theme}_6_all-time"
+				adb shell input swipe 540 1800 540 700 400
+				sleep 2
+				stats_shot "${theme}_7_all-time-scrolled"
+				adb shell input swipe 540 600 540 1900 300
+				adb shell input swipe 540 600 540 1900 300
+				sleep 1
+			fi
+		fi
+		if tap_visible "Novels"; then
+			sleep 4
+			stats_shot "${theme}_8_novels"
+		fi
+		if tap_visible "Manga"; then
+			sleep 4
+			stats_shot "${theme}_9_manga"
+		fi
+		# A title's reading record, from the list of the most read titles.
+		if scroll_to_and_tap "Northern Lights"; then
+			sleep 3
+			stats_shot "${theme}_10_record"
+			adb shell input swipe 540 1700 540 500 400
+			sleep 2
+			stats_shot "${theme}_11_record-scrolled"
+			adb shell input keyevent KEYCODE_BACK
+			sleep 1
+		fi
+	done
+	adb shell cmd uimode night yes > /dev/null 2>&1
+	# The card's settings: its preview follows the chosen background and size; with statistics off it is disabled.
+	for state in on off; do
+		if [ "$state" = off ]; then
+			set_prefs stats_on=boolean:false
+		else
+			set_prefs history_stats_card_background=string:BLURRED_COVER
+		fi
+		adb shell am force-stop $PKG
+		adb shell am start -W -n "$SETTINGS" > /dev/null
+		sleep 3
+		if scroll_to_and_tap "Appearance" && sleep 2 && scroll_to_and_tap "History"; then
+			sleep 3
+			scroll_to_and_tap "Statistics card" > /dev/null
+			sleep 2
+			stats_shot "settings_${state}"
+			if [ "$state" = on ] && scroll_to_and_tap "Size"; then
+				sleep 1
+				stats_shot "settings_size-dialog"
+				if tap_visible "Bar"; then
+					sleep 2
+					stats_shot "settings_on_bar"
+				fi
+			fi
+		fi
+	done
+	set_prefs stats_on=remove: history_stats_card_background=remove: history_stats_card_size=remove:
+	adb logcat -d > "$OUT/logcat-stats.txt" 2>&1
+	adb logcat -c
 fi
 adb logcat -d > "$OUT/logcat-end.txt" 2>&1
 adb shell am force-stop $PKG

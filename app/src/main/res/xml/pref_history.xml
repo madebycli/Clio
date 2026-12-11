@@ -25,4 +25,38 @@
 
     </PreferenceCategory>
 
+    <PreferenceCategory
+        android:key="history_stats_card_category"
+        android:title="@string/history_stats_card">
+
+        <io.github.landwarderer.futon.settings.history.HistoryStatsCardPreference
+            android:key="history_stats_card_preview"
+            android:title="@string/history_stats_card" />
+
+        <SwitchPreferenceCompat
+            android:defaultValue="true"
+            android:key="history_stats_card"
+            android:summary="@string/history_stats_card_summary"
+            android:title="@string/history_stats_card_show" />
+
+        <ListPreference
+            android:defaultValue="BLURRED_COVER"
+            android:dependency="history_stats_card"
+            android:entries="@array/history_stats_card_backgrounds"
+            android:entryValues="@array/history_stats_card_backgrounds_values"
+            android:key="history_stats_card_background"
+            android:title="@string/history_stats_card_background"
+            app:useSimpleSummaryProvider="true" />
+
+        <ListPreference
+            android:defaultValue="NORMAL"
+            android:dependency="history_stats_card"
+            android:entries="@array/history_stats_card_sizes"
+            android:entryValues="@array/history_stats_card_sizes_values"
+            android:key="history_stats_card_size"
+            android:title="@string/history_stats_card_size"
+            app:useSimpleSummaryProvider="true" />
+
+    </PreferenceCategory>
+
 </PreferenceScreen>

@@ -347,6 +347,11 @@ class NovelReaderActivity :
 		isSliderTracking = true
 	}
 
+	override fun onPause() {
+		super.onPause()
+		viewModel.onPause()
+	}
+
 	override fun onStopTrackingTouch(slider: Slider) {
 		isSliderTracking = false
 		val percent = slider.value / 100f

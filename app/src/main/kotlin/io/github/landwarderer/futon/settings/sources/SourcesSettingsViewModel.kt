@@ -30,10 +30,6 @@ class SourcesSettingsViewModel @Inject constructor(
 		.withErrorHandling()
 		.stateIn(viewModelScope + Dispatchers.IO, SharingStarted.Eagerly, -1)
 
-	val availableSourcesCount = sourcesRepository.observeAvailableSourcesCount()
-		.withErrorHandling()
-		.stateIn(viewModelScope + Dispatchers.IO, SharingStarted.Eagerly, -1)
-
 	val isLinksEnabled = MutableStateFlow(isLinksEnabled())
 
 	fun setLinksEnabled(isEnabled: Boolean) {

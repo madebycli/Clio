@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Kototoro core-ui ReadingStatsCards.kt StatsKindBreakdownCard row at 81071b72 (v2.6.5), as a View layout. -->
+<LinearLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	xmlns:tools="http://schemas.android.com/tools"
+	android:layout_width="match_parent"
+	android:layout_height="wrap_content"
+	android:orientation="vertical"
+	android:paddingTop="14dp">
+
+	<LinearLayout
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:gravity="center_vertical"
+		android:orientation="horizontal">
+
+		<View
+			android:id="@+id/view_dot"
+			android:layout_width="10dp"
+			android:layout_height="10dp"
+			android:layout_marginEnd="8dp"
+			android:background="@drawable/bg_stats_dot" />
+
+		<TextView
+			android:id="@+id/textView_label"
+			android:layout_width="0dp"
+			android:layout_height="wrap_content"
+			android:layout_weight="1"
+			android:ellipsize="end"
+			android:maxLines="1"
+			android:textAppearance="?attr/textAppearanceBodyMedium"
+			tools:text="Manga" />
+
+		<TextView
+			android:id="@+id/textView_value"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:layout_marginStart="8dp"
+			android:textAppearance="?attr/textAppearanceLabelLarge"
+			android:textColor="?attr/colorOnSurfaceVariant"
+			tools:text="5 h 12 min · 64%" />
+
+	</LinearLayout>
+
+	<com.google.android.material.progressindicator.LinearProgressIndicator
+		android:id="@+id/progress"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:layout_marginTop="7dp"
+		android:max="1000"
+		app:indicatorTrackGapSize="0dp"
+		app:trackColor="?attr/colorSurfaceContainerHighest"
+		app:trackCornerRadius="4dp"
+		app:trackStopIndicatorSize="0dp"
+		app:trackThickness="7dp" />
+
+</LinearLayout>
