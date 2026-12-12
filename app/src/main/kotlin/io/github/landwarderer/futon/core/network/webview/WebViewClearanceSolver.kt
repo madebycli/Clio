@@ -19,13 +19,13 @@ import android.webkit.WebViewClient
 import androidx.core.content.ContextCompat
 import androidx.core.util.Predicate
 import dagger.hilt.android.qualifiers.ApplicationContext
-import org.skepsun.kototoro.core.network.cloudflare.CLEARANCE_COOKIE_NAMES
-import org.skepsun.kototoro.core.network.cloudflare.ClearanceSolveDecision
-import org.skepsun.kototoro.core.network.cloudflare.ClearanceSolveTracker
-import org.skepsun.kototoro.core.network.cloudflare.ClearanceSolver
-import org.skepsun.kototoro.core.network.cloudflare.safeForBrowser
-import org.skepsun.kototoro.core.network.webview.CF_STATE_JS as CF_PAGE_STATE_JS
-import org.skepsun.kototoro.core.network.webview.parseCloudFlarePageState
+import io.github.landwarderer.futon.core.network.cloudflare.CLEARANCE_COOKIE_NAMES
+import io.github.landwarderer.futon.core.network.cloudflare.ClearanceSolveDecision
+import io.github.landwarderer.futon.core.network.cloudflare.ClearanceSolveTracker
+import io.github.landwarderer.futon.core.network.cloudflare.ClearanceSolver
+import io.github.landwarderer.futon.core.network.cloudflare.safeForBrowser
+import io.github.landwarderer.futon.core.network.webview.CF_PAGE_STATE_JS
+import io.github.landwarderer.futon.core.network.webview.parseCloudFlarePageState
 import io.github.landwarderer.futon.core.network.UserAgentProvider
 import io.github.landwarderer.futon.core.network.cookies.MutableCookieJar
 import io.github.landwarderer.futon.core.network.proxy.ProxyProvider

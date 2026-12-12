@@ -11,7 +11,7 @@ import androidx.lifecycle.DefaultLifecycleObserver
 import androidx.lifecycle.LifecycleOwner
 import androidx.lifecycle.ProcessLifecycleOwner
 import dagger.hilt.android.qualifiers.ApplicationContext
-import org.skepsun.kototoro.core.network.webview.CloudflareSolveCoordinator
+import io.github.landwarderer.futon.core.network.webview.CloudflareSolveCoordinator
 import io.github.landwarderer.futon.R
 import io.github.landwarderer.futon.browser.cloudflare.CloudFlareActivity
 import io.github.landwarderer.futon.browser.cloudflare.CloudFlareHiddenActivity

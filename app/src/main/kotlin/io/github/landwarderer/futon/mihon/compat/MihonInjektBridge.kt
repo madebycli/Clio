@@ -6,7 +6,7 @@ import android.content.SharedPreferences
 import android.util.Log
 import androidx.preference.PreferenceManager
 import eu.kanade.tachiyomi.network.NetworkHelper
-import org.skepsun.kototoro.core.network.webview.CloudflareSolveCoordinator
+import io.github.landwarderer.futon.core.network.webview.CloudflareSolveCoordinator
 import io.github.landwarderer.futon.core.network.UserAgentProvider
 import io.github.landwarderer.futon.core.network.webview.WebViewClearanceSolver
 import io.github.landwarderer.futon.core.prefs.AppSettings

@@ -56,29 +56,10 @@ When asked whether there is something new upstream:
 ## Kototoro
 
 `Kototoro-app/Kototoro` shares the lineage and is the model for some of Clio's UI and its Mihon layer. Code is copied
-from it only when a task asks for that, in one of two ways (details in `third_party/kototoro/README.md`).
-
-Vendored modules (`third_party/kototoro/modules.txt`, today `core-cloudflare` as Gradle project `:kototoro-cloudflare`)
-are copied verbatim with their package and tests:
-
-- Update them only with `scripts/sync-kototoro.sh [tag]`, locally or through the workflow "Kototoro sync" (by hand),
-  which opens a PR.
-- Never edit their sources. A Clio change is a patch in `third_party/kototoro/patches/`, made against the upstream file
-  without the two header lines, and listed with its reason in the README.
-- Their `build.gradle` belongs to Clio and is kept by the script.
-
-Ported files depend on Kototoro's app classes and are adapted by hand into Clio's packages:
+from it only when a task asks for that. Then:
 
 - Read the source at a fixed commit and copy values, formulas and animations as they are; adapt only names, imports,
   dependency injection, and Compose to Views where needed.
 - Port its tests along with the code.
 - Keep Kototoro's Apache-2.0 notice in a header of each copied or adapted file: the source path, the commit, and that
   it was modified (license text in `docs/licenses/Kototoro-Apache-2.0.txt`).
-- A ported file of the Mihon host or its network path belongs in `third_party/kototoro/ported-files.txt` with the
-  commit it was ported from or reviewed against. After porting or reviewing it, update that commit and run the sync
-  script, so `PORT-STATUS.md` shows what is still open. Deliberate differences go in the README.
-
-Run the sync before each feature release (X.Y) and when an extension source behind Cloudflare breaks. The vendored
-module rarely changes; the fixes that matter usually show up as ported files in `PORT-STATUS.md`. Port those that
-change behaviour (Cloudflare solving, cookies, user agent, Mihon loading) and tell the user what was taken and why;
-skip refactors, and list what was left out on purpose in the README.

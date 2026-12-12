@@ -12,11 +12,10 @@ Local builds are fast feedback only.
 
 | Workflow | Runs on | Does |
 |---|---|---|
-| `pr-checks.yml` "PR checks" | Every PR into `devel` | Full unit suite with `:kototoro-cloudflare:test`, debug build, instrumented tests compile; signed optimized APKs verified by `scripts/verify-release-apks.sh` |
+| `pr-checks.yml` "PR checks" | Every PR into `devel` | Full unit suite, debug build, instrumented tests compile; signed optimized APKs verified by `scripts/verify-release-apks.sh` |
 | `main-screen-android.yml` | PRs touching the dock, main screen, details or settings UI | Android 16 emulator tests of the dock and main screen; Android 14 renders of every dock style and option, the settings page, history views and the modern chapter dock |
 | `database-android.yml` | PRs touching Room code, the cookie jar or their tests | Room and cookie jar tests on an Android 16 emulator |
 | `release.yml` | Push of `release/*` or `preview/*` | Regression tests, signed APKs, verification, GitHub release (skill `clio-release`) |
-| `kototoro-sync.yml` "Kototoro sync" | By hand | Runs `scripts/sync-kototoro.sh`, builds, opens a PR into `devel` and starts PR checks on it (a PR opened by the workflow token starts none itself) |
 | `discord_notifications.yml`, `issue_moderator.yml` | Upstream workflows | Notifications and issue moderation |
 
 All of them can be started by hand with `workflow_dispatch` except the release and upstream ones.

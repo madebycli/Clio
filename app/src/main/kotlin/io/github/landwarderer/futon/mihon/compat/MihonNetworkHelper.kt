@@ -9,9 +9,9 @@ import eu.kanade.tachiyomi.network.NetworkHelper
 import eu.kanade.tachiyomi.network.interceptor.CloudflareInterceptor
 import eu.kanade.tachiyomi.network.interceptor.UncaughtExceptionInterceptor
 import eu.kanade.tachiyomi.network.interceptor.UserAgentInterceptor
-import org.skepsun.kototoro.core.network.cloudflare.ClearanceSolver
-import org.skepsun.kototoro.core.network.cloudflare.solveClearanceAndRetry
-import org.skepsun.kototoro.core.network.webview.CloudflareSolveCoordinator
+import io.github.landwarderer.futon.core.network.cloudflare.ClearanceSolver
+import io.github.landwarderer.futon.core.network.cloudflare.solveClearanceAndRetry
+import io.github.landwarderer.futon.core.network.webview.CloudflareSolveCoordinator
 import io.github.landwarderer.futon.core.exceptions.CloudFlareBlockedException
 import io.github.landwarderer.futon.core.exceptions.CloudFlareProtectedException
 import io.github.landwarderer.futon.core.network.CloudFlareInterceptor as FutonCloudFlareInterceptor

@@ -36,10 +36,10 @@ import io.github.landwarderer.futon.core.model.MangaSource
 import io.github.landwarderer.futon.core.nav.AppRouter
 import io.github.landwarderer.futon.core.network.cookies.MutableCookieJar
 import io.github.landwarderer.futon.core.network.webview.CF_STATE_JS
-import org.skepsun.kototoro.core.network.cloudflare.ClearanceSolveTracker
-import org.skepsun.kototoro.core.network.webview.CloudFlarePageState
-import org.skepsun.kototoro.core.network.webview.parseCloudFlarePageState
-import org.skepsun.kototoro.core.network.webview.CF_STATE_JS as KOTOTORO_PAGE_STATE_JS
+import io.github.landwarderer.futon.core.network.cloudflare.ClearanceSolveTracker
+import io.github.landwarderer.futon.core.network.webview.CloudFlarePageState
+import io.github.landwarderer.futon.core.network.webview.parseCloudFlarePageState
+import io.github.landwarderer.futon.core.network.webview.CF_PAGE_STATE_JS
 import io.github.landwarderer.futon.core.parser.ParserMangaRepository
 import io.github.landwarderer.futon.core.prefs.SourceSettings
 import io.github.landwarderer.futon.core.util.ext.getDisplayMessage
@@ -346,7 +346,7 @@ open class CloudFlareActivity : BaseBrowserActivity(), CloudFlareCallback {
 	private suspend fun revealIfPersonNeeded() {
 		val raw = withTimeoutOrNull(PROBE_TIMEOUT_MS) {
 			suspendCancellableCoroutine { cont ->
-				viewBinding.webView.evaluateJavascript(KOTOTORO_PAGE_STATE_JS) { value ->
+				viewBinding.webView.evaluateJavascript(CF_PAGE_STATE_JS) { value ->
 					if (cont.isActive) cont.resume(value)
 				}
 			}

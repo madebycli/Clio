@@ -1,5 +1,6 @@
 package io.github.landwarderer.futon.core.network.webview
 
+import io.github.landwarderer.futon.core.network.CloudflareHostCooldown
 import kotlinx.coroutines.CompletableDeferred
 import kotlinx.coroutines.CoroutineStart
 import kotlinx.coroutines.async
@@ -13,14 +14,8 @@ import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
 import org.junit.Test
 import java.util.concurrent.atomic.AtomicInteger
-import org.skepsun.kototoro.core.network.CloudflareHostCooldown
-import org.skepsun.kototoro.core.network.webview.CloudflareSolveCoordinator
 import java.util.concurrent.atomic.AtomicLong
 
-/**
- * The coordinator is Kototoro's vendored one with Clio's patches (third_party/kototoro/patches). Hosts are passed as
- * OkHttp's HttpUrl.host, which is always lower case.
- */
 class CloudflareSolveCoordinatorTest {
 
     @Test
@@ -31,7 +26,7 @@ class CloudflareSolveCoordinatorTest {
         val release = CompletableDeferred<Unit>()
 
         val first = async(start = CoroutineStart.UNDISPATCHED) {
-            coordinator.solve("comix.to") {
+            coordinator.solve("COMIX.TO") {
                 calls.incrementAndGet()
                 release.await()
                 true
@@ -72,7 +67,7 @@ class CloudflareSolveCoordinatorTest {
             },
         )
         assertFalse(
-            coordinator.solve("comix.to") {
+            coordinator.solve("COMIX.TO") {
                 calls.incrementAndGet()
                 true
             },
@@ -99,7 +94,7 @@ class CloudflareSolveCoordinatorTest {
         }
         started.await()
         val mihon = async(start = CoroutineStart.UNDISPATCHED) {
-            coordinator.solve("shared.test") { error("A second solver must not start") }
+            coordinator.solve("SHARED.TEST") { error("A second solver must not start") }
         }
         release.complete(Unit)
         assertTrue(native.await())

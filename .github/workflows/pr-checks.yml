@@ -42,7 +42,7 @@ jobs:
           RESULT=1
           for ATTEMPT in 1 2 3; do
             set +e
-            ./gradlew -Dorg.gradle.java.home="$JAVA_HOME" :kototoro-cloudflare:test testDebugUnitTest assembleDebug compileDebugAndroidTestKotlin --continue --stacktrace --no-configuration-cache 2>&1 | tee "$RUNNER_TEMP/tests.log"
+            ./gradlew -Dorg.gradle.java.home="$JAVA_HOME" testDebugUnitTest assembleDebug compileDebugAndroidTestKotlin --continue --stacktrace --no-configuration-cache 2>&1 | tee "$RUNNER_TEMP/tests.log"
             RESULT=${PIPESTATUS[0]}
             set -e
             if [ "$RESULT" -eq 0 ]; then break; fi

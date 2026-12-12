@@ -2,9 +2,9 @@ package io.github.landwarderer.futon.mihon.compat
 
 import android.os.Looper
 import android.util.Log
-import org.skepsun.kototoro.core.network.CloudflareHostCooldown
-import org.skepsun.kototoro.core.network.cloudflare.ClearanceSolver
-import org.skepsun.kototoro.core.network.webview.CloudflareSolveCoordinator
+import io.github.landwarderer.futon.core.network.CloudflareHostCooldown
+import io.github.landwarderer.futon.core.network.cloudflare.ClearanceSolver
+import io.github.landwarderer.futon.core.network.webview.CloudflareSolveCoordinator
 import okhttp3.*
 import okhttp3.MediaType.Companion.toMediaType
 import okhttp3.ResponseBody.Companion.toResponseBody

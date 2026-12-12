@@ -1,6 +1,6 @@
-// Vendored from Kototoro-app/Kototoro (Apache-2.0, docs/licenses/Kototoro-Apache-2.0.txt) at 81071b72b14c4ae6aa2114ad21ae6e1ff102c86f:
-// core-cloudflare/src/main/kotlin/org/skepsun/kototoro/core/network/cloudflare/ClearanceSolving.kt. Do not edit: scripts/sync-kototoro.sh replaces this file; Clio changes are third_party/kototoro/patches.
-package org.skepsun.kototoro.core.network.cloudflare
+// Ported from Kototoro (Kototoro-app/Kototoro, Apache-2.0) at f32242d649471627d8906a523511bc69217897eb:
+// core-cloudflare/src/main/kotlin/org/skepsun/kototoro/core/network/cloudflare/ClearanceSolving.kt
+package io.github.landwarderer.futon.core.network.cloudflare
 
 import kotlinx.coroutines.async
 import kotlinx.coroutines.coroutineScope
@@ -12,8 +12,8 @@ import okhttp3.Headers
 import okhttp3.Interceptor
 import okhttp3.Request
 import okhttp3.Response
-import org.skepsun.kototoro.core.network.webview.CloudFlarePageState
-import org.skepsun.kototoro.core.network.webview.CloudflareSolveCoordinator
+import io.github.landwarderer.futon.core.network.webview.CloudFlarePageState
+import io.github.landwarderer.futon.core.network.webview.CloudflareSolveCoordinator
 import java.util.Locale
 
 /*
@@ -98,7 +98,7 @@ class ClearanceSolveTracker(private val requestUrl: String) {
     private var interactiveSince: Long? = null
 
     /**
-     * For engines without page events, from the page state script ([org.skepsun.kototoro.core.network.webview.CF_STATE_JS]).
+     * For engines without page events, from the page state script ([io.github.landwarderer.futon.core.network.webview.CF_PAGE_STATE_JS]).
      * A hard block cannot pass, and a checkbox challenge that stays past [INTERACTIVE_GRACE_MS] (Turnstile often shows
      * its widget briefly and passes by itself) needs a human, so both fail before the timeout and the caller can hand
      * over to the user.
