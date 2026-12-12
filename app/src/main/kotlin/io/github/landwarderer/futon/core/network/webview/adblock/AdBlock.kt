@@ -33,6 +33,9 @@ class AdBlock @Inject constructor(
 
 	private var rules: RulesList? = null
 
+	val isEnabled: Boolean
+		get() = settings.isAdBlockEnabled
+
 	@WorkerThread
 	fun shouldLoadUrl(url: String, baseUrl: String?): Boolean {
 		return shouldLoadUrl(
@@ -43,7 +46,7 @@ class AdBlock @Inject constructor(
 
 	@WorkerThread
 	fun shouldLoadUrl(url: HttpUrl, baseUrl: HttpUrl?): Boolean {
-		if (!settings.isAdBlockEnabled) {
+		if (!isEnabled) {
 			return true
 		}
 		return synchronized(this) {
