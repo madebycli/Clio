@@ -22,7 +22,7 @@ Based on AppFuton/Futon 10.0, together with the features of the 11.1 previews.
 - Home screen shortcuts update less often and no longer cancel each other.
 - The novel reader no longer crashes when its text settings come back from a backup in another format.
 - Built-in sources use the updated Kotatsu parsers library.
-- Updated translations.
+- Updated translations. The smart resume settings are also in German now.
 
 ### Statistics
 - New statistics screen (Settings > Services > Reading statistics, or the History menu): total reading time, active

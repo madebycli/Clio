@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="smart_resume">Intelligent fortsetzen</string>
+    <string name="smart_resume_summary">Wenn neue Kapitel erscheinen, geht es mit dem nächsten Kapitel weiter, sobald du das bisher neueste fast fertig gelesen hast.</string>
+    <string name="smart_resume_rule">Ein Kapitel gilt als gelesen nach</string>
+    <string name="smart_resume_percentage">Prozent</string>
+    <string name="smart_resume_pages_remaining">Restseiten</string>
+    <string name="smart_resume_threshold">Schwelle für gelesen</string>
+    <string name="smart_resume_percentage_summary">Mindestens %1$d %% der Seiten erreicht, die aktuelle Seite eingeschlossen.</string>
+    <plurals name="smart_resume_pages_summary">
+        <item quantity="one">Höchstens %d Seite übrig.</item>
+        <item quantity="other">Höchstens %d Seiten übrig.</item>
+    </plurals>
+    <string name="smart_resume_percentage_error">Gib eine ganze Zahl von 1 bis 100 ein.</string>
+    <string name="smart_resume_pages_error">Gib eine ganze Zahl von 0 bis 2147483647 ein.</string>
+    <string name="smart_resume_timeout">Wartezeit auf neue Kapitel</string>
+    <plurals name="smart_resume_timeout_summary">
+        <item quantity="one">Bis zu %d Sekunde auf neue Kapitel warten.</item>
+        <item quantity="other">Bis zu %d Sekunden auf neue Kapitel warten.</item>
+    </plurals>
+    <string name="smart_resume_timeout_help">Hast du das neueste Kapitel fertig gelesen, sucht Clio nach neuen Kapiteln, bevor es entscheidet, wo es weitergeht. Gib ein, wie viele Sekunden gewartet wird. Dauert die Suche länger oder schlägt sie fehl, nimmt Clio die Kapitelliste, die es schon kennt, und öffnet die gespeicherte Stelle, wenn es kein nächstes Kapitel gibt.</string>
+    <string name="smart_resume_timeout_error">Gib eine ganze Zahl von 1 bis 120 ein.</string>
+    <string name="smart_resume_update_timeout">Neue Kapitel konnten nicht rechtzeitig geprüft werden</string>
+    <string name="smart_resume_percentage_help">Gezählt werden die erreichten Seiten, die aktuelle eingeschlossen. Bei 90 % reicht Seite 14 von 15, Seite 13 nicht. Wie weit du in einem langen Bild gescrollt hast, zählt nicht.</string>
+    <string name="smart_resume_pages_help">Lege fest, wie viele Seiten nach der aktuellen noch übrig sein dürfen. Bei 0 muss die letzte Seite erreicht sein. Wie weit du in einem langen Bild gescrollt hast, zählt nicht.</string>
+</resources>
