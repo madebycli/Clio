@@ -76,15 +76,24 @@ open_settings() {
 }
 
 scroll_to_and_tap() {
+	local scrolled=0
 	for _ in $(seq 1 14); do
 		dump_ui
 		local xy
 		xy=$(node_xy "$1")
+		if [ -n "$xy" ] && [ "$scrolled" = 1 ]; then
+			# A list still flinging takes the first tap to stop; let it settle and read the position again.
+			sleep 2
+			dump_ui
+			xy=$(node_xy "$1")
+			scrolled=0
+		fi
 		if [ -n "$xy" ]; then
 			adb shell input tap $xy
 			return 0
 		fi
 		adb shell input swipe 540 1800 540 1000 300
+		scrolled=1
 		sleep 1
 	done
 	log "could not find '$1'"
