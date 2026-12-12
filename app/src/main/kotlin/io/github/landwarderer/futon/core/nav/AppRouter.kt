@@ -30,7 +30,6 @@ import io.github.landwarderer.futon.backups.ui.backup.BackupDialogFragment
 import io.github.landwarderer.futon.backups.ui.restore.RestoreDialogFragment
 import io.github.landwarderer.futon.bookmarks.ui.AllBookmarksActivity
 import io.github.landwarderer.futon.browser.BrowserActivity
-import io.github.landwarderer.futon.browser.cloudflare.CloudFlareActivity
 import io.github.landwarderer.futon.browser.cloudflare.CloudFlareHiddenActivity
 import io.github.landwarderer.futon.core.exceptions.CloudFlareProtectedException
 import io.github.landwarderer.futon.core.image.CoilMemoryCacheKey
@@ -753,8 +752,24 @@ class AppRouter private constructor(
             exception: CloudFlareProtectedException,
             hidden: Boolean = false,
         ): Intent {
-            val activityClass = if (hidden) CloudFlareHiddenActivity::class.java else CloudFlareActivity::class.java
-            return Intent(context, activityClass).apply {
+            if (!hidden) {
+                // As Kototoro does: a person solves the check in the regular browser, which ends as soon as the site
+                // issues a new clearance cookie. Adapted from Kototoro bae27fb073ab6064e6dd513fa4cf8a2309631335,
+                // core/nav/AppRouter.kt (cloudFlareResolveIntent).
+                return browserIntent(
+                    context = context,
+                    url = exception.url,
+                    source = exception.source,
+                    title = null,
+                ).apply {
+                    putExtra(KEY_SUCCESS_COOKIE_URL, exception.url)
+                    putExtra(KEY_SUCCESS_COOKIE_NAME, CF_CLEARANCE_COOKIE)
+                    exception.headers[CommonHeaders.USER_AGENT]?.let {
+                        putExtra(KEY_USER_AGENT, it)
+                    }
+                }
+            }
+            return Intent(context, CloudFlareHiddenActivity::class.java).apply {
                 data = exception.url.toUri()
                 putExtra(KEY_SOURCE, exception.source.name)
                 exception.headers[CommonHeaders.USER_AGENT]?.let {
@@ -850,6 +865,9 @@ class AppRouter private constructor(
             .build()
 
         const val KEY_DATA = "data"
+        const val KEY_SUCCESS_COOKIE_URL = "success_cookie_url"
+        const val KEY_SUCCESS_COOKIE_NAME = "success_cookie_name"
+        const val CF_CLEARANCE_COOKIE = "cf_clearance"
         const val KEY_ENTRIES = "entries"
         const val KEY_ERROR = "error"
         const val KEY_EXCLUDE = "exclude"
