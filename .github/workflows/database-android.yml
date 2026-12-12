@@ -1,5 +1,6 @@
 name: Database Android regression
-# Room tests that need a device: source state, source assimilation and source title updates, on an Android 16 emulator.
+# Tests that need a device but no screen, on an Android 16 emulator: Room (source state, source assimilation and source
+# title updates) and the cookie jar against the WebView CookieManager.
 on:
   pull_request:
     branches: [devel]
@@ -7,6 +8,8 @@ on:
       - 'app/src/main/kotlin/io/github/landwarderer/futon/explore/data/MangaSourcesRepository.kt'
       - 'app/src/main/kotlin/io/github/landwarderer/futon/core/db/**'
       - 'app/src/androidTest/kotlin/io/github/landwarderer/futon/core/db/**'
+      - 'app/src/main/kotlin/io/github/landwarderer/futon/core/network/cookies/**'
+      - 'app/src/androidTest/kotlin/io/github/landwarderer/futon/core/network/cookies/**'
       - '.github/workflows/database-android.yml'
   workflow_dispatch:
 permissions:
@@ -16,7 +19,7 @@ concurrency:
   cancel-in-progress: true
 jobs:
   room:
-    name: Room tests on Android 16
+    name: Room and cookie tests on Android 16
     runs-on: ubuntu-latest
     timeout-minutes: 50
     steps:
@@ -61,7 +64,7 @@ jobs:
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
           sudo udevadm control --reload-rules
           sudo udevadm trigger --name-match=kvm
-      - name: Run the Room tests
+      - name: Run the Room and cookie tests
         uses: reactivecircus/android-emulator-runner@v2
         with:
           api-level: 36
@@ -71,7 +74,7 @@ jobs:
           disable-animations: true
           script: |
             cd "$RUNNER_TEMP/clio"
-            ./gradlew -Dorg.gradle.java.home="$JAVA_HOME" connectedDebugAndroidTest -Pandroid.testInstrumentationRunnerArguments.class=io.github.landwarderer.futon.core.db.SourceStatePersistenceTest,io.github.landwarderer.futon.core.db.SourceAssimilationTest,io.github.landwarderer.futon.core.db.MangaSourcesTitleUpdateTest --stacktrace --no-configuration-cache
+            ./gradlew -Dorg.gradle.java.home="$JAVA_HOME" connectedDebugAndroidTest -Pandroid.testInstrumentationRunnerArguments.class=io.github.landwarderer.futon.core.db.SourceStatePersistenceTest,io.github.landwarderer.futon.core.db.SourceAssimilationTest,io.github.landwarderer.futon.core.db.MangaSourcesTitleUpdateTest,io.github.landwarderer.futon.core.network.cookies.AndroidCookieJarDeviceTest --stacktrace --no-configuration-cache
       - name: Upload test results
         if: always()
         uses: actions/upload-artifact@v4

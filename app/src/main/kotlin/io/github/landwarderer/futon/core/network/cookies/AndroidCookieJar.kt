@@ -3,6 +3,8 @@ package io.github.landwarderer.futon.core.network.cookies
 import android.webkit.CookieManager
 import androidx.annotation.WorkerThread
 import androidx.core.util.Predicate
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
 import okhttp3.Cookie
 import okhttp3.HttpUrl
 import kotlin.coroutines.resume
@@ -55,8 +57,14 @@ class AndroidCookieJar : MutableCookieJar {
 		cookieManager.flush()
 	}
 
-	override suspend fun clear() = suspendCoroutine<Boolean> { continuation ->
-		cookieManager.removeAllCookies(continuation::resume)
+	/**
+	 * CookieManager delivers the result of [CookieManager.removeAllCookies] on the calling thread's Looper and throws
+	 * on a thread without one, so the call is made on the main thread whatever dispatcher the caller uses.
+	 */
+	override suspend fun clear() = withContext(Dispatchers.Main.immediate) {
+		suspendCoroutine<Boolean> { continuation ->
+			cookieManager.removeAllCookies(continuation::resume)
+		}
 	}
 }
 
