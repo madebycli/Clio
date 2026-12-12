@@ -52,6 +52,10 @@ Date: 2026-12-11
 - The in-app browser has "Refresh" and "Clear cookies of this site" in its menu.
 - "Solve" opens the Cloudflare check in the in-app browser, as Kototoro does: the rejected verification cookie is
   removed first, and the browser closes as soon as the site issues a new one.
+- Every page of the in-app browser uses the user agent the app sends (the source's, the custom one from the
+  settings, or the default). Pages opened without a source, such as "Open in browser" from an error, used the
+  WebView's own agent: Cloudflare bound the check passed there to that agent, so the source kept asking for the check
+  while the browser showed the site without one.
 - Pages in the in-app browser and the Cloudflare check no longer wait for the main thread on every request they make
   while the ad blocker is off.
 
