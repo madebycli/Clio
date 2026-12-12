@@ -142,12 +142,15 @@ open class CloudFlareActivity : BaseBrowserActivity(), CloudFlareCallback {
 				Snackbar.make(viewBinding.webView, e.getDisplayMessage(resources), Snackbar.LENGTH_LONG).show()
 			}
 			if (savedInstanceState == null || autoRecreateCount > 0) {
-				if (isAutoResolve && autoRecreateCount == 0) {
+				if (autoRecreateCount == 0) {
 					// The clearance OkHttp has been presenting was rejected: do not let it short-circuit
-					// the challenge in the WebView.
+					// the challenge in the WebView. A person solving it needs a clean start as well.
 					url.toHttpUrlOrNull()?.let {
 						clearRejectedClearance(it)
 						CookieManager.getInstance().flush()
+					}
+					if (!isAutoResolve) {
+						clearanceAtLaunch = null
 					}
 				}
 				awaitChallengeViewport()
@@ -160,8 +163,9 @@ open class CloudFlareActivity : BaseBrowserActivity(), CloudFlareCallback {
 				challengeStartedAt = System.currentTimeMillis()
 			}
 		}
-		// A cf_clearance change is not a completion signal. Cloudflare can update it while the
-		// interstitial is still running, so only the loaded page state may complete this flow.
+		// In the automatic check a cf_clearance change is not a completion signal: Cloudflare can update it while
+		// the interstitial is still running, so only the loaded page state completes that flow. The visible check
+		// ends on a new clearance (hasNewClearance), since a person has already passed it.
 		resolveJob = lifecycleScope.launch { runResolveLoop() }
 	}
 
@@ -238,9 +242,24 @@ open class CloudFlareActivity : BaseBrowserActivity(), CloudFlareCallback {
 	override fun onLoopDetected() = Unit
 
 	override fun onCheckPassed() {
-		if (isAutoResolve && autoRecreateCount < MAX_AUTO_RECREATE_COUNT) {
+		if (!isAutoResolve) {
+			// A person solved the check: Cloudflare issued a new clearance, as Kototoro and Mihon accept.
+			if (challengeStartedAt != 0L) finishSuccess()
+			return
+		}
+		if (autoRecreateCount < MAX_AUTO_RECREATE_COUNT) {
 			markClearanceUpdateObserved()
 		}
+	}
+
+	/**
+	 * Whether the page earned a clearance since the rejected one was removed. In the visible check this ends the
+	 * flow at once, as Kototoro's browser does (`BrowserActivity.isSuccessCookieSatisfied`); waiting for the page
+	 * state to settle kept the user on a finished check for seconds.
+	 */
+	private fun hasNewClearance(): Boolean {
+		val clearance = intent.dataString?.let { CloudFlareHelper.getClearanceCookie(cookieJar, it) }
+		return !clearance.isNullOrEmpty() && clearance != clearanceAtLaunch
 	}
 
 	/**
@@ -283,10 +302,14 @@ open class CloudFlareActivity : BaseBrowserActivity(), CloudFlareCallback {
 			REQUIRED_STABLE_PASSES
 		}
 		while (true) {
-			delay(RESOLVE_POLL_INTERVAL_MS)
+			delay(if (isAutoResolve) RESOLVE_POLL_INTERVAL_MS else MANUAL_POLL_INTERVAL_MS)
 			val startedAt = challengeStartedAt
 			if (startedAt == 0L) {
 				continue // nothing is loading yet
+			}
+			if (!isAutoResolve && hasNewClearance()) {
+				finishSuccess()
+				return
 			}
 			if (isAutoResolve && autoRecreateCount < MAX_AUTO_RECREATE_COUNT) {
 				val clearance = intent.dataString?.let {
@@ -439,6 +462,9 @@ open class CloudFlareActivity : BaseBrowserActivity(), CloudFlareCallback {
 			val targetUrl = intent?.dataString?.toHttpUrlOrNull()
 			if (targetUrl != null) {
 				clearCfCookies(targetUrl)
+				if (!isAutoResolve) {
+					clearanceAtLaunch = null
+				}
 				clearanceUpdateObservedAt = 0L
 				challengeStartedAt = System.currentTimeMillis()
 				viewBinding.webView.loadUrl(targetUrl.toString())
@@ -532,6 +558,7 @@ open class CloudFlareActivity : BaseBrowserActivity(), CloudFlareCallback {
 		private const val VIEWPORT_POLL_INTERVAL_MS = 16L
 		private const val VIEWPORT_FOCUS_TIMEOUT_MS = 2_000L
 		private const val RESOLVE_POLL_INTERVAL_MS = 800L
+		private const val MANUAL_POLL_INTERVAL_MS = 250L
 		private const val PROBE_TIMEOUT_MS = 2_000L
 		private const val AUTO_RETRY_DELAY_MS = 6_000L
 		private const val MANUAL_FALLBACK_DELAY_MS = 15_000L

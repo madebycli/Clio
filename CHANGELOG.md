@@ -50,6 +50,8 @@ Date: 2026-12-11
   by default): when the background check needs a person, for example a checkbox, the check opens by itself after
   about 8 seconds instead of after 20 seconds and more.
 - The in-app browser has "Refresh" and "Clear cookies of this site" in its menu.
+- The Cloudflare check opened with "Solve" starts without the rejected verification cookie and closes as soon as the
+  site issues a new one, instead of waiting for the page to settle.
 - Pages in the in-app browser and the Cloudflare check no longer wait for the main thread on every request they make
   while the ad blocker is off.
 
