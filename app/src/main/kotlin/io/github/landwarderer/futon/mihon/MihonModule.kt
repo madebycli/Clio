@@ -7,9 +7,10 @@ import dagger.Provides
 import dagger.hilt.InstallIn
 import dagger.hilt.android.qualifiers.ApplicationContext
 import dagger.hilt.components.SingletonComponent
-import io.github.landwarderer.futon.core.network.MangaHttpClient
-import io.github.landwarderer.futon.core.network.webview.WebViewExecutor
 import io.github.landwarderer.futon.core.network.webview.CloudflareSolveCoordinator
+import io.github.landwarderer.futon.core.network.MangaHttpClient
+import io.github.landwarderer.futon.core.network.webview.WebViewClearanceSolver
+import io.github.landwarderer.futon.core.prefs.AppSettings
 import io.github.landwarderer.futon.mihon.compat.MihonInjektBridge
 import okhttp3.CookieJar
 import okhttp3.OkHttpClient
@@ -24,16 +25,18 @@ object MihonModule {
         @ApplicationContext context: Context,
         @MangaHttpClient okHttpClient: OkHttpClient,
         cookieJar: CookieJar,
-        webViewExecutor: WebViewExecutor,
         solveCoordinator: CloudflareSolveCoordinator,
+        clearanceSolver: WebViewClearanceSolver,
+        settings: AppSettings,
     ): MihonInjektBridge {
         return try {
             MihonInjektBridge(
                 context = context,
                 httpClient = okHttpClient,
                 cookieJar = cookieJar,
-                webViewExecutor = webViewExecutor,
                 solveCoordinator = solveCoordinator,
+                clearanceSolver = clearanceSolver,
+                settings = settings,
             )
         } catch (e: Throwable) {
             Log.e("MihonModule", "CRITICAL ERROR: Failed to create MihonInjektBridge!", e)

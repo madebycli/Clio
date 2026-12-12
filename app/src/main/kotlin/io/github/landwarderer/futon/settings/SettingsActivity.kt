@@ -37,7 +37,6 @@ import io.github.landwarderer.futon.settings.search.SettingsSearchFragment
 import io.github.landwarderer.futon.settings.search.SettingsSearchViewModel
 import io.github.landwarderer.futon.settings.sources.SourceSettingsFragment
 import io.github.landwarderer.futon.settings.sources.SourcesSettingsFragment
-import io.github.landwarderer.futon.settings.sources.manage.SourcesManageFragment
 import io.github.landwarderer.futon.settings.tracker.TrackerSettingsFragment
 import io.github.landwarderer.futon.settings.userdata.BackupsSettingsFragment
 
@@ -149,6 +148,7 @@ class SettingsActivity :
 			AppRouter.ACTION_HISTORY -> BackupsSettingsFragment()
 			AppRouter.ACTION_TRACKER -> TrackerSettingsFragment()
 			AppRouter.ACTION_PERIODIC_BACKUP -> PeriodicalBackupSettingsFragment()
+			AppRouter.ACTION_SYNC_SETTINGS -> SyncSettingsFragment()
 			AppRouter.ACTION_SOURCES -> SourcesSettingsFragment()
 			AppRouter.ACTION_MANAGE_DISCORD -> DiscordSettingsFragment()
 			AppRouter.ACTION_PROXY -> ProxySettingsFragment()
@@ -157,7 +157,6 @@ class SettingsActivity :
 				MangaSource(intent.getStringExtra(AppRouter.KEY_SOURCE)),
 			)
 
-			AppRouter.ACTION_MANAGE_SOURCES -> SourcesManageFragment()
 			Intent.ACTION_VIEW -> {
 				when (intent.data?.host) {
 					HOST_ABOUT -> AboutSettingsFragment()

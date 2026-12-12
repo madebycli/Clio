@@ -26,6 +26,7 @@ import io.github.landwarderer.futon.list.ui.MangaListFragment
 import io.github.landwarderer.futon.list.ui.size.DynamicItemSizeResolver
 import io.github.landwarderer.futon.main.ui.owners.AppBarOwner
 import io.github.landwarderer.futon.main.ui.owners.BottomNavOwner
+import io.github.landwarderer.futon.stats.domain.StatsContentKind
 import javax.inject.Inject
 
 @AndroidEntryPoint
@@ -52,6 +53,7 @@ class HistoryListFragment : MangaListFragment() {
 			spineCropAnalyzer = spineCropAnalyzer,
 			lifecycleOwner = viewLifecycleOwner,
 			onOpen = { router.openDetails(it) },
+			onStatsClick = ::openStatistics,
 			appBarScrollRange = { (activity as? AppBarOwner)?.appBar?.totalScrollRange ?: 0 },
 			onFixedViewShown = {
 				(activity as? AppBarOwner)?.appBar?.setExpanded(true, true)
@@ -114,5 +116,11 @@ class HistoryListFragment : MangaListFragment() {
 	override fun onCreateAdapter() = HistoryListAdapter(
 		this,
 		DynamicItemSizeResolver(resources, viewLifecycleOwner, settings, adjustWidth = false),
+		::openStatistics,
 	)
+
+	/** The statistics screen, on the kind the History tab shows. */
+	private fun openStatistics() {
+		router.openStatistic(if (settings.appMode.isNovel) StatsContentKind.NOVEL else StatsContentKind.MANGA)
+	}
 }

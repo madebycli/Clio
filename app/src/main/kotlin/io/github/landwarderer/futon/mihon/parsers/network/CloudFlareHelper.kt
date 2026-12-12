@@ -1,3 +1,5 @@
+// Ported from Kototoro (Kototoro-app/Kototoro, Apache-2.0) at 81071b72b14c4ae6aa2114ad21ae6e1ff102c86f:
+// parser-api/src/androidMain/kotlin/org/skepsun/kototoro/parsers/network/CloudFlareHelper.kt
 package io.github.landwarderer.futon.mihon.parsers.network
 
 import okhttp3.CookieJar
@@ -16,26 +18,24 @@ public object CloudFlareHelper {
     private const val CF_CLEARANCE = "cf_clearance"
 
     public fun checkResponseForProtection(response: Response): Int {
-        if (response.code != HTTP_FORBIDDEN && response.code != HTTP_UNAVAILABLE) {
-            return PROTECTION_NOT_DETECTED
-        }
-        
-        // Check headers for CloudFlare indicators first
         val cfRay = response.header("cf-ray")
         val server = response.header("server")
         val cfMitigated = response.header("cf-mitigated")
         val isCloudFlareServer = cfRay != null || server?.contains("cloudflare", ignoreCase = true) == true
-        
-        // If no CloudFlare headers, it's likely not CloudFlare protection
         if (!isCloudFlareServer) {
             return PROTECTION_NOT_DETECTED
         }
-        
-        // If cf-mitigated header is present with "challenge", it's definitely a CloudFlare challenge
+
         if (cfMitigated?.contains("challenge", ignoreCase = true) == true) {
             return PROTECTION_CAPTCHA
         }
-        
+
+        val hasChallengeStatus = response.code == HTTP_FORBIDDEN || response.code == HTTP_UNAVAILABLE
+        val contentType = response.header("content-type").orEmpty()
+        if (!hasChallengeStatus && !contentType.contains("html", ignoreCase = true)) {
+            return PROTECTION_NOT_DETECTED
+        }
+
         val content = try {
             response.peekBody(Long.MAX_VALUE).use {
                 Jsoup.parse(it.byteStream(), Charsets.UTF_8.name(), response.request.url.toString())
@@ -43,16 +43,24 @@ public object CloudFlareHelper {
         } catch (_: IllegalStateException) {
             return PROTECTION_NOT_DETECTED
         }
+        val html = content.html()
         return when {
             content.selectFirst("h2[data-translate=\"blocked_why_headline\"]") != null -> PROTECTION_BLOCKED
-            // CloudFlare "Just a moment" challenge page
+            // Cloudflare renders 1015 rate limits and 52x origin failures with the same error template;
+            // only a 403 is an actual block, the rest must surface as their HTTP status.
+            response.code == HTTP_FORBIDDEN &&
+                content.selectFirst(".cf-error-details, #cf-error-details") != null -> PROTECTION_BLOCKED
             content.title().contains("Just a moment", ignoreCase = true) -> PROTECTION_CAPTCHA
-            // More specific CloudFlare challenge detection
-            (content.getElementById("challenge-error-title") != null || 
-             content.getElementById("challenge-error-text") != null) &&
-            (content.selectFirst("script[src*=\"/cdn-cgi/\"]") != null ||
-             content.html().contains("cf-browser-verification") ||
-             content.html().contains("__cf_chl_opt")) -> PROTECTION_CAPTCHA
+            content.getElementById("challenge-error-title") != null -> PROTECTION_CAPTCHA
+            content.getElementById("challenge-error-text") != null -> PROTECTION_CAPTCHA
+            hasChallengeStatus -> when {
+                html.contains("/cdn-cgi/challenge-platform/", ignoreCase = true) -> PROTECTION_CAPTCHA
+                html.contains("cf-browser-verification", ignoreCase = true) -> PROTECTION_CAPTCHA
+                html.contains("__cf_chl_opt", ignoreCase = true) -> PROTECTION_CAPTCHA
+                html.contains("cf_chl_", ignoreCase = true) -> PROTECTION_CAPTCHA
+                html.contains("challenge-form", ignoreCase = true) -> PROTECTION_CAPTCHA
+                else -> PROTECTION_NOT_DETECTED
+            }
 
             else -> PROTECTION_NOT_DETECTED
         }
@@ -69,5 +77,68 @@ public object CloudFlareHelper {
             || name.startsWith("_cf")
             || name.startsWith("__cf")
             || name == "csrftoken"
+    }
+
+    @JvmStatic
+    public fun getChallengeUrl(url: String): String {
+        val httpUrl = try {
+            url.toHttpUrl()
+        } catch (_: Exception) {
+            return url
+        }
+        val host = httpUrl.host.lowercase()
+        
+        // If it's a known asset host or ends with static extensions, resolve to the parent root domain
+        val isAsset = httpUrl.encodedPath.substringAfterLast('.').lowercase() in setOf("jpg", "jpeg", "png", "webp", "gif", "svg", "jxl") ||
+                host.startsWith("imagenes.") || host.startsWith("images.") || host.startsWith("cdn.") || host.startsWith("img.") || host.startsWith("static.")
+        
+        if (isAsset) {
+            val rootDomain = getRootDomain(host)
+            if (rootDomain.isNotBlank()) {
+                return "https://$rootDomain/"
+            }
+        }
+        
+        // Otherwise, strip path/query parameters to hit the root of the host
+        return httpUrl.newBuilder()
+            .encodedPath("/")
+            .query(null)
+            .fragment(null)
+            .build()
+            .toString()
+    }
+
+    /**
+     * Returns the URL a browser should open to solve a detected challenge.
+     * Keep document and API paths because Cloudflare rules can be path-specific;
+     * asset requests fall back to the site root where a user can actually verify.
+     */
+    @JvmStatic
+    public fun getBrowserChallengeUrl(url: String): String {
+        val httpUrl = try {
+            url.toHttpUrl()
+        } catch (_: Exception) {
+            return url
+        }
+        val host = httpUrl.host.lowercase()
+        val extension = httpUrl.encodedPath.substringAfterLast('.', "").lowercase()
+        val isAsset = extension in setOf("jpg", "jpeg", "png", "webp", "gif", "svg", "jxl", "ico", "css", "js") ||
+            host.startsWith("imagenes.") || host.startsWith("images.") || host.startsWith("cdn.") ||
+            host.startsWith("img.") || host.startsWith("static.")
+        return if (isAsset) getChallengeUrl(url) else httpUrl.toString()
+    }
+
+    @JvmStatic
+    public fun getRootDomain(host: String): String {
+        val parts = host.split('.')
+        if (parts.size <= 2) return host
+        val last = parts.last()
+        val secondLast = parts[parts.size - 2]
+        val isDoubleTld = secondLast in setOf("com", "co", "org", "net", "edu", "gov") && last.length == 2
+        return if (isDoubleTld && parts.size >= 3) {
+            parts.takeLast(3).joinToString(".")
+        } else {
+            parts.takeLast(2).joinToString(".")
+        }
     }
 }

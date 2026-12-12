@@ -77,6 +77,7 @@ open class BaseApp : Application(), Configuration.Provider {
 		settings.migrateNavLabelMode()
 		settings.migrateDockLookPerStyle()
 		settings.migrateBesideToFloating()
+		settings.migrateContinueScreens()
 		if (BuildConfig.DEBUG) {
 			DebugSlowDetails.delayMs = settings.debugDetailsDelayMs
 		}

@@ -14,11 +14,10 @@
         android:key="sources_grid"
         android:title="@string/show_in_grid_view" />
 
-    <PreferenceScreen
-        android:fragment="io.github.landwarderer.futon.settings.sources.manage.SourcesManageFragment"
+    <Preference
         android:key="remote_sources"
         android:persistent="false"
-        android:title="@string/manage_sources" />
+        android:title="@string/sources_and_extensions" />
 
     <SwitchPreferenceCompat
         android:defaultValue="false"
@@ -26,17 +25,6 @@
         android:summary="@string/enable_all_sources_summary"
         android:title="@string/enable_all_sources"
         app:allowDividerAbove="true" />
-
-    <Preference
-        android:key="sources_catalog"
-        android:persistent="false"
-        android:title="@string/sources_catalog" />
-
-    <Preference
-        android:key="extension_downloader"
-        android:persistent="false"
-        android:summary="@string/extensions_manager_summary"
-        android:title="@string/extensions_manager" />
 
     <SwitchPreferenceCompat
         android:defaultValue="true"
@@ -68,5 +56,37 @@
         android:persistent="false"
         android:summary="@string/handle_links_summary"
         android:title="@string/handle_links" />
+
+    <PreferenceCategory android:title="@string/network">
+
+        <SwitchPreferenceCompat
+            android:defaultValue="false"
+            android:key="captcha_auto_solve"
+            android:summary="@string/captcha_auto_solve_summary"
+            android:title="@string/captcha_auto_solve" />
+
+        <ListPreference
+            android:defaultValue="WEBVIEW"
+            android:key="user_agent_preset"
+            android:title="@string/default_user_agent" />
+
+        <EditTextPreference
+            android:key="user_agent_custom"
+            android:title="@string/user_agent_custom_value" />
+
+        <Preference
+            android:icon="@drawable/ic_info_outline"
+            android:key="user_agent_info"
+            android:persistent="false"
+            android:selectable="false"
+            android:summary="@string/user_agent_cloudflare_hint" />
+
+        <Preference
+            android:key="cookies_clear"
+            android:persistent="false"
+            android:summary="@string/sources_clear_cookies_summary"
+            android:title="@string/clear_cookies" />
+
+    </PreferenceCategory>
 
 </androidx.preference.PreferenceScreen>

@@ -116,7 +116,6 @@
             android:dependency="details_pill_dock"
             android:key="details_pill_dock_gap"
             android:stepSize="1"
-            android:summary="@string/details_pill_dock_gap_summary"
             android:title="@string/details_pill_dock_gap"
             android:valueFrom="0"
             android:valueTo="32"
@@ -158,6 +157,12 @@
             android:key="top_bar_floating"
             android:summary="@string/top_bar_floating_summary"
             android:title="@string/top_bar_floating" />
+
+        <SwitchPreferenceCompat
+            android:defaultValue="false"
+            android:key="favourites_tabs_compact"
+            android:summary="@string/favourites_tabs_compact_summary"
+            android:title="@string/favourites_tabs_compact" />
 
         <io.github.landwarderer.futon.settings.utils.NewBadgePreference
             android:fragment="io.github.landwarderer.futon.settings.nav.NavBarSettingsFragment"

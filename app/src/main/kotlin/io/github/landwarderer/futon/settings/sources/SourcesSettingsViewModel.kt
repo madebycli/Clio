@@ -14,7 +14,12 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.plus
+import io.github.landwarderer.futon.R
+import io.github.landwarderer.futon.core.network.cookies.MutableCookieJar
 import io.github.landwarderer.futon.core.ui.BaseViewModel
+import io.github.landwarderer.futon.core.ui.util.ReversibleAction
+import io.github.landwarderer.futon.core.util.ext.MutableEventFlow
+import io.github.landwarderer.futon.core.util.ext.call
 import io.github.landwarderer.futon.explore.data.MangaSourcesRepository
 import javax.inject.Inject
 
@@ -22,15 +27,14 @@ import javax.inject.Inject
 class SourcesSettingsViewModel @Inject constructor(
 	sourcesRepository: MangaSourcesRepository,
 	@ApplicationContext private val context: Context,
+	private val cookieJar: MutableCookieJar,
 ) : BaseViewModel() {
+
+	val onActionDone = MutableEventFlow<ReversibleAction>()
 
 	private val linksHandlerActivity = ComponentName(context, "io.github.landwarderer.futon.details.ui.DetailsByLinkActivity")
 
 	val enabledSourcesCount = sourcesRepository.observeEnabledSourcesCount()
-		.withErrorHandling()
-		.stateIn(viewModelScope + Dispatchers.IO, SharingStarted.Eagerly, -1)
-
-	val availableSourcesCount = sourcesRepository.observeAvailableSourcesCount()
 		.withErrorHandling()
 		.stateIn(viewModelScope + Dispatchers.IO, SharingStarted.Eagerly, -1)
 
@@ -43,6 +47,13 @@ class SourcesSettingsViewModel @Inject constructor(
 			PackageManager.DONT_KILL_APP,
 		)
 		isLinksEnabled.value = isLinksEnabled()
+	}
+
+	fun clearCookies() {
+		launchJob(Dispatchers.Default) {
+			cookieJar.clear()
+			onActionDone.call(ReversibleAction(R.string.cookies_cleared, null))
+		}
 	}
 
 	private fun isLinksEnabled(): Boolean {

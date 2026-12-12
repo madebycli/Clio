@@ -1,6 +1,5 @@
 package io.github.landwarderer.futon.core.nav
 
-import android.accounts.Account
 import android.app.Activity
 import android.content.ActivityNotFoundException
 import android.content.Context
@@ -30,7 +29,6 @@ import io.github.landwarderer.futon.backups.ui.backup.BackupDialogFragment
 import io.github.landwarderer.futon.backups.ui.restore.RestoreDialogFragment
 import io.github.landwarderer.futon.bookmarks.ui.AllBookmarksActivity
 import io.github.landwarderer.futon.browser.BrowserActivity
-import io.github.landwarderer.futon.browser.cloudflare.CloudFlareActivity
 import io.github.landwarderer.futon.browser.cloudflare.CloudFlareHiddenActivity
 import io.github.landwarderer.futon.core.exceptions.CloudFlareProtectedException
 import io.github.landwarderer.futon.core.image.CoilMemoryCacheKey
@@ -78,7 +76,6 @@ import io.github.landwarderer.futon.list.ui.config.ListConfigSection
 import io.github.landwarderer.futon.local.ui.ImportDialogFragment
 import io.github.landwarderer.futon.local.ui.info.LocalInfoDialog
 import io.github.landwarderer.futon.main.ui.MainActivity
-import io.github.landwarderer.futon.main.ui.welcome.WelcomeSheet
 import io.github.landwarderer.futon.onboarding.ui.OnboardingActivity
 import io.github.landwarderer.futon.reader.ui.colorfilter.ColorFilterConfigActivity
 import io.github.landwarderer.futon.reader.ui.config.ReaderConfigSheet
@@ -93,13 +90,14 @@ import io.github.landwarderer.futon.settings.override.OverrideConfigActivity
 import io.github.landwarderer.futon.settings.reader.ReaderTapGridConfigActivity
 import io.github.landwarderer.futon.settings.sources.TagsBlacklistActivity
 import io.github.landwarderer.futon.settings.sources.auth.SourceAuthActivity
-import io.github.landwarderer.futon.settings.sources.catalog.SourcesCatalogActivity
-import io.github.landwarderer.futon.settings.sources.extension.ExtensionDownloaderActivity
+import io.github.landwarderer.futon.settings.sources.manager.SourcesManagerActivity
+import io.github.landwarderer.futon.settings.sources.manager.SourcesManagerTab
 import io.github.landwarderer.futon.settings.storage.MangaDirectorySelectDialog
 import io.github.landwarderer.futon.settings.storage.directories.MangaDirectoriesActivity
 import io.github.landwarderer.futon.settings.tracker.categories.TrackerCategoriesConfigSheet
 import io.github.landwarderer.futon.stats.ui.StatsActivity
-import io.github.landwarderer.futon.stats.ui.sheet.MangaStatsSheet
+import io.github.landwarderer.futon.stats.domain.StatsContentKind
+import io.github.landwarderer.futon.stats.ui.sheet.ReadingRecordSheet
 import io.github.landwarderer.futon.suggestions.ui.SuggestionsActivity
 import io.github.landwarderer.futon.tracker.ui.updates.UpdatesActivity
 import org.koitharu.kotatsu.parsers.model.Manga
@@ -221,11 +219,17 @@ class AppRouter private constructor(
         startActivity(suggestionsIntent(contextOrNull() ?: return))
     }
 
-    fun openSourcesCatalog() = startActivity(SourcesCatalogActivity::class.java)
+    /** The built-in sources that can be added (the "Kotatsu" tab of the sources screen). */
+    fun openSourcesCatalog() = openSourcesManager(SourcesManagerTab.KOTATSU)
 
     fun openOnboarding() = startActivity(OnboardingActivity::class.java)
 
-    fun openExtensionDownloader() = startActivity(ExtensionDownloaderActivity::class.java)
+    /** Mihon extensions and their repositories (the "Mihon" tab of the sources screen). */
+    fun openExtensionDownloader() = openSourcesManager(SourcesManagerTab.MIHON)
+
+    fun openSourcesManager(tab: SourcesManagerTab? = null) {
+        startActivity(SourcesManagerActivity.newIntent(contextOrNull() ?: return, tab))
+    }
 
     fun openDownloads() = startActivity(DownloadsActivity::class.java)
 
@@ -328,15 +332,14 @@ class AppRouter private constructor(
         startActivity(sourceAuthIntent(contextOrNull() ?: return, source))
     }
 
-    fun openManageSources() {
-        startActivity(
-            manageSourcesIntent(contextOrNull() ?: return),
-        )
-    }
+    /** The enabled sources (the "Sources" tab of the sources screen). */
+    fun openManageSources() = openSourcesManager(SourcesManagerTab.SOURCES)
 
     fun openTagsBlacklist() = startActivity(TagsBlacklistActivity::class.java)
 
-    fun openStatistic() = startActivity(StatsActivity::class.java)
+    fun openStatistic(kind: StatsContentKind = StatsContentKind.ALL) {
+        startActivity(StatsActivity.newIntent(contextOrNull() ?: return, kind))
+    }
 
     @CheckResult
     fun openExternalBrowser(url: String, chooserTitle: CharSequence? = null): Boolean {
@@ -351,13 +354,8 @@ class AppRouter private constructor(
         )
     }
 
-    @CheckResult
-    fun openSystemSyncSettings(account: Account): Boolean {
-        val args = Bundle(1)
-        args.putParcelable(ACCOUNT_KEY, account)
-        val intent = Intent(ACTION_ACCOUNT_SYNC_SETTINGS)
-        intent.putExtra(EXTRA_SHOW_FRAGMENT_ARGUMENTS, args)
-        return startActivitySafe(intent)
+    fun openSyncSettings() {
+        startActivity(syncSettingsIntent(contextOrNull() ?: return))
     }
 
     /** Dialogs **/
@@ -521,7 +519,7 @@ class AppRouter private constructor(
     }
 
     fun showStatisticSheet(manga: Manga) {
-        MangaStatsSheet().withArgs(1) {
+        ReadingRecordSheet().withArgs(1) {
             putParcelable(KEY_MANGA, ParcelableManga(manga))
         }.showDistinct()
     }
@@ -530,10 +528,6 @@ class AppRouter private constructor(
         ReaderConfigSheet().withArgs(1) {
             putInt(KEY_READER_MODE, mode.id)
         }.showDistinct()
-    }
-
-    fun showWelcomeSheet() {
-        WelcomeSheet().showDistinct()
     }
 
     fun showChapterPagesSheet() {
@@ -615,19 +609,6 @@ class AppRouter private constructor(
     fun isChapterPagesSheetShown(): Boolean {
         val sheet = getFragmentManager()?.findFragmentByTag(fragmentTag<ChaptersPagesSheet>()) as? ChaptersPagesSheet
         return sheet?.dialog?.isShowing == true
-    }
-
-    fun closeWelcomeSheet(): Boolean {
-        val tag = fragmentTag<WelcomeSheet>()
-        val sheet = fragment?.findFragmentByTagRecursive(tag)
-            ?: activity?.supportFragmentManager?.findFragmentByTag(tag)
-            ?: return false
-        return if (sheet is WelcomeSheet) {
-            sheet.dismissAllowingStateLoss()
-            true
-        } else {
-            false
-        }
     }
 
     /** Private utils **/
@@ -747,8 +728,24 @@ class AppRouter private constructor(
             exception: CloudFlareProtectedException,
             hidden: Boolean = false,
         ): Intent {
-            val activityClass = if (hidden) CloudFlareHiddenActivity::class.java else CloudFlareActivity::class.java
-            return Intent(context, activityClass).apply {
+            if (!hidden) {
+                // As Kototoro does: a person solves the check in the regular browser, which ends as soon as the site
+                // issues a new clearance cookie. Adapted from Kototoro bae27fb073ab6064e6dd513fa4cf8a2309631335,
+                // core/nav/AppRouter.kt (cloudFlareResolveIntent).
+                return browserIntent(
+                    context = context,
+                    url = exception.url,
+                    source = exception.source,
+                    title = null,
+                ).apply {
+                    putExtra(KEY_SUCCESS_COOKIE_URL, exception.url)
+                    putExtra(KEY_SUCCESS_COOKIE_NAME, CF_CLEARANCE_COOKIE)
+                    exception.headers[CommonHeaders.USER_AGENT]?.let {
+                        putExtra(KEY_USER_AGENT, it)
+                    }
+                }
+            }
+            return Intent(context, CloudFlareHiddenActivity::class.java).apply {
                 data = exception.url.toUri()
                 putExtra(KEY_SOURCE, exception.source.name)
                 exception.headers[CommonHeaders.USER_AGENT]?.let {
@@ -789,6 +786,10 @@ class AppRouter private constructor(
             Intent(context, SettingsActivity::class.java)
                 .setAction(ACTION_PERIODIC_BACKUP)
 
+        fun syncSettingsIntent(context: Context) =
+            Intent(context, SettingsActivity::class.java)
+                .setAction(ACTION_SYNC_SETTINGS)
+
         fun discordSettingsIntent(context: Context) =
             Intent(context, SettingsActivity::class.java)
                 .setAction(ACTION_MANAGE_DISCORD)
@@ -806,8 +807,7 @@ class AppRouter private constructor(
                 .setAction(ACTION_SOURCES)
 
         fun manageSourcesIntent(context: Context) =
-            Intent(context, SettingsActivity::class.java)
-                .setAction(ACTION_MANAGE_SOURCES)
+            SourcesManagerActivity.newIntent(context, SourcesManagerTab.SOURCES)
 
         fun downloadsSettingsIntent(context: Context) =
             Intent(context, SettingsActivity::class.java)
@@ -845,6 +845,9 @@ class AppRouter private constructor(
             .build()
 
         const val KEY_DATA = "data"
+        const val KEY_SUCCESS_COOKIE_URL = "success_cookie_url"
+        const val KEY_SUCCESS_COOKIE_NAME = "success_cookie_name"
+        const val CF_CLEARANCE_COOKIE = "cf_clearance"
         const val KEY_ENTRIES = "entries"
         const val KEY_ERROR = "error"
         const val KEY_EXCLUDE = "exclude"
@@ -871,7 +874,6 @@ class AppRouter private constructor(
 
         const val ACTION_HISTORY = "${BuildConfig.APPLICATION_ID}.action.MANAGE_HISTORY"
         const val ACTION_MANAGE_DOWNLOADS = "${BuildConfig.APPLICATION_ID}.action.MANAGE_DOWNLOADS"
-        const val ACTION_MANAGE_SOURCES = "${BuildConfig.APPLICATION_ID}.action.MANAGE_SOURCES_LIST"
         const val ACTION_MANGA_EXPLORE = "${BuildConfig.APPLICATION_ID}.action.EXPLORE_MANGA"
         const val ACTION_PROXY = "${BuildConfig.APPLICATION_ID}.action.MANAGE_PROXY"
         const val ACTION_READER = "${BuildConfig.APPLICATION_ID}.action.MANAGE_READER_SETTINGS"
@@ -881,10 +883,7 @@ class AppRouter private constructor(
         const val ACTION_SUGGESTIONS = "${BuildConfig.APPLICATION_ID}.action.MANAGE_SUGGESTIONS"
         const val ACTION_TRACKER = "${BuildConfig.APPLICATION_ID}.action.MANAGE_TRACKER"
         const val ACTION_PERIODIC_BACKUP = "${BuildConfig.APPLICATION_ID}.action.MANAGE_PERIODIC_BACKUP"
-
-        private const val ACCOUNT_KEY = "account"
-        private const val ACTION_ACCOUNT_SYNC_SETTINGS = "android.settings.ACCOUNT_SYNC_SETTINGS"
-        private const val EXTRA_SHOW_FRAGMENT_ARGUMENTS = ":settings:show_fragment_args"
+        const val ACTION_SYNC_SETTINGS = "${BuildConfig.APPLICATION_ID}.action.MANAGE_SYNC_SETTINGS"
 
         private const val TYPE_TEXT = "text/plain"
         private const val TYPE_IMAGE = "image/*"

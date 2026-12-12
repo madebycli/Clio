@@ -28,6 +28,7 @@ import androidx.core.view.children
 import androidx.core.view.inputmethod.EditorInfoCompat
 import androidx.core.view.isInvisible
 import androidx.core.view.isVisible
+import androidx.core.view.doOnAttach
 import androidx.core.view.updateLayoutParams
 import androidx.core.view.updatePadding
 import androidx.fragment.app.DialogFragment
@@ -52,6 +53,7 @@ import io.github.landwarderer.futon.core.exceptions.resolve.SnackbarErrorObserve
 import io.github.landwarderer.futon.core.nav.router
 import io.github.landwarderer.futon.core.os.VoiceInputContract
 import io.github.landwarderer.futon.core.prefs.AppSettings
+import io.github.landwarderer.futon.core.prefs.ContinueScreens
 import io.github.landwarderer.futon.core.prefs.HomeBackgroundFont
 import io.github.landwarderer.futon.core.prefs.NavItem
 import io.github.landwarderer.futon.core.ui.BaseActivity
@@ -127,7 +129,6 @@ class MainActivity : BaseActivity<ActivityMainBinding>(), AppBarOwner, BottomNav
 		}
 	}
 	private val onboardingLauncher = registerForActivityResult(ActivityResultContracts.StartActivityForResult()) {
-		viewModel.onOnboardingFinished()
 		checkAndShowModeSwitcherSpotlight()
 	}
 	private var modeSwitcherSpotlight: ModeSwitcherSpotlightOverlay? = null
@@ -230,7 +231,6 @@ class MainActivity : BaseActivity<ActivityMainBinding>(), AppBarOwner, BottomNav
 				viewModel.onShowOnboarding.observeEvent(this@MainActivity) {
 					onboardingLauncher.launch(Intent(this@MainActivity, OnboardingActivity::class.java))
 				}
-				viewModel.onFirstStart.observeEvent(this@MainActivity) { router.showWelcomeSheet() }
 				checkAndShowModeSwitcherSpotlight()
 				viewModel.isBottomNavPinned.observe(this@MainActivity, ::setNavbarPinned)
 				searchSuggestionViewModel.isIncognitoModeEnabled.observe(this@MainActivity, this@MainActivity::onIncognitoModeChanged)
@@ -562,6 +562,9 @@ class MainActivity : BaseActivity<ActivityMainBinding>(), AppBarOwner, BottomNav
 		} else {
 			fadingAppbarMediator.unbind()
 		}
+		applySearchBarBottomMargin(
+			isCompactTabs = topFragment is FavouritesContainerFragment && settings.isFavouritesTabsCompact,
+		)
 		if (viewBinding.appbar.fitsSystemWindows != isFavourites) {
 			viewBinding.appbar.fitsSystemWindows = isFavourites
 			// The app bar keeps the insets of its last dispatch: without a new one it went on keeping the status bar
@@ -571,17 +574,35 @@ class MainActivity : BaseActivity<ActivityMainBinding>(), AppBarOwner, BottomNav
 		}
 	}
 
+	/**
+	 * Compact category tabs: over Favorites the search bar drops its bottom margin, so the tabs sit right under it (as
+	 * in Kototoro); with the floating top bar they keep their own small gap below it. The search bar sets its default
+	 * margins when it is attached, so the margin is applied after that.
+	 */
+	private fun applySearchBarBottomMargin(isCompactTabs: Boolean) {
+		val searchBar = viewBinding.searchBar
+		searchBar.doOnAttach {
+			val margin = if (isCompactTabs) {
+				0
+			} else {
+				resources.getDimensionPixelOffset(materialR.dimen.m3_searchbar_margin_vertical)
+			}
+			if ((searchBar.layoutParams as? MarginLayoutParams)?.bottomMargin != margin) {
+				searchBar.updateLayoutParams<MarginLayoutParams> { bottomMargin = margin }
+			}
+		}
+	}
+
 	private fun adjustFabVisibility(
 		isResumeEnabled: Boolean = viewModel.isResumeEnabled.value,
 		topFragment: Fragment? = navigationDelegate.primaryFragment,
 		isSearchOpened: Boolean = viewBinding.searchView.isShowing,
 	) {
 		navigationDelegate.navRailHeader?.railFab?.isVisible = isResumeEnabled
-		// Continue lives in the dock, or is the floating button above the Classic bar. With the cover (Clio) it shows on
-		// every main screen, otherwise on History only, as in Futon.
+		// Continue lives in the dock, or is the floating button above the Classic bar. It shows on History only, as in
+		// Futon, or on every main screen, as set. On the other tabs the dock takes the room it leaves.
 		val isIdle = !actionModeDelegate.isActionModeStarted && !isSearchOpened
-		// Only where the style can show the cover: the setting of another style must not move Continue here.
-		val isOnThisScreen = viewBinding.bottomNav?.appearance?.isContinueCover == true || topFragment is HistoryListFragment
+		val isOnThisScreen = settings.continueScreens == ContinueScreens.ALL || topFragment is HistoryListFragment
 		val isShown = isResumeEnabled && isIdle && isOnThisScreen
 		val isDocked = viewBinding.bottomNav?.dockStyle?.isDocked != false
 		viewBinding.bottomNav?.setContinueVisible(isShown && isDocked)
@@ -810,6 +831,11 @@ private val BAR_LAYOUT_KEYS = arrayOf(
 	AppSettings.KEY_NAV_ACCENT,
 	AppSettings.KEY_NAV_PRESS_EFFECT,
 	AppSettings.KEY_MAIN_FAB_ROUND,
+	AppSettings.KEY_COMPACT_CONTINUE_RIGHT,
+	AppSettings.KEY_COMPACT_CONTINUE_COVER,
+	AppSettings.KEY_COMPACT_READ_ICON,
+	AppSettings.KEY_CONTINUE_SCREENS,
 	AppSettings.KEY_NAV_PINNED,
 	AppSettings.KEY_TOP_BAR_FLOATING,
+	AppSettings.KEY_FAVOURITES_TABS_COMPACT,
 )

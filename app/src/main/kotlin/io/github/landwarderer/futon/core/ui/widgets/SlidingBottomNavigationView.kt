@@ -105,6 +105,9 @@ private const val TUFT_STITCH_WIDTH_DP = 1.2f
 private const val TUFT_STITCH_DASH_DP = 3f
 private const val TUFT_STITCH_ALPHA = 90
 
+/** The Compact style: Futon 10.0's Beside bar, 56 dp tall, with a Continue button just as tall. */
+internal const val SLIM_HEIGHT_DP = 56f
+
 /** Clio's Floating style, after its former floating bar (Kototoro's numbers). */
 internal const val FLOATING_HEIGHT_DP = 56f
 /** The floating bar keeps 12 dp from the screen's edges (Kototoro's roomiest spacing). */
@@ -163,7 +166,7 @@ class SlidingBottomNavigationView @JvmOverloads constructor(
 
 	/**
 	 * The cover of the manga Continue opens, under the round Continue button (Clio). It follows the button's place,
-	 * size and animation; the button above it becomes a scrim with the play icon.
+	 * size and animation; the button above it becomes a scrim with a white icon.
 	 */
 	private var continueCover: CoverImageView? = null
 
@@ -257,7 +260,7 @@ class SlidingBottomNavigationView @JvmOverloads constructor(
 
 	/** Styles with a round Continue button next to the capsule. */
 	private val isContinueBeside: Boolean
-		get() = dockStyle == DockStyle.BESIDE || isFloatingStyle
+		get() = dockStyle == DockStyle.BESIDE || dockStyle == DockStyle.COMPACT || isFloatingStyle
 
 	private val defaultIndicatorColor = itemActiveIndicatorColor
 
@@ -489,13 +492,15 @@ class SlidingBottomNavigationView @JvmOverloads constructor(
 		dockDrawable.setCushion(isTufted, context.getThemeColor(materialR.attr.colorOutlineVariant), density)
 		with(continueButton) {
 			iconSize = when (dockStyle) {
-				DockStyle.BESIDE, DockStyle.FLOATING -> px(if (compact) COMPACT_BESIDE_ICON_DP else BESIDE_ICON_DP)
+				DockStyle.BESIDE, DockStyle.COMPACT, DockStyle.FLOATING ->
+					px(if (compact) COMPACT_BESIDE_ICON_DP else BESIDE_ICON_DP)
+
 				DockStyle.TUFTED -> px(if (compact) COMPACT_TUFT_ICON_DP else TUFT_ICON_DP)
 				else -> px(MERGED_ICON_DP)
 			}
 			foreground = if (isTufted) stitchRing() else null
-			// Clio's former round button showed the read icon.
-			setIconResource(if (isFloatingStyle) R.drawable.ic_read else R.drawable.ic_play)
+			// Clio's former round button showed the read icon; the Compact style shows it when set.
+			setIconResource(if (isFloatingStyle || appearance.isReadIcon) R.drawable.ic_read else R.drawable.ic_play)
 		}
 		mergedShapeRtl = null
 		applyContinueCover()
@@ -528,7 +533,8 @@ class SlidingBottomNavigationView @JvmOverloads constructor(
 			DockStyle.TUFTED, DockStyle.CLASSIC, DockStyle.FLOATING -> ColorStateList.valueOf(context.getThemeColor(materialR.attr.colorPrimaryContainer)) to
 				context.getThemeColor(materialR.attr.colorOnPrimaryContainer)
 
-			DockStyle.BESIDE -> ColorStateList.valueOf(context.getThemeColor(materialR.attr.colorSurfaceContainer)) to
+			DockStyle.BESIDE, DockStyle.COMPACT ->
+				ColorStateList.valueOf(context.getThemeColor(materialR.attr.colorSurfaceContainer)) to
 				context.getThemeColor(appcompatR.attr.colorPrimary)
 
 			DockStyle.MERGED -> (
@@ -627,9 +633,9 @@ class SlidingBottomNavigationView @JvmOverloads constructor(
 	private val mergedSegmentWidth: Int
 		get() = ((if (isCompact) COMPACT_MERGED_SEGMENT_DP else MERGED_SEGMENT_DP) * density).toInt()
 
-	/** Floating (Clio): the button is as tall as the bar, as the former round button was. */
+	/** Floating (Clio) and Compact: the button is as tall as the bar, as the former round button was. */
 	private val besideSize: Int
-		get() = if (isFloatingStyle) {
+		get() = if (isFloatingStyle || dockStyle == DockStyle.COMPACT) {
 			dockMinimumHeight()
 		} else {
 			((if (isCompact) COMPACT_BESIDE_SIZE_DP else BESIDE_SIZE_DP) * density).toInt()
@@ -656,7 +662,7 @@ class SlidingBottomNavigationView @JvmOverloads constructor(
 			centreWithContinue(menu)
 		}
 		when (dockStyle) {
-			DockStyle.BESIDE, DockStyle.FLOATING -> layoutBeside(menu)
+			DockStyle.BESIDE, DockStyle.COMPACT, DockStyle.FLOATING -> layoutBeside(menu)
 			DockStyle.MERGED -> layoutMerged(menu)
 			DockStyle.TUFTED -> layoutTufted(menu)
 			DockStyle.CLASSIC -> continueButton.layout(0, 0, 0, 0)
@@ -941,7 +947,7 @@ class SlidingBottomNavigationView @JvmOverloads constructor(
 	private fun measureContinueButton() {
 		val (buttonWidth, buttonHeight) = when (dockStyle) {
 			DockStyle.CLASSIC -> return
-			DockStyle.BESIDE, DockStyle.FLOATING -> besideSize to besideSize
+			DockStyle.BESIDE, DockStyle.COMPACT, DockStyle.FLOATING -> besideSize to besideSize
 			DockStyle.MERGED -> mergedSegmentWidth to if (isLabelBeside) {
 				(getChildAt(0) as? DockMenuView)?.besideCapsuleHeight ?: itemActiveIndicatorHeight
 			} else {
@@ -1023,6 +1029,7 @@ class SlidingBottomNavigationView @JvmOverloads constructor(
 		appearance.heightDp != null -> requestedMinimumHeight
 		isCompact -> (COMPACT_HEIGHT_DP * density).toInt()
 		isFloatingStyle -> (FLOATING_HEIGHT_DP * density).toInt()
+		dockStyle == DockStyle.COMPACT -> (SLIM_HEIGHT_DP * density).toInt()
 		else -> requestedMinimumHeight
 	}
 

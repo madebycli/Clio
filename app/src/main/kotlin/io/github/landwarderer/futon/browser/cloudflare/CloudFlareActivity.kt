@@ -36,6 +36,10 @@ import io.github.landwarderer.futon.core.model.MangaSource
 import io.github.landwarderer.futon.core.nav.AppRouter
 import io.github.landwarderer.futon.core.network.cookies.MutableCookieJar
 import io.github.landwarderer.futon.core.network.webview.CF_STATE_JS
+import io.github.landwarderer.futon.core.network.cloudflare.ClearanceSolveTracker
+import io.github.landwarderer.futon.core.network.webview.CloudFlarePageState
+import io.github.landwarderer.futon.core.network.webview.parseCloudFlarePageState
+import io.github.landwarderer.futon.core.network.webview.CF_PAGE_STATE_JS
 import io.github.landwarderer.futon.core.parser.ParserMangaRepository
 import io.github.landwarderer.futon.core.prefs.SourceSettings
 import io.github.landwarderer.futon.core.util.ext.getDisplayMessage
@@ -68,6 +72,9 @@ open class CloudFlareActivity : BaseBrowserActivity(), CloudFlareCallback {
 	private var challengeStartedAt = 0L
 	private var resolveJob: Job? = null
 	private var isHiddenPresentation = false
+
+	/** When the hidden check first showed a checkbox that only a person can tick; null while it shows none. */
+	private var interactiveSince: Long? = null
 	private var hiddenBackPressedCallback: OnBackPressedCallback? = null
 
 	@Inject
@@ -289,6 +296,9 @@ open class CloudFlareActivity : BaseBrowserActivity(), CloudFlareCallback {
 					markClearanceUpdateObserved()
 				}
 			}
+			if (isAutoResolve && isHiddenPresentation) {
+				revealIfPersonNeeded()
+			}
 			val state = probeChallengeState()
 			if (state != lastState) {
 				Log.d(TAG, "Challenge state: $state")
@@ -305,13 +315,18 @@ open class CloudFlareActivity : BaseBrowserActivity(), CloudFlareCallback {
 				val now = System.currentTimeMillis()
 				val retryAt = startedAt + budget
 				if (
+					isHiddenPresentation &&
 					clearanceUpdateObservedAt != 0L &&
 					now - clearanceUpdateObservedAt >= CLEARANCE_RECREATE_GRACE_MS
 				) {
 					requestAutoRecreate()
 					return
 				}
-				if (isAutoResolve && autoRecreateCount < MAX_AUTO_RECREATE_COUNT && now >= retryAt) {
+				// A checkbox that only a person can tick does not pass in a new attempt either.
+				if (
+					isAutoResolve && isHiddenPresentation && interactiveSince == null &&
+					autoRecreateCount < MAX_AUTO_RECREATE_COUNT && now >= retryAt
+				) {
 					requestAutoRecreate()
 					return
 				}
@@ -319,6 +334,32 @@ open class CloudFlareActivity : BaseBrowserActivity(), CloudFlareCallback {
 					revealForManualCompletion()
 				}
 			}
+		}
+	}
+
+	/**
+	 * Shows the hidden check as soon as it needs a person: a checkbox that stays for Kototoro's grace period
+	 * ([ClearanceSolveTracker.INTERACTIVE_GRACE_MS]; Turnstile often shows its widget briefly and passes by itself).
+	 * Waiting for the retry and the fallback budget would keep the user in front of an error for 20 seconds and more.
+	 * Adapted from Kototoro 81071b72b14c4ae6aa2114ad21ae6e1ff102c86f, `ClearanceSolveTracker.onPageState`.
+	 */
+	private suspend fun revealIfPersonNeeded() {
+		val raw = withTimeoutOrNull(PROBE_TIMEOUT_MS) {
+			suspendCancellableCoroutine { cont ->
+				viewBinding.webView.evaluateJavascript(CF_PAGE_STATE_JS) { value ->
+					if (cont.isActive) cont.resume(value)
+				}
+			}
+		}
+		if (parseCloudFlarePageState(raw) != CloudFlarePageState.INTERACTIVE_CHALLENGE) {
+			interactiveSince = null
+			return
+		}
+		val now = System.currentTimeMillis()
+		val since = interactiveSince ?: now.also { interactiveSince = it }
+		if (now - since >= ClearanceSolveTracker.INTERACTIVE_GRACE_MS) {
+			Log.d(TAG, "Checkbox challenge needs a person: showing the check")
+			revealForManualCompletion()
 		}
 	}
 

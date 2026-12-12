@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Kototoro core-ui ReadingStatsCards.kt StatsSummaryCard at 81071b72 (v2.6.5), as a View layout. -->
+<com.google.android.material.card.MaterialCardView
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	xmlns:tools="http://schemas.android.com/tools"
+	style="?materialCardViewFilledStyle"
+	android:layout_width="match_parent"
+	android:layout_height="wrap_content"
+	android:layout_marginBottom="14dp"
+	app:cardBackgroundColor="?attr/colorPrimaryContainer"
+	app:cardCornerRadius="28dp">
+
+	<LinearLayout
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:orientation="vertical"
+		android:padding="22dp">
+
+		<TextView
+			android:id="@+id/textView_eyebrow"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:alpha="0.72"
+			android:textAppearance="?attr/textAppearanceLabelLarge"
+			android:textColor="?attr/colorOnPrimaryContainer"
+			tools:text="Week · All" />
+
+		<TextView
+			android:id="@+id/textView_total"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:layout_marginTop="4dp"
+			android:textAppearance="?attr/textAppearanceDisplaySmall"
+			android:textColor="?attr/colorOnPrimaryContainer"
+			android:textStyle="bold"
+			tools:text="12 h 40 min" />
+
+		<TextView
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:layout_marginTop="4dp"
+			android:alpha="0.72"
+			android:text="@string/stats_total_time"
+			android:textAppearance="?attr/textAppearanceBodyMedium"
+			android:textColor="?attr/colorOnPrimaryContainer" />
+
+		<LinearLayout
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:layout_marginTop="18dp"
+			android:gravity="center_vertical"
+			android:orientation="horizontal">
+
+			<include
+				android:id="@+id/metric_days"
+				layout="@layout/item_stats_metric"
+				android:layout_width="0dp"
+				android:layout_height="wrap_content"
+				android:layout_weight="1" />
+
+			<View
+				android:layout_width="1dp"
+				android:layout_height="34dp"
+				android:alpha="0.16"
+				android:background="?attr/colorOnPrimaryContainer" />
+
+			<include
+				android:id="@+id/metric_sessions"
+				layout="@layout/item_stats_metric"
+				android:layout_width="0dp"
+				android:layout_height="wrap_content"
+				android:layout_weight="1" />
+
+			<View
+				android:layout_width="1dp"
+				android:layout_height="34dp"
+				android:alpha="0.16"
+				android:background="?attr/colorOnPrimaryContainer" />
+
+			<include
+				android:id="@+id/metric_works"
+				layout="@layout/item_stats_metric"
+				android:layout_width="0dp"
+				android:layout_height="wrap_content"
+				android:layout_weight="1" />
+
+		</LinearLayout>
+
+	</LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>

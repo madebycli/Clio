@@ -28,6 +28,8 @@ import io.github.landwarderer.futon.core.util.ext.takeIfReadable
 import io.github.landwarderer.futon.core.util.ext.toUriOrNull
 import io.github.landwarderer.futon.explore.data.SourcesSortOrder
 import io.github.landwarderer.futon.history.domain.HistoryViewMode
+import io.github.landwarderer.futon.history.domain.HistoryStatsCardBackground
+import io.github.landwarderer.futon.history.domain.HistoryStatsCardSize
 import io.github.landwarderer.futon.history.domain.HistoryWheelStyle
 import io.github.landwarderer.futon.list.domain.ListSortOrder
 import io.github.landwarderer.futon.reader.domain.ReaderColorFilter
@@ -306,9 +308,31 @@ class AppSettings internal constructor(
 	val isTopBarFloating: Boolean
 		get() = prefs.getBoolean(KEY_TOP_BAR_FLOATING, false)
 
-	/** The dock's round Continue button shows the cover of the last manga, on every main screen. */
+	/** Favorites: the category tabs sit right under the search bar, without the search bar's bottom margin. */
+	val isFavouritesTabsCompact: Boolean
+		get() = prefs.getBoolean(KEY_FAVOURITES_TABS_COMPACT, false)
+
+	/** The dock's round Continue button shows the cover of the last manga (Floating style). */
 	val isMainFabRound: Boolean
 		get() = prefs.getBoolean(KEY_MAIN_FAB_ROUND, false)
+
+	/** The main screens that show Continue; see [migrateContinueScreens] for the value before it was a setting. */
+	val continueScreens: ContinueScreens
+		get() = prefs.getEnumValue(KEY_CONTINUE_SCREENS, ContinueScreens.HISTORY)
+
+	/**
+	 * Until Clio 11.1 the cover in the Continue button also showed the button on every main screen, and only the
+	 * Floating style showed the cover. That is now a setting of its own: whoever had it keeps Continue on every screen.
+	 */
+	fun migrateContinueScreens() {
+		if (prefs.contains(KEY_CONTINUE_SCREENS)) {
+			return
+		}
+		val isEverywhere = dockStyle == DockStyle.FLOATING && isMainFabRound
+		prefs.edit {
+			putEnumValue(KEY_CONTINUE_SCREENS, if (isEverywhere) ContinueScreens.ALL else ContinueScreens.HISTORY)
+		}
+	}
 
 	val isMainFabEnabled: Boolean
 		get() = prefs.getBoolean(KEY_MAIN_FAB, true)
@@ -757,6 +781,16 @@ class AppSettings internal constructor(
 		get() = prefs.getBoolean(KEY_SSL_BYPASS, false)
 		set(value) = prefs.edit { putBoolean(KEY_SSL_BYPASS, value) }
 
+	/** The agent sources present by default, or null for the WebView's own agent. See [UserAgentPreset]. */
+	val userAgentOverride: String?
+		get() = when (val preset = prefs.getEnumValue(KEY_USER_AGENT_PRESET, UserAgentPreset.WEBVIEW)) {
+			UserAgentPreset.CUSTOM -> prefs.getString(KEY_USER_AGENT_CUSTOM, null)?.trim()?.takeIf {
+				it.isNotEmpty() && it.all { c -> c == '\t' || c in '\u0020'..'\u007e' }
+			}
+
+			else -> preset.value
+		}
+
 	val proxyType: Proxy.Type
 		get() {
 			val raw = prefs.getString(KEY_PROXY_TYPE, null) ?: return Proxy.Type.DIRECT
@@ -808,6 +842,21 @@ class AppSettings internal constructor(
 		get() = prefs.getBoolean(KEY_DOCK_FULL_WIDTH, false)
 
 	/**
+	 * The Compact style's Continue button on the right. Off keeps it on the left, as Futon 10.0's Beside bar had it;
+	 * the Floating style has its own setting ([isDockBesideRight]).
+	 */
+	val isCompactContinueRight: Boolean
+		get() = prefs.getBoolean(KEY_COMPACT_CONTINUE_RIGHT, false)
+
+	/** The Compact style's Continue button shows the cover of the last manga, as the Floating style can. */
+	val isCompactContinueCover: Boolean
+		get() = prefs.getBoolean(KEY_COMPACT_CONTINUE_COVER, false)
+
+	/** The Compact style's Continue button shows the read icon of the Floating style instead of Futon's play icon. */
+	val isCompactReadIcon: Boolean
+		get() = prefs.getBoolean(KEY_COMPACT_READ_ICON, false)
+
+	/**
 	 * Clio 11.1 offers four styles: Futon's Beside style became the Floating style over the full width. Whoever picked
 	 * it keeps its look: full width, Continue on the side it had (Beside's default was the left).
 	 */
@@ -838,6 +887,15 @@ class AppSettings internal constructor(
 
 	val historyWheelStyle: HistoryWheelStyle
 		get() = prefs.getEnumValue(KEY_HISTORY_WHEEL_STYLE, HistoryWheelStyle.CLICK_WHEEL)
+
+	val isHistoryStatsCardEnabled: Boolean
+		get() = prefs.getBoolean(KEY_HISTORY_STATS_CARD, true)
+
+	val historyStatsCardBackground: HistoryStatsCardBackground
+		get() = prefs.getEnumValue(KEY_HISTORY_STATS_CARD_BACKGROUND, HistoryStatsCardBackground.BLURRED_COVER)
+
+	val historyStatsCardSize: HistoryStatsCardSize
+		get() = prefs.getEnumValue(KEY_HISTORY_STATS_CARD_SIZE, HistoryStatsCardSize.NORMAL)
 
 	var updatesViewMode: UpdatesViewMode
 		get() = prefs.getEnumValue(KEY_UPDATES_VIEW_MODE, UpdatesViewMode.MAP)
@@ -906,8 +964,9 @@ class AppSettings internal constructor(
         get() = prefs.getString(KEY_SMART_RESUME_PAGES, null)?.toIntOrNull()
             ?.takeIf { it >= 0 } ?: 1
 
-    val isSmartResumeWaitForUpdates: Boolean
-        get() = prefs.getBoolean(KEY_SMART_RESUME_WAIT, false)
+    val smartResumeTimeoutSeconds: Int
+        get() = prefs.getString(KEY_SMART_RESUME_TIMEOUT, null)?.toIntOrNull()
+            ?.takeIf { it in SMART_RESUME_TIMEOUT_RANGE } ?: SMART_RESUME_TIMEOUT_DEFAULT
 
 	val isPagesPreloadEnabled: Boolean
 		get() {
@@ -1149,6 +1208,14 @@ class AppSettings internal constructor(
 		get() = prefs.getString(KEY_EXTENSION_UPDATE_PENDING, null).orEmpty()
 		set(value) = prefs.edit { putString(KEY_EXTENSION_UPDATE_PENDING, value) }
 
+	/**
+	 * Until when the explore grid does not ask about an extension update again, as `package:until` pairs in
+	 * milliseconds (see ExtensionUpdatePrompt). Empty: it asks on every tap.
+	 */
+	var extensionUpdatePromptSnooze: String
+		get() = prefs.getString(KEY_EXTENSION_UPDATE_PROMPT_SNOOZE, null).orEmpty()
+		set(value) = prefs.edit { putString(KEY_EXTENSION_UPDATE_PROMPT_SNOOZE, value) }
+
 	var lastExtensionUpdateCheck: Long
 		get() = getLongCompat(KEY_EXTENSION_UPDATE_LAST_CHECK, 0L)
 		set(value) = prefs.edit { putLong(KEY_EXTENSION_UPDATE_LAST_CHECK, value) }
@@ -1240,6 +1307,7 @@ class AppSettings internal constructor(
 		const val KEY_EXTENSION_UPDATE_LAST_CHECK = "extension_update_last_check"
 		const val KEY_EXTENSION_UPDATE_NOTIFIED = "extension_update_notified"
 		const val KEY_EXTENSION_UPDATE_PENDING = "extension_update_pending"
+		const val KEY_EXTENSION_UPDATE_PROMPT_SNOOZE = "extension_update_prompt_snooze"
 		const val KEY_INCOGNITO_NSFW = "incognito_nsfw"
 		const val KEY_PAGES_NUMBERS = "pages_numbers"
 		const val KEY_SCREENSHOTS_POLICY = "screenshots_policy"
@@ -1248,7 +1316,9 @@ class AppSettings internal constructor(
         const val KEY_SMART_RESUME_MODE = "reader_smart_resume_mode"
         const val KEY_SMART_RESUME_PERCENTAGE = "reader_smart_resume_percentage"
         const val KEY_SMART_RESUME_PAGES = "reader_smart_resume_pages"
-        const val KEY_SMART_RESUME_WAIT = "reader_smart_resume_wait"
+        const val KEY_SMART_RESUME_TIMEOUT = "reader_smart_resume_timeout"
+        const val SMART_RESUME_TIMEOUT_DEFAULT = 15
+        val SMART_RESUME_TIMEOUT_RANGE = 1..120
 		const val KEY_SUGGESTIONS = "suggestions"
 		const val KEY_SUGGESTIONS_WIFI_ONLY = "suggestions_wifi"
 		const val KEY_SUGGESTIONS_EXCLUDE_NSFW = "suggestions_exclude_nsfw"
@@ -1286,6 +1356,9 @@ class AppSettings internal constructor(
 		const val KEY_HISTORY_ORDER = "history_order"
 		const val KEY_HISTORY_VIEW_MODE = "history_view_mode"
 		const val KEY_HISTORY_WHEEL_STYLE = "history_wheel_style"
+		const val KEY_HISTORY_STATS_CARD = "history_stats_card"
+		const val KEY_HISTORY_STATS_CARD_BACKGROUND = "history_stats_card_background"
+		const val KEY_HISTORY_STATS_CARD_SIZE = "history_stats_card_size"
 		const val KEY_UPDATES_VIEW_MODE = "updates_view_mode"
 		/** Not released: the updates map in the Feed tab, see the note at [updatesViewMode]. */
 		const val KEY_FEED_VIEW_MODE = "feed_view_mode"
@@ -1295,6 +1368,9 @@ class AppSettings internal constructor(
 		const val KEY_DOCK_STYLE = "dock_style"
 		const val KEY_DOCK_BESIDE_RIGHT = "dock_beside_right"
 		const val KEY_DOCK_FULL_WIDTH = "dock_full_width"
+		const val KEY_COMPACT_CONTINUE_RIGHT = "dock_compact_continue_right"
+		const val KEY_COMPACT_CONTINUE_COVER = "dock_compact_continue_cover"
+		const val KEY_COMPACT_READ_ICON = "dock_compact_read_icon"
 		const val KEY_FAVORITES_ORDER = "fav_order"
 		const val KEY_WEBTOON_GAPS = "webtoon_gaps"
 		const val KEY_WEBTOON_ZOOM = "webtoon_zoom"
@@ -1306,6 +1382,8 @@ class AppSettings internal constructor(
 		const val KEY_UPDATES_UNSTABLE = "updates_unstable"
 		const val KEY_TIPS_CLOSED = "tips_closed"
 		const val KEY_SSL_BYPASS = "ssl_bypass"
+		const val KEY_USER_AGENT_PRESET = "user_agent_preset"
+		const val KEY_USER_AGENT_CUSTOM = "user_agent_custom"
 		const val KEY_READER_AUTOSCROLL_SPEED = "as_speed"
 		const val KEY_READER_AUTOSCROLL_FAB = "as_fab"
 		const val KEY_MIRROR_SWITCHING = "mirror_switching"
@@ -1327,6 +1405,7 @@ class AppSettings internal constructor(
 		const val KEY_NAV_LABELS = "nav_labels"
 		const val KEY_NAV_PINNED = "nav_pinned"
 		const val KEY_TOP_BAR_FLOATING = "top_bar_floating"
+		const val KEY_FAVOURITES_TABS_COMPACT = "favourites_tabs_compact"
 		const val KEY_NAV_LABEL_MODE = "nav_label_mode"
 		const val KEY_NAV_CAPSULE = "nav_capsule"
 		const val KEY_NAV_HEIGHT = "nav_height"
@@ -1362,10 +1441,9 @@ class AppSettings internal constructor(
 			DOCK_LOOK_KEYS.map { "${it}_${style.name.lowercase(Locale.ROOT)}" }
 		}.toTypedArray()
 		const val KEY_MAIN_FAB = "main_fab"
+		const val KEY_CONTINUE_SCREENS = "continue_screens"
 		const val KEY_32BIT_COLOR = "enhanced_colors"
 		const val KEY_SOURCES_ORDER = "sources_sort_order"
-		const val KEY_SOURCES_CATALOG = "sources_catalog"
-		const val KEY_EXTENSION_DOWNLOADER = "extension_downloader"
 		const val KEY_CF_BRIGHTNESS = "cf_brightness"
 		const val KEY_CF_CONTRAST = "cf_contrast"
 		const val KEY_CF_INVERTED = "cf_inverted"
@@ -1413,7 +1491,6 @@ class AppSettings internal constructor(
 		const val KEY_IGNORE_DOZE = "ignore_dose"
 		const val KEY_TRACKER_DEBUG = "tracker_debug"
 		const val KEY_LINK_WEBLATE = "about_app_translation"
-		const val KEY_LINK_TELEGRAM = "about_telegram"
 		const val KEY_LINK_GITHUB = "about_github"
 		const val KEY_LINK_MANUAL = "about_help"
 		const val KEY_PROXY_TEST = "proxy_test"

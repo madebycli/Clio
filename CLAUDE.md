@@ -65,8 +65,8 @@ the user changes how we work, update it through `clio-rules`.
 | Novels | `novel/` |
 | Settings keys | `core/prefs/AppSettings.kt` |
 
-- Tests: `app/src/test/` (JVM), `app/src/androidTest/` (device; Room tests in `core/db/`, dock tests in
-  `core/ui/widgets/` and `main/ui/`).
+- Tests: `app/src/test/` (JVM), `app/src/androidTest/` (device; Room tests in `core/db/`, cookie jar tests in
+  `core/network/cookies/`, dock tests in `core/ui/widgets/` and `main/ui/`).
 - `CHANGELOG.md` is shown in the app: it is fetched from `devel` (`core/github/AppUpdateRepository.kt`). Keep it
   accurate.
 - `docs/releases/<version>.md` are the GitHub release notes. `docs/licenses/` holds third-party licenses.
@@ -82,4 +82,7 @@ the user changes how we work, update it through `clio-rules`.
   `scripts/verify-release-apks.sh` must list it.
 - Copied Kototoro code keeps its Apache-2.0 header with the source path and commit
   (`docs/licenses/Kototoro-Apache-2.0.txt`).
+- Cloudflare binds `cf_clearance` to the user agent and stores it for the site's domain. Cookies are removed through
+  `AndroidCookieJar.removeCookies`, which expires every domain identity; a copy written for the host alone leaves the
+  original in place.
 - `versionName` and `versionCode` in `gradle.properties` win over the fallbacks in `app/build.gradle`; keep both equal.

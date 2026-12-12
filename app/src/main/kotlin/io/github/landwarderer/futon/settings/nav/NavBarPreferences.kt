@@ -8,6 +8,7 @@ import androidx.preference.Preference
 import androidx.preference.PreferenceViewHolder
 import io.github.landwarderer.futon.R
 import io.github.landwarderer.futon.core.prefs.AppSettings
+import io.github.landwarderer.futon.core.prefs.ContinueScreens
 import io.github.landwarderer.futon.core.prefs.DockStyle
 import io.github.landwarderer.futon.core.prefs.NavItem
 import io.github.landwarderer.futon.core.ui.widgets.DockAppearance
@@ -20,6 +21,7 @@ private const val STYLES_PER_ROW = 2
 data class NavBarLook(
 	val tabs: List<NavItem>,
 	val isContinueEnabled: Boolean,
+	val continueScreens: ContinueScreens = ContinueScreens.HISTORY,
 	/** Each style as its own settings make it; a card shows its style with that style's values, not the chosen one's. */
 	val appearances: Map<DockStyle, DockAppearance>,
 ) {
@@ -37,6 +39,7 @@ data class NavBarLook(
 				}
 			},
 			isContinueEnabled = settings.isMainFabEnabled,
+			continueScreens = settings.continueScreens,
 			appearances = DockStyle.entries.associateWith { DockAppearance.from(settings, it) },
 		)
 	}
@@ -84,8 +87,12 @@ class NavBarPreviewPreference @JvmOverloads constructor(
 		holder.isDividerAllowedAbove = false
 		holder.isDividerAllowedBelow = false
 		val look = look ?: return
-		holder.itemView.findViewById<NavBarPreviewView>(R.id.preview)
-			.bind(style, look, continueManga)
+		holder.itemView.findViewById<NavBarPreviewView>(R.id.preview).run {
+			// A tab of the large preview can be picked, to see where Continue shows.
+			isTabSelectable = true
+			bind(style, look, continueManga)
+		}
+		holder.itemView.findViewById<PhonePreviewView>(R.id.phone)?.isBarTouchable = true
 	}
 }
 

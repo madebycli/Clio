@@ -7,12 +7,14 @@ import org.mockito.Mockito.`when`
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
 import org.junit.Test
-import org.koitharu.kotatsu.parsers.model.MangaParserSource
+import org.koitharu.kotatsu.parsers.DirectParsersAccess
+import org.koitharu.kotatsu.parsers.core.ParsersBundleImpl
 
+@OptIn(DirectParsersAccess::class)
 class SourceOriginTest {
     @Test
     fun builtInAndWrappedBuiltInSourcesHaveBuiltInOrigin() {
-        val builtIn = MangaParserSource.entries.first()
+        val builtIn = ParsersBundleImpl.sources.first()
         assertEquals(SourceOrigin.BUILT_IN, builtIn.sourceOrigin)
         assertEquals(SourceOrigin.BUILT_IN, MangaSourceInfo(builtIn, true, false).sourceOrigin)
     }

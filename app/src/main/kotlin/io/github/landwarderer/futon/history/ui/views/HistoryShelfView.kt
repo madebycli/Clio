@@ -36,6 +36,7 @@ class HistoryShelfView(
 	private val binder = SpineBinder(analyzer, scope)
 	private val shelfAdapter = ShelfAdapter()
 	private var entries: List<HistoryEntry> = emptyList()
+	private var lastState: HistoryViewsState? = null
 	private var maxChapters = 1
 	private var pulledOut: Long? = null
 
@@ -58,6 +59,10 @@ class HistoryShelfView(
 	}
 
 	override fun setState(state: HistoryViewsState) {
+		if (lastState == state) {
+			return
+		}
+		lastState = state
 		val entries = state.entries
 		if (entries == this.entries) {
 			return

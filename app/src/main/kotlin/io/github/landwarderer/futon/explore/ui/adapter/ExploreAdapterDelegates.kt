@@ -3,13 +3,13 @@ package io.github.landwarderer.futon.explore.ui.adapter
 import android.view.View
 import androidx.core.content.ContextCompat
 import androidx.core.text.bold
+import androidx.core.view.isInvisible
 import androidx.core.view.isVisible
 import androidx.core.text.buildSpannedString
 import com.hannesdorfmann.adapterdelegates4.dsl.adapterDelegateViewBinding
 import io.github.landwarderer.futon.R
 import io.github.landwarderer.futon.core.model.getSummaryWithOrigin
 import io.github.landwarderer.futon.core.model.getTitle
-import io.github.landwarderer.futon.core.model.getOriginLabel
 import io.github.landwarderer.futon.core.ui.BaseListAdapter
 import io.github.landwarderer.futon.core.ui.list.AdapterDelegateClickListenerAdapter
 import io.github.landwarderer.futon.core.ui.list.OnListItemClickListener
@@ -116,8 +116,9 @@ fun exploreSourceListItemAD(
 		binding.textViewTitle.drawableStart = if (item.source.isPinned) iconPinned else null
 		binding.textViewSubtitle.text = item.source.getSummaryWithOrigin(context)
 		binding.imageViewIcon.setImageAsync(item.source)
-		binding.buttonUpdate.isVisible = item.updatePackage != null
-		binding.buttonUpdate.isEnabled = !item.isUpdating
+		binding.layoutUpdate.isVisible = item.updatePackage != null
+		binding.buttonUpdate.isInvisible = item.isUpdating
+		binding.progressUpdate.isVisible = item.isUpdating
 	}
 }
 
@@ -152,8 +153,11 @@ fun exploreSourceGridItemAD(
 			},
 		)
 		binding.textViewTitle.text = title
-		binding.textViewOrigin.textAndVisible = item.source.getOriginLabel(context)
 		binding.textViewTitle.drawableStart = if (item.source.isPinned) iconPinned else null
 		binding.imageViewIcon.setImageAsync(item.source)
+		// An update shows on the icon; a tap asks first (see ExploreFragment), the source stays usable.
+		binding.layoutUpdate.isVisible = item.updatePackage != null
+		binding.imageViewUpdate.isVisible = !item.isUpdating
+		binding.progressUpdate.isVisible = item.isUpdating
 	}
 }

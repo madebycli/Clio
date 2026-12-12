@@ -6,10 +6,10 @@ import android.content.SharedPreferences
 import android.util.Log
 import androidx.preference.PreferenceManager
 import eu.kanade.tachiyomi.network.NetworkHelper
-import io.github.landwarderer.futon.core.network.UserAgentProvider
 import io.github.landwarderer.futon.core.network.webview.CloudflareSolveCoordinator
+import io.github.landwarderer.futon.core.network.UserAgentProvider
 import io.github.landwarderer.futon.core.network.webview.WebViewClearanceSolver
-import io.github.landwarderer.futon.core.network.webview.WebViewExecutor
+import io.github.landwarderer.futon.core.prefs.AppSettings
 import kotlinx.serialization.SerialFormat
 import kotlinx.serialization.StringFormat
 import kotlinx.serialization.json.Json
@@ -29,7 +29,8 @@ class MihonInjektBridge(
     private val httpClient: OkHttpClient,
     private val cookieJar: CookieJar,
     private val solveCoordinator: CloudflareSolveCoordinator,
-    private val webViewExecutor: WebViewExecutor? = null,
+    private val clearanceSolver: WebViewClearanceSolver,
+    private val settings: AppSettings,
 ) {
 
     private val application: Application
@@ -55,21 +56,14 @@ class MihonInjektBridge(
                 .addInterceptor(MihonSourceContextInterceptor())
                 .build()
 
-            // Current Kototoro uses a dedicated fresh off-screen WebView for the MIHON Cloudflare
-            // strategy. Keep this separate from Futon's interactive WebViewExecutor so a normal
-            // extension request never needs to launch BrowserActivity merely to refresh clearance.
-            val clearanceSolver = WebViewClearanceSolver(context.applicationContext, cookieJar)
+            // Kototoro's MIHON Cloudflare strategy: a fresh off-screen WebView per challenged host, then one retry.
+            val appContext = context.applicationContext
             val networkHelper = MihonNetworkHelper(
                 baseClient = contextualHttpClient,
                 cookieJar = cookieJar,
-                webViewExecutor = webViewExecutor,
                 clearanceSolver = clearanceSolver,
                 solveCoordinator = solveCoordinator,
-                defaultUserAgent = UserAgentProvider.get(context.applicationContext),
-            )
-            Log.d(
-                "MihonInjektBridge",
-                "Creating MihonNetworkHelper with offscreenCloudflareSolver=true, webViewExecutorPresent=${webViewExecutor != null}",
+                userAgentProvider = { settings.userAgentOverride ?: UserAgentProvider.get(appContext) },
             )
 
             Injekt.importModule(object : InjektModule {

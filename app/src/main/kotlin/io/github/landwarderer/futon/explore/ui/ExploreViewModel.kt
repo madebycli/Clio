@@ -50,7 +50,9 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.combine as combineFlows
+import kotlinx.coroutines.flow.distinctUntilChanged
 import kotlinx.coroutines.flow.flatMapLatest
+import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.flowOf
 import kotlinx.coroutines.flow.mapLatest
 import kotlinx.coroutines.flow.stateIn
@@ -276,6 +278,22 @@ class ExploreViewModel @Inject constructor(
 		}.toMap()
 	}
 
+	/** Whether a tap on a grid tile asks about the update of [pkg] first, or the question was put off. */
+	fun shouldAskForUpdate(pkg: String): Boolean = isUpdatePromptDue(
+		snooze = parseUpdatePromptSnooze(settings.extensionUpdatePromptSnooze),
+		pkg = pkg,
+		now = System.currentTimeMillis(),
+	)
+
+	/** Keeps the update question of [pkg] away for a few hours; the update hint on the tile stays. */
+	fun snoozeUpdateQuestion(pkg: String) {
+		settings.extensionUpdatePromptSnooze = snoozeUpdatePrompt(
+			value = settings.extensionUpdatePromptSnooze,
+			pkg = pkg,
+			now = System.currentTimeMillis(),
+		)
+	}
+
 	fun updateExtension(item: MangaSourceItem) {
 		val pkgName = item.updatePackage ?: return
 		installJob?.cancel()
@@ -325,9 +343,9 @@ class ExploreViewModel @Inject constructor(
 				badge = if (!allSourcesEnabled && activePreset == null && hasNewSources) "" else null,
 			)
 			sources.mapTo(result) { source ->
-				// The update button only exists in the list view.
+				// The list shows an update button, the grid a tint over the icon that asks before it updates.
 				val pkgName = (source.mangaSource.unwrap() as? MihonMangaSource)?.pkgName
-					?.takeIf { !isGrid && it in extensionUpdates }
+					?.takeIf { it in extensionUpdates }
 				MangaSourceItem(source, isGrid, pkgName, isUpdating = pkgName != null && extensionUpdates[pkgName] == true)
 			}
 		} else {

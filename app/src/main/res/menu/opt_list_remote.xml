@@ -34,6 +34,14 @@
 		tools:visible="true" />
 
 	<item
+		android:id="@+id/action_clear_source_cookies"
+		android:orderInCategory="46"
+		android:title="@string/clear_cookies"
+		android:visible="false"
+		app:showAsAction="never"
+		tools:visible="true" />
+
+	<item
 		android:id="@+id/action_source_settings"
 		android:orderInCategory="50"
 		android:title="@string/settings"

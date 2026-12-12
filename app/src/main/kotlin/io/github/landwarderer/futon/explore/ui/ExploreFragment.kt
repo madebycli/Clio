@@ -18,6 +18,7 @@ import androidx.fragment.app.viewModels
 import androidx.recyclerview.widget.GridLayoutManager
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
+import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import dagger.hilt.android.AndroidEntryPoint
 import io.github.landwarderer.futon.R
 import io.github.landwarderer.futon.core.ui.util.BottomOverlay
@@ -49,7 +50,7 @@ import io.github.landwarderer.futon.explore.ui.preset.SourcePresetListActivity
 import io.github.landwarderer.futon.list.ui.adapter.TypedListSpacingDecoration
 import io.github.landwarderer.futon.list.ui.model.ListHeader
 import org.koitharu.kotatsu.parsers.model.Manga
-import org.koitharu.kotatsu.parsers.model.MangaParserSource
+import org.koitharu.kotatsu.parsers.model.ParserMangaSource
 
 @AndroidEntryPoint
 class ExploreFragment :
@@ -132,10 +133,9 @@ class ExploreFragment :
 		} else if (viewModel.isPresetActive) {
 			// A preset's sources are picked in the catalog, which switches to preset mode.
 			router.openSourcesCatalog()
-		} else if (viewModel.isAllSourcesEnabled.value) {
-			router.openManageSources()
 		} else {
-			router.openSourcesCatalog()
+			// Catalog and Manage both open the enabled sources; the Kotatsu and Mihon tabs are one swipe away.
+			router.openManageSources()
 		}
 	}
 
@@ -178,7 +178,31 @@ class ExploreFragment :
 		if (sourceSelectionController?.onItemClick(item.id) == true) {
 			return
 		}
+		val pkg = item.updatePackage
+		if (item.isGrid && pkg != null && !item.isUpdating && viewModel.shouldAskForUpdate(pkg)) {
+			showUpdateQuestion(item, pkg, view)
+			return
+		}
 		router.openList(item.source, null, null, item.source.getTitle(view.context))
+	}
+
+	/**
+	 * The grid has no update button: a tap on a tile with an update asks first. Update installs it, the two other
+	 * answers keep the question away for a few hours, and the source can be used with the installed version.
+	 */
+	private fun showUpdateQuestion(item: MangaSourceItem, pkg: String, view: View) {
+		val title = item.source.getTitle(view.context)
+		MaterialAlertDialogBuilder(view.context)
+			.setIcon(R.drawable.ic_app_update)
+			.setTitle(getString(R.string.extension_update_prompt_title, title))
+			.setMessage(R.string.extension_update_prompt_message)
+			.setPositiveButton(R.string.update) { _, _ -> viewModel.updateExtension(item) }
+			.setNegativeButton(R.string.extension_update_prompt_open) { _, _ ->
+				viewModel.snoozeUpdateQuestion(pkg)
+				router.openList(item.source, null, null, title)
+			}
+			.setNeutralButton(R.string.extension_update_prompt_later) { _, _ -> viewModel.snoozeUpdateQuestion(pkg) }
+			.show()
 	}
 
 	override fun onItemLongClick(item: MangaSourceItem, view: View): Boolean {
@@ -214,7 +238,7 @@ class ExploreFragment :
 		menu.findItem(R.id.action_pin).isVisible = selectedSources.all { !it.isPinned }
 		menu.findItem(R.id.action_unpin).isVisible = selectedSources.all { it.isPinned }
 		menu.findItem(R.id.action_disable)?.isVisible = viewModel.isPresetActive ||
-			(!viewModel.isAllSourcesEnabled.value && selectedSources.all { it.mangaSource is MangaParserSource })
+			(!viewModel.isAllSourcesEnabled.value && selectedSources.all { it.mangaSource is ParserMangaSource })
 		menu.findItem(R.id.action_delete)?.isVisible = selectedSources.all { it.mangaSource is ExternalMangaSource }
 		return super.onPrepareActionMode(controller, mode, menu)
 	}

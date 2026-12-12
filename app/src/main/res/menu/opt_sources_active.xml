@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto">
+
+	<item
+		android:id="@+id/action_expand_all"
+		android:orderInCategory="20"
+		android:title="@string/expand_all_groups"
+		app:showAsAction="never" />
+
+	<item
+		android:id="@+id/action_collapse_all"
+		android:orderInCategory="21"
+		android:title="@string/collapse_all_groups"
+		app:showAsAction="never" />
+
+	<item
+		android:id="@+id/action_no_nsfw"
+		android:checkable="true"
+		android:orderInCategory="22"
+		android:title="@string/disable_nsfw"
+		app:showAsAction="never" />
+
+	<item
+		android:id="@+id/action_disable_all"
+		android:orderInCategory="23"
+		android:title="@string/disable_all"
+		app:showAsAction="never" />
+
+</menu>

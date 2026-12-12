@@ -64,7 +64,7 @@ open class BrowserClient(
 	override fun shouldInterceptRequest(
 		view: WebView?,
 		url: String?
-	): WebResourceResponse? = if (url.isNullOrEmpty() || adBlock?.shouldLoadUrl(url, view?.getUrlSafe()) ?: true) {
+	): WebResourceResponse? = if (url.isNullOrEmpty() || shouldLoad(view, url)) {
 		super.shouldInterceptRequest(view, url)
 	} else {
 		emptyResponse()
@@ -75,11 +75,21 @@ open class BrowserClient(
 		view: WebView?,
 		request: WebResourceRequest?
 	): WebResourceResponse? =
-		if (request == null || adBlock?.shouldLoadUrl(request.url.toString(), view?.getUrlSafe()) ?: true) {
+		if (request == null || shouldLoad(view, request.url.toString())) {
 			super.shouldInterceptRequest(view, request)
 		} else {
 			emptyResponse()
 		}
+
+	/**
+	 * The page URL is read on the main thread, so every resource request would wait for it: read it only when the
+	 * ad blocker is on and needs it.
+	 */
+	@WorkerThread
+	private fun shouldLoad(view: WebView?, url: String): Boolean {
+		val blocker = adBlock?.takeIf { it.isEnabled } ?: return true
+		return blocker.shouldLoadUrl(url, view?.getUrlSafe())
+	}
 
 	private fun emptyResponse(): WebResourceResponse =
 		WebResourceResponse("text/plain", "utf-8", ByteArrayInputStream(byteArrayOf()))

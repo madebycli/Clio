@@ -26,6 +26,12 @@
             android:summary="@string/dock_beside_right_summary"
             android:title="@string/dock_beside_right" />
 
+        <SwitchPreferenceCompat
+            android:defaultValue="false"
+            android:key="dock_compact_continue_right"
+            android:summary="@string/dock_beside_right_summary"
+            android:title="@string/dock_beside_right" />
+
     </PreferenceCategory>
 
     <PreferenceCategory android:title="@string/navigation_bar">
@@ -128,12 +134,34 @@
             android:summary="@string/main_screen_fab_summary"
             android:title="@string/main_screen_fab" />
 
+        <ListPreference
+            android:defaultValue="HISTORY"
+            android:dependency="main_fab"
+            android:entries="@array/continue_screens"
+            android:entryValues="@array/values_continue_screens"
+            android:key="continue_screens"
+            android:title="@string/continue_screens" />
+
         <SwitchPreferenceCompat
             android:defaultValue="false"
             android:dependency="main_fab"
             android:key="main_fab_round"
             android:summary="@string/main_fab_round_summary"
             android:title="@string/main_fab_round" />
+
+        <SwitchPreferenceCompat
+            android:defaultValue="false"
+            android:dependency="main_fab"
+            android:key="dock_compact_continue_cover"
+            android:summary="@string/main_fab_round_summary"
+            android:title="@string/main_fab_round" />
+
+        <SwitchPreferenceCompat
+            android:defaultValue="false"
+            android:dependency="main_fab"
+            android:key="dock_compact_read_icon"
+            android:summary="@string/dock_compact_read_icon_summary"
+            android:title="@string/dock_compact_read_icon" />
 
     </PreferenceCategory>
 

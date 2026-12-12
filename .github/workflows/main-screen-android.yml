@@ -25,6 +25,14 @@ on:
       - 'app/src/main/kotlin/io/github/landwarderer/futon/tracker/ui/**'
       - 'app/src/main/kotlin/io/github/landwarderer/futon/details/ui/**'
       - 'app/src/main/res/layout/sheet_chapters_pages.xml'
+      - 'app/src/main/kotlin/io/github/landwarderer/futon/settings/sources/**'
+      - 'app/src/main/kotlin/io/github/landwarderer/futon/explore/ui/**'
+      - 'app/src/main/res/layout/*source_manager*.xml'
+      - 'app/src/main/kotlin/io/github/landwarderer/futon/stats/**'
+      - 'app/src/main/kotlin/io/github/landwarderer/futon/settings/history/**'
+      - 'app/src/main/res/layout/*stats*.xml'
+      - 'app/src/main/res/layout/*record*.xml'
+      - 'app/src/main/res/layout/*extension*.xml'
   workflow_dispatch:
 permissions:
   contents: write

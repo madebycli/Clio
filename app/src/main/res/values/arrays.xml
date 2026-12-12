@@ -8,6 +8,24 @@
 		<item>CLICK_WHEEL</item>
 		<item>ARC</item>
 	</string-array>
+	<string-array name="history_stats_card_backgrounds" translatable="false">
+		<item>@string/history_stats_card_background_cover</item>
+		<item>@string/history_stats_card_background_theme</item>
+		<item>@string/history_stats_card_background_none</item>
+	</string-array>
+	<string-array name="history_stats_card_backgrounds_values" translatable="false">
+		<item>BLURRED_COVER</item>
+		<item>THEME</item>
+		<item>NONE</item>
+	</string-array>
+	<string-array name="history_stats_card_sizes" translatable="false">
+		<item>@string/history_stats_card_size_bar</item>
+		<item>@string/history_stats_card_size_normal</item>
+	</string-array>
+	<string-array name="history_stats_card_sizes_values" translatable="false">
+		<item>BAR</item>
+		<item>NORMAL</item>
+	</string-array>
 	<string-array name="themes" translatable="false">
 		<item>@string/follow_system</item>
 		<item>@string/light</item>
@@ -34,6 +52,14 @@
 		<item>ALL</item>
 		<item>SELECTED</item>
 		<item>SELECTED_BESIDE</item>
+	</string-array>
+	<string-array name="continue_screens" translatable="false">
+		<item>@string/continue_screens_history</item>
+		<item>@string/continue_screens_all</item>
+	</string-array>
+	<string-array name="values_continue_screens" translatable="false">
+		<item>HISTORY</item>
+		<item>ALL</item>
 	</string-array>
 	<string-array name="list_modes" translatable="false">
 		<item>@string/list</item>

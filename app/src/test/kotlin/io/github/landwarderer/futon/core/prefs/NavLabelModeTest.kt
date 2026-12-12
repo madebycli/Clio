@@ -165,12 +165,49 @@ class NavLabelModeTest {
 				assertTrue(look.isContinueCover)
 				assertEquals(72, look.heightDp)
 			} else {
-				assertEquals("$style", NavLabelMode.SELECTED, look.labelMode)
+				// The Compact style shows icons only.
+				val labels = if (style == DockStyle.COMPACT) NavLabelMode.NONE else NavLabelMode.SELECTED
+				assertEquals("$style", labels, look.labelMode)
 				assertFalse("$style", look.isContinueCover)
 				assertFalse("$style", look.isAccentColored)
 				assertEquals("$style", null, look.heightDp)
 			}
 		}
+	}
+
+	@Test
+	fun theCompactContinueButtonHasItsOwnSettings() {
+		val prefs = InMemoryPreferences()
+		val settings = AppSettings(mock(Context::class.java), prefs)
+		// Unset: on the left with the play icon and no cover, as before, although the Floating style defaults right.
+		var look = io.github.landwarderer.futon.core.ui.widgets.DockAppearance.from(settings, DockStyle.COMPACT)
+		assertFalse(look.isBesideOnRight)
+		assertFalse(look.isContinueCover)
+		assertFalse(look.isReadIcon)
+		// The Floating style's settings do not reach it.
+		prefs.edit()
+			.putBoolean(AppSettings.KEY_DOCK_BESIDE_RIGHT, true)
+			.putBoolean(AppSettings.KEY_MAIN_FAB_ROUND, true)
+			.commit()
+		look = io.github.landwarderer.futon.core.ui.widgets.DockAppearance.from(settings, DockStyle.COMPACT)
+		assertFalse(look.isBesideOnRight)
+		assertFalse(look.isContinueCover)
+		// Its own do, and they leave the Floating style alone.
+		prefs.edit()
+			.putBoolean(AppSettings.KEY_DOCK_BESIDE_RIGHT, false)
+			.putBoolean(AppSettings.KEY_MAIN_FAB_ROUND, false)
+			.putBoolean(AppSettings.KEY_COMPACT_CONTINUE_RIGHT, true)
+			.putBoolean(AppSettings.KEY_COMPACT_CONTINUE_COVER, true)
+			.putBoolean(AppSettings.KEY_COMPACT_READ_ICON, true)
+			.commit()
+		look = io.github.landwarderer.futon.core.ui.widgets.DockAppearance.from(settings, DockStyle.COMPACT)
+		assertTrue(look.isBesideOnRight)
+		assertTrue(look.isContinueCover)
+		assertTrue(look.isReadIcon)
+		assertEquals(NavLabelMode.NONE, look.labelMode)
+		val floating = io.github.landwarderer.futon.core.ui.widgets.DockAppearance.from(settings, DockStyle.FLOATING)
+		assertFalse(floating.isBesideOnRight)
+		assertFalse(floating.isContinueCover)
 	}
 
 	@Test
@@ -216,7 +253,7 @@ class NavBarSettingsTest {
 }
 
 /** A plain map behind the SharedPreferences interface, enough for the settings that are read and written here. */
-private class InMemoryPreferences : SharedPreferences {
+internal class InMemoryPreferences : SharedPreferences {
 
 	private val values = HashMap<String, Any?>()
 

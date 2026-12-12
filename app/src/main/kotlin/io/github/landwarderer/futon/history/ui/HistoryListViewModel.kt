@@ -31,6 +31,7 @@ import io.github.landwarderer.futon.history.data.HistoryRepository
 import io.github.landwarderer.futon.history.domain.HistoryListQuickFilter
 import io.github.landwarderer.futon.history.domain.MarkAsReadUseCase
 import io.github.landwarderer.futon.history.domain.model.MangaWithHistory
+import io.github.landwarderer.futon.history.ui.stats.ObserveHistoryStatsCardUseCase
 import io.github.landwarderer.futon.list.domain.ListFilterOption
 import io.github.landwarderer.futon.list.domain.ListSortOrder
 import io.github.landwarderer.futon.list.domain.MangaListMapper
@@ -41,6 +42,7 @@ import io.github.landwarderer.futon.list.ui.model.EmptyState
 import io.github.landwarderer.futon.list.ui.model.InfoModel
 import io.github.landwarderer.futon.list.ui.model.ListHeader
 import io.github.landwarderer.futon.list.ui.model.ListModel
+import io.github.landwarderer.futon.list.ui.model.MangaListModel
 import io.github.landwarderer.futon.list.ui.model.LoadingState
 import io.github.landwarderer.futon.list.ui.model.toErrorState
 import io.github.landwarderer.futon.search.domain.ScreenSearchQuery
@@ -64,6 +66,7 @@ class HistoryListViewModel @Inject constructor(
 	private val quickFilter: HistoryListQuickFilter,
 	private val screenSearchQuery: ScreenSearchQuery,
 	private val sourceSearchFilter: SourceSearchFilter,
+	observeHistoryStatsCard: ObserveHistoryStatsCardUseCase,
 	mangaDataRepository: MangaDataRepository,
 	@LocalStorageChanges localStorageChanges: SharedFlow<LocalManga?>,
 ) : MangaListViewModel(settings, mangaDataRepository, localStorageChanges), QuickFilterListener by quickFilter {
@@ -111,13 +114,20 @@ class HistoryListViewModel @Inject constructor(
 	}
 
 	override val content = combine(
-		quickFilter.appliedOptions,
-		observeFilteredHistory(),
-		isGroupingEnabled,
-		observeListModeWithTriggers(),
-		settings.observeAsFlow(AppSettings.KEY_INCOGNITO_MODE) { isIncognitoModeEnabled },
-	) { filters, (list, isNovel), grouped, mode, incognito ->
-		mapList(list, grouped, mode, filters, incognito, isNovel)
+		combine(
+			quickFilter.appliedOptions,
+			observeFilteredHistory(),
+			isGroupingEnabled,
+			observeListModeWithTriggers(),
+			settings.observeAsFlow(AppSettings.KEY_INCOGNITO_MODE) { isIncognitoModeEnabled },
+		) { filters, (list, isNovel), grouped, mode, incognito ->
+			mapList(list, grouped, mode, filters, incognito, isNovel)
+		},
+		observeHistoryStatsCard(),
+		isSearching,
+	) { list, statsCard, searching ->
+		// Above the list like Kototoro's history page, but not while searching: it would only push the matches down.
+		if (statsCard != null && !searching && list.any { it is MangaListModel }) listOf(statsCard) + list else list
 	}.distinctUntilChanged().onEach {
 		isPaginationReady.set(true)
 	}.catch { e ->

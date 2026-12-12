@@ -51,7 +51,7 @@ class SlidingBottomNavigationViewTest {
 	/** The styles with a round Continue button beside the capsule, full width and centred (compact, Floating). */
 	@Test
 	fun continueButtonNeverOverlapsTheCapsule() {
-		for (style in listOf(DockStyle.BESIDE, DockStyle.FLOATING)) {
+		for (style in listOf(DockStyle.BESIDE, DockStyle.COMPACT, DockStyle.FLOATING)) {
 			for (isCompact in listOf(false, true)) {
 				for (direction in listOf(View.LAYOUT_DIRECTION_LTR, View.LAYOUT_DIRECTION_RTL)) {
 					for (isOnRight in listOf(false, true)) {
@@ -108,6 +108,34 @@ class SlidingBottomNavigationViewTest {
 			widths += menu.width
 		}
 		assertEquals("bar widths $widths", 1, widths.size)
+	}
+
+	/** Compact (Futon 10.0's Beside): Continue is as tall as the bar, and the bar takes its room when it leaves. */
+	@Test
+	fun theCompactBarTakesTheRoomOfContinue() {
+		lateinit var dock: SlidingBottomNavigationView
+		val slim = (56 * context.resources.displayMetrics.density).toInt()
+		onMainThread {
+			dock = createDock(DockAppearance(style = DockStyle.COMPACT, labelMode = NavLabelMode.NONE))
+			dock.setContinueVisible(true)
+		}
+		waitUntil("Continue button shown") { dock.continueButton.alpha == 1f }
+		var withButton = 0
+		onMainThread {
+			layOut(dock)
+			val menu = dock.getChildAt(0)
+			assertEquals(slim, menu.height)
+			assertEquals(slim, dock.continueButton.height)
+			assertEquals(slim, dock.continueButton.width)
+			withButton = menu.width
+			dock.setContinueVisible(false)
+		}
+		waitUntil("Continue button hidden") { dock.continueButton.visibility != View.VISIBLE }
+		onMainThread {
+			layOut(dock)
+			val menu = dock.getChildAt(0)
+			assertTrue("${menu.width} > $withButton", menu.width > withButton)
+		}
 	}
 
 	/** 11.0 preview: Material's horizontal items cut the label beside the icon and made the bar taller. */

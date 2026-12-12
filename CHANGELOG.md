@@ -4,6 +4,111 @@ All notable changes to this project are documented in this file.
 
 The format is based on "Keep a Changelog" and follows semantic versioning where possible.
 
+## 12.0
+Date: 2026-12-12
+
+Based on AppFuton/Futon 10.0, together with the features of the 11.1 previews.
+
+### From Futon 10.0
+- Sync is end-to-end encrypted: a master password that never leaves the device, a recovery key and kit to export,
+  vault snapshots to upload and restore, a master password change, a choice when another device changed the data
+  first, and an optional lock-screen or biometric confirmation for these actions. The old account-based sync is
+  removed, so sync needs a new sign-in.
+- Smart resume: "Wait for chapter updates" is replaced by "Chapter update timeout" (Settings > Reader, 15 seconds by
+  default, 1 to 120). When the check for new chapters takes longer, the reader continues with the chapters it knows
+  and says so.
+- The setup popup of the first start is now the last page of the onboarding.
+- History views no longer redraw when their content did not change.
+- Home screen shortcuts update less often and no longer cancel each other.
+- The novel reader no longer crashes when its text settings come back from a backup in another format.
+- Built-in sources use the updated Kotatsu parsers library.
+- Updated translations. The smart resume settings are also in German now.
+
+### Statistics
+- New statistics screen (Settings > Services > Reading statistics, or the History menu): total reading time, active
+  days, sessions, titles and the current streak for all time (the default), three months, a month, a week or a day,
+  for all content, manga or novels, and for chosen categories. Cards for the daily activity, the reading times by
+  hour, the time by content type, the genres and the most read titles.
+- All reading time recorded since statistics were turned on is used. Overlapping sessions count once, and time is
+  split into the local days and hours it was spent in.
+- Reading record of a title (details menu > Reading record): total time, sessions, reading days, progress, time per
+  session, the activity of the last 90 days and the last 30 sessions.
+
+### Main screen
+- History tab: a statistics card with the reading of the last 7 days above the list (Settings > Appearance > History >
+  Statistics card, with a preview). Shown only while reading statistics are on. Background: blurred cover (default),
+  theme colour or no tile; size: Normal (default) or Bar. The shelf and wheel views show it as a bar.
+- New navigation bar style "Compact" (Settings > Appearance > Navigation bar): Futon 10.0's Beside look, a slim bar
+  over the full width with icons only, a pill behind the selected icon and a round Continue button as tall as the bar
+  beside it. Its Continue button has its own settings: on the right instead of the left, the cover of the last manga,
+  and the read icon of the Floating style instead of the play icon (all off by default). Floating stays the default.
+- "Show Continue" (Settings > Appearance > Navigation bar > Continue): on History only or on every main screen, for
+  every style. With History only, Continue leaves on the other tabs and the bar takes its room. Until now the cover in
+  the Continue button also showed it on every screen; whoever had the cover on keeps Continue on every screen.
+- A tab of the large preview in the navigation bar settings can be tapped, to see where Continue shows.
+- "Compact category tabs" (Settings > Appearance > Main screen, off by default): the category tabs of Favorites sit
+  right under the search bar, without the search bar's margin between them.
+
+### Novels
+- The novel reader and the PDF reader record reading time for the statistics. The PDF reader records time only, no
+  pages.
+
+### Sources
+- "Sources & extensions": one screen with the tabs Sources, Mihon and Kotatsu replaces the source manager, the
+  extension manager and the source catalog. It opens from the Catalog / Manage button of the Explore tab (Sources tab)
+  and from Settings > Manga sources.
+- Sources tab: drag to sort, pin, move to the top, shortcut, settings and disable. The sources of a multi-language
+  Mihon extension are one row that opens. Filters for language, type and origin.
+- While manga and novel sources are both enabled, the Sources tab lists them in two sections, Manga and Novel, each
+  sorted on its own, as each app mode shows only its own sources.
+- Kotatsu tab: the built-in manga and novel sources that are not enabled yet, by language, with filters for language,
+  type and new sources. Source presets are edited here.
+- The menu of a source's list has "Clear cookies" for that source: it signs out of the site and renews its Cloudflare
+  check, then loads the list again.
+- "Solve Cloudflare checks automatically" (Settings > Manga sources > Network, before under Storage and network, off
+  by default): when the background check needs a person, for example a checkbox, the check opens by itself after
+  about 8 seconds instead of after 20 seconds and more.
+- The in-app browser has "Refresh" and "Clear cookies of this site" in its menu.
+- "Solve" opens the Cloudflare check in the in-app browser, as Kototoro does: the rejected verification cookie is
+  removed first, and the browser closes as soon as the site issues a new one.
+- Every page of the in-app browser uses the user agent the app sends (the source's, the custom one from the
+  settings, or the default). Pages opened without a source, such as "Open in browser" from an error, used the
+  WebView's own agent: Cloudflare bound the check passed there to that agent, so the source kept asking for the check
+  while the browser showed the site without one.
+- Pages in the in-app browser and the Cloudflare check no longer wait for the main thread on every request they make
+  while the ad blocker is off.
+
+### Extensions
+- Mihon tab: updates, installed, failed and available extensions by language; install, update, uninstall, and a switch
+  for each source of an extension. "Update all" opens one system installer after the other.
+- Repositories are added after a confirmation with name, link and signing key, also from repository links.
+- The Mihon tab shows the number of updates right after its title. Install, update and add are icon buttons; the
+  repositories open from the menu, and the list names them only while one of them cannot be reached.
+- Filters with many choices (languages) have a search field.
+- Names and section headers in right-to-left scripts start at the same edge as all other rows.
+- Cloudflare verifications of extension sources renew: the old verification cookie is removed under every domain it
+  can be stored for, so a new verification no longer runs against the rejected one. Clearing the cookies of a source
+  removes them the same way.
+- When the automatic verification cannot pass, for example a checkbox that needs a person, the source offers "Solve"
+  every time instead of reporting it as blocked from the second attempt on.
+- "Solve Cloudflare/Captcha in WebView" in the menu of an extension source is now "Open in WebView". It opens the
+  site with the user agent the extension sends, so the check solved there lets the extension in (Cloudflare binds it
+  to the agent).
+- The automatic verification follows Kototoro 2.6.5: laid out at screen size, it watches the challenge page, stops
+  early on a block or a checkbox, follows the proxy settings and "Ignore SSL errors", and recognises Cloudflare
+  challenge pages in more cases. It gives up after 15 seconds instead of 30, so "Solve" appears sooner, and it does
+  not run while the same site is open in the in-app browser or the Cloudflare check.
+- Explore: the update button of the list view is an icon. In the grid view the tiles no longer name their origin; a
+  source with an update shows a tint with the update icon, and a tap asks whether to update, open it without updating
+  or be reminded later (the question then stays away for 6 hours).
+
+### Settings
+- "Enable all manga sources" is now "Enable all built-in sources": it applies to the built-in sources only.
+- Settings > Manga sources > Network: "Default user agent" for sources that do not set their own (System WebView by
+  default, Chrome or Firefox for Android, Chrome for Windows, Firefox for Linux, or custom, which starts from the
+  agent in use to be edited) and "Clear cookies" for all sources.
+- The gap slider of the modern chapter dock no longer leaves a large empty space in the Appearance settings.
+
 ## 11.0
 Date: 2026-12-04
 
