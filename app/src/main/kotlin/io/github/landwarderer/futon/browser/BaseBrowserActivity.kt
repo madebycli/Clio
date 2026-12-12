@@ -10,6 +10,7 @@ import io.github.landwarderer.futon.core.model.MangaSource
 import io.github.landwarderer.futon.core.nav.AppRouter
 import io.github.landwarderer.futon.core.network.CommonHeaders
 import io.github.landwarderer.futon.core.network.proxy.ProxyProvider
+import io.github.landwarderer.futon.core.network.webview.OpenWebViewHosts
 import io.github.landwarderer.futon.core.network.webview.adblock.AdBlock
 import io.github.landwarderer.futon.core.parser.MangaRepository
 import io.github.landwarderer.futon.core.parser.ParserMangaRepository
@@ -17,6 +18,7 @@ import io.github.landwarderer.futon.core.ui.BaseActivity
 import io.github.landwarderer.futon.core.util.ext.configureForParser
 import io.github.landwarderer.futon.core.util.ext.consumeAll
 import io.github.landwarderer.futon.databinding.ActivityBrowserBinding
+import okhttp3.HttpUrl.Companion.toHttpUrlOrNull
 import org.koitharu.kotatsu.parsers.model.MangaSource
 import org.koitharu.kotatsu.parsers.util.nullIfEmpty
 import javax.inject.Inject
@@ -33,7 +35,13 @@ abstract class BaseBrowserActivity : BaseActivity<ActivityBrowserBinding>(), Bro
 	@Inject
 	lateinit var adBlock: AdBlock
 
+	@Inject
+	lateinit var openWebViewHosts: OpenWebViewHosts
+
 	private lateinit var onBackPressedCallback: WebViewBackPressedCallback
+
+	/** The site this screen was opened for, registered in [openWebViewHosts] until the screen is destroyed. */
+	private var openedHost: String? = null
 
 	override fun onCreate(savedInstanceState: Bundle?) {
 		super.onCreate(savedInstanceState)
@@ -49,6 +57,7 @@ abstract class BaseBrowserActivity : BaseActivity<ActivityBrowserBinding>(), Bro
 		val userAgent = intent?.getStringExtra(AppRouter.KEY_USER_AGENT)?.nullIfEmpty()
 			?: repository?.getRequestHeaders()?.get(CommonHeaders.USER_AGENT)
 		viewBinding.webView.configureForParser(userAgent)
+		openedHost = intent?.dataString?.toHttpUrlOrNull()?.host?.also { openWebViewHosts.open(it) }
 
 		onCreate2(savedInstanceState, mangaSource, repository)
 	}
@@ -89,6 +98,8 @@ abstract class BaseBrowserActivity : BaseActivity<ActivityBrowserBinding>(), Bro
 	}
 
 	override fun onDestroy() {
+		openedHost?.let { openWebViewHosts.close(it) }
+		openedHost = null
 		super.onDestroy()
 		if (hasViewBinding()) {
 			viewBinding.webView.stopLoading()

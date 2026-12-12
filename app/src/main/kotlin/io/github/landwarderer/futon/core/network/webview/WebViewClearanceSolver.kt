@@ -20,7 +20,6 @@ import androidx.core.content.ContextCompat
 import androidx.core.util.Predicate
 import dagger.hilt.android.qualifiers.ApplicationContext
 import org.skepsun.kototoro.core.network.cloudflare.CLEARANCE_COOKIE_NAMES
-import org.skepsun.kototoro.core.network.cloudflare.CLEARANCE_SOLVE_TIMEOUT_MS
 import org.skepsun.kototoro.core.network.cloudflare.ClearanceSolveDecision
 import org.skepsun.kototoro.core.network.cloudflare.ClearanceSolveTracker
 import org.skepsun.kototoro.core.network.cloudflare.ClearanceSolver
@@ -61,6 +60,7 @@ class WebViewClearanceSolver @Inject constructor(
 	private val cookieJar: CookieJar,
 	private val proxyProvider: ProxyProvider,
 	private val settings: AppSettings,
+	private val openWebViewHosts: OpenWebViewHosts,
 ) : ClearanceSolver {
 
 	private val executor = ContextCompat.getMainExecutor(context)
@@ -68,10 +68,15 @@ class WebViewClearanceSolver @Inject constructor(
 	/**
 	 * Solves the challenge of [request] in an off-screen WebView. Returns true only if a `cf_clearance` that
 	 * differs from the one before the solve is stored. The old clearance is removed first, so a new cookie is the
-	 * success signal. A timeout ([CLEARANCE_SOLVE_TIMEOUT_MS]) or cancellation returns false and destroys the WebView.
+	 * success signal. A timeout ([SOLVE_TIMEOUT_MS]) or cancellation returns false and destroys the WebView.
+	 * While the site is open in a browser screen ([OpenWebViewHosts]) nothing is solved here.
 	 */
 	override suspend fun solve(request: Request): Boolean {
 		val url = request.url.toString()
+		if (openWebViewHosts.isOpen(request.url.host)) {
+			Log.i(TAG, "Clearance solve skipped host=${request.url.host}: the site is open in a browser screen")
+			return false
+		}
 		runCatchingCancellable { proxyProvider.applyWebViewConfig() }.onFailure {
 			Log.w(TAG, "Proxy configuration for the WebView failed host=${request.url.host} type=${it.javaClass.simpleName}")
 		}
@@ -79,7 +84,7 @@ class WebViewClearanceSolver @Inject constructor(
 		removeClearance(request)
 		val headers = request.headers.safeForBrowser()
 
-		val result = withTimeoutOrNull(CLEARANCE_SOLVE_TIMEOUT_MS) {
+		val result = withTimeoutOrNull(SOLVE_TIMEOUT_MS) {
 			var session: SolveSession? = null
 			try {
 				suspendCancellableCoroutine { continuation ->
@@ -149,6 +154,10 @@ class WebViewClearanceSolver @Inject constructor(
 				}
 				if (hasNewClearance()) {
 					settle(true)
+					return
+				}
+				if (openWebViewHosts.isOpen(request.url.host)) {
+					decide(ClearanceSolveDecision.FAILED, "the site was opened in a browser screen")
 					return
 				}
 				activeView.evaluateJavascript(CF_PAGE_STATE_JS) { raw ->
@@ -265,6 +274,13 @@ class WebViewClearanceSolver @Inject constructor(
 	private companion object {
 		const val TAG = "WebViewClearanceSolver"
 		const val CF_STATE_POLL_INTERVAL_MS = 500L
+
+		/**
+		 * Kototoro and Mihon wait 30 s, and the list keeps loading for all of it before the Solve action appears. A
+		 * checkbox fails earlier anyway ([ClearanceSolveTracker.INTERACTIVE_GRACE_MS]); 15 s still leaves room for a
+		 * slow challenge that passes by itself.
+		 */
+		const val SOLVE_TIMEOUT_MS = 15_000L
 		const val ERROR_UNKNOWN = WebViewClient.ERROR_UNKNOWN
 	}
 }
