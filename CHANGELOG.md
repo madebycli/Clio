@@ -44,14 +44,14 @@ Date: 2026-12-11
   sorted on its own, as each app mode shows only its own sources.
 - Kotatsu tab: the built-in manga and novel sources that are not enabled yet, by language, with filters for language,
   type and new sources. Source presets are edited here.
-- Built-in sources behind Cloudflare first pass the check in the background and load the request again, as extension
-  sources do; only when that fails does the source ask for the check.
 - The menu of a source's list has "Clear cookies" for that source: it signs out of the site and renews its Cloudflare
   check, then loads the list again.
 - "Solve Cloudflare checks automatically" (Settings > Manga sources > Network, before under Storage and network, off
   by default): when the background check needs a person, for example a checkbox, the check opens by itself after
   about 8 seconds instead of after 20 seconds and more.
 - The in-app browser has "Refresh" and "Clear cookies of this site" in its menu.
+- Pages in the in-app browser and the Cloudflare check no longer wait for the main thread on every request they make
+  while the ad blocker is off.
 
 ### Extensions
 - Mihon tab: updates, installed, failed and available extensions by language; install, update, uninstall, and a switch
@@ -66,11 +66,13 @@ Date: 2026-12-11
   removes them the same way.
 - When the automatic verification cannot pass, for example a checkbox that needs a person, the source offers "Solve"
   every time instead of reporting it as blocked from the second attempt on.
-- "Solve Cloudflare/Captcha in WebView" in the menu of an extension source opens the site with the user agent the
-  extension sends, so the check solved there lets the extension in (Cloudflare binds it to the agent).
+- "Solve Cloudflare/Captcha in WebView" in the menu of an extension source is now "Open in WebView". It opens the
+  site with the user agent the extension sends, so the check solved there lets the extension in (Cloudflare binds it
+  to the agent).
 - The automatic verification follows Kototoro 2.6.5: laid out at screen size, it watches the challenge page, stops
   early on a block or a checkbox, follows the proxy settings and "Ignore SSL errors", and recognises Cloudflare
-  challenge pages in more cases.
+  challenge pages in more cases. It gives up after 15 seconds instead of 30, so "Solve" appears sooner, and it does
+  not run while the same site is open in the in-app browser or the Cloudflare check.
 - Explore: the update button of the list view is an icon. In the grid view the tiles no longer name their origin; a
   source with an update shows a tint with the update icon, and a tap asks whether to update, open it without updating
   or be reminded later (the question then stays away for 6 hours).
