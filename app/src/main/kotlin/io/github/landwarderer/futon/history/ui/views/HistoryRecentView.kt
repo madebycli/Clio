@@ -56,6 +56,7 @@ class HistoryRecentView(
 	private var isStatsEnabled = false
 	private val headerAdapter = HistoryStatsHeaderAdapter(onStatsClick)
 	private val contentAdapter = RecentAdapter()
+	private var lastState: HistoryViewsState? = null
 
 	init {
 		val horizontal = dp(12)
@@ -81,6 +82,10 @@ class HistoryRecentView(
 
 	@SuppressLint("NotifyDataSetChanged")
 	override fun setState(state: HistoryViewsState) {
+		if (lastState == state) {
+			return
+		}
+		lastState = state
 		isStatsEnabled = state.isStatsEnabled
 		val ranked = state.ranked
 		rows.clear()

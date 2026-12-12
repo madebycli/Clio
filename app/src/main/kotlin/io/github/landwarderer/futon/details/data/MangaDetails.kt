@@ -134,6 +134,8 @@ data class MangaDetails(
         return manga.source.getLocale()
     }
 
+    fun withChapters(chapters: List<MangaChapter>) = copy(manga = manga.copy(chapters = chapters))
+
     fun filterChapters(branch: String?): MangaDetails = if (isMerged) {
         val listed = mergedChapters
         val listedIds = listed.mapTo(HashSet(listed.size)) { it.id }

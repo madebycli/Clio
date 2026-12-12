@@ -74,6 +74,7 @@ class HistoryCalendarView(
 	private var isStatsEnabled = false
 	private val headerAdapter = HistoryStatsHeaderAdapter(onStatsClick)
 	private val contentAdapter = CalendarAdapter()
+	private var lastState: HistoryViewsState? = null
 
 	init {
 		val horizontal = dp(16)
@@ -97,6 +98,10 @@ class HistoryCalendarView(
 	}
 
 	override fun setState(state: HistoryViewsState) {
+		if (lastState == state) {
+			return
+		}
+		lastState = state
 		isStatsEnabled = state.isStatsEnabled
 		reads = state.days
 		firstMonth = reads.keys.minOrNull()?.let(YearMonth::from) ?: YearMonth.now()

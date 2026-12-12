@@ -6,12 +6,14 @@ import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import io.github.landwarderer.futon.core.db.entity.MangaSourceEntity
 import io.github.landwarderer.futon.novel.data.source.NovelParserSource
-import org.koitharu.kotatsu.parsers.model.MangaParserSource
+import org.koitharu.kotatsu.parsers.DirectParsersAccess
+import org.koitharu.kotatsu.parsers.core.ParsersBundleImpl
 import kotlinx.coroutines.runBlocking
 import org.junit.Assert.assertEquals
 import org.junit.Test
 import org.junit.runner.RunWith
 
+@OptIn(DirectParsersAccess::class)
 @RunWith(AndroidJUnit4::class)
 class SourceStatePersistenceTest {
     @Test
@@ -55,7 +57,7 @@ class SourceStatePersistenceTest {
         val db = open()
         try {
             val dao = db.getSourcesDao()
-            val manga = MangaParserSource.entries.first().name
+            val manga = ParsersBundleImpl.sources.first().name
             val novel = NovelParserSource.entries.first().name
             fun source(id: String) = MangaSourceEntity(
                 source = id, isEnabled = true, sortKey = 0, addedIn = 1,
@@ -88,7 +90,7 @@ class SourceStatePersistenceTest {
         val db = open()
         try {
             val dao = db.getSourcesDao()
-            val manga = MangaParserSource.entries.take(2).map { it.name }
+            val manga = ParsersBundleImpl.sources.take(2).map { it.name }
             val novel = NovelParserSource.entries.first().name
             val ids = manga + novel
             assertEquals(3, ids.distinct().size)

@@ -41,7 +41,7 @@ import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.plus
 import org.koitharu.kotatsu.parsers.model.ContentType
-import org.koitharu.kotatsu.parsers.model.MangaParserSource
+import org.koitharu.kotatsu.parsers.model.ParserMangaSource
 import org.koitharu.kotatsu.parsers.model.MangaSource
 import javax.inject.Inject
 
@@ -235,7 +235,7 @@ class ActiveSourcesViewModel @Inject constructor(
 			language = normalizeSourceLanguage(
 				when {
 					mihon != null -> mihon.language
-					source is MangaParserSource -> source.locale
+					source is ParserMangaSource -> source.locale
 					source is NovelParserSource -> source.locale
 					else -> null
 				},

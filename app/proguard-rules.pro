@@ -156,3 +156,7 @@
 
 -dontwarn uy.kohesive.injekt.**
 -dontwarn eu.kanade.tachiyomi.**
+
+# Keep JNI classes for Argon2id & Zstd
+-keep class com.lambdapioneer.argon2kt.** { *; }
+-keep class com.github.luben.zstd.** { *; }

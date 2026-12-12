@@ -1,6 +1,5 @@
 package io.github.landwarderer.futon.core.nav
 
-import android.accounts.Account
 import android.app.Activity
 import android.content.ActivityNotFoundException
 import android.content.Context
@@ -77,7 +76,6 @@ import io.github.landwarderer.futon.list.ui.config.ListConfigSection
 import io.github.landwarderer.futon.local.ui.ImportDialogFragment
 import io.github.landwarderer.futon.local.ui.info.LocalInfoDialog
 import io.github.landwarderer.futon.main.ui.MainActivity
-import io.github.landwarderer.futon.main.ui.welcome.WelcomeSheet
 import io.github.landwarderer.futon.onboarding.ui.OnboardingActivity
 import io.github.landwarderer.futon.reader.ui.colorfilter.ColorFilterConfigActivity
 import io.github.landwarderer.futon.reader.ui.config.ReaderConfigSheet
@@ -356,13 +354,8 @@ class AppRouter private constructor(
         )
     }
 
-    @CheckResult
-    fun openSystemSyncSettings(account: Account): Boolean {
-        val args = Bundle(1)
-        args.putParcelable(ACCOUNT_KEY, account)
-        val intent = Intent(ACTION_ACCOUNT_SYNC_SETTINGS)
-        intent.putExtra(EXTRA_SHOW_FRAGMENT_ARGUMENTS, args)
-        return startActivitySafe(intent)
+    fun openSyncSettings() {
+        startActivity(syncSettingsIntent(contextOrNull() ?: return))
     }
 
     /** Dialogs **/
@@ -537,10 +530,6 @@ class AppRouter private constructor(
         }.showDistinct()
     }
 
-    fun showWelcomeSheet() {
-        WelcomeSheet().showDistinct()
-    }
-
     fun showChapterPagesSheet() {
         ChaptersPagesSheet().showDistinct()
     }
@@ -620,19 +609,6 @@ class AppRouter private constructor(
     fun isChapterPagesSheetShown(): Boolean {
         val sheet = getFragmentManager()?.findFragmentByTag(fragmentTag<ChaptersPagesSheet>()) as? ChaptersPagesSheet
         return sheet?.dialog?.isShowing == true
-    }
-
-    fun closeWelcomeSheet(): Boolean {
-        val tag = fragmentTag<WelcomeSheet>()
-        val sheet = fragment?.findFragmentByTagRecursive(tag)
-            ?: activity?.supportFragmentManager?.findFragmentByTag(tag)
-            ?: return false
-        return if (sheet is WelcomeSheet) {
-            sheet.dismissAllowingStateLoss()
-            true
-        } else {
-            false
-        }
     }
 
     /** Private utils **/
@@ -810,6 +786,10 @@ class AppRouter private constructor(
             Intent(context, SettingsActivity::class.java)
                 .setAction(ACTION_PERIODIC_BACKUP)
 
+        fun syncSettingsIntent(context: Context) =
+            Intent(context, SettingsActivity::class.java)
+                .setAction(ACTION_SYNC_SETTINGS)
+
         fun discordSettingsIntent(context: Context) =
             Intent(context, SettingsActivity::class.java)
                 .setAction(ACTION_MANAGE_DISCORD)
@@ -903,10 +883,7 @@ class AppRouter private constructor(
         const val ACTION_SUGGESTIONS = "${BuildConfig.APPLICATION_ID}.action.MANAGE_SUGGESTIONS"
         const val ACTION_TRACKER = "${BuildConfig.APPLICATION_ID}.action.MANAGE_TRACKER"
         const val ACTION_PERIODIC_BACKUP = "${BuildConfig.APPLICATION_ID}.action.MANAGE_PERIODIC_BACKUP"
-
-        private const val ACCOUNT_KEY = "account"
-        private const val ACTION_ACCOUNT_SYNC_SETTINGS = "android.settings.ACCOUNT_SYNC_SETTINGS"
-        private const val EXTRA_SHOW_FRAGMENT_ARGUMENTS = ":settings:show_fragment_args"
+        const val ACTION_SYNC_SETTINGS = "${BuildConfig.APPLICATION_ID}.action.MANAGE_SYNC_SETTINGS"
 
         private const val TYPE_TEXT = "text/plain"
         private const val TYPE_IMAGE = "image/*"

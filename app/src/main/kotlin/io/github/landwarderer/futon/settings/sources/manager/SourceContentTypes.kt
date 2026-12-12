@@ -4,13 +4,13 @@ import io.github.landwarderer.futon.core.model.unwrap
 import io.github.landwarderer.futon.mihon.model.MihonMangaSource
 import io.github.landwarderer.futon.novel.data.source.NovelParserSource
 import org.koitharu.kotatsu.parsers.model.ContentType
-import org.koitharu.kotatsu.parsers.model.MangaParserSource
+import org.koitharu.kotatsu.parsers.model.ParserMangaSource
 import org.koitharu.kotatsu.parsers.model.MangaSource
 import io.github.landwarderer.futon.mihon.parsers.model.ContentType as MihonContentType
 
 /** The content type of a source in the terms of the built-in parsers, so one filter covers every kind of source. */
 internal fun MangaSource.toKotatsuContentType(): ContentType? = when (val source = unwrap()) {
-	is MangaParserSource -> source.contentType
+	is ParserMangaSource -> source.contentType
 	is NovelParserSource -> source.contentType
 	is MihonMangaSource -> source.contentType.toKotatsuContentType()
 	else -> null

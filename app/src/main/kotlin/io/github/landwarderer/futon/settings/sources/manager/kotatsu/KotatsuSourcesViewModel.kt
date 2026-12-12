@@ -41,7 +41,7 @@ import kotlinx.coroutines.plus
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import org.koitharu.kotatsu.parsers.model.ContentType
-import org.koitharu.kotatsu.parsers.model.MangaParserSource
+import org.koitharu.kotatsu.parsers.model.ParserMangaSource
 import org.koitharu.kotatsu.parsers.model.MangaSource
 import javax.inject.Inject
 
@@ -245,7 +245,7 @@ class KotatsuSourcesViewModel @Inject constructor(
 		source.name.contains(query, ignoreCase = true) || title().contains(query, ignoreCase = true)
 
 	private fun KotatsuSourceEntry.title(): String = when (val s = source) {
-		is MangaParserSource -> s.title
+		is ParserMangaSource -> s.title
 		is NovelParserSource -> s.title
 		else -> s.name
 	}
@@ -254,13 +254,13 @@ class KotatsuSourcesViewModel @Inject constructor(
 		source = this,
 		language = normalizeSourceLanguage(
 			when (this) {
-				is MangaParserSource -> locale
+				is ParserMangaSource -> locale
 				is NovelParserSource -> locale
 				else -> null
 			},
 		),
 		contentType = toKotatsuContentType(),
-		isBroken = (this as? MangaParserSource)?.isBroken == true,
+		isBroken = (this as? ParserMangaSource)?.isBroken == true,
 	)
 
 	private fun orderLanguages(keys: Collection<String>): List<String> =
