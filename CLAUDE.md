@@ -66,8 +66,8 @@ the user changes how we work, update it through `clio-rules`.
 | Novels | `novel/` |
 | Settings keys | `core/prefs/AppSettings.kt` |
 
-- Tests: `app/src/test/` (JVM), `app/src/androidTest/` (device; Room tests in `core/db/`, dock tests in
-  `core/ui/widgets/` and `main/ui/`).
+- Tests: `app/src/test/` (JVM), `app/src/androidTest/` (device; Room tests in `core/db/`, cookie jar tests in
+  `core/network/cookies/`, dock tests in `core/ui/widgets/` and `main/ui/`).
 - `CHANGELOG.md` is shown in the app: it is fetched from `devel` (`core/github/AppUpdateRepository.kt`). Keep it
   accurate.
 - `docs/releases/<version>.md` are the GitHub release notes. `docs/licenses/` holds third-party licenses.
