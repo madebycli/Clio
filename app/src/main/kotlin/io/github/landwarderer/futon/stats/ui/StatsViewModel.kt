@@ -36,7 +36,8 @@ class StatsViewModel @Inject constructor(
 	favouritesRepository: FavouritesRepository,
 ) : BaseViewModel() {
 
-	val period = MutableStateFlow(StatsPeriod.WEEK)
+	// Not stored: every visit starts with all time, since a single week says little about reading habits.
+	val period = MutableStateFlow(StatsPeriod.ALL)
 	val kind = MutableStateFlow(
 		savedStateHandle.get<String>(StatsActivity.EXTRA_KIND)
 			?.let { name -> StatsContentKind.entries.find { it.name == name } }

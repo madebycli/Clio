@@ -492,6 +492,19 @@ else
 		sleep 6
 		full_shot "$OUT/views/feed.png"
 	fi
+	# Favorites: the category tabs under the search bar, with the default gap and compact, docked and floating.
+	for floating in false true; do
+		for compact in false true; do
+			set_prefs dock_style=string:FLOATING top_bar_floating=boolean:$floating \
+				favourites_tabs_compact=boolean:$compact
+			launch 6
+			if tap Favorites; then
+				sleep 2
+				full_shot "$OUT/views/favourites_floating-${floating}_compact-${compact}.png"
+			fi
+		done
+	done
+	set_prefs top_bar_floating=remove: favourites_tabs_compact=remove:
 	adb logcat -d > "$OUT/logcat-views.txt" 2>&1
 	adb logcat -c
 
@@ -917,29 +930,30 @@ if [ "$IS_LEGACY" = 0 ]; then
 		adb shell am force-stop $PKG
 		adb shell am start -W -n "$STATS" > /dev/null
 		sleep 6
-		stats_shot "${theme}_1_week"
+		stats_shot "${theme}_1_all-time"
 		adb shell input swipe 540 1800 540 700 400
 		sleep 2
-		stats_shot "${theme}_2_week-scrolled"
+		stats_shot "${theme}_2_all-time-scrolled"
 		adb shell input swipe 540 1800 540 700 400
 		sleep 2
-		stats_shot "${theme}_3_week-scrolled"
+		stats_shot "${theme}_3_all-time-scrolled"
 		adb shell input swipe 540 1800 540 700 400
 		sleep 2
-		stats_shot "${theme}_4_week-end"
+		stats_shot "${theme}_4_all-time-end"
 		adb shell input swipe 540 600 540 1900 300
 		adb shell input swipe 540 600 540 1900 300
 		adb shell input swipe 540 600 540 1900 300
 		sleep 1
-		if tap_visible "Week"; then
+		# All time is the default period; the menu switches to a week.
+		if tap_visible "All time"; then
 			sleep 1
 			stats_shot "${theme}_5_period-menu"
-			if tap_visible "All time"; then
+			if tap_visible "Week"; then
 				sleep 4
-				stats_shot "${theme}_6_all-time"
+				stats_shot "${theme}_6_week"
 				adb shell input swipe 540 1800 540 700 400
 				sleep 2
-				stats_shot "${theme}_7_all-time-scrolled"
+				stats_shot "${theme}_7_week-scrolled"
 				adb shell input swipe 540 600 540 1900 300
 				adb shell input swipe 540 600 540 1900 300
 				sleep 1

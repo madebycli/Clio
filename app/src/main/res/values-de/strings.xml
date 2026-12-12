@@ -578,6 +578,8 @@
     <string name="nav_height_min">Mindesthöhe der Leiste</string>
     <string name="top_bar_floating">Schwebende obere Leiste</string>
     <string name="top_bar_floating_summary">Listen scrollen hinter Suchleiste und Tabs durch, die mit Schatten darüber schweben</string>
+    <string name="favourites_tabs_compact">Kompakte Kategorie-Tabs</string>
+    <string name="favourites_tabs_compact_summary">Die Tabs der Favoriten sitzen direkt unter der Suchleiste</string>
     <string name="nav_corner_radius">Rundung der Leiste</string>
     <string name="nav_spacing">Abstand zum unteren Rand</string>
     <string name="main_fab_round">Weiterlesen mit Cover</string>

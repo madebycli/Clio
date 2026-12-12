@@ -652,6 +652,8 @@
     <string name="nav_height_min">Minimum height of the bar</string>
     <string name="top_bar_floating">Floating top bar</string>
     <string name="top_bar_floating_summary">Lists scroll behind the search bar and the tabs, which float above them with a shadow</string>
+    <string name="favourites_tabs_compact">Compact category tabs</string>
+    <string name="favourites_tabs_compact_summary">The tabs of Favorites sit right under the search bar</string>
     <string name="nav_corner_radius">Corner radius of the bar</string>
     <string name="nav_spacing">Distance from the bottom edge</string>
     <string name="main_fab_round">Continue with the cover</string>

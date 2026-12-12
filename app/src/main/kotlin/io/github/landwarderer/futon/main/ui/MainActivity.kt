@@ -28,6 +28,7 @@ import androidx.core.view.children
 import androidx.core.view.inputmethod.EditorInfoCompat
 import androidx.core.view.isInvisible
 import androidx.core.view.isVisible
+import androidx.core.view.doOnAttach
 import androidx.core.view.updateLayoutParams
 import androidx.core.view.updatePadding
 import androidx.fragment.app.DialogFragment
@@ -563,12 +564,34 @@ class MainActivity : BaseActivity<ActivityMainBinding>(), AppBarOwner, BottomNav
 		} else {
 			fadingAppbarMediator.unbind()
 		}
+		applySearchBarBottomMargin(
+			isCompactTabs = topFragment is FavouritesContainerFragment && settings.isFavouritesTabsCompact,
+		)
 		if (viewBinding.appbar.fitsSystemWindows != isFavourites) {
 			viewBinding.appbar.fitsSystemWindows = isFavourites
 			// The app bar keeps the insets of its last dispatch: without a new one it went on keeping the status bar
 			// strip after leaving Favourites, so "fully hidden" left the search bar behind the status bar (and the
 			// other way round), and its height differed from tab to tab.
 			ViewCompat.requestApplyInsets(viewBinding.appbar)
+		}
+	}
+
+	/**
+	 * Compact category tabs: over Favorites the search bar drops its bottom margin, so the tabs sit right under it (as
+	 * in Kototoro); with the floating top bar they keep their own small gap below it. The search bar sets its default
+	 * margins when it is attached, so the margin is applied after that.
+	 */
+	private fun applySearchBarBottomMargin(isCompactTabs: Boolean) {
+		val searchBar = viewBinding.searchBar
+		searchBar.doOnAttach {
+			val margin = if (isCompactTabs) {
+				0
+			} else {
+				resources.getDimensionPixelOffset(materialR.dimen.m3_searchbar_margin_vertical)
+			}
+			if ((searchBar.layoutParams as? MarginLayoutParams)?.bottomMargin != margin) {
+				searchBar.updateLayoutParams<MarginLayoutParams> { bottomMargin = margin }
+			}
 		}
 	}
 
@@ -816,4 +839,5 @@ private val BAR_LAYOUT_KEYS = arrayOf(
 	AppSettings.KEY_CONTINUE_SCREENS,
 	AppSettings.KEY_NAV_PINNED,
 	AppSettings.KEY_TOP_BAR_FLOATING,
+	AppSettings.KEY_FAVOURITES_TABS_COMPACT,
 )

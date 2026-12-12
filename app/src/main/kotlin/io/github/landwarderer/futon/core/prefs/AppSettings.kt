@@ -308,6 +308,10 @@ class AppSettings internal constructor(
 	val isTopBarFloating: Boolean
 		get() = prefs.getBoolean(KEY_TOP_BAR_FLOATING, false)
 
+	/** Favorites: the category tabs sit right under the search bar, without the search bar's bottom margin. */
+	val isFavouritesTabsCompact: Boolean
+		get() = prefs.getBoolean(KEY_FAVOURITES_TABS_COMPACT, false)
+
 	/** The dock's round Continue button shows the cover of the last manga (Floating style). */
 	val isMainFabRound: Boolean
 		get() = prefs.getBoolean(KEY_MAIN_FAB_ROUND, false)
@@ -1398,6 +1402,7 @@ class AppSettings internal constructor(
 		const val KEY_NAV_LABELS = "nav_labels"
 		const val KEY_NAV_PINNED = "nav_pinned"
 		const val KEY_TOP_BAR_FLOATING = "top_bar_floating"
+		const val KEY_FAVOURITES_TABS_COMPACT = "favourites_tabs_compact"
 		const val KEY_NAV_LABEL_MODE = "nav_label_mode"
 		const val KEY_NAV_CAPSULE = "nav_capsule"
 		const val KEY_NAV_HEIGHT = "nav_height"

@@ -158,6 +158,12 @@
             android:summary="@string/top_bar_floating_summary"
             android:title="@string/top_bar_floating" />
 
+        <SwitchPreferenceCompat
+            android:defaultValue="false"
+            android:key="favourites_tabs_compact"
+            android:summary="@string/favourites_tabs_compact_summary"
+            android:title="@string/favourites_tabs_compact" />
+
         <io.github.landwarderer.futon.settings.utils.NewBadgePreference
             android:fragment="io.github.landwarderer.futon.settings.nav.NavBarSettingsFragment"
             android:key="nav_bar"
