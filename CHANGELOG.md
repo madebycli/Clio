@@ -4,8 +4,25 @@ All notable changes to this project are documented in this file.
 
 The format is based on "Keep a Changelog" and follows semantic versioning where possible.
 
-## 11.1
-Date: 2026-12-11
+## 12.0
+Date: 2026-12-12
+
+Based on AppFuton/Futon 10.0, together with the features of the 11.1 previews.
+
+### From Futon 10.0
+- Sync is end-to-end encrypted: a master password that never leaves the device, a recovery key and kit to export,
+  vault snapshots to upload and restore, a master password change, a choice when another device changed the data
+  first, and an optional lock-screen or biometric confirmation for these actions. The old account-based sync is
+  removed, so sync needs a new sign-in.
+- Smart resume: "Wait for chapter updates" is replaced by "Chapter update timeout" (Settings > Reader, 15 seconds by
+  default, 1 to 120). When the check for new chapters takes longer, the reader continues with the chapters it knows
+  and says so.
+- The setup popup of the first start is now the last page of the onboarding.
+- History views no longer redraw when their content did not change.
+- Home screen shortcuts update less often and no longer cancel each other.
+- The novel reader no longer crashes when its text settings come back from a backup in another format.
+- Built-in sources use the updated Kotatsu parsers library.
+- Updated translations.
 
 ### Statistics
 - New statistics screen (Settings > Services > Reading statistics, or the History menu): total reading time, active
