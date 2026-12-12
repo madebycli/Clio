@@ -3,8 +3,6 @@
 package io.github.landwarderer.futon.core.network
 
 import android.os.Build
-import android.os.Looper
-import android.util.Log
 import io.github.landwarderer.futon.core.exceptions.CloudFlareBlockedException
 import io.github.landwarderer.futon.core.exceptions.CloudFlareProtectedException
 import io.github.landwarderer.futon.core.util.ext.printStackTraceDebug
@@ -15,80 +13,13 @@ import okio.Buffer
 import okio.IOException
 import org.koitharu.kotatsu.parsers.model.MangaSource
 import org.koitharu.kotatsu.parsers.network.CloudFlareHelper
-import org.skepsun.kototoro.core.network.cloudflare.ClearanceSolver
-import org.skepsun.kototoro.core.network.cloudflare.solveClearanceAndRetry
-import org.skepsun.kototoro.core.network.webview.CloudflareSolveCoordinator
 
-/**
- * Detects Cloudflare and DDoS-Guard challenges for the built-in sources. As Kototoro's default strategy (Kototoro
- * 81071b72b14c4ae6aa2114ad21ae6e1ff102c86f, `core/network/CloudFlareInterceptor.kt`, modified), a challenge is first
- * solved in an off-screen WebView through [clearanceSolver], once per host through [solveCoordinator], and the request
- * is retried once. Only when that fails does [CloudFlareProtectedException] reach the screen, where the automatic
- * resolver and then the manual one take over.
- */
-class CloudFlareInterceptor(
-    private val clearanceSolver: ClearanceSolver? = null,
-    private val solveCoordinator: CloudflareSolveCoordinator? = null,
-) : Interceptor {
+class CloudFlareInterceptor : Interceptor {
     override fun intercept(chain: Interceptor.Chain): Response {
         val request = chain.request()
         val response = chain.proceed(request)
 
-        val protectionType = detectProtection(response)
-
-        return when (protectionType) {
-            CloudFlareHelper.PROTECTION_BLOCKED -> response.closeThrowing(
-                CloudFlareBlockedException(
-                    url = request.url.toString(),
-                    source = request.tag(MangaSource::class.java),
-                ),
-            )
-
-            CloudFlareHelper.PROTECTION_CAPTCHA -> {
-                val error = CloudFlareProtectedException(
-                    // Futon's parser runtime does not expose Kototoro's newer
-                    // CloudFlareHelper.getBrowserChallengeUrl() helper. Keep the device-proven
-                    // Futon challenge URL behavior while retaining the richer replay context.
-                    url = request.url.toString(),
-                    source = request.tag(MangaSource::class.java),
-                    headers = request.headers,
-                    method = request.method,
-                    body = request.readUtf8BodyOrNull(),
-                    contentType = request.header("Content-Type"),
-                    originalUrl = request.url.toString(),
-                )
-                val solver = clearanceSolver
-                // The off-screen WebView runs on the main thread, so a request made there cannot wait for it.
-                if (solver == null || Looper.myLooper() == Looper.getMainLooper()) {
-                    response.closeThrowing(error)
-                }
-                response.close()
-                val retried = try {
-                    chain.solveClearanceAndRetry(request, solver, solveCoordinator)
-                } catch (e: Exception) {
-                    Log.w(TAG, "WebView clearance solve error host=${request.url.host} type=${e.javaClass.simpleName}")
-                    null
-                } ?: throw error
-                when (detectProtection(retried)) {
-                    CloudFlareHelper.PROTECTION_NOT_DETECTED -> retried
-                    CloudFlareHelper.PROTECTION_BLOCKED -> retried.closeThrowing(
-                        CloudFlareBlockedException(
-                            url = request.url.toString(),
-                            source = request.tag(MangaSource::class.java),
-                        ),
-                    )
-
-                    else -> retried.closeThrowing(error)
-                }
-            }
-
-            else -> response
-        }
-    }
-
-    /** The protection [response] shows: Kotatsu's check, then the error pages that only Clio recognises. */
-    private fun detectProtection(response: Response): Int {
-        return if (Build.VERSION.SDK_INT == 23) {
+        val protectionType = if (Build.VERSION.SDK_INT == 23) {
             val legacyDetected = try {
                 // Peek up to 512 bytes safely.
                 val bodyBytes = response.peekBody(512).bytes()
@@ -125,6 +56,32 @@ class CloudFlareInterceptor(
             } else {
                 detectErrorChallenge(response)
             }
+        }
+
+        return when (protectionType) {
+            CloudFlareHelper.PROTECTION_BLOCKED -> response.closeThrowing(
+                CloudFlareBlockedException(
+                    url = request.url.toString(),
+                    source = request.tag(MangaSource::class.java),
+                ),
+            )
+
+            CloudFlareHelper.PROTECTION_CAPTCHA -> response.closeThrowing(
+                CloudFlareProtectedException(
+                    // Futon's parser runtime does not expose Kototoro's newer
+                    // CloudFlareHelper.getBrowserChallengeUrl() helper. Keep the device-proven
+                    // Futon challenge URL behavior while retaining the richer replay context.
+                    url = request.url.toString(),
+                    source = request.tag(MangaSource::class.java),
+                    headers = request.headers,
+                    method = request.method,
+                    body = request.readUtf8BodyOrNull(),
+                    contentType = request.header("Content-Type"),
+                    originalUrl = request.url.toString(),
+                ),
+            )
+
+            else -> response
         }
     }
 
@@ -190,7 +147,6 @@ class CloudFlareInterceptor(
     }
 
     private companion object {
-        const val TAG = "CloudFlareInterceptor"
         const val MAX_REPLAY_BODY_BYTES = 2L * 1024L * 1024L
     }
 }

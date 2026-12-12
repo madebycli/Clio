@@ -14,7 +14,6 @@ import io.github.landwarderer.futon.core.network.cookies.PreferencesCookieJar
 import io.github.landwarderer.futon.core.network.imageproxy.ImageProxyInterceptor
 import io.github.landwarderer.futon.core.network.imageproxy.RealImageProxyInterceptor
 import io.github.landwarderer.futon.core.network.proxy.ProxyProvider
-import io.github.landwarderer.futon.core.network.webview.WebViewClearanceSolver
 import io.github.landwarderer.futon.core.prefs.AppSettings
 import io.github.landwarderer.futon.core.util.ext.assertNotInMainThread
 import io.github.landwarderer.futon.core.util.ext.printStackTraceDebug
@@ -24,7 +23,6 @@ import okhttp3.Cache
 import okhttp3.CookieJar
 import okhttp3.OkHttpClient
 import okhttp3.brotli.BrotliInterceptor
-import org.skepsun.kototoro.core.network.webview.CloudflareSolveCoordinator
 import java.util.concurrent.TimeUnit
 import javax.inject.Provider
 import javax.inject.Singleton
@@ -68,8 +66,6 @@ interface NetworkModule {
             cookieJar: CookieJar,
             settings: AppSettings,
             proxyProvider: ProxyProvider,
-            clearanceSolver: Provider<WebViewClearanceSolver>,
-            solveCoordinator: CloudflareSolveCoordinator,
         ): OkHttpClient = OkHttpClient.Builder().apply {
             assertNotInMainThread()
             fastFallback(true)
@@ -88,12 +84,7 @@ interface NetworkModule {
             cache(cache)
             addInterceptor(BrotliInterceptor)
             //addInterceptor(GZipInterceptor())
-            addInterceptor(
-                CloudFlareInterceptor(
-                    clearanceSolver = { clearanceSolver.get().solve(it) },
-                    solveCoordinator = solveCoordinator,
-                ),
-            )
+            addInterceptor(CloudFlareInterceptor())
             addInterceptor(RateLimitInterceptor())
             if (BuildConfig.DEBUG) {
                 addInterceptor(CurlLoggingInterceptor())
